@@ -63,12 +63,12 @@ Run `score.py` first. Each figure is saved to `output/figures/` as PNG, PDF and 
 
 | Figure | What it shows |
 |---|---|
-| `fig1_model_size_total`, `_active` | The three skills by model size. Gemma and Qwen only: GPT sizes aren't published. Total and active parameters differ for Qwen, a mixture of experts. Sizes are in `plots/model_sizes.csv`. |
+| `fig1_model_size_total`, `fig1_model_size_total_linear` | Overall score (chrF) and the three skills by total parameters, into the conlang, with a log-scaled and a linear x-axis. Gemma and Qwen only: GPT sizes aren't published. Sizes are in `plots/model_sizes.csv`. |
 | `fig2_thinking` | The three skills with thinking off and on. Bold changes have a 95% interval that leaves out 0; with 18 comparisons, one can do so by chance. |
-| `fig3_story_size` | The three skills by story size. Each size is a different story with different test sentences. The grammar row starts at 0.3. |
+| `fig3_story_size` | Overall score (chrF) by story size, in both directions. Each size is a different story with different test sentences. |
 | `fig4_directions` | chrF into English against chrF into the conlang. Label positions are set by hand for the 1000-word story. |
 
-GPT-4.1 is left out of every figure. Only the settings with five runs are drawn (temperature 1, or GPT-5.4's default). The 95% intervals come from resampling the test sentences, so they show how much a score depends on which sentences were tested, not on which runs came up.
+Figures 1, 3 and 4 show models without thinking: thinking off, or no thinking mode (Gemma). Figure 2 compares the two modes. GPT-4.1 is left out of every figure. Only the settings with five runs are drawn (temperature 1, or GPT-5.4's default). The 95% intervals come from resampling the test sentences, so they show how much a score depends on which sentences were tested, not on which runs came up.
 
 ## Files
 

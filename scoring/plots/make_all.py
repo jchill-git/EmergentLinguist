@@ -13,8 +13,8 @@ import fig4_directions
 if __name__ == "__main__":
     common.check_against_summary()
     print("scores match summary.csv")
-    for which in ("total", "active"):
-        fig1_model_size.draw("1000", which)
+    for scale in ("log", "linear"):
+        fig1_model_size.draw("1000", scale)
     fig2_thinking.draw("1000")
     fig3_story_size.draw()
     fig4_directions.draw("1000")

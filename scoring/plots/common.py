@@ -128,6 +128,11 @@ def settings(families=FAMILIES):
     return [(m, t) for m in MODELS if MODELS[m][1] in families for t in ("none", "off", "on") if (m, t) in present]
 
 
+def without_thinking(families=FAMILIES):
+    """[(model, thinking)]: thinking off, or no thinking mode."""
+    return [(m, t) for m, t in settings(families) if t != "on"]
+
+
 @cache
 def summary():
     with open(OUTPUT / "summary.csv", encoding="utf-8", newline="") as f:
