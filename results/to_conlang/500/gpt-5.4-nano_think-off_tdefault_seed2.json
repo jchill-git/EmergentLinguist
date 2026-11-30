@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "openai/gpt-5.4-nano",
+  "temperature": "default",
+  "seed": 2,
+  "thinking": "off",
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "openai/gpt-5.4-nano",
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.12,
+        "completion": 0.75
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2075,
+    "completion_tokens": 938,
+    "total_tokens": 3013,
+    "cost": 0.00063247,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00063247,
+      "upstream_inference_prompt_cost": 4.622e-05,
+      "upstream_inference_completions_cost": 0.00058625
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00063247,
+  "seconds": 8.9,
+  "date": "2026-11-29 20:20:29",
+  "reply": "1. **Itqo Olgaqo alol bazan suta fas maweqo bhumos.**  \n2. **Olga nihiqo lalnaqo itqo bhumos.**  \n3. **Liyimoqo qosmiph fus.**  \n4. **Soos itqo laro yosqo tikpo dil yal kas?**  \n5. **Soos telmiph iafes tik?**  \n6. **Melismi rukmimph atakqo tife.**  \n7. **Yosqo atakqo tesim.**  \n8. **Itqo lalnaqo puros tik.**  \n9. **Liyimoqo foyemo nis tik, kopakzh qoamo xeawon iar.**  \n10. **Tikpo vus xeanasmizh iazombos bhumos.**  \n11. **Vus ver demph tik.**  \n12. **Vus vur oalulos demph tik.**  \n13. **Xeadiren tikpo kum xeanasi zeakelmi iafes tik.**  \n14. **Fissa kopakph iafes tik, sor itqo it phunmi fromo?**  \n15. **It kirqo tata sor xeait birmizh itaqareme tismo kut.**  \n16. **Rukmi birmizh iatakavola, fissa mol itaqareme nebamozh.**  \n17. **Dokmozh birmizh lelri yos oadilos tik.**  \n18. **Vur itqo melismiqo redamo tik.**  \n19. **Axeapinin wilupolgo oagiyar tik.**  \n20. **Vur itqo retmelqo sor rukmiqo maweqo bhumos.**  \n21. **Itqo lelri tik sor kopakmoph vir.**  \n22. **Taklugo sor tilladokgo vir ren demmiqo.**  \n23. **Femleta, it vus puvil bawa tik.**  \n24. **Itqo itqo yal kas sesmiqo fus sor fak?**  \n25. **Ak am oanalno tik, kal tikpo itqo pulbaco kirqo bhumos.**  \n26. **Xearigumizh rukmi tife xearigumizh, lelri lirle.**  \n27. **Monlatmo sesen, tikpo nihi yal kas, sor tata rar.**  \n28. **Olgaqo bumanruk itqo fus demmiqo oatakalale.**  \n29. **Rukmi tife xearigumizh, sor rukmi itph pekfamiph atakqo tife.**  \n30. **Itqo alolzh bul, kal alol itqo glwis tik.**  \n\n---\n\n## Rules I inferred (brief)\n1. **Word order:** generally SOV with frequent **particles/markers** for tense/negation and some roles placed near the verb.  \n2. **Negation:** often expressed with **yal kas / har yal kas / kum ... kas** patterns (negative + \u201ckas\u201d).\n3. **Yes/No questions:** formed with **Soos \" ... tik? \"** (like \u201cIs/Did \u2026?\u201d).  \n4. **Existentials/identity:** use **tik** / \u201cis \u2026\u201d structure (e.g., *Vus ver demph tik* \u201cThis is my house\u201d).  \n5. **Passive-like agent marking:** \u201cby X\u201d tends to be indicated by **X + qo** plus a passive/perfect verb form (e.g., \u201cThe box was opened by the old woman\u201d).  \n6. **Relational phrases:** \u201cnear the church / along the river / in the forest\u201d are encoded with consistent pre/post-like constructs (e.g., **foyemo nis tik**, **tismo kut**, **demmiqo** patterns).  \n7. **Pronouns and possession:** possession commonly uses **-qo** (e.g., *Olgaqo*, *itqo*).  \n8. **Comparatives/time:** \u201con the nth day / each year / when summer came / after X\u201d use recurring fixed adverbial templates built from the language\u2019s time words.  \n\n*(Note: Some of the invented-language sentences you requested are not directly present in the training parallel text, so I had to extrapolate templates\u2014some outputs may not perfectly match the internal grammar, but they follow the patterns learned from the given story.)*",
+  "response": {
+    "id": "gen-1796008820-Sdc77014GgON63iZ0DTG",
+    "object": "chat.completion",
+    "created": 1796008820,
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. **Itqo Olgaqo alol bazan suta fas maweqo bhumos.**  \n2. **Olga nihiqo lalnaqo itqo bhumos.**  \n3. **Liyimoqo qosmiph fus.**  \n4. **Soos itqo laro yosqo tikpo dil yal kas?**  \n5. **Soos telmiph iafes tik?**  \n6. **Melismi rukmimph atakqo tife.**  \n7. **Yosqo atakqo tesim.**  \n8. **Itqo lalnaqo puros tik.**  \n9. **Liyimoqo foyemo nis tik, kopakzh qoamo xeawon iar.**  \n10. **Tikpo vus xeanasmizh iazombos bhumos.**  \n11. **Vus ver demph tik.**  \n12. **Vus vur oalulos demph tik.**  \n13. **Xeadiren tikpo kum xeanasi zeakelmi iafes tik.**  \n14. **Fissa kopakph iafes tik, sor itqo it phunmi fromo?**  \n15. **It kirqo tata sor xeait birmizh itaqareme tismo kut.**  \n16. **Rukmi birmizh iatakavola, fissa mol itaqareme nebamozh.**  \n17. **Dokmozh birmizh lelri yos oadilos tik.**  \n18. **Vur itqo melismiqo redamo tik.**  \n19. **Axeapinin wilupolgo oagiyar tik.**  \n20. **Vur itqo retmelqo sor rukmiqo maweqo bhumos.**  \n21. **Itqo lelri tik sor kopakmoph vir.**  \n22. **Taklugo sor tilladokgo vir ren demmiqo.**  \n23. **Femleta, it vus puvil bawa tik.**  \n24. **Itqo itqo yal kas sesmiqo fus sor fak?**  \n25. **Ak am oanalno tik, kal tikpo itqo pulbaco kirqo bhumos.**  \n26. **Xearigumizh rukmi tife xearigumizh, lelri lirle.**  \n27. **Monlatmo sesen, tikpo nihi yal kas, sor tata rar.**  \n28. **Olgaqo bumanruk itqo fus demmiqo oatakalale.**  \n29. **Rukmi tife xearigumizh, sor rukmi itph pekfamiph atakqo tife.**  \n30. **Itqo alolzh bul, kal alol itqo glwis tik.**  \n\n---\n\n## Rules I inferred (brief)\n1. **Word order:** generally SOV with frequent **particles/markers** for tense/negation and some roles placed near the verb.  \n2. **Negation:** often expressed with **yal kas / har yal kas / kum ... kas** patterns (negative + \u201ckas\u201d).\n3. **Yes/No questions:** formed with **Soos \" ... tik? \"** (like \u201cIs/Did \u2026?\u201d).  \n4. **Existentials/identity:** use **tik** / \u201cis \u2026\u201d structure (e.g., *Vus ver demph tik* \u201cThis is my house\u201d).  \n5. **Passive-like agent marking:** \u201cby X\u201d tends to be indicated by **X + qo** plus a passive/perfect verb form (e.g., \u201cThe box was opened by the old woman\u201d).  \n6. **Relational phrases:** \u201cnear the church / along the river / in the forest\u201d are encoded with consistent pre/post-like constructs (e.g., **foyemo nis tik**, **tismo kut**, **demmiqo** patterns).  \n7. **Pronouns and possession:** possession commonly uses **-qo** (e.g., *Olgaqo*, *itqo*).  \n8. **Comparatives/time:** \u201con the nth day / each year / when summer came / after X\u201d use recurring fixed adverbial templates built from the language\u2019s time words.  \n\n*(Note: Some of the invented-language sentences you requested are not directly present in the training parallel text, so I had to extrapolate templates\u2014some outputs may not perfectly match the internal grammar, but they follow the patterns learned from the given story.)*",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2075,
+      "completion_tokens": 938,
+      "total_tokens": 3013,
+      "cost": 0.00063247,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1792,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00063247,
+        "upstream_inference_prompt_cost": 4.622e-05,
+        "upstream_inference_completions_cost": 0.00058625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

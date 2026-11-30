@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 0,
+  "thinking": "off",
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1113,
+    "completion_tokens": 478,
+    "total_tokens": 1591,
+    "cost": 0.001492875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.001492875,
+      "upstream_inference_prompt_cost": 0.000417375,
+      "upstream_inference_completions_cost": 0.0010755
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.001492875,
+  "seconds": 2.5,
+  "date": "2026-11-29 20:02:19",
+  "reply": "1. Demmizh alolqo foyemo.  \n2. Soos yos iamis xeakelmizhu?  \n3. Itph alul lalnaqo itqo.  \n4. Alol kek itph vir wiknamozhqo.  \n5. Yosmo fus semmizh.  \n6. Alol oadek lukzh oadek iafel iasekiqo tismo.  \n7. Semmico demmizh iamis xeakelmiqo.  \n8. Bemenmi iafel kesar lukzh oalulosmi tik.  \n9. Xeakelmico tik, sor datmico iafel tik.  \n10. Adosik alulqo lup, kal it lalnaqo.  \n11. Lalna dok, xeait wiknamozhqo vir.  \n12. It vus oamis oageslan tik ril.  \n13. It fak alamos, kal vus kas alamos.  \n14. Soos fafozh iasekiqo iamis xeakelmiqo.  \n15. Birmizh lalna tik, sor xeait wiknamozh vir.  \n\nRules I worked out:\n- **Word order is often flexible, but key relations are marked by suffixes.**\n- **-qo** marks a direct object or possessed item in many cases.\n- **-mizh / -mico / -mi / -mizh** often mark \u201cin/on/at/by\u201d or time/place phrases, depending on the noun.\n- **-mizhu / -mizo?** I used **xeakelmizhu** for \u201cthe mountain\u201d after *see*; the data suggest noun marking can vary by syntactic role.\n- **adjective-like words usually follow the noun**: e.g. *bemenmi tik* \u201cwoman this,\u201d *oanalno tik* \u201cshy very.\u201d\n- **kek** means \u201cmake/cause,\u201d and **vir** means \u201cgo.\u201d\n- **soos** means \u201ccan.\u201d\n- **kas** means negation, as in \u201cis not\u201d / \u201cdid not.\u201d\n- **vus** introduces a reported clause like \u201cthat.\u201d\n- **it** can mean \u201che/she/it,\u201d while **itph** is a form used for \u201cher/to her.\u201d",
+  "response": {
+    "id": "gen-1796007737-3BF4C4hyNAaAFwvW8UlA",
+    "object": "chat.completion",
+    "created": 1796007737,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Demmizh alolqo foyemo.  \n2. Soos yos iamis xeakelmizhu?  \n3. Itph alul lalnaqo itqo.  \n4. Alol kek itph vir wiknamozhqo.  \n5. Yosmo fus semmizh.  \n6. Alol oadek lukzh oadek iafel iasekiqo tismo.  \n7. Semmico demmizh iamis xeakelmiqo.  \n8. Bemenmi iafel kesar lukzh oalulosmi tik.  \n9. Xeakelmico tik, sor datmico iafel tik.  \n10. Adosik alulqo lup, kal it lalnaqo.  \n11. Lalna dok, xeait wiknamozhqo vir.  \n12. It vus oamis oageslan tik ril.  \n13. It fak alamos, kal vus kas alamos.  \n14. Soos fafozh iasekiqo iamis xeakelmiqo.  \n15. Birmizh lalna tik, sor xeait wiknamozh vir.  \n\nRules I worked out:\n- **Word order is often flexible, but key relations are marked by suffixes.**\n- **-qo** marks a direct object or possessed item in many cases.\n- **-mizh / -mico / -mi / -mizh** often mark \u201cin/on/at/by\u201d or time/place phrases, depending on the noun.\n- **-mizhu / -mizo?** I used **xeakelmizhu** for \u201cthe mountain\u201d after *see*; the data suggest noun marking can vary by syntactic role.\n- **adjective-like words usually follow the noun**: e.g. *bemenmi tik* \u201cwoman this,\u201d *oanalno tik* \u201cshy very.\u201d\n- **kek** means \u201cmake/cause,\u201d and **vir** means \u201cgo.\u201d\n- **soos** means \u201ccan.\u201d\n- **kas** means negation, as in \u201cis not\u201d / \u201cdid not.\u201d\n- **vus** introduces a reported clause like \u201cthat.\u201d\n- **it** can mean \u201che/she/it,\u201d while **itph** is a form used for \u201cher/to her.\u201d",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1113,
+      "completion_tokens": 478,
+      "total_tokens": 1591,
+      "cost": 0.001492875,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001492875,
+        "upstream_inference_prompt_cost": 0.000417375,
+        "upstream_inference_completions_cost": 0.0010755
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

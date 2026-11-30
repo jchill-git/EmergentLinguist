@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "openai/gpt-5.4-nano",
+  "temperature": "default",
+  "seed": 3,
+  "thinking": "off",
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "openai/gpt-5.4-nano",
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.12,
+        "completion": 0.75
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2171,
+    "completion_tokens": 748,
+    "total_tokens": 2919,
+    "cost": 0.00052332,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00052332,
+      "upstream_inference_prompt_cost": 5.582e-05,
+      "upstream_inference_completions_cost": 0.0004675
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00052332,
+  "seconds": 12.4,
+  "date": "2026-11-29 20:05:43",
+  "reply": "Here are the translations of the 30 target sentences, numbered:\n\n1. **In summer, she spoke of the road to the mountain.**  \n2. **It had a small key behind it.**  \n3. **An old woman gave her a cup (of tea).**  \n4. **Who brought that child near the church?**  \n5. **What does he say?**  \n6. **The wizard\u2019s hand rose, and it opened (the box).**  \n7. **A good man raised his hand.**  \n8. **He could not be trusted.**  \n9. **Near the forest, a man was there with tears in his eyes.**  \n10. **Many people came along the road in the fields.**  \n11. **The doorhouse (door) was open.**  \n12. **That man went looking for the falcon.**  \n13. **Some said the valley had a wizard with a tiger and a unicorn.**  \n14. **Others reached the inn and looked around it.**  \n15. **He walked to the second day and arrived (there).**  \n16. **On the sixth day, they came to the island.**  \n17. **In summer, they reached the house.**  \n18. **Then the box was on a chair near a mirror.**  \n19. **His wings were covered with soot.**  \n20. **On the fourth morning, Olga reached the house.**  \n21. **Her father was near the church.**  \n22. **I know that is all I know.**  \n23. **Now it is well, I hope.**  \n24. **Along that river, the falcon flew toward his hand.**  \n25. **But she heard the shyness in his voice.**  \n26. **When the fire rose, his face became grey.**  \n27. **In the years that followed, the falcon grew old and Olga became a falconer.**  \n28. **The key opened the box.**  \n29. **Each morning the falcon flew over the farms.**  \n30. **Then Olga held the mirror to his face.**  \n\n---\n\n## Rules inferred (brief)\n- **Word order:** Frequently **Subject\u2013Verb\u2013Object**, but many clauses place **time/condition/setting (adverbial phrases)** before the main verb; English often requires rearrangement.\n- **Case/role particles/postpositions:** Different endings/particles mark roles like **agent (who does)** vs **instrument/location (where/near what)** vs **direction (to/from/along)**.\n- **Definiteness/\u201cthe\u201d:** The language often omits articles (\u201ca/the\u201d) where English uses them.\n- **Tense/aspect:** Past events are mostly encoded by **verb morphology**; progressive/\u201cwas doing\u201d appears not to be separate\u2014past forms carry the event meaning.\n- **Relatives/questions:** Question particles appear to shift structure toward **fronting** the interrogative (\u201cwho/what/where\u2026\u201d).\n- **Negation:** A dedicated negator is used (consistent with \u201cdid not come back / did not speak / did not stop\u201d style sentences).\n- **Key/box/mirror links:** The same recurring nouns and particles show stable \u201cscene grammar\u201d (key \u2194 box \u2194 mirror; bird \u2194 hand \u2194 box).\n\nIf you want, I can also provide a compact \u201cdictionary\u201d of the most reliable mappings (e.g., which particle corresponds to \u201cnear/to/along/behind/in\u201d) based on the whole story.",
+  "response": {
+    "id": "gen-1796007931-afhk2mjCwDh0RBtb8xhN",
+    "object": "chat.completion",
+    "created": 1796007931,
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Here are the translations of the 30 target sentences, numbered:\n\n1. **In summer, she spoke of the road to the mountain.**  \n2. **It had a small key behind it.**  \n3. **An old woman gave her a cup (of tea).**  \n4. **Who brought that child near the church?**  \n5. **What does he say?**  \n6. **The wizard\u2019s hand rose, and it opened (the box).**  \n7. **A good man raised his hand.**  \n8. **He could not be trusted.**  \n9. **Near the forest, a man was there with tears in his eyes.**  \n10. **Many people came along the road in the fields.**  \n11. **The doorhouse (door) was open.**  \n12. **That man went looking for the falcon.**  \n13. **Some said the valley had a wizard with a tiger and a unicorn.**  \n14. **Others reached the inn and looked around it.**  \n15. **He walked to the second day and arrived (there).**  \n16. **On the sixth day, they came to the island.**  \n17. **In summer, they reached the house.**  \n18. **Then the box was on a chair near a mirror.**  \n19. **His wings were covered with soot.**  \n20. **On the fourth morning, Olga reached the house.**  \n21. **Her father was near the church.**  \n22. **I know that is all I know.**  \n23. **Now it is well, I hope.**  \n24. **Along that river, the falcon flew toward his hand.**  \n25. **But she heard the shyness in his voice.**  \n26. **When the fire rose, his face became grey.**  \n27. **In the years that followed, the falcon grew old and Olga became a falconer.**  \n28. **The key opened the box.**  \n29. **Each morning the falcon flew over the farms.**  \n30. **Then Olga held the mirror to his face.**  \n\n---\n\n## Rules inferred (brief)\n- **Word order:** Frequently **Subject\u2013Verb\u2013Object**, but many clauses place **time/condition/setting (adverbial phrases)** before the main verb; English often requires rearrangement.\n- **Case/role particles/postpositions:** Different endings/particles mark roles like **agent (who does)** vs **instrument/location (where/near what)** vs **direction (to/from/along)**.\n- **Definiteness/\u201cthe\u201d:** The language often omits articles (\u201ca/the\u201d) where English uses them.\n- **Tense/aspect:** Past events are mostly encoded by **verb morphology**; progressive/\u201cwas doing\u201d appears not to be separate\u2014past forms carry the event meaning.\n- **Relatives/questions:** Question particles appear to shift structure toward **fronting** the interrogative (\u201cwho/what/where\u2026\u201d).\n- **Negation:** A dedicated negator is used (consistent with \u201cdid not come back / did not speak / did not stop\u201d style sentences).\n- **Key/box/mirror links:** The same recurring nouns and particles show stable \u201cscene grammar\u201d (key \u2194 box \u2194 mirror; bird \u2194 hand \u2194 box).\n\nIf you want, I can also provide a compact \u201cdictionary\u201d of the most reliable mappings (e.g., which particle corresponds to \u201cnear/to/along/behind/in\u201d) based on the whole story.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2171,
+      "completion_tokens": 748,
+      "total_tokens": 2919,
+      "cost": 0.00052332,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1792,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00052332,
+        "upstream_inference_prompt_cost": 5.582e-05,
+        "upstream_inference_completions_cost": 0.0004675
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

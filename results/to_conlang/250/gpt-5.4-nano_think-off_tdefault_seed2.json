@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "openai/gpt-5.4-nano",
+  "temperature": "default",
+  "seed": 2,
+  "thinking": "off",
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "openai/gpt-5.4-nano",
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.12,
+        "completion": 0.75
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1113,
+    "completion_tokens": 528,
+    "total_tokens": 1641,
+    "cost": 0.0004413,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0004413,
+      "upstream_inference_prompt_cost": 0.0001113,
+      "upstream_inference_completions_cost": 0.00033
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0004413,
+  "seconds": 7.3,
+  "date": "2026-11-29 20:13:25",
+  "reply": "1. **Bemenmo nis den, alol.**  \n\n2. **Soos xeawormi zais datmiqo ver?**  \n\n3. **Avonoqo itqo alolna bula, foyemo.**  \n\n4. **Alol kek itqo laramqo wiknamozh.**  \n\n5. **Yosmo lul semmico kesar.**  \n\n6. **Alol ufomico bukafa bemen iabuginrer lukzh oadek.**  \n\n7. **Semmico bemen iabuga ver xeakelmi.**  \n\n8. **Bemenmi lukzh kesar oadekmiqo kosi, ris it.**  \n\n9. **Xeakelmico winter viroamis, sor datmi iabuginrer.**  \n\n10. **Adosikco lulqo bhumos, kal na oyalna ren.**  \n\n11. **Xeait dokmoco pekfamizh iatakavola nebamozh wiknamoph birmico.**  \n\n12. **Ril semmi datmi oamis ren.**  \n\n13. **It fak oalulo geak, kal ianon kas ril.**  \n\n14. **Ris itquozh laro zatafa vazik ver.**  \n\n15. **Xeait birmizh avonozh iamis tik, sor xeait wiknamoph vir.**  \n\n\n## Rules I worked out (brief)\n- **Relational \u201cnear/by\u201d**: \u201cnear the river/church\u201d uses a dedicated adposition-like element (e.g., *lukzh \u2026 oadek/kesar*).\n- **Relative clauses**: the \u201cwho/that \u2026\u201d clause is embedded after the head noun (e.g., \u201cthe woman who lives near the church \u2026\u201d).\n- **Possession**: expressed with a genitive-like marker (e.g., \u201cking\u2019s house\u201d pattern: *semmi\u2026 bemen/ demq\u2026 fus* style).\n- **Tense**: past is often marked by a verb form used in earlier examples (\u201cwas found/said/laid/burned/left\u201d patterns).\n- **Question formation**: \u201cCan \u2026 ?\u201d uses **Soos** at the start.\n- **Negation**: \u201cnot dead / did not speak\u201d uses a negative particle like **kas**.\n- **Basic word order**: tends to place time/location phrases early, with **subject\u2013verb\u2013object** style often appearing, though relative clauses and complements can interrupt.",
+  "response": {
+    "id": "gen-1796008398-qOf8yXdzrgQKIuAMs6kY",
+    "object": "chat.completion",
+    "created": 1796008398,
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. **Bemenmo nis den, alol.**  \n\n2. **Soos xeawormi zais datmiqo ver?**  \n\n3. **Avonoqo itqo alolna bula, foyemo.**  \n\n4. **Alol kek itqo laramqo wiknamozh.**  \n\n5. **Yosmo lul semmico kesar.**  \n\n6. **Alol ufomico bukafa bemen iabuginrer lukzh oadek.**  \n\n7. **Semmico bemen iabuga ver xeakelmi.**  \n\n8. **Bemenmi lukzh kesar oadekmiqo kosi, ris it.**  \n\n9. **Xeakelmico winter viroamis, sor datmi iabuginrer.**  \n\n10. **Adosikco lulqo bhumos, kal na oyalna ren.**  \n\n11. **Xeait dokmoco pekfamizh iatakavola nebamozh wiknamoph birmico.**  \n\n12. **Ril semmi datmi oamis ren.**  \n\n13. **It fak oalulo geak, kal ianon kas ril.**  \n\n14. **Ris itquozh laro zatafa vazik ver.**  \n\n15. **Xeait birmizh avonozh iamis tik, sor xeait wiknamoph vir.**  \n\n\n## Rules I worked out (brief)\n- **Relational \u201cnear/by\u201d**: \u201cnear the river/church\u201d uses a dedicated adposition-like element (e.g., *lukzh \u2026 oadek/kesar*).\n- **Relative clauses**: the \u201cwho/that \u2026\u201d clause is embedded after the head noun (e.g., \u201cthe woman who lives near the church \u2026\u201d).\n- **Possession**: expressed with a genitive-like marker (e.g., \u201cking\u2019s house\u201d pattern: *semmi\u2026 bemen/ demq\u2026 fus* style).\n- **Tense**: past is often marked by a verb form used in earlier examples (\u201cwas found/said/laid/burned/left\u201d patterns).\n- **Question formation**: \u201cCan \u2026 ?\u201d uses **Soos** at the start.\n- **Negation**: \u201cnot dead / did not speak\u201d uses a negative particle like **kas**.\n- **Basic word order**: tends to place time/location phrases early, with **subject\u2013verb\u2013object** style often appearing, though relative clauses and complements can interrupt.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1113,
+      "completion_tokens": 528,
+      "total_tokens": 1641,
+      "cost": 0.0004413,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004413,
+        "upstream_inference_prompt_cost": 0.0001113,
+        "upstream_inference_completions_cost": 0.00033
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

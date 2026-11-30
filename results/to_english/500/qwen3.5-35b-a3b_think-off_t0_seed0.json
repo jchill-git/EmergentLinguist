@@ -1,0 +1,100 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "qwen/qwen3.5-35b-a3b",
+  "temperature": 0,
+  "seed": 0,
+  "thinking": "off",
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "qwen/qwen3.5-35b-a3b",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "alibaba"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "enabled": false
+    }
+  },
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2449,
+    "completion_tokens": 1442,
+    "total_tokens": 3891,
+    "cost": 0.0022725625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0022725625,
+      "upstream_inference_prompt_cost": 0.0003979625,
+      "upstream_inference_completions_cost": 0.0018746
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0022725625,
+  "seconds": 9.4,
+  "date": "2026-11-29 16:27:23",
+  "reply": "### Translations\n\n1. An old woman gave her a cup of tea.\n2. She wrote him a letter.\n3. The old woman opened the box.\n4. Is that a long road?\n5. Is that a high hill?\n6. The wizard raised his hand to the falcon.\n7. A man raised his hand.\n8. He was burned.\n9. Her father was near the small island with an old woman.\n10. Many people saw the river in the fields.\n11. This is the house.\n12. That is not a good man.\n13. Some people could not see the high hills.\n14. One could not find the inn on the sixth day.\n15. They went back along the river at the end of the second day.\n16. On the third day, they came to the inn.\n17. The tall man was there.\n18. It was seen by the chair.\n19. The falcon's wings were grey.\n20. Then he gave her a look.\n21. A girl lived on a small island.\n22. A unicorn and a tiger were there.\n23. Now it is well.\n24. The key opens the small box.\n25. Her voice was shy, but she spoke.\n26. When the falcon flew, the old woman grew old.\n27. In the summer after the fire, the falcon flew over the farms.\n28. The key turned the house.\n29. Each morning the falcon flew over the farms.\n30. Olga looked at the mirror.\n\n***\n\n### Rules of the Language\n\nBased on the parallel text, the following grammatical rules and vocabulary patterns can be deduced:\n\n**1. Word Order (Syntax)**\n*   **Basic Structure:** Subject-Verb-Object (SVO) or Topic-Comment.\n    *   *Example:* \"Olga alolzh bul\" (Olga looked [at] father).\n    *   *Example:* \"It kek foyemo nis rakga...\" (Then he said...).\n*   **Adjectives:** Adjectives generally follow the noun they modify.\n    *   *Example:* \"small island\" -> \"rurdi bhumos\" (island small).\n    *   *Example:* \"grey face\" -> \"atulph oagiyar tik\" (face grey).\n*   **Prepositions/Postpositions:** Prepositions often appear as suffixes or separate words placed after the noun phrase.\n    *   *In the summer* -> \"Hitya... monlatmozh\" (Summer-in).\n    *   *Near the church* -> \"rakga Itqo laro\" (church near).\n    *   *To the mountain* -> \"tismoqo tife\" (mountain-to).\n\n**2. Vocabulary Roots & Affixes**\n*   **Time Markers:**\n    *   *Hitya/Hityami:* Summer / In the summer.\n    *   *Rukmi:* Morning / Each morning.\n    *   *Birmizh/Birmico:* Day / End of the day.\n    *   *Iatakamigis:* Third day.\n    *   *Tife:* Light / To the light.\n*   **Verbs:**\n    *   *Alol/Alolqo:* Look / Looked.\n    *   *Lalnaqo/Lalnamo:* Write / Wrote.\n    *   *Fus/Fusmi:* Open / Opened.\n    *   *Vir:* Come / Came.\n    *   *Rar:* Go / Went.\n    *   *Kas:* Not (negation).\n    *   *Ril:* Said.\n*   **Nouns:**\n    *   *Rurdi:* Island.\n    *   *Bhumos:* House / Box (context dependent, likely \"container\" or \"house\").\n    *   *Lulmi:* Key.\n    *   *Sesm:* Box.\n    *   *Rukmi:* Falcon.\n    *   *Melismi:* Wizard.\n    *   *Oadilos:* Tall man.\n    *   *Yos:* Man.\n    *   *Tilladokgo:* Unicorn.\n    *   *Taklumo:* Tiger.\n*   **Pronouns:**\n    *   *It:* He/She/It (Third person singular).\n    *   *Sor:* And.\n    *   *Kal:* But.\n    *   *Vus:* That / This (demonstrative).\n    *   *Tikpo:* Some.\n    *   *Xeait:* Others / They.\n    *   *Ris:* One / Someone.\n\n**3. Grammatical Morphology**\n*   **Past Tense:** Often indicated by suffixes like *-qo*, *-mi*, or *-mo*.\n    *   *Alol* (look) -> *Alolqo* (looked).\n    *   *Fus* (open) -> *Fusmi* (opened).\n    *   *Rar* (go) -> *Rar* (went - context implies past, sometimes no change or specific particle).\n*   **Possession:** Indicated by suffixes like *-qo* or *-ko*.\n    *   *Olgaqo* (Olga's).\n    *   *Rukmigo* (The falcon's).\n*   **Pluralization:** Often indicated by *-s* or *-i* or context.\n    *   *People* -> *xeawormi* (many people).\n    *   *Wings* -> *axeayisso* (wings).\n*   **Questions:** Formed by adding *Soos* at the beginning or using specific question particles.\n    *   *Soos...* (Is it...?).\n*   **Negation:** The word *yal kas* or just *kas* follows the verb or adjective.\n    *   *Did not come* -> *yal kas*.\n    *   *Could not trust* -> *roske kas*.\n\n**4. Specific Phrases Observed**\n*   *\"It qo\"* seems to function as a passive marker or a specific relational structure (\"seen by\", \"given to\").\n*   *\"Vur\"* appears to mean \"Now\" or \"Here\".\n*   *\"Femleta\"* means \"I hope\".\n*   *\"Oanalno\"* means \"shy\".",
+  "response": {
+    "id": "gen-1795994834-Ecj4diHnIYUgHm7sqlPA",
+    "object": "chat.completion",
+    "created": 1795994834,
+    "model": "qwen/qwen3.5-35b-a3b",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "### Translations\n\n1. An old woman gave her a cup of tea.\n2. She wrote him a letter.\n3. The old woman opened the box.\n4. Is that a long road?\n5. Is that a high hill?\n6. The wizard raised his hand to the falcon.\n7. A man raised his hand.\n8. He was burned.\n9. Her father was near the small island with an old woman.\n10. Many people saw the river in the fields.\n11. This is the house.\n12. That is not a good man.\n13. Some people could not see the high hills.\n14. One could not find the inn on the sixth day.\n15. They went back along the river at the end of the second day.\n16. On the third day, they came to the inn.\n17. The tall man was there.\n18. It was seen by the chair.\n19. The falcon's wings were grey.\n20. Then he gave her a look.\n21. A girl lived on a small island.\n22. A unicorn and a tiger were there.\n23. Now it is well.\n24. The key opens the small box.\n25. Her voice was shy, but she spoke.\n26. When the falcon flew, the old woman grew old.\n27. In the summer after the fire, the falcon flew over the farms.\n28. The key turned the house.\n29. Each morning the falcon flew over the farms.\n30. Olga looked at the mirror.\n\n***\n\n### Rules of the Language\n\nBased on the parallel text, the following grammatical rules and vocabulary patterns can be deduced:\n\n**1. Word Order (Syntax)**\n*   **Basic Structure:** Subject-Verb-Object (SVO) or Topic-Comment.\n    *   *Example:* \"Olga alolzh bul\" (Olga looked [at] father).\n    *   *Example:* \"It kek foyemo nis rakga...\" (Then he said...).\n*   **Adjectives:** Adjectives generally follow the noun they modify.\n    *   *Example:* \"small island\" -> \"rurdi bhumos\" (island small).\n    *   *Example:* \"grey face\" -> \"atulph oagiyar tik\" (face grey).\n*   **Prepositions/Postpositions:** Prepositions often appear as suffixes or separate words placed after the noun phrase.\n    *   *In the summer* -> \"Hitya... monlatmozh\" (Summer-in).\n    *   *Near the church* -> \"rakga Itqo laro\" (church near).\n    *   *To the mountain* -> \"tismoqo tife\" (mountain-to).\n\n**2. Vocabulary Roots & Affixes**\n*   **Time Markers:**\n    *   *Hitya/Hityami:* Summer / In the summer.\n    *   *Rukmi:* Morning / Each morning.\n    *   *Birmizh/Birmico:* Day / End of the day.\n    *   *Iatakamigis:* Third day.\n    *   *Tife:* Light / To the light.\n*   **Verbs:**\n    *   *Alol/Alolqo:* Look / Looked.\n    *   *Lalnaqo/Lalnamo:* Write / Wrote.\n    *   *Fus/Fusmi:* Open / Opened.\n    *   *Vir:* Come / Came.\n    *   *Rar:* Go / Went.\n    *   *Kas:* Not (negation).\n    *   *Ril:* Said.\n*   **Nouns:**\n    *   *Rurdi:* Island.\n    *   *Bhumos:* House / Box (context dependent, likely \"container\" or \"house\").\n    *   *Lulmi:* Key.\n    *   *Sesm:* Box.\n    *   *Rukmi:* Falcon.\n    *   *Melismi:* Wizard.\n    *   *Oadilos:* Tall man.\n    *   *Yos:* Man.\n    *   *Tilladokgo:* Unicorn.\n    *   *Taklumo:* Tiger.\n*   **Pronouns:**\n    *   *It:* He/She/It (Third person singular).\n    *   *Sor:* And.\n    *   *Kal:* But.\n    *   *Vus:* That / This (demonstrative).\n    *   *Tikpo:* Some.\n    *   *Xeait:* Others / They.\n    *   *Ris:* One / Someone.\n\n**3. Grammatical Morphology**\n*   **Past Tense:** Often indicated by suffixes like *-qo*, *-mi*, or *-mo*.\n    *   *Alol* (look) -> *Alolqo* (looked).\n    *   *Fus* (open) -> *Fusmi* (opened).\n    *   *Rar* (go) -> *Rar* (went - context implies past, sometimes no change or specific particle).\n*   **Possession:** Indicated by suffixes like *-qo* or *-ko*.\n    *   *Olgaqo* (Olga's).\n    *   *Rukmigo* (The falcon's).\n*   **Pluralization:** Often indicated by *-s* or *-i* or context.\n    *   *People* -> *xeawormi* (many people).\n    *   *Wings* -> *axeayisso* (wings).\n*   **Questions:** Formed by adding *Soos* at the beginning or using specific question particles.\n    *   *Soos...* (Is it...?).\n*   **Negation:** The word *yal kas* or just *kas* follows the verb or adjective.\n    *   *Did not come* -> *yal kas*.\n    *   *Could not trust* -> *roske kas*.\n\n**4. Specific Phrases Observed**\n*   *\"It qo\"* seems to function as a passive marker or a specific relational structure (\"seen by\", \"given to\").\n*   *\"Vur\"* appears to mean \"Now\" or \"Here\".\n*   *\"Femleta\"* means \"I hope\".\n*   *\"Oanalno\"* means \"shy\".",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2449,
+      "completion_tokens": 1442,
+      "total_tokens": 3891,
+      "cost": 0.0022725625,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0022725625,
+        "upstream_inference_prompt_cost": 0.0003979625,
+        "upstream_inference_completions_cost": 0.0018746
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

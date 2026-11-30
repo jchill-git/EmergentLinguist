@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "openai/gpt-5.4-nano",
+  "temperature": "default",
+  "seed": 3,
+  "thinking": "off",
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "openai/gpt-5.4-nano",
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.12,
+        "completion": 0.75
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4170,
+    "completion_tokens": 1196,
+    "total_tokens": 5366,
+    "cost": 0.0008189,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 3840,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0008189,
+      "upstream_inference_prompt_cost": 7.14e-05,
+      "upstream_inference_completions_cost": 0.0007475
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0008189,
+  "seconds": 14.0,
+  "date": "2026-11-29 20:10:07",
+  "reply": "1. **The river gave the fish its voice.**  \n2. **Maria taught the song to the children.**  \n3. **Does the river have words in the mine?**  \n4. **One does not keep it, and the mother comes for it.**  \n5. **Louise was the dwarf\u2019s girl.**  \n6. **The king\u2019s friend made the people learn it.**  \n7. **There was an inn-chair there.**  \n8. **An old language spoke near the mountain.**  \n9. **The king said, \u201cIt is not for the old friend.\u201d**  \n10. **The old song was small in the village.**  \n11. **The dwarf held the mountain.**  \n12. **He could not take it back.**  \n13. **The hills rose into the cool.**  \n14. **On the second day the forest became deep.**  \n15. **The road did not go back, her hands cold.**  \n16. **A real guide was along the river.**  \n17. **The people had the song.**  \n18. **Trust is not a child\u2019s word.**  \n19. **The king\u2019s friend was not well.**  \n20. **He followed the rock, and the song went on.**  \n21. **Now the hill was full.**  \n22. **The river that was near the road was shy.**  \n23. **The tiger looked back at the rock.**  \n24. **The farmers were trusted by the dwarf.**  \n25. **The wind moved only a small line.**  \n26. **The valley was full of gold.**  \n27. **The rock was made by the hand.**  \n28. **The dwarf made the king\u2019s friend sit.**  \n29. **The children became strong in the hills.**  \n30. **Music did not stop, and the king liked it.**  \n31. **Come home, do not be weak.**  \n32. **The mother was shy of the village.**  \n33. **Many words were spoken by the people.**  \n34. **The old road went into the mine.**  \n35. **Does the river die at the top?**  \n36. **Will the farmers go to speak with the dwarf?**  \n37. **They rose into the rocks.**  \n38. **The song was being taught to her.**  \n39. **The girl was learning the song.**  \n40. **The butterfly flew along the river.**  \n41. **It did not say a word.**  \n42. **He made the song.**  \n43. **The mine deepened, and the river\u2019s voice moved.**  \n44. **The tiger did not turn away.**  \n45. **The dwarf looked at her hands.**  \n46. **He did not speak, but his eyes were full.**  \n47. **The light entered the mine.**  \n48. **He raised his hand.**  \n49. **The king\u2019s friend went out of the river.**  \n50. **The summer burned the hills.**  \n51. **The people were at the river.**  \n52. **The old music stopped, but the king still liked it.**  \n53. **A voice of honey was heard in the forest.**  \n54. **Louis listened to the mother.**  \n55. **The butterfly was her guide.**  \n56. **Her father was not well.**  \n57. **A witch lived on the mountain.**  \n58. **The people of the valley forgot the song.**  \n59. **Does the river have a guide in the mine?**  \n60. **High wind carried the child.**\n\n---\n\n## Brief rules inferred (working model)\n\n1. **Basic clause structure:** often **Subject \u2013 Verb \u2013 Object/Complement** (but with many sentence-specific reorderings).  \n2. **Particles with clear meanings:**  \n   - **-ph** tends to mark **\u2018from / belonging to\u2019 or \u2018of\u2019** (e.g., *Louiseph* \u2248 Louise\u2019s / of Louise).  \n   - **-qo / -kqo** appear in \u201cindirect object / recipient / target\u201d roles (e.g., taught **to** someone).  \n3. **Possession/agency via fixed verbs:** words like **oapilfor / xeawormi / tasmi** behave like \u201cforest/deep/people/song\u201d heads; actual mapping is through verb frames learned from the story.  \n4. **Time expressions:**  \n   - **birmizh/ datmi/ xeakir** correlate with **day-counts** (\u201csecond day\u201d, \u201cfourth day\u201d, \u201cmany\u201d etc.).  \n   - **wakmo-/ wak-** correlates with **summer** and \u201csummer burned\u2026\u201d patterns.  \n5. **Negation:** a dedicated negation word like **mol / vur ver** patterns with \u201cnot know / not\u2026\u201d.  \n6. **Questions:** \u201cSoos \u2026 ?\u201d marks **yes/no or rhetorical questions**.  \n7. **Relative/attributive order:** adjectives often precede nouns or appear in-place via participle-like forms (e.g., \u201cold language\u201d, \u201cgolden wings\u201d style).\n8. **Location nouns:** \u201cin/on/from\u201d roles are expressed by particular preposition-like particles that attach to nouns (not by English word order).  \n\nIf you want, I can also provide a **cleaner translation** for each of the 60 lines after we resolve the few remaining ambiguities (a couple of lines above are likely guesses because the dataset doesn\u2019t pin down every suffix/particle uniquely).",
+  "response": {
+    "id": "gen-1796008193-x0moxDKHdpPpP1vylrj2",
+    "object": "chat.completion",
+    "created": 1796008193,
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. **The river gave the fish its voice.**  \n2. **Maria taught the song to the children.**  \n3. **Does the river have words in the mine?**  \n4. **One does not keep it, and the mother comes for it.**  \n5. **Louise was the dwarf\u2019s girl.**  \n6. **The king\u2019s friend made the people learn it.**  \n7. **There was an inn-chair there.**  \n8. **An old language spoke near the mountain.**  \n9. **The king said, \u201cIt is not for the old friend.\u201d**  \n10. **The old song was small in the village.**  \n11. **The dwarf held the mountain.**  \n12. **He could not take it back.**  \n13. **The hills rose into the cool.**  \n14. **On the second day the forest became deep.**  \n15. **The road did not go back, her hands cold.**  \n16. **A real guide was along the river.**  \n17. **The people had the song.**  \n18. **Trust is not a child\u2019s word.**  \n19. **The king\u2019s friend was not well.**  \n20. **He followed the rock, and the song went on.**  \n21. **Now the hill was full.**  \n22. **The river that was near the road was shy.**  \n23. **The tiger looked back at the rock.**  \n24. **The farmers were trusted by the dwarf.**  \n25. **The wind moved only a small line.**  \n26. **The valley was full of gold.**  \n27. **The rock was made by the hand.**  \n28. **The dwarf made the king\u2019s friend sit.**  \n29. **The children became strong in the hills.**  \n30. **Music did not stop, and the king liked it.**  \n31. **Come home, do not be weak.**  \n32. **The mother was shy of the village.**  \n33. **Many words were spoken by the people.**  \n34. **The old road went into the mine.**  \n35. **Does the river die at the top?**  \n36. **Will the farmers go to speak with the dwarf?**  \n37. **They rose into the rocks.**  \n38. **The song was being taught to her.**  \n39. **The girl was learning the song.**  \n40. **The butterfly flew along the river.**  \n41. **It did not say a word.**  \n42. **He made the song.**  \n43. **The mine deepened, and the river\u2019s voice moved.**  \n44. **The tiger did not turn away.**  \n45. **The dwarf looked at her hands.**  \n46. **He did not speak, but his eyes were full.**  \n47. **The light entered the mine.**  \n48. **He raised his hand.**  \n49. **The king\u2019s friend went out of the river.**  \n50. **The summer burned the hills.**  \n51. **The people were at the river.**  \n52. **The old music stopped, but the king still liked it.**  \n53. **A voice of honey was heard in the forest.**  \n54. **Louis listened to the mother.**  \n55. **The butterfly was her guide.**  \n56. **Her father was not well.**  \n57. **A witch lived on the mountain.**  \n58. **The people of the valley forgot the song.**  \n59. **Does the river have a guide in the mine?**  \n60. **High wind carried the child.**\n\n---\n\n## Brief rules inferred (working model)\n\n1. **Basic clause structure:** often **Subject \u2013 Verb \u2013 Object/Complement** (but with many sentence-specific reorderings).  \n2. **Particles with clear meanings:**  \n   - **-ph** tends to mark **\u2018from / belonging to\u2019 or \u2018of\u2019** (e.g., *Louiseph* \u2248 Louise\u2019s / of Louise).  \n   - **-qo / -kqo** appear in \u201cindirect object / recipient / target\u201d roles (e.g., taught **to** someone).  \n3. **Possession/agency via fixed verbs:** words like **oapilfor / xeawormi / tasmi** behave like \u201cforest/deep/people/song\u201d heads; actual mapping is through verb frames learned from the story.  \n4. **Time expressions:**  \n   - **birmizh/ datmi/ xeakir** correlate with **day-counts** (\u201csecond day\u201d, \u201cfourth day\u201d, \u201cmany\u201d etc.).  \n   - **wakmo-/ wak-** correlates with **summer** and \u201csummer burned\u2026\u201d patterns.  \n5. **Negation:** a dedicated negation word like **mol / vur ver** patterns with \u201cnot know / not\u2026\u201d.  \n6. **Questions:** \u201cSoos \u2026 ?\u201d marks **yes/no or rhetorical questions**.  \n7. **Relative/attributive order:** adjectives often precede nouns or appear in-place via participle-like forms (e.g., \u201cold language\u201d, \u201cgolden wings\u201d style).\n8. **Location nouns:** \u201cin/on/from\u201d roles are expressed by particular preposition-like particles that attach to nouns (not by English word order).  \n\nIf you want, I can also provide a **cleaner translation** for each of the 60 lines after we resolve the few remaining ambiguities (a couple of lines above are likely guesses because the dataset doesn\u2019t pin down every suffix/particle uniquely).",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4170,
+      "completion_tokens": 1196,
+      "total_tokens": 5366,
+      "cost": 0.0008189,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 3840,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0008189,
+        "upstream_inference_prompt_cost": 7.14e-05,
+        "upstream_inference_completions_cost": 0.0007475
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

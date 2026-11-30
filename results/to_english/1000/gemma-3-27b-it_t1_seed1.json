@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 1,
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4497,
+    "completion_tokens": 1083,
+    "total_tokens": 5580,
+    "cost": 0.00053304,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00053304,
+      "upstream_inference_prompt_cost": 0.00035976,
+      "upstream_inference_completions_cost": 0.00017328
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00053304,
+  "seconds": 45.3,
+  "date": "2026-11-27 13:58:16",
+  "reply": "## Translations:\n\n1. The river is small.\n2. Maria taught the song to the children.\n3. Is the river deep?\n4. The woodsman learned the story.\n5. Louise feared the dwarf.\n6. Then the people forgot the music.\n7. The road is long.\n8. The village is near the mountain.\n9. I do not know the old king.\n10. Louise left in the morning.\n11. The dwarf of the mountain.\n12. It is a child's name.\n13. The summer burned the road.\n14. The second day was cool.\n15. The road was cold.\n16. The butterfly had golden wings.\n17. That was the old song.\n18. One should not trust a widow\u2019s word. \n19. One does not forget the story.\n20. She gave him a cup of tea.\n21. The inn was full.\n22. It is the village's food. \n23. The tiger lay on the rock.\n24. The farmers want the river.\n25. The wind was high in the hills.\n26. The mother was low.\n27. The widow's hands were old.\n28. The dwarf had a chair of iron.\n29. The tiger's eyes were golden. \n30. For many years, the people liked the music.\n31. The butterfly flew ahead.\n32. The girl came out of the forest.\n33. The rock had a large face.\n34. The child remembered the honey.\n35. Does the tiger want the fish?\n36. Does the woodsman know the top?\n37. A child's summer burns.\n38. The song is an old woman.\n39. The girl learned the song.\n40. Each morning until the river.\n41. The farmers trusted her.\n42. Every home has a story.\n43. The mine was deep, and it was cold inside.\n44. The tiger had a golden face.\n45. The dwarf did not speak.\n46. The people spoke of the summer.\n47. She left the mine at the first light of the village.\n48. The child raised his hand.\n49. The people spoke for many years.\n50. Each morning the summer burned.\n51. The river is high.\n52. The people remembered the old music, but not the dwarf.\n53. The marble face was in the chair.\n54. Louise is the daughter of a woodsman.\n55. She is a person of the people.\n56. The honey was good in the cup.\n57. The witch\u2019s tiger came back.\n58. The people liked the old song.\n59. Who will go on the road?\n60. The wind fell on the rock.\n\n## Language Rules (based on the provided text):\n\n*   **Word Order:** Generally Subject-Object-Verb, but flexible. Adjectives tend to follow nouns. Prepositions are rare, relationships are often implied or expressed through case/affixes (difficult to discern fully).\n*   **Suffixes/Affixes:**  Extensive use of suffixes, likely indicating grammatical role (case, tense, number, etc.). Common suffixes appear to be:\n    *   `-mo` (Noun pluralization or related to possession - *lukmoco* \"people,\" *alolzh* \"her\").\n    *   `-mi` (Often associated with \"of\" or relationship, *telmico* \"of the mountain,\" *semmico* \"of the king\").\n    *   `-zh` (often used to denote possession or connection - *alolzh* - her).\n    *   `-qo` and `-ko` (These seem to denote relation or adjectives \u2013 *lukmoco* - people, *retmelmo* - the fish.)\n*   **Verbs:**  Verb conjugation patterns are not easily identified, but tense/aspect appears to be conveyed through context and auxiliary verbs/particles (\"vur\" seems to indicate presence)\n*   **Pronouns/Articles:** Vague, used relatively sparingly.  \"It\" is a frequently used pronoun, and articles seem absent.\n*   **Negation:** \"Yal kas\" (do not) seems to be the standard negative phrase.\n*   **Questions:** Questions are formed by beginning with \u201cSoos\u201d.\n*   **Repetition for Emphasis:** Terms may be repeated in phrases like \"*kazo, sor retmelmo mol vir*\u201d, potentially for emphasis or to indicate continuation.\n\n**Limitations:**  Without a more extensive text, pinpointing precise grammatical rules is difficult. This is a preliminary analysis based on the patterns observed in these sentences. It's likely there's a more complex morphological system at play with numerous suffixes and prefixes.",
+  "response": {
+    "id": "gen-1795813051-TpiKLGFHk6QqzgaRRzG9",
+    "object": "chat.completion",
+    "created": 1795813051,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## Translations:\n\n1. The river is small.\n2. Maria taught the song to the children.\n3. Is the river deep?\n4. The woodsman learned the story.\n5. Louise feared the dwarf.\n6. Then the people forgot the music.\n7. The road is long.\n8. The village is near the mountain.\n9. I do not know the old king.\n10. Louise left in the morning.\n11. The dwarf of the mountain.\n12. It is a child's name.\n13. The summer burned the road.\n14. The second day was cool.\n15. The road was cold.\n16. The butterfly had golden wings.\n17. That was the old song.\n18. One should not trust a widow\u2019s word. \n19. One does not forget the story.\n20. She gave him a cup of tea.\n21. The inn was full.\n22. It is the village's food. \n23. The tiger lay on the rock.\n24. The farmers want the river.\n25. The wind was high in the hills.\n26. The mother was low.\n27. The widow's hands were old.\n28. The dwarf had a chair of iron.\n29. The tiger's eyes were golden. \n30. For many years, the people liked the music.\n31. The butterfly flew ahead.\n32. The girl came out of the forest.\n33. The rock had a large face.\n34. The child remembered the honey.\n35. Does the tiger want the fish?\n36. Does the woodsman know the top?\n37. A child's summer burns.\n38. The song is an old woman.\n39. The girl learned the song.\n40. Each morning until the river.\n41. The farmers trusted her.\n42. Every home has a story.\n43. The mine was deep, and it was cold inside.\n44. The tiger had a golden face.\n45. The dwarf did not speak.\n46. The people spoke of the summer.\n47. She left the mine at the first light of the village.\n48. The child raised his hand.\n49. The people spoke for many years.\n50. Each morning the summer burned.\n51. The river is high.\n52. The people remembered the old music, but not the dwarf.\n53. The marble face was in the chair.\n54. Louise is the daughter of a woodsman.\n55. She is a person of the people.\n56. The honey was good in the cup.\n57. The witch\u2019s tiger came back.\n58. The people liked the old song.\n59. Who will go on the road?\n60. The wind fell on the rock.\n\n## Language Rules (based on the provided text):\n\n*   **Word Order:** Generally Subject-Object-Verb, but flexible. Adjectives tend to follow nouns. Prepositions are rare, relationships are often implied or expressed through case/affixes (difficult to discern fully).\n*   **Suffixes/Affixes:**  Extensive use of suffixes, likely indicating grammatical role (case, tense, number, etc.). Common suffixes appear to be:\n    *   `-mo` (Noun pluralization or related to possession - *lukmoco* \"people,\" *alolzh* \"her\").\n    *   `-mi` (Often associated with \"of\" or relationship, *telmico* \"of the mountain,\" *semmico* \"of the king\").\n    *   `-zh` (often used to denote possession or connection - *alolzh* - her).\n    *   `-qo` and `-ko` (These seem to denote relation or adjectives \u2013 *lukmoco* - people, *retmelmo* - the fish.)\n*   **Verbs:**  Verb conjugation patterns are not easily identified, but tense/aspect appears to be conveyed through context and auxiliary verbs/particles (\"vur\" seems to indicate presence)\n*   **Pronouns/Articles:** Vague, used relatively sparingly.  \"It\" is a frequently used pronoun, and articles seem absent.\n*   **Negation:** \"Yal kas\" (do not) seems to be the standard negative phrase.\n*   **Questions:** Questions are formed by beginning with \u201cSoos\u201d.\n*   **Repetition for Emphasis:** Terms may be repeated in phrases like \"*kazo, sor retmelmo mol vir*\u201d, potentially for emphasis or to indicate continuation.\n\n**Limitations:**  Without a more extensive text, pinpointing precise grammatical rules is difficult. This is a preliminary analysis based on the patterns observed in these sentences. It's likely there's a more complex morphological system at play with numerous suffixes and prefixes.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4497,
+      "completion_tokens": 1083,
+      "total_tokens": 5580,
+      "cost": 0.00053304,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00053304,
+        "upstream_inference_prompt_cost": 0.00035976,
+        "upstream_inference_completions_cost": 0.00017328
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

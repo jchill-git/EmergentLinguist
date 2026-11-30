@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 4,
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2223,
+    "completion_tokens": 1137,
+    "total_tokens": 3360,
+    "cost": 0.00035976,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00035976,
+      "upstream_inference_prompt_cost": 0.00017784,
+      "upstream_inference_completions_cost": 0.00018192
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00035976,
+  "seconds": 42.4,
+  "date": "2026-11-27 14:03:09",
+  "reply": "Okay, here are the translations of the sentences into the invented language, based on the rules I've worked out from the parallel text.  I'll follow with the language rules afterward.\n\n**Translations:**\n\n1.  Olga alol tisoqo suta fas bhumos.\n2.  It alolqo lalnaqo bhumos.\n3.  Liyimoqo sesmiqo fus.\n4.  Soos wir ren tig?\n5.  Soos tismoqo iafel tik?\n6.  It melismi rukmi kum torwi.\n7.  It atakqo tesim.\n8.  It lalnaqo rurok.\n9.  Liyimoqo ver foyemo nis, iazombos tata fas tik.\n10. Tikpo valimoqo xeaworqo retmelqo fas tik.\n11. Vus vur itqo demph tik.\n12. Vus vur oalulos gilwis tik.\n13. Tikpo ros rurdi xeakelmi yal kas.\n14. Ris xeakelmi cheami turwo fissa.\n15. It birmico tismoqo rar.\n16. It birmizo tife fissa vir.\n17. Cheami kazo.\n18. It melismico redamoqo tik.\n19. Axeapinin wilupolgo oagiyar tik.\n20. It retmelqo tisoqo kem.\n21. It xeadiren kopakmoph fas tik.\n22. Tig sor tilladokgo lirot fas tik.\n23. Vur it puvil bawa tik, femleta.\n24. It wiqa sesmiqo lulmi fas tik.\n25. Akam oanalno tik, kal It xeanasmizh ril.\n26. It kek hitya, iageslan lelri kurmozh.\n27. It kek monlatmo, tikpo tata demmiqo rar.\n28.  It kalqo lulmiqo demph fus.\n29.  Rukmi futimo xeakelmi kum.\n30.  Olga alolqo atakph fas tik.\n\n**Language Rules (Deduced):**\n\nThis is challenging as the language is not entirely consistent, but here's my best attempt at a breakdown.  It's probable that there are nuances and inconsistencies I've missed, and it's worth noting that the grammar seems quite fluid.  \n\n*   **Word Order:** Generally appears to be Subject-Object-Verb, but deviations are common, especially with adverbs and phrases.  Adjectives *usually* precede nouns.\n*   **Pronouns:** \"It\" seems to be a general pronoun, possibly encompassing he/she/it. \"Vur\" (or \"vur\") seems to represent \"I/me/my\". \u201cItqo\u201d follows a name and may function as \u201cto\u201d or \u201cfor\u201d\n*   **Verb Conjugation:** Very little overt conjugation seems to occur. The same form is often used for different tenses; tense is determined by context and time words like \"kek\" (then), \"birmizh\" (day), \"futimo\" (year).  \"Yal kas\" seems to denote negation.\n*   **Articles:** No definite or indefinite articles like \"the\" or \"a.\"\n*   **Prepositions:** \"Nis\" appears to mean \"near\", \"along\", or \"by\". \u201cqo\u201d can be used after names and seems to turn them into possessive adjectives.\n*   **Questions:** Questions are formed with a \"Soos\" at the beginning, similar to \"Is...?\"\n* **Possessives:** Possessives come after the noun they modify.\n*   **Vocabulary bits:**\n    *   *Rukmi* - morning/day\n    *   *It* - he/she/it\n    *   *Alol* - Father / Related to Father\n    *   *Lul* - key\n    *   *Sesm* - box\n    *   *Melis / Melismi* - wizard\n    *   *Fissa* - Inn\n    *   *Tismo* - river/path\n    *   *Pekfamiph* - Light\n    *   *Girke* - Rise\n    *   *Liyimoqo* - old woman\n    *   *Wilupolgo* - covered with\n    *   *ren* - see\n    *   *Tik* - End/That\n\n* **Word compounding:** Words appear to be easily compounded to create new meanings.\n\n\n\n**Important Notes:**\n\n*   This translation and rule set is based on the *limited* sample text provided. A larger corpus would be needed for a more accurate analysis.\n*  The language appears to rely heavily on context and potentially has some degree of fluidity in sentence structure. This makes a precise, rule-based translation difficult.\n* My logic in understanding how to infuse in these new sentences is based on inference and assuming similarities between the vocabularies and sentence structures.\n\n\n\nI hope this is a useful start! Let me know if you'd like me to elaborate on any specific aspects of the language or if you want me to attempt further analysis.",
+  "response": {
+    "id": "gen-1795813346-1JL4R3MVT6IjZ9ZvV777",
+    "object": "chat.completion",
+    "created": 1795813346,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, here are the translations of the sentences into the invented language, based on the rules I've worked out from the parallel text.  I'll follow with the language rules afterward.\n\n**Translations:**\n\n1.  Olga alol tisoqo suta fas bhumos.\n2.  It alolqo lalnaqo bhumos.\n3.  Liyimoqo sesmiqo fus.\n4.  Soos wir ren tig?\n5.  Soos tismoqo iafel tik?\n6.  It melismi rukmi kum torwi.\n7.  It atakqo tesim.\n8.  It lalnaqo rurok.\n9.  Liyimoqo ver foyemo nis, iazombos tata fas tik.\n10. Tikpo valimoqo xeaworqo retmelqo fas tik.\n11. Vus vur itqo demph tik.\n12. Vus vur oalulos gilwis tik.\n13. Tikpo ros rurdi xeakelmi yal kas.\n14. Ris xeakelmi cheami turwo fissa.\n15. It birmico tismoqo rar.\n16. It birmizo tife fissa vir.\n17. Cheami kazo.\n18. It melismico redamoqo tik.\n19. Axeapinin wilupolgo oagiyar tik.\n20. It retmelqo tisoqo kem.\n21. It xeadiren kopakmoph fas tik.\n22. Tig sor tilladokgo lirot fas tik.\n23. Vur it puvil bawa tik, femleta.\n24. It wiqa sesmiqo lulmi fas tik.\n25. Akam oanalno tik, kal It xeanasmizh ril.\n26. It kek hitya, iageslan lelri kurmozh.\n27. It kek monlatmo, tikpo tata demmiqo rar.\n28.  It kalqo lulmiqo demph fus.\n29.  Rukmi futimo xeakelmi kum.\n30.  Olga alolqo atakph fas tik.\n\n**Language Rules (Deduced):**\n\nThis is challenging as the language is not entirely consistent, but here's my best attempt at a breakdown.  It's probable that there are nuances and inconsistencies I've missed, and it's worth noting that the grammar seems quite fluid.  \n\n*   **Word Order:** Generally appears to be Subject-Object-Verb, but deviations are common, especially with adverbs and phrases.  Adjectives *usually* precede nouns.\n*   **Pronouns:** \"It\" seems to be a general pronoun, possibly encompassing he/she/it. \"Vur\" (or \"vur\") seems to represent \"I/me/my\". \u201cItqo\u201d follows a name and may function as \u201cto\u201d or \u201cfor\u201d\n*   **Verb Conjugation:** Very little overt conjugation seems to occur. The same form is often used for different tenses; tense is determined by context and time words like \"kek\" (then), \"birmizh\" (day), \"futimo\" (year).  \"Yal kas\" seems to denote negation.\n*   **Articles:** No definite or indefinite articles like \"the\" or \"a.\"\n*   **Prepositions:** \"Nis\" appears to mean \"near\", \"along\", or \"by\". \u201cqo\u201d can be used after names and seems to turn them into possessive adjectives.\n*   **Questions:** Questions are formed with a \"Soos\" at the beginning, similar to \"Is...?\"\n* **Possessives:** Possessives come after the noun they modify.\n*   **Vocabulary bits:**\n    *   *Rukmi* - morning/day\n    *   *It* - he/she/it\n    *   *Alol* - Father / Related to Father\n    *   *Lul* - key\n    *   *Sesm* - box\n    *   *Melis / Melismi* - wizard\n    *   *Fissa* - Inn\n    *   *Tismo* - river/path\n    *   *Pekfamiph* - Light\n    *   *Girke* - Rise\n    *   *Liyimoqo* - old woman\n    *   *Wilupolgo* - covered with\n    *   *ren* - see\n    *   *Tik* - End/That\n\n* **Word compounding:** Words appear to be easily compounded to create new meanings.\n\n\n\n**Important Notes:**\n\n*   This translation and rule set is based on the *limited* sample text provided. A larger corpus would be needed for a more accurate analysis.\n*  The language appears to rely heavily on context and potentially has some degree of fluidity in sentence structure. This makes a precise, rule-based translation difficult.\n* My logic in understanding how to infuse in these new sentences is based on inference and assuming similarities between the vocabularies and sentence structures.\n\n\n\nI hope this is a useful start! Let me know if you'd like me to elaborate on any specific aspects of the language or if you want me to attempt further analysis.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2223,
+      "completion_tokens": 1137,
+      "total_tokens": 3360,
+      "cost": 0.00035976,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035976,
+        "upstream_inference_prompt_cost": 0.00017784,
+        "upstream_inference_completions_cost": 0.00018192
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

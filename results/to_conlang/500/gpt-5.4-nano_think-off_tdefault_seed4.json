@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "openai/gpt-5.4-nano",
+  "temperature": "default",
+  "seed": 4,
+  "thinking": "off",
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "openai/gpt-5.4-nano",
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.12,
+        "completion": 0.75
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2075,
+    "completion_tokens": 790,
+    "total_tokens": 2865,
+    "cost": 0.00053997,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00053997,
+      "upstream_inference_prompt_cost": 4.622e-05,
+      "upstream_inference_completions_cost": 0.00049375
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00053997,
+  "seconds": 8.0,
+  "date": "2026-11-29 20:20:37",
+  "reply": "1. Liyimoqoqe ver alolqo suta fas maweqo bhumos.  \n2. It kek alolqo lalnaqo bhunanruk.  \n3. Sesmiqo fusmiqo fusma, liyimoqo.  \n4. Soos birmizh it qo? taklugo?  \n5. Datmi iafel tik?  \n6. Melismi atakqo tesim.  \n7. Ityos oadilos atakqo.  \n8. Itqo lalna qo bhunanrukpuros tik.  \n9. Liyimoqo ver bemen ialon foyemo nis tik, kopakzh nuri.  \n10. Vus xeanasmizh xeaworqo iazombos laro, sesmizh.  \n11. Fak vus demph.  \n12. Mol vus roske kas.  \n13. Tikpo vus melis liyimoph taklugo sor tilladokgo vir ren yal kas.  \n14. Nebamozh nis it birmizh iatakavola xeakelmi iafes.  \n15. It kirqo har yal kas, xeait birmizh iatakareme, tata sor tismo kut.  \n16. Rukmi birmizh iatakareme nebamozh, fissa.  \n17. Rukmi Olga? yos oadilos tik.  \n18. Fak melismico redamoqo yipok.  \n19. Axeapinin wilupolgo oagiyar tik.  \n20. Vur itqo ril, rukmiqo tesm.  \n21. Nunami iazombos kopakmoph vir.  \n22. Taklugo sor tilladokgo vir ren iatake.  \n23. Femleta, femleta.  \n24. Birmizh itqo bhunanruk suta fas, demph lulmi tik.  \n25. Akam oanalno tik, kal vus xeaworqo.  \n26. Hitya rukmi tife xearigumizh, sor lelri.  \n27. Iatakamigis, kopakmoph vir, xeait mol tismo kut rar.  \n28. Olgaqoqo lulmi sesmiqo fus, saku rar.  \n29. Rukmi tife xearigumizh, sor it mol xeakelmi iafes.  \n30. It itqo torwi yosmo tik, kal alolqo tesim.\n\n---\n\n## Rules inferred (brief)\n- **Basic negation:** `yal kas` / `mol ... yal kas` used to mean \u201cnot/cannot\u201d.  \n- **Questions:** use particles like `Soos` (e.g., \u201cIs it\u2026?\u201d) or declarative form with interrogative intonation markers (often particles like `tik`).  \n- **Definiteness/\u201cthe\u201d:** often implied; \u201cmy/this/that\u201d use particles like `vus` (\u201cmy/this\u201d), `fak` (\u201cthis/that key/house\u201d-type).  \n- **Word order:** typically **time/space \u2192 subject/pronoun \u2192 verb \u2192 objects/complements**, but flexible; many sentences end with tense/aspect markers like `tik/vir`.  \n- **Passive/existential agent marking:** \u201cwas opened by \u2026\u201d style uses constructions that place the *agent* before the action-related verb (seen in training text with \u201cIt ... gave/was seen by ...\u201d).  \n- **Possession:** expressed by attaching/placing the possessor around the possessed noun phrase (e.g., \u201cwizard\u2019s house/mirror\u201d pattern with `fak melismico ...`).  \n- **\u201cFrom/along/to\u201d:** often encoded by specific postpositions tied to verbs (e.g., `tismo kut`-like \u201cgo back along the river\u201d).",
+  "response": {
+    "id": "gen-1796008829-6rsSjMIhGdy6KpEmWHbM",
+    "object": "chat.completion",
+    "created": 1796008829,
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Liyimoqoqe ver alolqo suta fas maweqo bhumos.  \n2. It kek alolqo lalnaqo bhunanruk.  \n3. Sesmiqo fusmiqo fusma, liyimoqo.  \n4. Soos birmizh it qo? taklugo?  \n5. Datmi iafel tik?  \n6. Melismi atakqo tesim.  \n7. Ityos oadilos atakqo.  \n8. Itqo lalna qo bhunanrukpuros tik.  \n9. Liyimoqo ver bemen ialon foyemo nis tik, kopakzh nuri.  \n10. Vus xeanasmizh xeaworqo iazombos laro, sesmizh.  \n11. Fak vus demph.  \n12. Mol vus roske kas.  \n13. Tikpo vus melis liyimoph taklugo sor tilladokgo vir ren yal kas.  \n14. Nebamozh nis it birmizh iatakavola xeakelmi iafes.  \n15. It kirqo har yal kas, xeait birmizh iatakareme, tata sor tismo kut.  \n16. Rukmi birmizh iatakareme nebamozh, fissa.  \n17. Rukmi Olga? yos oadilos tik.  \n18. Fak melismico redamoqo yipok.  \n19. Axeapinin wilupolgo oagiyar tik.  \n20. Vur itqo ril, rukmiqo tesm.  \n21. Nunami iazombos kopakmoph vir.  \n22. Taklugo sor tilladokgo vir ren iatake.  \n23. Femleta, femleta.  \n24. Birmizh itqo bhunanruk suta fas, demph lulmi tik.  \n25. Akam oanalno tik, kal vus xeaworqo.  \n26. Hitya rukmi tife xearigumizh, sor lelri.  \n27. Iatakamigis, kopakmoph vir, xeait mol tismo kut rar.  \n28. Olgaqoqo lulmi sesmiqo fus, saku rar.  \n29. Rukmi tife xearigumizh, sor it mol xeakelmi iafes.  \n30. It itqo torwi yosmo tik, kal alolqo tesim.\n\n---\n\n## Rules inferred (brief)\n- **Basic negation:** `yal kas` / `mol ... yal kas` used to mean \u201cnot/cannot\u201d.  \n- **Questions:** use particles like `Soos` (e.g., \u201cIs it\u2026?\u201d) or declarative form with interrogative intonation markers (often particles like `tik`).  \n- **Definiteness/\u201cthe\u201d:** often implied; \u201cmy/this/that\u201d use particles like `vus` (\u201cmy/this\u201d), `fak` (\u201cthis/that key/house\u201d-type).  \n- **Word order:** typically **time/space \u2192 subject/pronoun \u2192 verb \u2192 objects/complements**, but flexible; many sentences end with tense/aspect markers like `tik/vir`.  \n- **Passive/existential agent marking:** \u201cwas opened by \u2026\u201d style uses constructions that place the *agent* before the action-related verb (seen in training text with \u201cIt ... gave/was seen by ...\u201d).  \n- **Possession:** expressed by attaching/placing the possessor around the possessed noun phrase (e.g., \u201cwizard\u2019s house/mirror\u201d pattern with `fak melismico ...`).  \n- **\u201cFrom/along/to\u201d:** often encoded by specific postpositions tied to verbs (e.g., `tismo kut`-like \u201cgo back along the river\u201d).",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2075,
+      "completion_tokens": 790,
+      "total_tokens": 2865,
+      "cost": 0.00053997,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1792,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00053997,
+        "upstream_inference_prompt_cost": 4.622e-05,
+        "upstream_inference_completions_cost": 0.00049375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

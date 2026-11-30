@@ -1,0 +1,96 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "openai/gpt-4.1",
+  "temperature": 1,
+  "seed": 0,
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "openai/gpt-4.1",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "openai"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2172,
+    "completion_tokens": 1952,
+    "total_tokens": 4124,
+    "cost": 0.016888,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 2048,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.016888,
+      "upstream_inference_prompt_cost": 0.001272,
+      "upstream_inference_completions_cost": 0.015616
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.016888,
+  "seconds": 11.5,
+  "date": "2026-11-27 13:56:06",
+  "reply": "Let\u2019s translate each sentence and then list the main patterns and rules deduced.\n\n---\n\n### Translations\n\n1. **Hityami alolqo suta fas maweqo bhumos.**  \n\u2014 *In summer, her father gave her a cup of tea.*\n\n2. **It itqo lalnaqo bhunanruk.**  \n\u2014 *She wrote her a letter.*\n\n3. **Bemenmi ialon sesmiqo fus.**  \n\u2014 *The old woman opened the box.*\n\n4. **Soos rakgamo taklumoqo laro?**  \n\u2014 *Did a child see the tiger?*  \n(\"Soos\" marks a yes/no question, \"rakgamo\" = by a child, \"taklumoqo\" = the tiger, \"laro\" = see)\n\n5. **Soos tismo oafel tik?**  \n\u2014 *Is the mountain far away?*  \n(\"oafel\" = far, \"tik\" after noun = 'is', \"tismo\" = mountain)\n\n6. **Melismi kummoqo ruk zana.**  \n\u2014 *The wizard made the bird fly.*  \n(\"Melismi\" = the wizard, \"kummoqo\" = the bird, \"ruk\" = make or to, \"zana\" = fly)\n\n7. **Yosmo atakqo tesim.**  \n\u2014 *A good man raised his hand.*\n\n8. **It lalnamoqo puros.**  \n\u2014 *She burned the letter.*  \n(\"lalnamoqo\" = the letter, \"puros\" = burned)\n\n9. **Foyemo nis rurdi bemenmi yesirqo iadek ren.**  \n\u2014 *A child by the church told the old woman about the island.*  \n(\"Foyemo nis rurdi\" = a child near the church, \"bemenmi\" = to the old woman, \"yesirqo\" = told, \"iadek ren\" = about the island)\n\n10. **Liyimozh xeawormi retmelqo oazombos ren.**  \n\u2014 *The valley people caught a fish in the fields.*  \n(\"Liyimozh\" = the valley, \"xeawormi\" = people of, \"retmelqo\" = a fish, \"oazombos\" = the fields, \"ren\" = in)\n\n11. **Fak udem tik.**  \n\u2014 *This is a gift.*  \n(\"Fak\" = this, \"udem\" = gift, \"tik\" = is)\n\n12. **Vus lamam oalulos tik kas.**  \n\u2014 *That place is not good.*  \n(\"Vus\" = that, \"lamam\" = place, \"oalulos\" = good, \"tik kas\" = is not)\n\n13. **Tikpo xeawor telmiqo laro roske kas.**  \n\u2014 *Some people did not see the house.*  \n(\"Tikpo\" = some, \"xeawor\" = people, \"telmiqo\" = the house, \"laro\" = see, \"roske kas\" = did not)\n\n14. **Ris innmoko kelmiqo iatakavola laro roske.**  \n\u2014 *One innkeeper did not see the sixth day.*  \n(\"Ris\" = one, \"innmoko\" = innkeeper, \"kelmiqo\" = the day, \"iatakavola\" = sixth, \"laro\" = see, \"roske\" = not)\n\n15. **It tismo kut birmizh iatakareme rar.**  \n\u2014 *She went along the mountain on the second day.*  \n(\"It\" = she, \"tismo\" = mountain, \"kut\" = along, \"birmizh iatakareme\" = second day, \"rar\" = went)\n\n16. **Xeait birmizh iatakamigis, innmoph vir.**  \n\u2014 *On the third day, they came to the inn.*\n\n17. **Hityami iatakalale iadilos tik.**  \n\u2014 *On the fourth summer morning, there was a chair.*  \n(\"Hityami\" = in the summer, \"iatakalale\" = fourth morning, \"iadilos\" = chair, \"tik\" = there was/is)\n\n18. **It melismico reda tik.**  \n\u2014 *She was in the wizard\u2019s chair.*\n\n19. **Rukmico xeapininmo oagiyar tik.**  \n\u2014 *In the box, there was his wing.*  \n(\"Rukmico\" = in the box, \"xeapininmo\" = his wing, \"oagiyar\" = there was, \"tik\" = is)\n\n20. **It dokmozh xeaitqo sutaqo bhumos.**  \n\u2014 *She gave him a cup in the morning.*  \n(\"It\" = she, \"dokmozh\" = in the morning, \"xeaitqo\" = to him, \"sutaqo bhumos\" = a cup)\n\n21. **Ununa kopakzh rurdi.**  \n\u2014 *A small boat by the church.*  \n(\"Ununa\" = a boat, \"kopakzh\" = small, \"rurdi\" = by the church)\n\n22. **Taklumo sor tilladokmi fissamozh tik.**  \n\u2014 *The tiger and the unicorn were there.*  \n(\"Taklumo\" = tiger, \"sor\" = and, \"tilladokmi\" = unicorn, \"fissamozh\" = were, \"tik\" = there)\n\n23. **Vur it oabawa tik femleta.**  \n\u2014 *Now she is well, I hope.*  \n(\"Vur\" = now, \"it\" = she, \"oabawa\" = is well, \"tik\" = is, \"femleta\" = I hope)\n\n24. **Rakgamo lulgo sesqo iadek ren.**  \n\u2014 *A child opened a box on the island.*\n\n25. **Akam oanalno tik, kal it xeawormiph har.**  \n\u2014 *Her voice was quiet, but she spoke to the people.*\n\n26. **Gatal wak vir, lelrimi ialon iageslan kazo.**  \n\u2014 *When her father came, she became a falconer.*\n\n27. **Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar.**  \n\u2014 *The people after the fire left, and they went home.*\n\n28. **Lulmiqo ren hityami demmiqo fus.**  \n\u2014 *With a key, she opened the box in the summer.*\n\n29. **Rukmi kar rigu, xeakelmi retu kum.**  \n\u2014 *Each morning, the bird flew over the hills.*\n\n30. **Alol hityamiqo yipok.**  \n\u2014 *Her father held the mirror in summer.*\n\n---\n\n### Main Rules and Patterns\n\n#### **General Vocabulary**\n- Names can take -qo/-zh endings for possessive or context (e.g., alolqo = her father, kopakzh = small island).\n- \"It\" is used for both \"he\" and \"she\" depending on sentence context.\n- \"Sor\" = and, \"kal\" = but, \"soos\" = question marker (beginning of yes/no questions).\n- \"Kas\" suffix = negation (does not, is not, did not).\n\n#### **Word Order**\n- Typically Subject-Object-Verb, but can vary with adverbials and time markers at the beginning.\n- Adjectives come after nouns in most compounds (\"suta fas maweqo bhumos\" = cup of tea).\n- Prepositional relationships are often expressed with \"ren\" (in, on, at, with).\n- Possession is shown with \"-qo\" or \"-zh\".\n\n#### **Verb Tenses and Forms**\n- Actions are often at the end; negation is via \"kas\" with verb.\n- \"Rar\" can mean go/went, \"ril\" = said, \"laro\" = saw/see.\n- Habituals and progressives often with \"birmiz(h)\" forms or adverbials.\n\n#### **Questions**\n- \"Soos\" starts yes/no questions.\n- Word order resembles statements otherwise.\n\n#### **Definiteness and Pronouns**\n- \"It\", \"vir\", and \"itqo\" operate as pronouns: she/they/her, etc.\n- Plurality is by context or with specific plural forms if present.\n\n#### **Conjunctions and Clauses**\n- Coordinating conjunctions: \"sor\" (and), \"kal\" (but).\n- Subordinate clauses can begin with \"when\", \"if\", etc., but often omitted for brevity.\n\n#### **Location and Direction**\n- \"Ren\" = on/at/in/with (broad locative/instrumental).\n- \"Kar\" = every/each.\n- Directions/contextual elements often precede the verb or clause.\n\n### Note:\nSome sentences were more ambiguous where context or specific vocabulary wasn't fully witnessed in the text; some meanings (esp. for isolated words like \"ununa\" or \"yesirqo\") are best guesses based on recurring forms and analogies.\n\nLet me know if you'd like a deeper breakdown of any translation or rule!",
+  "response": {
+    "id": "gen-1795812956-T9DKd0Kkc1LXRENKp4LQ",
+    "object": "chat.completion",
+    "created": 1795812956,
+    "model": "openai/gpt-4.1",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Let\u2019s translate each sentence and then list the main patterns and rules deduced.\n\n---\n\n### Translations\n\n1. **Hityami alolqo suta fas maweqo bhumos.**  \n\u2014 *In summer, her father gave her a cup of tea.*\n\n2. **It itqo lalnaqo bhunanruk.**  \n\u2014 *She wrote her a letter.*\n\n3. **Bemenmi ialon sesmiqo fus.**  \n\u2014 *The old woman opened the box.*\n\n4. **Soos rakgamo taklumoqo laro?**  \n\u2014 *Did a child see the tiger?*  \n(\"Soos\" marks a yes/no question, \"rakgamo\" = by a child, \"taklumoqo\" = the tiger, \"laro\" = see)\n\n5. **Soos tismo oafel tik?**  \n\u2014 *Is the mountain far away?*  \n(\"oafel\" = far, \"tik\" after noun = 'is', \"tismo\" = mountain)\n\n6. **Melismi kummoqo ruk zana.**  \n\u2014 *The wizard made the bird fly.*  \n(\"Melismi\" = the wizard, \"kummoqo\" = the bird, \"ruk\" = make or to, \"zana\" = fly)\n\n7. **Yosmo atakqo tesim.**  \n\u2014 *A good man raised his hand.*\n\n8. **It lalnamoqo puros.**  \n\u2014 *She burned the letter.*  \n(\"lalnamoqo\" = the letter, \"puros\" = burned)\n\n9. **Foyemo nis rurdi bemenmi yesirqo iadek ren.**  \n\u2014 *A child by the church told the old woman about the island.*  \n(\"Foyemo nis rurdi\" = a child near the church, \"bemenmi\" = to the old woman, \"yesirqo\" = told, \"iadek ren\" = about the island)\n\n10. **Liyimozh xeawormi retmelqo oazombos ren.**  \n\u2014 *The valley people caught a fish in the fields.*  \n(\"Liyimozh\" = the valley, \"xeawormi\" = people of, \"retmelqo\" = a fish, \"oazombos\" = the fields, \"ren\" = in)\n\n11. **Fak udem tik.**  \n\u2014 *This is a gift.*  \n(\"Fak\" = this, \"udem\" = gift, \"tik\" = is)\n\n12. **Vus lamam oalulos tik kas.**  \n\u2014 *That place is not good.*  \n(\"Vus\" = that, \"lamam\" = place, \"oalulos\" = good, \"tik kas\" = is not)\n\n13. **Tikpo xeawor telmiqo laro roske kas.**  \n\u2014 *Some people did not see the house.*  \n(\"Tikpo\" = some, \"xeawor\" = people, \"telmiqo\" = the house, \"laro\" = see, \"roske kas\" = did not)\n\n14. **Ris innmoko kelmiqo iatakavola laro roske.**  \n\u2014 *One innkeeper did not see the sixth day.*  \n(\"Ris\" = one, \"innmoko\" = innkeeper, \"kelmiqo\" = the day, \"iatakavola\" = sixth, \"laro\" = see, \"roske\" = not)\n\n15. **It tismo kut birmizh iatakareme rar.**  \n\u2014 *She went along the mountain on the second day.*  \n(\"It\" = she, \"tismo\" = mountain, \"kut\" = along, \"birmizh iatakareme\" = second day, \"rar\" = went)\n\n16. **Xeait birmizh iatakamigis, innmoph vir.**  \n\u2014 *On the third day, they came to the inn.*\n\n17. **Hityami iatakalale iadilos tik.**  \n\u2014 *On the fourth summer morning, there was a chair.*  \n(\"Hityami\" = in the summer, \"iatakalale\" = fourth morning, \"iadilos\" = chair, \"tik\" = there was/is)\n\n18. **It melismico reda tik.**  \n\u2014 *She was in the wizard\u2019s chair.*\n\n19. **Rukmico xeapininmo oagiyar tik.**  \n\u2014 *In the box, there was his wing.*  \n(\"Rukmico\" = in the box, \"xeapininmo\" = his wing, \"oagiyar\" = there was, \"tik\" = is)\n\n20. **It dokmozh xeaitqo sutaqo bhumos.**  \n\u2014 *She gave him a cup in the morning.*  \n(\"It\" = she, \"dokmozh\" = in the morning, \"xeaitqo\" = to him, \"sutaqo bhumos\" = a cup)\n\n21. **Ununa kopakzh rurdi.**  \n\u2014 *A small boat by the church.*  \n(\"Ununa\" = a boat, \"kopakzh\" = small, \"rurdi\" = by the church)\n\n22. **Taklumo sor tilladokmi fissamozh tik.**  \n\u2014 *The tiger and the unicorn were there.*  \n(\"Taklumo\" = tiger, \"sor\" = and, \"tilladokmi\" = unicorn, \"fissamozh\" = were, \"tik\" = there)\n\n23. **Vur it oabawa tik femleta.**  \n\u2014 *Now she is well, I hope.*  \n(\"Vur\" = now, \"it\" = she, \"oabawa\" = is well, \"tik\" = is, \"femleta\" = I hope)\n\n24. **Rakgamo lulgo sesqo iadek ren.**  \n\u2014 *A child opened a box on the island.*\n\n25. **Akam oanalno tik, kal it xeawormiph har.**  \n\u2014 *Her voice was quiet, but she spoke to the people.*\n\n26. **Gatal wak vir, lelrimi ialon iageslan kazo.**  \n\u2014 *When her father came, she became a falconer.*\n\n27. **Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar.**  \n\u2014 *The people after the fire left, and they went home.*\n\n28. **Lulmiqo ren hityami demmiqo fus.**  \n\u2014 *With a key, she opened the box in the summer.*\n\n29. **Rukmi kar rigu, xeakelmi retu kum.**  \n\u2014 *Each morning, the bird flew over the hills.*\n\n30. **Alol hityamiqo yipok.**  \n\u2014 *Her father held the mirror in summer.*\n\n---\n\n### Main Rules and Patterns\n\n#### **General Vocabulary**\n- Names can take -qo/-zh endings for possessive or context (e.g., alolqo = her father, kopakzh = small island).\n- \"It\" is used for both \"he\" and \"she\" depending on sentence context.\n- \"Sor\" = and, \"kal\" = but, \"soos\" = question marker (beginning of yes/no questions).\n- \"Kas\" suffix = negation (does not, is not, did not).\n\n#### **Word Order**\n- Typically Subject-Object-Verb, but can vary with adverbials and time markers at the beginning.\n- Adjectives come after nouns in most compounds (\"suta fas maweqo bhumos\" = cup of tea).\n- Prepositional relationships are often expressed with \"ren\" (in, on, at, with).\n- Possession is shown with \"-qo\" or \"-zh\".\n\n#### **Verb Tenses and Forms**\n- Actions are often at the end; negation is via \"kas\" with verb.\n- \"Rar\" can mean go/went, \"ril\" = said, \"laro\" = saw/see.\n- Habituals and progressives often with \"birmiz(h)\" forms or adverbials.\n\n#### **Questions**\n- \"Soos\" starts yes/no questions.\n- Word order resembles statements otherwise.\n\n#### **Definiteness and Pronouns**\n- \"It\", \"vir\", and \"itqo\" operate as pronouns: she/they/her, etc.\n- Plurality is by context or with specific plural forms if present.\n\n#### **Conjunctions and Clauses**\n- Coordinating conjunctions: \"sor\" (and), \"kal\" (but).\n- Subordinate clauses can begin with \"when\", \"if\", etc., but often omitted for brevity.\n\n#### **Location and Direction**\n- \"Ren\" = on/at/in/with (broad locative/instrumental).\n- \"Kar\" = every/each.\n- Directions/contextual elements often precede the verb or clause.\n\n### Note:\nSome sentences were more ambiguous where context or specific vocabulary wasn't fully witnessed in the text; some meanings (esp. for isolated words like \"ununa\" or \"yesirqo\") are best guesses based on recurring forms and analogies.\n\nLet me know if you'd like a deeper breakdown of any translation or rule!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2172,
+      "completion_tokens": 1952,
+      "total_tokens": 4124,
+      "cost": 0.016888,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 2048,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.016888,
+        "upstream_inference_prompt_cost": 0.001272,
+        "upstream_inference_completions_cost": 0.015616
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 4,
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1256,
+    "completion_tokens": 1447,
+    "total_tokens": 2703,
+    "cost": 0.00027985,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00027985,
+      "upstream_inference_prompt_cost": 6.28e-05,
+      "upstream_inference_completions_cost": 0.00021705
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00027985,
+  "seconds": 21.4,
+  "date": "2026-11-27 13:54:52",
+  "reply": "Okay, this is a fun challenge! Here are my translations of the sentences, followed by a breakdown of the rules I deduced.\n\n**Translations:**\n\n1.  **Rommo demmiqo kesar.**  A great place was found.\n2.  **Soos yosmo oalon telmiqo laro rapo?** Can the man find the old road?\n3.  **It avonoqo lalnaqo bhunanruk.**  It was written by her mother.\n4.  **Lolmo zanaerg itqo wiknamoph rar.** The river\u2019s names were forgotten.\n5.  **Yosmo foyemoqo fus.** The man gave the letter.\n6.  **Rommo tismo nis lukzh oadek rurdi.** A long winter with much cold wind.\n7.  **Semmico dem kelmizh tik.** The house was full.\n8.  **Foyemo nis rurdi bemenmi nuna ialulos tik.** The letter of the wind discovered the first village.\n9.  **Xeakelmi iamis fafomico tik, sor xeadatmi iafel tik.** The hills were cold, and the river was lonely.\n10. **Adosik lulqo ren, kal it lalnamoqo ren.** Her brother\u2019s key was good, and his letter was precious.\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.** At the end of the sixth day, they began to travel.\n12. **It vus it rikim oamis tik ril.** He said that he was sick.\n13. **Fak kir ialulos tik, kal vus bukami tik kas.** This wood was discovered, and it was burned.\n14. **Ris telmiko nidurimoqo laro rapo.** One day, will the road be seen?\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.** At the second light, he named the day.\n\n**Language Rules (Hypotheses):**\n\nThis is based *solely* on the given text, and could be incorrect. I'll break it down by potential grammatical features, and then some vocabulary guesses.\n\n**1. Word Order:**\n\n*   **SOV (Subject-Object-Verb):** The most prominent pattern seems to be Subject-Object-Verb.  For example, \"Anna buka fafomico iafel\" translates to \"Anna lived by the river\". \"Adosik itqo nanruk\" translates to \"It was written by her brother.\"\n*   **Modifiers generally follow the noun:** This is noticeable with adjectives (\"lukzh oadek rurdi\" \u2013 \"cold wind\").\n*   **Adverbs and adverbial phrases are also flexible:** \"Tikpo vus semmi ianen tik\" \u2013 \u201cSome said that the king was dead\u201d shows this fluidity.\n\n**2. Grammatical Markers/Particles:**\n\n*   **`tik` (appears frequently):** Seems to function as a marker for existence, state of being, or a sense of completion.  It often translates to \"was/is\" or an implied state. Could also be a general marker indicating a statement of fact.\n*   **`sor` (appears frequently):** Seems to function as \"and\" or to indicate contrast.\n*   **`kal`:** Appears to mean \"but\" or \"however\".\n*   **`ril`:** Appears to function as \u201che said\u201d.\n*   **`qo`:** Seems to indicate possession or association.  \u201cAdosikqo\u201d means \"brother\u2019s\" or \"of the brother.\" It's often attached to nouns.\n*   **`mo`:** Similar to \"qo,\" but more general to show association - \u201cyosmo\u201d means \"of the man\"\n*   **`opo`:** appears to mean \"to\" or directional.\n\n**3. Verb Conjugation (Limited Evidence):**\n\n*   Very little explicit conjugation is visible in this short corpus.  The \"was\" and \"said\" forms could be derived from a single root, but more data would be needed.\n*   The \"to see\" construct is \"nidurimoqo\" - indicating a desire or intention.\n\n**4. Noun Declension (Limited Evidence):**\n\n*   Again, very little is seen. The use of `qo` suggests a possessive case.\n\n**5. Vocabulary Guesses (Based on Context):**\n\n*   **Buka:** To live, reside\n*   **Iafel:** River\n*   **Rom:** Place, location\n*   **Alol:** Father\n*   **Adosik:** Brother\n*   **Semmi:** King\n*   **Nidurimoqo:** To want to see\n*   **Zatafa:** World\n*   **Lalna:** Letter\n*   **Foyemo:** To write, a letter\n*   **It:** It, pronoun (general)\n*   **Yos:** Man\n*   **Avono:** Mother\n*   **Kas:** To be/to exist\n*   **Dok:** Morning\n*   **Xeakelmi:** Hills\n*   **Xeait:** End\n*   **Xeabir:** Three\n*   **Xeawormi:** Person\n*   **Xeabukami:** River\n*   **Xeabirqo:** Three-rd\n*   **Xeatismoco:** Names\n*   **Xeakelmi:** Hills\n*   **Xeabirqo:** Three-rd\n*   **Tismo:** Cold\n*   **Winhak:** Wind\n*   **Rurdi:** Winter\n*   **Oadeslan:** Very Weak\n*   **Oalon:** Old\n*   **Oatakalale:** Discovered\n*   **Ialulos:** To discover\n*   **Lul:** Key\n*   **Puros:** Wood\n*   **Vus:** That (demonstrative)\n*   **Ren:** Good/Precious\n\n\n\n**Important Notes:**\n\n*   **Limited Data:** This analysis is *highly* speculative due to the small sample size.  Many of these rules could be wrong.\n*   **Agglutination?** The language *might* be agglutinative (adding prefixes/suffixes to words to modify their meaning). I haven\u2019t been able to identify reliable patterns of agglutination in this small text, but it\u2019s a possibility.\n*   **Ambiguity:** There\u2019s almost certainly ambiguity in some sentences. Different interpretations are possible.\n\nTo improve this analysis, I'd need significantly more text and information about the culture/context in which this language is used.",
+  "response": {
+    "id": "gen-1795812871-hi7dacUjtuSATkWlIAvs",
+    "object": "chat.completion",
+    "created": 1795812871,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fun challenge! Here are my translations of the sentences, followed by a breakdown of the rules I deduced.\n\n**Translations:**\n\n1.  **Rommo demmiqo kesar.**  A great place was found.\n2.  **Soos yosmo oalon telmiqo laro rapo?** Can the man find the old road?\n3.  **It avonoqo lalnaqo bhunanruk.**  It was written by her mother.\n4.  **Lolmo zanaerg itqo wiknamoph rar.** The river\u2019s names were forgotten.\n5.  **Yosmo foyemoqo fus.** The man gave the letter.\n6.  **Rommo tismo nis lukzh oadek rurdi.** A long winter with much cold wind.\n7.  **Semmico dem kelmizh tik.** The house was full.\n8.  **Foyemo nis rurdi bemenmi nuna ialulos tik.** The letter of the wind discovered the first village.\n9.  **Xeakelmi iamis fafomico tik, sor xeadatmi iafel tik.** The hills were cold, and the river was lonely.\n10. **Adosik lulqo ren, kal it lalnamoqo ren.** Her brother\u2019s key was good, and his letter was precious.\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.** At the end of the sixth day, they began to travel.\n12. **It vus it rikim oamis tik ril.** He said that he was sick.\n13. **Fak kir ialulos tik, kal vus bukami tik kas.** This wood was discovered, and it was burned.\n14. **Ris telmiko nidurimoqo laro rapo.** One day, will the road be seen?\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.** At the second light, he named the day.\n\n**Language Rules (Hypotheses):**\n\nThis is based *solely* on the given text, and could be incorrect. I'll break it down by potential grammatical features, and then some vocabulary guesses.\n\n**1. Word Order:**\n\n*   **SOV (Subject-Object-Verb):** The most prominent pattern seems to be Subject-Object-Verb.  For example, \"Anna buka fafomico iafel\" translates to \"Anna lived by the river\". \"Adosik itqo nanruk\" translates to \"It was written by her brother.\"\n*   **Modifiers generally follow the noun:** This is noticeable with adjectives (\"lukzh oadek rurdi\" \u2013 \"cold wind\").\n*   **Adverbs and adverbial phrases are also flexible:** \"Tikpo vus semmi ianen tik\" \u2013 \u201cSome said that the king was dead\u201d shows this fluidity.\n\n**2. Grammatical Markers/Particles:**\n\n*   **`tik` (appears frequently):** Seems to function as a marker for existence, state of being, or a sense of completion.  It often translates to \"was/is\" or an implied state. Could also be a general marker indicating a statement of fact.\n*   **`sor` (appears frequently):** Seems to function as \"and\" or to indicate contrast.\n*   **`kal`:** Appears to mean \"but\" or \"however\".\n*   **`ril`:** Appears to function as \u201che said\u201d.\n*   **`qo`:** Seems to indicate possession or association.  \u201cAdosikqo\u201d means \"brother\u2019s\" or \"of the brother.\" It's often attached to nouns.\n*   **`mo`:** Similar to \"qo,\" but more general to show association - \u201cyosmo\u201d means \"of the man\"\n*   **`opo`:** appears to mean \"to\" or directional.\n\n**3. Verb Conjugation (Limited Evidence):**\n\n*   Very little explicit conjugation is visible in this short corpus.  The \"was\" and \"said\" forms could be derived from a single root, but more data would be needed.\n*   The \"to see\" construct is \"nidurimoqo\" - indicating a desire or intention.\n\n**4. Noun Declension (Limited Evidence):**\n\n*   Again, very little is seen. The use of `qo` suggests a possessive case.\n\n**5. Vocabulary Guesses (Based on Context):**\n\n*   **Buka:** To live, reside\n*   **Iafel:** River\n*   **Rom:** Place, location\n*   **Alol:** Father\n*   **Adosik:** Brother\n*   **Semmi:** King\n*   **Nidurimoqo:** To want to see\n*   **Zatafa:** World\n*   **Lalna:** Letter\n*   **Foyemo:** To write, a letter\n*   **It:** It, pronoun (general)\n*   **Yos:** Man\n*   **Avono:** Mother\n*   **Kas:** To be/to exist\n*   **Dok:** Morning\n*   **Xeakelmi:** Hills\n*   **Xeait:** End\n*   **Xeabir:** Three\n*   **Xeawormi:** Person\n*   **Xeabukami:** River\n*   **Xeabirqo:** Three-rd\n*   **Xeatismoco:** Names\n*   **Xeakelmi:** Hills\n*   **Xeabirqo:** Three-rd\n*   **Tismo:** Cold\n*   **Winhak:** Wind\n*   **Rurdi:** Winter\n*   **Oadeslan:** Very Weak\n*   **Oalon:** Old\n*   **Oatakalale:** Discovered\n*   **Ialulos:** To discover\n*   **Lul:** Key\n*   **Puros:** Wood\n*   **Vus:** That (demonstrative)\n*   **Ren:** Good/Precious\n\n\n\n**Important Notes:**\n\n*   **Limited Data:** This analysis is *highly* speculative due to the small sample size.  Many of these rules could be wrong.\n*   **Agglutination?** The language *might* be agglutinative (adding prefixes/suffixes to words to modify their meaning). I haven\u2019t been able to identify reliable patterns of agglutination in this small text, but it\u2019s a possibility.\n*   **Ambiguity:** There\u2019s almost certainly ambiguity in some sentences. Different interpretations are possible.\n\nTo improve this analysis, I'd need significantly more text and information about the culture/context in which this language is used.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1256,
+      "completion_tokens": 1447,
+      "total_tokens": 2703,
+      "cost": 0.00027985,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027985,
+        "upstream_inference_prompt_cost": 6.28e-05,
+        "upstream_inference_completions_cost": 0.00021705
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

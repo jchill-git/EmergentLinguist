@@ -1,0 +1,100 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "qwen/qwen3.5-35b-a3b",
+  "temperature": 1,
+  "seed": 3,
+  "thinking": "off",
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "qwen/qwen3.5-35b-a3b",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "alibaba"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "enabled": false
+    }
+  },
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1293,
+    "completion_tokens": 2338,
+    "total_tokens": 3631,
+    "cost": 0.0032495125,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0032495125,
+      "upstream_inference_prompt_cost": 0.0002101125,
+      "upstream_inference_completions_cost": 0.0030394
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0032495125,
+  "seconds": 15.0,
+  "date": "2026-11-29 16:24:41",
+  "reply": "### Translations\n\n1. A friend was given to the king.\n2. Could that man know the whole world?\n3. That looked at the letter she had written.\n4. The teacher made them return to the town.\n5. One morning, they found a key.\n6. The first year of the long winter is by the river.\n7. The letters opened the road.\n8. In one morning the road became warm for the king.\n9. The hills were cold and the road was narrow.\n10. Her brother gave his place, but he did not give her name.\n11. They left on the third day, and the town returned.\n12. That said it was very good.\n13. This old house burned, but the king did not flee.\n14. Can someone see the world?\n15. When he found the whole world, they began to walk toward the town.\n\n***\n\n### Language Rules Derived\n\nBased on the parallel text, here are the grammatical rules of the invented language:\n\n**1. Word Order (SOV/SVO Hybrid with Verb-Adjacency)**\nThe language generally follows a **Subject-Object-Verb** or **Topic-Comment** structure, but verbs often appear at the end of clauses. However, prepositional phrases and time markers often precede the main action.\n*   *Example:* \"Anna lived\" -> \"Anna ... laro...\" (Waiter/Villager verb placement varies).\n*   Correction: Looking closer, it seems to be **Subject - (Modifier) - Object - Verb**.\n    *   \"Alol rom tik\" (Father was... farmer) -> Subject + Copula/Verb phrase.\n    *   \"Anna avonozh bul\" (Anna looked at mother) -> Subject + Verb + Object.\n    *   Actually, looking at \"Anna wanted to see...\" -> \"Anna nidurimoqo laro zatafa vazik\". Order: **Subject - Verb - Object**.\n    *   \"One morning... letter was found\" -> \"Lalna ris dok, foyemo nis kesar tik.\" -> Time - Subject - Passive Verb Marker - Object/Noun.\n    *   **Refined Rule:** Basic sentence order is **Subject \u2013 Verb \u2013 Object**, similar to English, but passive voice and complex predicates often shift elements.\n\n**2. Noun Suffixes for Case/Gender/Number**\nWords change endings based on their role or ownership.\n*   **-mo / -mi:** Often indicates possession or relation (e.g., *yosmo* = that man's/his; *alosikco* = brother's). *Adosikco* vs *adusi*? No, *adosik* is brother. *Adosikco* appears in sentence 24? \"adosikco lalna ren\". Yes, *-co* or *-mo* marks possession or \"belonging to\".\n*   **-zha / -zh:** Indicates a specific person or location modifier? *Annazh* (Anna's?), *lalnaqo* (letter?).\n*   **-ko / -k:** Often marks the past tense or participle? *bukanruk*, *nidurimoqo*.\n*   **-o:** Plural or abstract noun marker? *tismo* (years), *vilqo*?\n*   **Observation:** The suffix **-zo** or **-oqo** seems to indicate \"past tense\" or \"perfective aspect\" for verbs (*nidurimoqo* = wanted/saw).\n*   **Passive Voice:** The suffix **-qo** or **-mo** combined with a preposition might mark passive. \"kesar tik\" (letter found). *kis*? No, *tik* seems to be a copula or passive marker. \"It vus semmico demqo fus, ril.\" (That key opened...).\n*   **Refined Suffixes:**\n    *   *-co*: Possessive (\"brother's\", \"father's\").\n    *   *-mo*: Pronominal reference or \"that\"? (*Yosmo* = that man).\n    *   *-zha*: Locative or object marker? (*Annazh*).\n\n**3. Tense and Aspect Markers**\n*   **Past/Perfect:** Many verbs end in **-qo** or **-mo** (e.g., *nidurimoqo*, *avonozh*? No, *avono* is \"looked\"? \"Anna avonozh bul\" -> Anna looked. *Avonozh* ends in *z*, maybe past tense is *-z*).\n*   Let's re-evaluate:\n    *   *nidurimoqo* (wanted/wanted to see) -> *-moqo*.\n    *   *avonozh* (looked) -> *-z*.\n    *   *ris dok* (one morning).\n    *   *fak migis* (this took).\n    *   **Hypothesis:** Verbs have specific endings for tense.\n        *   *-z* or *-zh*: Past tense active (*avonozh*).\n        *   *-moqo*: Past tense perfect/desiderative (*nidurimoqo*).\n        *   *-tik*: Past tense passive or completion (*ka... tik*).\n        *   *kal*: \"but\" (conjunction).\n        *   *sor*: \"and\" (conjunction).\n\n**4. Conjunctions and Logical Connectors**\n*   **sor**: And.\n*   **kal**: But / However.\n*   **it**: He / It / She (pronoun, context dependent) OR \"This\" (*It kek* = Then this?). *It* seems to function as a demonstrative pronoun (\"He/It/This\") or a subject marker.\n*   **ril**: Said / He said.\n\n**5. Numbers and Time**\n*   **Bemen**: First (*Bemenmi* = in the first year).\n*   **Ris**: One (*Rismi* = one...?).\n*   **Dok**: Morning (*Dokmoco* = second light of morning).\n*   **Nuna**: Fourth (*Iatakale it nuna* = on the fourth day).\n*   **Teve**: Way/Way on which.\n*   **Fak**: This.\n\n**6. Vocabulary Roots (Key words identified)**\n*   *Anna*: Name.\n*   *Tiso/Lukzh/Rurdi*: Winter, River, Year?\n    *   *lukzh oadek tismo winhak rurdi*: Long winter, first year, small village, river.\n    *   *rurdi* = river.\n    *   *winhak* = village? *fafomico* = small?\n*   *Kesar*: King / House / Letter?\n    *   \"Letter was found near the church\" -> *fayemo nis kesar tik*.\n    *   \"She found the road in winter?\" -> *soos it fafozh datmiqo kesar rapo?* -> Here *kesar* might mean \"road\" or \"path\"?\n    *   Wait, *kosi* (river names/hills) vs *kesar*.\n    *   Sentence 15: \"opened the king's house\" -> *demqo fus*. *fus* = house? *kesar* = king?\n    *   Let's re-parse Sentence 4: \"One morning, a letter was found near the church.\" -> *Lalna ris dok, foyemo nis kesar tik.*\n        *   *Lalna* = One. *Ris* = Morning? Or *Ris* = One? *dok* = morning.\n        *   If *Lalna ris dok* = One morning.\n        *   *foyemo* = letter?\n        *   *nis* = near/in?\n        *   *kesar* = church?\n        *   *tik* = was found (passive).\n    *   Sentence 16: \"That key opened the king's house\" -> *It vus lul semmico demqo fus*. *fus* = house.\n    *   So *kesar* in sentence 4 is likely \"church\" or \"building\".\n    *   *Semmi ianen tik* (King was not dead). *Semmi* = King.\n    *   So *kesar* != King. *Semmi* = King.\n    *   Re-eval S4: *foyemo* = letter. *nis* = near. *kesar* = church.\n    *   Re-eval S16: *demqo* = opened. *fus* = house.\n    *   S22: *vusu bukami tik kas* (king didn't flee). *bukami* = flee?\n    *   Okay, *Keser* = Church/Building. *Semmi* = King.\n\n**7. Question Formation**\n*   Questions often end with **rapo**.\n    *   *Soos yosmo oalon telmiqo laro rapo?* (Can that man know...?)\n    *   *It qo lalna ren, alul, sor adosikco lalna ren*? No.\n    *   *Soos it fafozh datmiqo kesar rapo?* -> \"Can she find...?\"\n\n**Summary of Core Rules for Translation:**\n1.  **Conjunctions:** Use *sor* for \"and\", *kal* for \"but\".\n2.  **Questions:** Look for *rapo* at the end.\n3.  **Possession:** Add *-co* or *-mo* to nouns (e.g., *yosmo* = that man's, *anosikco* = brother's).\n4.  **Passive Voice:** Often uses *-tik* at the end of the clause or a specific verb form.\n5.  **Time/Numbers:** *Bemen* (first), *Ris* (one), *Nuna* (fourth).\n6.  **Pronouns:** *It* can mean \"he/she/it\" or \"this\". *Vus* means \"that\". *Fak* means \"this\".\n7.  **Verbs:** Context determines tense, but *qo*, *z*, *moqo* are frequent markers.\n8.  **Word Order:** Generally Subject-Verb-Object, with modifiers preceding or following depending on the type (time phrases often at start).\n\n*(Note: The translation above attempts to reconstruct the meaning based on the established patterns, though some ambiguity remains due to the synthetic nature of the constructed language.)*",
+  "response": {
+    "id": "gen-1795994667-14fhaXGyJh3PmerxQudN",
+    "object": "chat.completion",
+    "created": 1795994667,
+    "model": "qwen/qwen3.5-35b-a3b",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "### Translations\n\n1. A friend was given to the king.\n2. Could that man know the whole world?\n3. That looked at the letter she had written.\n4. The teacher made them return to the town.\n5. One morning, they found a key.\n6. The first year of the long winter is by the river.\n7. The letters opened the road.\n8. In one morning the road became warm for the king.\n9. The hills were cold and the road was narrow.\n10. Her brother gave his place, but he did not give her name.\n11. They left on the third day, and the town returned.\n12. That said it was very good.\n13. This old house burned, but the king did not flee.\n14. Can someone see the world?\n15. When he found the whole world, they began to walk toward the town.\n\n***\n\n### Language Rules Derived\n\nBased on the parallel text, here are the grammatical rules of the invented language:\n\n**1. Word Order (SOV/SVO Hybrid with Verb-Adjacency)**\nThe language generally follows a **Subject-Object-Verb** or **Topic-Comment** structure, but verbs often appear at the end of clauses. However, prepositional phrases and time markers often precede the main action.\n*   *Example:* \"Anna lived\" -> \"Anna ... laro...\" (Waiter/Villager verb placement varies).\n*   Correction: Looking closer, it seems to be **Subject - (Modifier) - Object - Verb**.\n    *   \"Alol rom tik\" (Father was... farmer) -> Subject + Copula/Verb phrase.\n    *   \"Anna avonozh bul\" (Anna looked at mother) -> Subject + Verb + Object.\n    *   Actually, looking at \"Anna wanted to see...\" -> \"Anna nidurimoqo laro zatafa vazik\". Order: **Subject - Verb - Object**.\n    *   \"One morning... letter was found\" -> \"Lalna ris dok, foyemo nis kesar tik.\" -> Time - Subject - Passive Verb Marker - Object/Noun.\n    *   **Refined Rule:** Basic sentence order is **Subject \u2013 Verb \u2013 Object**, similar to English, but passive voice and complex predicates often shift elements.\n\n**2. Noun Suffixes for Case/Gender/Number**\nWords change endings based on their role or ownership.\n*   **-mo / -mi:** Often indicates possession or relation (e.g., *yosmo* = that man's/his; *alosikco* = brother's). *Adosikco* vs *adusi*? No, *adosik* is brother. *Adosikco* appears in sentence 24? \"adosikco lalna ren\". Yes, *-co* or *-mo* marks possession or \"belonging to\".\n*   **-zha / -zh:** Indicates a specific person or location modifier? *Annazh* (Anna's?), *lalnaqo* (letter?).\n*   **-ko / -k:** Often marks the past tense or participle? *bukanruk*, *nidurimoqo*.\n*   **-o:** Plural or abstract noun marker? *tismo* (years), *vilqo*?\n*   **Observation:** The suffix **-zo** or **-oqo** seems to indicate \"past tense\" or \"perfective aspect\" for verbs (*nidurimoqo* = wanted/saw).\n*   **Passive Voice:** The suffix **-qo** or **-mo** combined with a preposition might mark passive. \"kesar tik\" (letter found). *kis*? No, *tik* seems to be a copula or passive marker. \"It vus semmico demqo fus, ril.\" (That key opened...).\n*   **Refined Suffixes:**\n    *   *-co*: Possessive (\"brother's\", \"father's\").\n    *   *-mo*: Pronominal reference or \"that\"? (*Yosmo* = that man).\n    *   *-zha*: Locative or object marker? (*Annazh*).\n\n**3. Tense and Aspect Markers**\n*   **Past/Perfect:** Many verbs end in **-qo** or **-mo** (e.g., *nidurimoqo*, *avonozh*? No, *avono* is \"looked\"? \"Anna avonozh bul\" -> Anna looked. *Avonozh* ends in *z*, maybe past tense is *-z*).\n*   Let's re-evaluate:\n    *   *nidurimoqo* (wanted/wanted to see) -> *-moqo*.\n    *   *avonozh* (looked) -> *-z*.\n    *   *ris dok* (one morning).\n    *   *fak migis* (this took).\n    *   **Hypothesis:** Verbs have specific endings for tense.\n        *   *-z* or *-zh*: Past tense active (*avonozh*).\n        *   *-moqo*: Past tense perfect/desiderative (*nidurimoqo*).\n        *   *-tik*: Past tense passive or completion (*ka... tik*).\n        *   *kal*: \"but\" (conjunction).\n        *   *sor*: \"and\" (conjunction).\n\n**4. Conjunctions and Logical Connectors**\n*   **sor**: And.\n*   **kal**: But / However.\n*   **it**: He / It / She (pronoun, context dependent) OR \"This\" (*It kek* = Then this?). *It* seems to function as a demonstrative pronoun (\"He/It/This\") or a subject marker.\n*   **ril**: Said / He said.\n\n**5. Numbers and Time**\n*   **Bemen**: First (*Bemenmi* = in the first year).\n*   **Ris**: One (*Rismi* = one...?).\n*   **Dok**: Morning (*Dokmoco* = second light of morning).\n*   **Nuna**: Fourth (*Iatakale it nuna* = on the fourth day).\n*   **Teve**: Way/Way on which.\n*   **Fak**: This.\n\n**6. Vocabulary Roots (Key words identified)**\n*   *Anna*: Name.\n*   *Tiso/Lukzh/Rurdi*: Winter, River, Year?\n    *   *lukzh oadek tismo winhak rurdi*: Long winter, first year, small village, river.\n    *   *rurdi* = river.\n    *   *winhak* = village? *fafomico* = small?\n*   *Kesar*: King / House / Letter?\n    *   \"Letter was found near the church\" -> *fayemo nis kesar tik*.\n    *   \"She found the road in winter?\" -> *soos it fafozh datmiqo kesar rapo?* -> Here *kesar* might mean \"road\" or \"path\"?\n    *   Wait, *kosi* (river names/hills) vs *kesar*.\n    *   Sentence 15: \"opened the king's house\" -> *demqo fus*. *fus* = house? *kesar* = king?\n    *   Let's re-parse Sentence 4: \"One morning, a letter was found near the church.\" -> *Lalna ris dok, foyemo nis kesar tik.*\n        *   *Lalna* = One. *Ris* = Morning? Or *Ris* = One? *dok* = morning.\n        *   If *Lalna ris dok* = One morning.\n        *   *foyemo* = letter?\n        *   *nis* = near/in?\n        *   *kesar* = church?\n        *   *tik* = was found (passive).\n    *   Sentence 16: \"That key opened the king's house\" -> *It vus lul semmico demqo fus*. *fus* = house.\n    *   So *kesar* in sentence 4 is likely \"church\" or \"building\".\n    *   *Semmi ianen tik* (King was not dead). *Semmi* = King.\n    *   So *kesar* != King. *Semmi* = King.\n    *   Re-eval S4: *foyemo* = letter. *nis* = near. *kesar* = church.\n    *   Re-eval S16: *demqo* = opened. *fus* = house.\n    *   S22: *vusu bukami tik kas* (king didn't flee). *bukami* = flee?\n    *   Okay, *Keser* = Church/Building. *Semmi* = King.\n\n**7. Question Formation**\n*   Questions often end with **rapo**.\n    *   *Soos yosmo oalon telmiqo laro rapo?* (Can that man know...?)\n    *   *It qo lalna ren, alul, sor adosikco lalna ren*? No.\n    *   *Soos it fafozh datmiqo kesar rapo?* -> \"Can she find...?\"\n\n**Summary of Core Rules for Translation:**\n1.  **Conjunctions:** Use *sor* for \"and\", *kal* for \"but\".\n2.  **Questions:** Look for *rapo* at the end.\n3.  **Possession:** Add *-co* or *-mo* to nouns (e.g., *yosmo* = that man's, *anosikco* = brother's).\n4.  **Passive Voice:** Often uses *-tik* at the end of the clause or a specific verb form.\n5.  **Time/Numbers:** *Bemen* (first), *Ris* (one), *Nuna* (fourth).\n6.  **Pronouns:** *It* can mean \"he/she/it\" or \"this\". *Vus* means \"that\". *Fak* means \"this\".\n7.  **Verbs:** Context determines tense, but *qo*, *z*, *moqo* are frequent markers.\n8.  **Word Order:** Generally Subject-Verb-Object, with modifiers preceding or following depending on the type (time phrases often at start).\n\n*(Note: The translation above attempts to reconstruct the meaning based on the established patterns, though some ambiguity remains due to the synthetic nature of the constructed language.)*",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1293,
+      "completion_tokens": 2338,
+      "total_tokens": 3631,
+      "cost": 0.0032495125,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0032495125,
+        "upstream_inference_prompt_cost": 0.0002101125,
+        "upstream_inference_completions_cost": 0.0030394
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

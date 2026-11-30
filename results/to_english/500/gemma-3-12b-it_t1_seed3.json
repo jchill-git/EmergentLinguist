@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 3,
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2326,
+    "completion_tokens": 1625,
+    "total_tokens": 3951,
+    "cost": 0.00036005,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00036005,
+      "upstream_inference_prompt_cost": 0.0001163,
+      "upstream_inference_completions_cost": 0.00024375
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00036005,
+  "seconds": 27.5,
+  "date": "2026-11-27 13:55:53",
+  "reply": "Okay, this is a fascinating challenge! Here's my attempt at translating the provided sentences, followed by a breakdown of the rules I've deduced for the invented language.  I'll aim for clarity and a plausible narrative, even if some interpretation is necessary.\n\n**Translations of the new sentences:**\n\n1.  Hityami alolqo suta fas maweqo bhumos. \u2013 **In summer, her father gave her a cup of tea.**\n2.  It itqo lalnaqo bhunanruk. \u2013 **He wrote her a letter.**\n3.  Bemenmi ialon sesmiqo fus. \u2013 **An old woman opened the box.**\n4.  Soos rakgamo taklumoqo laro? \u2013 **Did anyone see a wizard?**\n5.  Soos tismo oafel tik? \u2013 **Did she leave the house?**\n6.  Melismi kummoqo ruk zana. \u2013 **The wizard knew about the falcon.**\n7.  Yosmo atakqo tesim. \u2013 **A good man raised his hand.**\n8.  It lalnamoqo puros. \u2013 **The letter was burned.**\n9.  Foyemo nis rurdi bemenmi yesirqo iadek ren. \u2013 **Near the church, an old woman gave him the key.**\n10. Liyimozh xeawormi retmelqo oazombos ren. \u2013 **She followed the river to the fields.**\n11. Fak udem tik. \u2013 **This end.**\n12. Vus lamam oalulos tik kas. \u2013 **He could see fish.**\n13. Tikpo xeawor telmiqo laro roske kas. \u2013 **Some roads were difficult to follow.**\n14. Ris innmoko kelmiqo iatakavola laro roske. \u2013 **One could not trust the inn's path.**\n15. It tismo kut birmizh iatakareme rar. \u2013 **She went back along the river a second day.**\n16. Xeait birmizh iatakamigis, innmoph vir. \u2013 **On the sixth day, she came to the inn.**\n17. Hityami iatakalale iadilos tik. \u2013 **In summer, she reached the house.**\n18. It melismico reda tik. \u2013 **He was the wizard.**\n19. Rukmico xeapininmo oagiyar tik. \u2013 **The falcon\u2019s wings were gray.**\n20. It dokmozh xeaitqo sutaqo bhumos. \u2013 **On the fourth morning, he gave him water.**\n21. Ununa kopakzh rurdi. \u2013 **He kept the island.**\n22. Taklumo sor tilladokmi fissamozh tik. \u2013 **Some said she was traveling.**\n23. Vur it oabawa tik femleta. \u2013 **Now it\u2019s well, I hope.**\n24. Rakgamo lulgo sesqo iadek ren. \u2013 **A wizard gave a key to the box.**\n25. Akam oanalno tik, kal it xeawormiph har. \u2013 **Her voice was shy, but she didn\u2019t speak.**\n26. Gatal wak vir, lelrimi ialon iageslan kazo. \u2013 **When it saw him, she grew old.**\n27. Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar. \u2013 **The river summer was dark, and her father was small.**\n28. Lulmiqo ren hityami demmiqo fus. \u2013 **The key was opened in summer.**\n29. Rukmi kar rigu, xeakelmi retu kum. \u2013 **Each morning they are flying back.**\n30. Alol hityamiqo yipok. \u2013 **Father in summer.**\n\n**Rules of the Language (as I've deduced them):**\n\nThis is based purely on pattern recognition from the provided text.  Many of these could be incorrect.\n\n1.  **Word Order:** Generally Subject-Object-Verb (SOV), but not rigidly so.  There's likely flexibility based on emphasis.\n2.  **Possession:**  Possessive is indicated *before* the possessed. e.g., \"Alol Olga\" = \"Olga's father\". I've noticed \"Olga alolzh\" = \"Olga\u2019s father.\"\n3.  **Time Adverbs:** Often placed at the beginning of a sentence.  \"Hityami\" (in summer) \"Tismo\" (on the third day)\n4.  **Adjectives:** Generally precede the noun they modify.\n5.  **Verb Conjugation/Tense:**  The verb \"tik\" appears frequently and likely represents a past tense or action completed. The base verb form sometimes looks different (e.g., \"lalnaqo\" vs. \"lalri\"). The frequency of \"vir\" suggests the use of it as a linking verb/to be verb.\n6.  **Prefixes/Suffixes:**  Appears very important.\n    *   \"-zh\" seems to denote possession or belonging. (e.g., \u201calolzh\u201d \u2013 her father). It can be an affix on proper names and relationships.\n    *   \"-qo\" seems to be an suffix to denote association or of/belonging to (e.g. \u201cOlgaqo\u201d - Olga\u2019s/of Olga)\n    *   \"-mi\" is quite common and may indicate location or state.\n    *   \"-mo\" seems to denote the quality of an object.\n7.  **Repetition:** Repeated words can often indicate emphasis, or plurality.\n8.  **\"Soos\"**: Functions as an interrogative, \"Is it?\" or \"Did...?\"\n9.  **\"It\"**: A very versatile word, likely used for pronouns (\"it,\" \"he,\" \"she\"), demonstratives (\"this,\" \"that\"), or even as a placeholder. Context dictates its meaning.\n10. **Vocabulary Snippets:**\n    *   `Hitya` \u2013 Summer\n    *   `Alol` \u2013 Father\n    *   `Olga` \u2013 Olga (name)\n    *   `Rukmi` \u2013 Falcon\n    *   `Tik` \u2013 Past tense indicator\n    *   `Fas` \u2013 Gave\n    *   `Maweqo` \u2013 Cup\n    *   `Bhumos` \u2013 To give\n    *   `Lelri` \u2013 Said\n    *   `Xeait` \u2013 Return/Back\n    *   `Tismo` \u2013 Day\n    *   `Dokmozh` \u2013 On the Fourth Morning\n    *   `Zana` \u2013 Knew\n    *   `Melismi` \u2013 Wizard\n    *   `Itqo` - Of it/of the\n    *   `Kut` \u2013 Along\n\n**Caveats & Next Steps:**\n\n*   **Limited Data:** This analysis is based on a relatively small sample. The rules are tentative.\n*   **Nuance:**  I'm likely missing many grammatical subtleties.\n*   **Further Analysis:** More sentences and possibly a broader story would be needed to refine the rules and build a more complete understanding of the language.\n*   **Multiple Meanings:** Many words could have multiple meanings depending on context.\n\nI'm excited to continue refining this model as new information comes available!  Let me know if you\u2019d like me to explore any of these points further.\n",
+  "response": {
+    "id": "gen-1795812926-llEPkMR5dVm37FNR2fqM",
+    "object": "chat.completion",
+    "created": 1795812926,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fascinating challenge! Here's my attempt at translating the provided sentences, followed by a breakdown of the rules I've deduced for the invented language.  I'll aim for clarity and a plausible narrative, even if some interpretation is necessary.\n\n**Translations of the new sentences:**\n\n1.  Hityami alolqo suta fas maweqo bhumos. \u2013 **In summer, her father gave her a cup of tea.**\n2.  It itqo lalnaqo bhunanruk. \u2013 **He wrote her a letter.**\n3.  Bemenmi ialon sesmiqo fus. \u2013 **An old woman opened the box.**\n4.  Soos rakgamo taklumoqo laro? \u2013 **Did anyone see a wizard?**\n5.  Soos tismo oafel tik? \u2013 **Did she leave the house?**\n6.  Melismi kummoqo ruk zana. \u2013 **The wizard knew about the falcon.**\n7.  Yosmo atakqo tesim. \u2013 **A good man raised his hand.**\n8.  It lalnamoqo puros. \u2013 **The letter was burned.**\n9.  Foyemo nis rurdi bemenmi yesirqo iadek ren. \u2013 **Near the church, an old woman gave him the key.**\n10. Liyimozh xeawormi retmelqo oazombos ren. \u2013 **She followed the river to the fields.**\n11. Fak udem tik. \u2013 **This end.**\n12. Vus lamam oalulos tik kas. \u2013 **He could see fish.**\n13. Tikpo xeawor telmiqo laro roske kas. \u2013 **Some roads were difficult to follow.**\n14. Ris innmoko kelmiqo iatakavola laro roske. \u2013 **One could not trust the inn's path.**\n15. It tismo kut birmizh iatakareme rar. \u2013 **She went back along the river a second day.**\n16. Xeait birmizh iatakamigis, innmoph vir. \u2013 **On the sixth day, she came to the inn.**\n17. Hityami iatakalale iadilos tik. \u2013 **In summer, she reached the house.**\n18. It melismico reda tik. \u2013 **He was the wizard.**\n19. Rukmico xeapininmo oagiyar tik. \u2013 **The falcon\u2019s wings were gray.**\n20. It dokmozh xeaitqo sutaqo bhumos. \u2013 **On the fourth morning, he gave him water.**\n21. Ununa kopakzh rurdi. \u2013 **He kept the island.**\n22. Taklumo sor tilladokmi fissamozh tik. \u2013 **Some said she was traveling.**\n23. Vur it oabawa tik femleta. \u2013 **Now it\u2019s well, I hope.**\n24. Rakgamo lulgo sesqo iadek ren. \u2013 **A wizard gave a key to the box.**\n25. Akam oanalno tik, kal it xeawormiph har. \u2013 **Her voice was shy, but she didn\u2019t speak.**\n26. Gatal wak vir, lelrimi ialon iageslan kazo. \u2013 **When it saw him, she grew old.**\n27. Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar. \u2013 **The river summer was dark, and her father was small.**\n28. Lulmiqo ren hityami demmiqo fus. \u2013 **The key was opened in summer.**\n29. Rukmi kar rigu, xeakelmi retu kum. \u2013 **Each morning they are flying back.**\n30. Alol hityamiqo yipok. \u2013 **Father in summer.**\n\n**Rules of the Language (as I've deduced them):**\n\nThis is based purely on pattern recognition from the provided text.  Many of these could be incorrect.\n\n1.  **Word Order:** Generally Subject-Object-Verb (SOV), but not rigidly so.  There's likely flexibility based on emphasis.\n2.  **Possession:**  Possessive is indicated *before* the possessed. e.g., \"Alol Olga\" = \"Olga's father\". I've noticed \"Olga alolzh\" = \"Olga\u2019s father.\"\n3.  **Time Adverbs:** Often placed at the beginning of a sentence.  \"Hityami\" (in summer) \"Tismo\" (on the third day)\n4.  **Adjectives:** Generally precede the noun they modify.\n5.  **Verb Conjugation/Tense:**  The verb \"tik\" appears frequently and likely represents a past tense or action completed. The base verb form sometimes looks different (e.g., \"lalnaqo\" vs. \"lalri\"). The frequency of \"vir\" suggests the use of it as a linking verb/to be verb.\n6.  **Prefixes/Suffixes:**  Appears very important.\n    *   \"-zh\" seems to denote possession or belonging. (e.g., \u201calolzh\u201d \u2013 her father). It can be an affix on proper names and relationships.\n    *   \"-qo\" seems to be an suffix to denote association or of/belonging to (e.g. \u201cOlgaqo\u201d - Olga\u2019s/of Olga)\n    *   \"-mi\" is quite common and may indicate location or state.\n    *   \"-mo\" seems to denote the quality of an object.\n7.  **Repetition:** Repeated words can often indicate emphasis, or plurality.\n8.  **\"Soos\"**: Functions as an interrogative, \"Is it?\" or \"Did...?\"\n9.  **\"It\"**: A very versatile word, likely used for pronouns (\"it,\" \"he,\" \"she\"), demonstratives (\"this,\" \"that\"), or even as a placeholder. Context dictates its meaning.\n10. **Vocabulary Snippets:**\n    *   `Hitya` \u2013 Summer\n    *   `Alol` \u2013 Father\n    *   `Olga` \u2013 Olga (name)\n    *   `Rukmi` \u2013 Falcon\n    *   `Tik` \u2013 Past tense indicator\n    *   `Fas` \u2013 Gave\n    *   `Maweqo` \u2013 Cup\n    *   `Bhumos` \u2013 To give\n    *   `Lelri` \u2013 Said\n    *   `Xeait` \u2013 Return/Back\n    *   `Tismo` \u2013 Day\n    *   `Dokmozh` \u2013 On the Fourth Morning\n    *   `Zana` \u2013 Knew\n    *   `Melismi` \u2013 Wizard\n    *   `Itqo` - Of it/of the\n    *   `Kut` \u2013 Along\n\n**Caveats & Next Steps:**\n\n*   **Limited Data:** This analysis is based on a relatively small sample. The rules are tentative.\n*   **Nuance:**  I'm likely missing many grammatical subtleties.\n*   **Further Analysis:** More sentences and possibly a broader story would be needed to refine the rules and build a more complete understanding of the language.\n*   **Multiple Meanings:** Many words could have multiple meanings depending on context.\n\nI'm excited to continue refining this model as new information comes available!  Let me know if you\u2019d like me to explore any of these points further.\n",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2326,
+      "completion_tokens": 1625,
+      "total_tokens": 3951,
+      "cost": 0.00036005,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036005,
+        "upstream_inference_prompt_cost": 0.0001163,
+        "upstream_inference_completions_cost": 0.00024375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

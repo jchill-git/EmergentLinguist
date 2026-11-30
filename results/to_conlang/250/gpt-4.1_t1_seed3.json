@@ -1,0 +1,96 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "openai/gpt-4.1",
+  "temperature": 1,
+  "seed": 3,
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "openai/gpt-4.1",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "openai"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1114,
+    "completion_tokens": 2434,
+    "total_tokens": 3548,
+    "cost": 0.0217,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0217,
+      "upstream_inference_prompt_cost": 0.002228,
+      "upstream_inference_completions_cost": 0.019472
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0217,
+  "seconds": 15.0,
+  "date": "2026-11-27 14:00:58",
+  "reply": "Let's break down the translation problem step by step.\n\nFirst, I'll analyze patterns from the text, then translate each sentence, and finally summarize the rules I observe.\n\n## Observations and Patterns:\n\n### Word List (gleaned from parallel sentences):\n\n- Anna = Anna  \n- woman = bemen  \n- man = yos, yosmo  \n- father = alol  \n- mother = avono  \n- brother = adosik  \n- king = semmi  \n- farmer = rom  \n- village = tismo  \n- river = winhak rurdi  \n- road = datmi  \n- hill = iamis  \n- mountain = oadilos  \n- church = kesar  \n- house = dem  \n- key = yipok  \n- letter = lalna  \n- friend = anuna  \n- name = kosi  \n- day = dil  \n- morning = dok  \n- light = pekfamizh  \n- people = xeawormi  \n- word = yal  \n- place = lamam  \n- world = laro  \n- cold = oamis  \n- good = oalul  \n- tall = ver  \n- old = yiril  \n- small = lukzh  \n- weak = oageslan  \n- dead = ianen  \n- shy = oanalno  \n\n### Grammatical Patterns:\n\n- Possessive: [owner]+co [thing] \u2014 \"her brother's letter\": adosikco lalna  \n- Adjective after noun: tismo winhak rurdi (village river), oe \"village by the river\"  \n- Verb endings: -qo = verb in past/fact (was, lived); -mi/-shi/-ik = various forms  \n- 'To be': tik (was); 'not': kas after verb; 'this is': it fak ... tik  \n- 'By', 'at', 'on', 'in': iaseki = by; iafel = of/in?  \n- 'Small': lukzh; 'old': yiril; 'good': oalul  \n- 'Who': yos... (in subordinate clause established by 'yos', as in \"man who knew...\")  \n- 'Very': rikim  \n- 'Can': soos  \n- 'And': kal  \n- 'But': kal  \n- 'She/he/it': it/itph; sometimes omitted when obvious  \n- Plural: xeabirqo = days (from dil = day)  \n\n\n## Translations\n\n---\n\n### 1. The house was found by the farmer.\n\nParallel: \"A letter was found near the church.\" = foyemo nis kesar tik.\n\n\"by\" in the passive seems to use 'nis' for 'near,' but not for 'by' as agent. No explicit agent in the original passive.\n\nBut \u2014 perhaps for active: \"X found Y\" = X nuna Y\n\nBut in passive: Y was found (by X): Y nuna tik; agent often omitted or use 'nanruk' for 'by'/'from', e.g. \"It was written by her brother\" = adosik itqo nanruk.\n\n'farmer' = rom\n\nSo: dem nuna tik nanruk rom.\n\n---\n\n### 2. Can the old man see the mountain?\n\n\"Can she find the road in winter?\" = Soos it fafozh datmiqo kesar rapo?\n\n\"old man\" = yiril yos\n\n\"the mountain\" = oadilos\n\nSo: Soos yiril yos avonozh oadilos?\n\n---\n\n### 3. She wrote her mother a letter.\n\n\"She gave her a place\" = it itqo demmizh lamamqo bhumos.\n\n\"She wrote the letter\" = itqo lalna\n\n\"her mother\" = avono\n\nSo: It itqo lalna avono bhumos.\n\n---\n\n### 4. The father made her go to the town.\n\n\"He made her learn\" = it kek zanaerg itph xeatismoco...\n\nSo: \"made X do Y\": kek [verb+erg] [object person] [Y+co]\n\n\"go to town\" = vir wiknamozh\n\n\"her\" = itph\n\nSo: Alol kek vir itph wiknamoco.\n\n---\n\n### 5. The man opened the church.\n\n\"opened\" = lul\n\n\"the man\" = yosmo\n\n\"the church\" = kesar\n\nSo: Yosmo lulqo kesar.\n\n---\n\n### 6. The farmer lives in a small village near the river.\n\nParallel: \"Anna lived in a small village by the river\" = Anna buka fafomico iafel rigumizh iaseki, lukzh oadek tismo winhak rurdi.\n\n\"farmer\" = rom\n\nSo: Rom buka fafomico iafel rigumizh iaseki, lukzh oadek tismo winhak rurdi.\n\n---\n\n### 7. The king's house is on the hill.\n\n\"king's house\" = semmico demqo\n\n\"on the hill\" = iamis iafel / iamis\n\n\"is\" = tik\n\nSo: Semmico demqo tik iamis iafel.\n\n---\n\n### 8. The woman who lives near the church is a good friend.\n\n\"who lives...\" = bemen yos buka ... (see \"man who knew the mountain road\": tel datmiqo ver yos oadilos kesar.)\n\n\"friend\" = anuna\n\n\"good\" = oalul\n\nSo: Bemenmi yos buka nis kesar tik oalul anuna.\n\n---\n\n### 9. The hills are cold in the winter, and the roads are long.\n\n\"hill\" = iamis (singular), iamis (plural? context gives)\n\n\"are cold in the winter\": iamis tik oamis kesar rapo\n\n\"roads are long\": datmi tik iafel\n\nSo: Iamis tik oamis kesar rapo, kal datmi tik iafel.\n\n---\n\n### 10. Her brother has a key, but she has the letter.\n\n\"has\": 'anunaqo' for 'her friend'; 'oamis ren' for 'he had a cold'; 'she had her friend, her key, and her brother's letter': it anunaqo, alul, sor adosikco lalna ren\n\nSo \"X ren\" = X has Y\n\nSo: Adosikco yipok ren, kal it lalna ren.\n\n---\n\n### 11. On the first day, they came to the second town.\n\n\"On the first day\" = birmizh iabugin\n\n\"they came\" = wiknamoph vir\n\n\"second town\" = iatakareme wiknamozh\n\nSo: Xeait birmizh iabugin, wiknamoph iatakareme wiknamozh vir.\n\n---\n\n### 12. He said that it was very cold.\n\nThey use 'vus [statement] ril' for indirect speech (said that X);\n\n\"it was very cold\" = it tik rikim oamis\n\nSo: Vus it tik rikim oamis ril.\n\n---\n\n### 13. This is a good word, but that is not the name.\n\n\"this is\" = it fak ... tik\n\n\"good word\" = oalul yal\n\n\"that is not the name\" = it kas kosi tik\n\nSo: It fak oalul yal tik, kal it kas kosi tik.\n\n---\n\n### 14. One can see the world from the mountain.\n\n\"see the world\" = laro zatafa\n\n\"from the mountain\" = oadilos nanruk\n\n\"one can\" = soos\n\nSo: Soos laro zatafa oadilos nanruk.\n\n---\n\n### 15. The fourth morning was cold, and they left the town.\n\n\"fourth morning\" = lalna ris dok, (literally: one morning), so \"fourth\" is 'birmizh iatakalale'\n\nSo: Dok birmizh iatakalale tik oamis, kal xeait wiknamozh pekfamizh.\n\n---\n\n## Final Translations:\n\n### 1. The house was found by the farmer.\n**Dem nuna tik nanruk rom.**\n\n### 2. Can the old man see the mountain?\n**Soos yiril yos avonozh oadilos?**\n\n### 3. She wrote her mother a letter.\n**It itqo lalna avono bhumos.**\n\n### 4. The father made her go to the town.\n**Alol kek vir itph wiknamoco.**\n\n### 5. The man opened the church.\n**Yosmo lulqo kesar.**\n\n### 6. The farmer lives in a small village near the river.\n**Rom buka fafomico iafel rigumizh iaseki, lukzh oadek tismo winhak rurdi.**\n\n### 7. The king's house is on the hill.\n**Semmico demqo tik iamis iafel.**\n\n### 8. The woman who lives near the church is a good friend.\n**Bemenmi yos buka nis kesar tik oalul anuna.**\n\n### 9. The hills are cold in the winter, and the roads are long.\n**Iamis tik oamis kesar rapo, kal datmi tik iafel.**\n\n### 10. Her brother has a key, but she has the letter.\n**Adosikco yipok ren, kal it lalna ren.**\n\n### 11. On the first day, they came to the second town.\n**Xeait birmizh iabugin, wiknamoph iatakareme wiknamozh vir.**\n\n### 12. He said that it was very cold.\n**Vus it tik rikim oamis ril.**\n\n### 13. This is a good word, but that is not the name.\n**It fak oalul yal tik, kal it kas kosi tik.**\n\n### 14. One can see the world from the mountain.\n**Soos laro zatafa oadilos nanruk.**\n\n### 15. The fourth morning was cold, and they left the town.\n**Dok birmizh iatakalale tik oamis, kal xeait wiknamozh pekfamizh.**\n\n---\n\n## Rules Worked Out\n\n1. **Word Order:** Subject-Verb-Object; adjectives and possessives follow the noun.\n2. **Possession:** Add \"-co\" to the possessor (adosikco lalna = brother\u2019s letter).\n3. **Passive Voice:** [Object] [verb] \u201ctik\u201d (was) [optional agent with nanruk].\n4. **Subordinate Clauses:** For \u201cwho/that/which,\u201d use \u201cyos\u201d (\u201cthe man who knows\u201d = yos yos oadilos...).\n5. **Questions:** Place the verb early; for \u201cCan X do Y?\u201d, start with \"Soos.\"\n6. **Conjunctions:** \u201ckal\u201d means \u201cand\u201d or \u201cbut.\u201d\n7. **Adjectives:** Follow the noun they modify (lukzh oadek tismo = small village).\n8. **Plural:** Not evidently marked, context seems to suffice.\n9. **Indirect Speech:** Use \"vus [statement] ril\" (\"said that...\").\n10. **To have:** Use \"[possessor] [object] ren.\"\n11. **Verb Endings:** -qo, -mi, -ph, etc., may indicate tense/person, often go with the subject.\n12. **Prepositions:** \u201ciaseki/nis/nanruk/iafel\u201d for various \u201cby/in/on/from.\u201d\n13. **Copula:** \u201ctik\u201d for \u201cwas\u201d; omission or \u201cfak ... tik\u201d for \u201cis.\u201d\n\n---\nIf you need further breakdown of any sentence, let me know!",
+  "response": {
+    "id": "gen-1795813243-Q3MwX81PBnzeFX0t9yyQ",
+    "object": "chat.completion",
+    "created": 1795813243,
+    "model": "openai/gpt-4.1",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Let's break down the translation problem step by step.\n\nFirst, I'll analyze patterns from the text, then translate each sentence, and finally summarize the rules I observe.\n\n## Observations and Patterns:\n\n### Word List (gleaned from parallel sentences):\n\n- Anna = Anna  \n- woman = bemen  \n- man = yos, yosmo  \n- father = alol  \n- mother = avono  \n- brother = adosik  \n- king = semmi  \n- farmer = rom  \n- village = tismo  \n- river = winhak rurdi  \n- road = datmi  \n- hill = iamis  \n- mountain = oadilos  \n- church = kesar  \n- house = dem  \n- key = yipok  \n- letter = lalna  \n- friend = anuna  \n- name = kosi  \n- day = dil  \n- morning = dok  \n- light = pekfamizh  \n- people = xeawormi  \n- word = yal  \n- place = lamam  \n- world = laro  \n- cold = oamis  \n- good = oalul  \n- tall = ver  \n- old = yiril  \n- small = lukzh  \n- weak = oageslan  \n- dead = ianen  \n- shy = oanalno  \n\n### Grammatical Patterns:\n\n- Possessive: [owner]+co [thing] \u2014 \"her brother's letter\": adosikco lalna  \n- Adjective after noun: tismo winhak rurdi (village river), oe \"village by the river\"  \n- Verb endings: -qo = verb in past/fact (was, lived); -mi/-shi/-ik = various forms  \n- 'To be': tik (was); 'not': kas after verb; 'this is': it fak ... tik  \n- 'By', 'at', 'on', 'in': iaseki = by; iafel = of/in?  \n- 'Small': lukzh; 'old': yiril; 'good': oalul  \n- 'Who': yos... (in subordinate clause established by 'yos', as in \"man who knew...\")  \n- 'Very': rikim  \n- 'Can': soos  \n- 'And': kal  \n- 'But': kal  \n- 'She/he/it': it/itph; sometimes omitted when obvious  \n- Plural: xeabirqo = days (from dil = day)  \n\n\n## Translations\n\n---\n\n### 1. The house was found by the farmer.\n\nParallel: \"A letter was found near the church.\" = foyemo nis kesar tik.\n\n\"by\" in the passive seems to use 'nis' for 'near,' but not for 'by' as agent. No explicit agent in the original passive.\n\nBut \u2014 perhaps for active: \"X found Y\" = X nuna Y\n\nBut in passive: Y was found (by X): Y nuna tik; agent often omitted or use 'nanruk' for 'by'/'from', e.g. \"It was written by her brother\" = adosik itqo nanruk.\n\n'farmer' = rom\n\nSo: dem nuna tik nanruk rom.\n\n---\n\n### 2. Can the old man see the mountain?\n\n\"Can she find the road in winter?\" = Soos it fafozh datmiqo kesar rapo?\n\n\"old man\" = yiril yos\n\n\"the mountain\" = oadilos\n\nSo: Soos yiril yos avonozh oadilos?\n\n---\n\n### 3. She wrote her mother a letter.\n\n\"She gave her a place\" = it itqo demmizh lamamqo bhumos.\n\n\"She wrote the letter\" = itqo lalna\n\n\"her mother\" = avono\n\nSo: It itqo lalna avono bhumos.\n\n---\n\n### 4. The father made her go to the town.\n\n\"He made her learn\" = it kek zanaerg itph xeatismoco...\n\nSo: \"made X do Y\": kek [verb+erg] [object person] [Y+co]\n\n\"go to town\" = vir wiknamozh\n\n\"her\" = itph\n\nSo: Alol kek vir itph wiknamoco.\n\n---\n\n### 5. The man opened the church.\n\n\"opened\" = lul\n\n\"the man\" = yosmo\n\n\"the church\" = kesar\n\nSo: Yosmo lulqo kesar.\n\n---\n\n### 6. The farmer lives in a small village near the river.\n\nParallel: \"Anna lived in a small village by the river\" = Anna buka fafomico iafel rigumizh iaseki, lukzh oadek tismo winhak rurdi.\n\n\"farmer\" = rom\n\nSo: Rom buka fafomico iafel rigumizh iaseki, lukzh oadek tismo winhak rurdi.\n\n---\n\n### 7. The king's house is on the hill.\n\n\"king's house\" = semmico demqo\n\n\"on the hill\" = iamis iafel / iamis\n\n\"is\" = tik\n\nSo: Semmico demqo tik iamis iafel.\n\n---\n\n### 8. The woman who lives near the church is a good friend.\n\n\"who lives...\" = bemen yos buka ... (see \"man who knew the mountain road\": tel datmiqo ver yos oadilos kesar.)\n\n\"friend\" = anuna\n\n\"good\" = oalul\n\nSo: Bemenmi yos buka nis kesar tik oalul anuna.\n\n---\n\n### 9. The hills are cold in the winter, and the roads are long.\n\n\"hill\" = iamis (singular), iamis (plural? context gives)\n\n\"are cold in the winter\": iamis tik oamis kesar rapo\n\n\"roads are long\": datmi tik iafel\n\nSo: Iamis tik oamis kesar rapo, kal datmi tik iafel.\n\n---\n\n### 10. Her brother has a key, but she has the letter.\n\n\"has\": 'anunaqo' for 'her friend'; 'oamis ren' for 'he had a cold'; 'she had her friend, her key, and her brother's letter': it anunaqo, alul, sor adosikco lalna ren\n\nSo \"X ren\" = X has Y\n\nSo: Adosikco yipok ren, kal it lalna ren.\n\n---\n\n### 11. On the first day, they came to the second town.\n\n\"On the first day\" = birmizh iabugin\n\n\"they came\" = wiknamoph vir\n\n\"second town\" = iatakareme wiknamozh\n\nSo: Xeait birmizh iabugin, wiknamoph iatakareme wiknamozh vir.\n\n---\n\n### 12. He said that it was very cold.\n\nThey use 'vus [statement] ril' for indirect speech (said that X);\n\n\"it was very cold\" = it tik rikim oamis\n\nSo: Vus it tik rikim oamis ril.\n\n---\n\n### 13. This is a good word, but that is not the name.\n\n\"this is\" = it fak ... tik\n\n\"good word\" = oalul yal\n\n\"that is not the name\" = it kas kosi tik\n\nSo: It fak oalul yal tik, kal it kas kosi tik.\n\n---\n\n### 14. One can see the world from the mountain.\n\n\"see the world\" = laro zatafa\n\n\"from the mountain\" = oadilos nanruk\n\n\"one can\" = soos\n\nSo: Soos laro zatafa oadilos nanruk.\n\n---\n\n### 15. The fourth morning was cold, and they left the town.\n\n\"fourth morning\" = lalna ris dok, (literally: one morning), so \"fourth\" is 'birmizh iatakalale'\n\nSo: Dok birmizh iatakalale tik oamis, kal xeait wiknamozh pekfamizh.\n\n---\n\n## Final Translations:\n\n### 1. The house was found by the farmer.\n**Dem nuna tik nanruk rom.**\n\n### 2. Can the old man see the mountain?\n**Soos yiril yos avonozh oadilos?**\n\n### 3. She wrote her mother a letter.\n**It itqo lalna avono bhumos.**\n\n### 4. The father made her go to the town.\n**Alol kek vir itph wiknamoco.**\n\n### 5. The man opened the church.\n**Yosmo lulqo kesar.**\n\n### 6. The farmer lives in a small village near the river.\n**Rom buka fafomico iafel rigumizh iaseki, lukzh oadek tismo winhak rurdi.**\n\n### 7. The king's house is on the hill.\n**Semmico demqo tik iamis iafel.**\n\n### 8. The woman who lives near the church is a good friend.\n**Bemenmi yos buka nis kesar tik oalul anuna.**\n\n### 9. The hills are cold in the winter, and the roads are long.\n**Iamis tik oamis kesar rapo, kal datmi tik iafel.**\n\n### 10. Her brother has a key, but she has the letter.\n**Adosikco yipok ren, kal it lalna ren.**\n\n### 11. On the first day, they came to the second town.\n**Xeait birmizh iabugin, wiknamoph iatakareme wiknamozh vir.**\n\n### 12. He said that it was very cold.\n**Vus it tik rikim oamis ril.**\n\n### 13. This is a good word, but that is not the name.\n**It fak oalul yal tik, kal it kas kosi tik.**\n\n### 14. One can see the world from the mountain.\n**Soos laro zatafa oadilos nanruk.**\n\n### 15. The fourth morning was cold, and they left the town.\n**Dok birmizh iatakalale tik oamis, kal xeait wiknamozh pekfamizh.**\n\n---\n\n## Rules Worked Out\n\n1. **Word Order:** Subject-Verb-Object; adjectives and possessives follow the noun.\n2. **Possession:** Add \"-co\" to the possessor (adosikco lalna = brother\u2019s letter).\n3. **Passive Voice:** [Object] [verb] \u201ctik\u201d (was) [optional agent with nanruk].\n4. **Subordinate Clauses:** For \u201cwho/that/which,\u201d use \u201cyos\u201d (\u201cthe man who knows\u201d = yos yos oadilos...).\n5. **Questions:** Place the verb early; for \u201cCan X do Y?\u201d, start with \"Soos.\"\n6. **Conjunctions:** \u201ckal\u201d means \u201cand\u201d or \u201cbut.\u201d\n7. **Adjectives:** Follow the noun they modify (lukzh oadek tismo = small village).\n8. **Plural:** Not evidently marked, context seems to suffice.\n9. **Indirect Speech:** Use \"vus [statement] ril\" (\"said that...\").\n10. **To have:** Use \"[possessor] [object] ren.\"\n11. **Verb Endings:** -qo, -mi, -ph, etc., may indicate tense/person, often go with the subject.\n12. **Prepositions:** \u201ciaseki/nis/nanruk/iafel\u201d for various \u201cby/in/on/from.\u201d\n13. **Copula:** \u201ctik\u201d for \u201cwas\u201d; omission or \u201cfak ... tik\u201d for \u201cis.\u201d\n\n---\nIf you need further breakdown of any sentence, let me know!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1114,
+      "completion_tokens": 2434,
+      "total_tokens": 3548,
+      "cost": 0.0217,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0217,
+        "upstream_inference_prompt_cost": 0.002228,
+        "upstream_inference_completions_cost": 0.019472
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

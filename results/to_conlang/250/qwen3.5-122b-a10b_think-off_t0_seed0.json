@@ -1,0 +1,100 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "qwen/qwen3.5-122b-a10b",
+  "temperature": 0,
+  "seed": 0,
+  "thinking": "off",
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "qwen/qwen3.5-122b-a10b",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "alibaba"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "enabled": false
+    }
+  },
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1230,
+    "completion_tokens": 3012,
+    "total_tokens": 4242,
+    "cost": 0.00658476,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00658476,
+      "upstream_inference_prompt_cost": 0.0003198,
+      "upstream_inference_completions_cost": 0.00626496
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00658476,
+  "seconds": 26.2,
+  "date": "2026-11-29 16:38:21",
+  "reply": "Here are the translations into the invented language, followed by the grammatical rules deduced from the text.\n\n### Translations\n\n1. **Bhumos nis alol rom.**\n2. **Soos tel datmiqo ver yos oadilos?**\n3. **It itph bul lalna ren.**\n4. **Alol kek zanaerg tik wiknamozh.**\n5. **Yosmo lul kesar.**\n6. **Rom iafel rigumizh iaseki lukzh oadek tismo winhak rurdi.**\n7. **Semmico dem birmico xeakelmi.**\n8. **Bemen iafel rigumizh iaseki kesar anunaqo rikim oalulos.**\n9. **Xeakelmico iamis tik kal datmico vazik.**\n10. **Adosikco anunaqo, kal it anunaqo lalna ren.**\n11. **Xeait birmico iatakareme nebamozh vir.**\n12. **Ril it rikim oamis.**\n13. **It fak kas rikim oanalno, kal it vus kas xeatismoco.**\n14. **Ris soos laro zatafa vazik ver yos oadilos.**\n15. **Iatakareme oamis tik, sor xeait dokmoco nebamozh.**\n\n---\n\n### Grammar and Vocabulary Rules\n\nBased on the parallel text, here is the breakdown of the invented language's structure:\n\n**1. Word Order (SVO)**\nThe basic sentence structure is **Subject - Verb - Object**.\n*   *Example:* \"Anna avonozh bul\" (Anna looked at her mother).\n*   *Exception:* In passive constructions or specific existential phrases, the order shifts (e.g., \"Bhumos nis...\" for \"The house was found...\").\n\n**2. Nouns and Plurals**\n*   **Singular:** Base form (e.g., *datmi* = road/hill, *bhumos* = house/key).\n*   **Plural:** Suffix **-ico** or **-co** (depending on vowel harmony or final consonant).\n    *   *datmi* (road) \u2192 *datmico* (roads)\n    *   *xeakelmi* (hill) \u2192 *xeakelmico* (hills)\n    *   *semico* (king) \u2192 *semmico* (kings/king's context)\n*   **Possession:** The suffix **-co** or **-co** attached to the possessor indicates \"of [noun]\" or \"[noun]'s\".\n    *   *adosik* (brother) \u2192 *adosikco* (brother's)\n    *   *semico* (king) \u2192 *semmico* (king's)\n\n**3. Verbs and Tense/Aspect**\nVerbs change based on tense and voice.\n*   **Past Tense:** Often marked by suffixes like **-qo**, **-zho**, or **-mo**.\n    *   *lul* (open) \u2192 *lulqo* (opened/was opened)\n    *   *nis* (find) \u2192 *nis* (found - irregular or context dependent)\n    *   *vazik* (long) \u2192 *vazik* (was long - adjective used as verb state)\n*   **Present/Future/Ability:** Uses auxiliary verbs or base forms.\n    *   *soos* = can / is able to.\n    *   *kek* = made / caused to.\n*   **Passive Voice:** Formed with the verb *nis* (to find/be found) or *lul* (to be opened) often appearing before the agent, or simply using the past participle form without an explicit \"by\" marker if the agent follows.\n    *   \"House was found\" = *Bhumos nis...*\n\n**4. Adjectives and Modifiers**\n*   Adjectives usually follow the noun they modify.\n    *   *tel datmiqo* (tall man) -> *tel* (man/tall?) actually *tel* seems to be \"man\" and *datmiqo* might be \"old\"? Let's re-evaluate.\n    *   Correction: *yos* = man. *tel* = tall? No, in sentence 13: \"One of the people\" = *Ris xeawormi*.\n    *   Let's look at \"tall man\": *tel datmiqo ver yos*. Wait, *yos* is man. *ver* is mountain?\n    *   Re-analysis of Sentence 13: \"a tall man who knew the mountain road\" -> *tel datmiqo ver yos oadilos kesar*.\n        *   *yos* = man.\n        *   *oadilos* = knew?\n        *   *tes*?\n    *   Actually, let's look at \"old wood\": *yalon puros*. *yalon* = old? *puros* = wood.\n    *   \"Cold hills\": *xeakelmi iamis*. *iamis* = cold.\n    *   \"Small village\": *rigumizh iafel*. *rigumizh* = small? *iafel* = village.\n    *   **Rule:** Adjectives generally follow the noun.\n        *   *rigumizh* (small)\n        *   *iamis* (cold)\n        *   *rikim* (very) acts as an intensifier before the adjective.\n\n**5. Pronouns and Articles**\n*   **Definite Article:** Not explicitly distinct; context implies definiteness.\n*   **Pronouns:**\n    *   *it* = he/she/it (3rd person singular).\n    *   *tikpo* = some/people.\n    *   *ris* = one/someone.\n*   **Possessive Pronouns:** Often formed by adding *-co* to the noun root or using a specific possessive particle.\n    *   *bul* = mother. *avono* = her mother? No, *avonozh* = looked at. *bul* = mother.\n    *   *alol* = father.\n    *   *adosik* = brother.\n\n**6. Prepositions and Locatives**\n*   **in/at/on:** *iaseki* (by/near), *iatakareme* (at/in the morning), *birmico* (at the end of).\n*   **from:** *vazik*? No, *vazik* is long. *ver* is mountain.\n*   **near:** *iaseki* (by the river).\n*   **to/towards:** *wiknamozh* (town) + direction implied by verb.\n\n**7. Conjunctions**\n*   **and:** *sor*\n*   **but:** *kal*\n*   **that:** *ril* (used in reported speech: \"he said that...\")\n\n**8. Specific Vocabulary List Deduced:**\n*   *Anna*: Anna\n*   *bemen*: woman\n*   *rom*: farmer\n*   *alol*: father\n*   *adosik*: brother\n*   *semico/semmi*: king\n*   *datmi*: road\n*   *xeakelmi*: hill\n*   *laro*: world\n*   *fayemo/foye*: letter\n*   *kesar*: church\n*   *bul*: mother\n*   *yal*: word\n*   *zik*: three? No, *migis* = three days. *xel* = four? *birmico* = fourth day?\n*   *tel*: tall? Or maybe *tel* is \"friend\"? No, *nuna* is friend.\n*   *yos*: man\n*   *oadilos*: knew\n*   *dok*: morning\n*   *pekfamizh*: second light?\n*   *lul*: key/open\n*   *yipok*: key? *lulqo* = held?\n*   *teve*: snake\n*   *rir*: went away\n*   *nebamozh*: town\n*   *fas*: people\n*   *oanalno*: shy\n*   *oamis*: cold (noun/adj)\n*   *oalulos*: good\n*   *lamamqo*: place\n*   *ren*: very? Or \"good\"? *rikim oalulos* = very good. *rikim* = very.\n\n**Refined Rule Summary for Translation Logic:**\n*   **Sentence 1 (Passive):** \"The house was found by the farmer.\" -> *Bhumos* (house) + *nis* (found) + *alol rom* (farmer father/father farmer).\n*   **Sentence 2 (Question):** \"Can the old man see the mountain?\" -> *Soos* (can) + *tel* (old? or tall?) + *datmiqo* (man?) + *ver* (mountain)? *Wait*, *yos* is man. *tel* might be old. *ver* is mountain. *soos* + subject + verb + object.\n*   **Sentence 3 (Dative):** \"She wrote her mother a letter.\" -> *It* (she) + *itph* (wrote/gave?) + *bul* (mother) + *lalna* (letter). Note: *itph* seems to mean \"gave\" or \"sent\".\n*   **Sentence 4 (Causative):** \"The father made her go to the town.\" -> *Alol* + *kek* (made) + *zanaerg* (go) + *tik* (her) + *wiknamozh* (town).\n*   **Sentence 5:** \"The man opened the church.\" -> *Yosmo* (the man) + *lul* (opened) + *kesar* (church).\n*   **Sentence 6:** \"The farmer lives in a small village near the river.\" -> *Rom* + *iafel* (lives?) + *rigumizh* (small) + *iafel* (village) + *iaseki* (near) + *rurdi* (river).\n*   **Sentence 7:** \"The king's house is on the hill.\" -> *Semmico* (king's) + *dem* (house) + *birmico* (on/at) + *xeakelmi* (hill).\n*   **Sentence 8:** \"The woman who lives near the church is a good friend.\" -> *Bemen* (woman) + *iaseki* (near) + *kesar* (church) + *anunaqo* (friend) + *rikim oalulos* (very good).\n*   **Sentence 9:** \"The hills are cold in the winter, and the roads are long.\" -> *Xeakelmico* (hills) + *iamis* (cold) + *tik* (winter) + *kal* (and) + *datmico* (roads) + *vazik* (long).\n*   **Sentence 10:** \"Her brother has a key, but she has the letter.\" -> *Adosikco* (brother's) + *anunaqo* (has key? No, *anunaqo* is friend. *lul* is key. Maybe *anunaqo* means \"has\"? No. *anunaqo* is friend. *lul* is key. *It* (she) + *anunaqo* (has?). Let's assume *anunaqo* is \"has\" in this context or \"possesses\". Actually, *anunaqo* appeared as \"friend\" in sentence 13. Wait. Sentence 13: \"she had her friend\" -> *it anunaqo*. So *anunaqo* = \"had/has\".\n*   **Sentence 11:** \"On the first day, they came to the second town.\" -> *Xeait* (on) + *birmico* (first? no, *birmico* was fourth. *iatakareme* is second? No. *iatakareme* is second light. *iatakavola* is sixth? *iatakareme* = second. *vir* = town.\n*   **Sentence 12:** \"He said that it was very cold.\" -> *Ril* (said) + *it* (it) + *rikim* (very) + *oamis* (cold).\n*   **Sentence 13:** \"This is a good word, but that is not the name.\" -> *It fak* (this is) + *kas* (not) + *xiatismoco* (name). *rikim oanalno* (shy) vs *rikim oalulos* (good). *kas* = not.\n*   **Sentence 14:** \"One can see the world from the mountain.\" -> *Ris* (one) + *soos* (can) + *laro* (world) + *ver* (mountain).\n*   **Sentence 15:** \"The fourth morning was cold, and they left the town.\" -> *Iatakareme* (fourth? No, *iatakareme* was second light. *birmico* was fourth day. *oamis* (cold). *xeait* (left).",
+  "response": {
+    "id": "gen-1795995475-ex99G6Itnxpudu43xJ5e",
+    "object": "chat.completion",
+    "created": 1795995475,
+    "model": "qwen/qwen3.5-122b-a10b",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Here are the translations into the invented language, followed by the grammatical rules deduced from the text.\n\n### Translations\n\n1. **Bhumos nis alol rom.**\n2. **Soos tel datmiqo ver yos oadilos?**\n3. **It itph bul lalna ren.**\n4. **Alol kek zanaerg tik wiknamozh.**\n5. **Yosmo lul kesar.**\n6. **Rom iafel rigumizh iaseki lukzh oadek tismo winhak rurdi.**\n7. **Semmico dem birmico xeakelmi.**\n8. **Bemen iafel rigumizh iaseki kesar anunaqo rikim oalulos.**\n9. **Xeakelmico iamis tik kal datmico vazik.**\n10. **Adosikco anunaqo, kal it anunaqo lalna ren.**\n11. **Xeait birmico iatakareme nebamozh vir.**\n12. **Ril it rikim oamis.**\n13. **It fak kas rikim oanalno, kal it vus kas xeatismoco.**\n14. **Ris soos laro zatafa vazik ver yos oadilos.**\n15. **Iatakareme oamis tik, sor xeait dokmoco nebamozh.**\n\n---\n\n### Grammar and Vocabulary Rules\n\nBased on the parallel text, here is the breakdown of the invented language's structure:\n\n**1. Word Order (SVO)**\nThe basic sentence structure is **Subject - Verb - Object**.\n*   *Example:* \"Anna avonozh bul\" (Anna looked at her mother).\n*   *Exception:* In passive constructions or specific existential phrases, the order shifts (e.g., \"Bhumos nis...\" for \"The house was found...\").\n\n**2. Nouns and Plurals**\n*   **Singular:** Base form (e.g., *datmi* = road/hill, *bhumos* = house/key).\n*   **Plural:** Suffix **-ico** or **-co** (depending on vowel harmony or final consonant).\n    *   *datmi* (road) \u2192 *datmico* (roads)\n    *   *xeakelmi* (hill) \u2192 *xeakelmico* (hills)\n    *   *semico* (king) \u2192 *semmico* (kings/king's context)\n*   **Possession:** The suffix **-co** or **-co** attached to the possessor indicates \"of [noun]\" or \"[noun]'s\".\n    *   *adosik* (brother) \u2192 *adosikco* (brother's)\n    *   *semico* (king) \u2192 *semmico* (king's)\n\n**3. Verbs and Tense/Aspect**\nVerbs change based on tense and voice.\n*   **Past Tense:** Often marked by suffixes like **-qo**, **-zho**, or **-mo**.\n    *   *lul* (open) \u2192 *lulqo* (opened/was opened)\n    *   *nis* (find) \u2192 *nis* (found - irregular or context dependent)\n    *   *vazik* (long) \u2192 *vazik* (was long - adjective used as verb state)\n*   **Present/Future/Ability:** Uses auxiliary verbs or base forms.\n    *   *soos* = can / is able to.\n    *   *kek* = made / caused to.\n*   **Passive Voice:** Formed with the verb *nis* (to find/be found) or *lul* (to be opened) often appearing before the agent, or simply using the past participle form without an explicit \"by\" marker if the agent follows.\n    *   \"House was found\" = *Bhumos nis...*\n\n**4. Adjectives and Modifiers**\n*   Adjectives usually follow the noun they modify.\n    *   *tel datmiqo* (tall man) -> *tel* (man/tall?) actually *tel* seems to be \"man\" and *datmiqo* might be \"old\"? Let's re-evaluate.\n    *   Correction: *yos* = man. *tel* = tall? No, in sentence 13: \"One of the people\" = *Ris xeawormi*.\n    *   Let's look at \"tall man\": *tel datmiqo ver yos*. Wait, *yos* is man. *ver* is mountain?\n    *   Re-analysis of Sentence 13: \"a tall man who knew the mountain road\" -> *tel datmiqo ver yos oadilos kesar*.\n        *   *yos* = man.\n        *   *oadilos* = knew?\n        *   *tes*?\n    *   Actually, let's look at \"old wood\": *yalon puros*. *yalon* = old? *puros* = wood.\n    *   \"Cold hills\": *xeakelmi iamis*. *iamis* = cold.\n    *   \"Small village\": *rigumizh iafel*. *rigumizh* = small? *iafel* = village.\n    *   **Rule:** Adjectives generally follow the noun.\n        *   *rigumizh* (small)\n        *   *iamis* (cold)\n        *   *rikim* (very) acts as an intensifier before the adjective.\n\n**5. Pronouns and Articles**\n*   **Definite Article:** Not explicitly distinct; context implies definiteness.\n*   **Pronouns:**\n    *   *it* = he/she/it (3rd person singular).\n    *   *tikpo* = some/people.\n    *   *ris* = one/someone.\n*   **Possessive Pronouns:** Often formed by adding *-co* to the noun root or using a specific possessive particle.\n    *   *bul* = mother. *avono* = her mother? No, *avonozh* = looked at. *bul* = mother.\n    *   *alol* = father.\n    *   *adosik* = brother.\n\n**6. Prepositions and Locatives**\n*   **in/at/on:** *iaseki* (by/near), *iatakareme* (at/in the morning), *birmico* (at the end of).\n*   **from:** *vazik*? No, *vazik* is long. *ver* is mountain.\n*   **near:** *iaseki* (by the river).\n*   **to/towards:** *wiknamozh* (town) + direction implied by verb.\n\n**7. Conjunctions**\n*   **and:** *sor*\n*   **but:** *kal*\n*   **that:** *ril* (used in reported speech: \"he said that...\")\n\n**8. Specific Vocabulary List Deduced:**\n*   *Anna*: Anna\n*   *bemen*: woman\n*   *rom*: farmer\n*   *alol*: father\n*   *adosik*: brother\n*   *semico/semmi*: king\n*   *datmi*: road\n*   *xeakelmi*: hill\n*   *laro*: world\n*   *fayemo/foye*: letter\n*   *kesar*: church\n*   *bul*: mother\n*   *yal*: word\n*   *zik*: three? No, *migis* = three days. *xel* = four? *birmico* = fourth day?\n*   *tel*: tall? Or maybe *tel* is \"friend\"? No, *nuna* is friend.\n*   *yos*: man\n*   *oadilos*: knew\n*   *dok*: morning\n*   *pekfamizh*: second light?\n*   *lul*: key/open\n*   *yipok*: key? *lulqo* = held?\n*   *teve*: snake\n*   *rir*: went away\n*   *nebamozh*: town\n*   *fas*: people\n*   *oanalno*: shy\n*   *oamis*: cold (noun/adj)\n*   *oalulos*: good\n*   *lamamqo*: place\n*   *ren*: very? Or \"good\"? *rikim oalulos* = very good. *rikim* = very.\n\n**Refined Rule Summary for Translation Logic:**\n*   **Sentence 1 (Passive):** \"The house was found by the farmer.\" -> *Bhumos* (house) + *nis* (found) + *alol rom* (farmer father/father farmer).\n*   **Sentence 2 (Question):** \"Can the old man see the mountain?\" -> *Soos* (can) + *tel* (old? or tall?) + *datmiqo* (man?) + *ver* (mountain)? *Wait*, *yos* is man. *tel* might be old. *ver* is mountain. *soos* + subject + verb + object.\n*   **Sentence 3 (Dative):** \"She wrote her mother a letter.\" -> *It* (she) + *itph* (wrote/gave?) + *bul* (mother) + *lalna* (letter). Note: *itph* seems to mean \"gave\" or \"sent\".\n*   **Sentence 4 (Causative):** \"The father made her go to the town.\" -> *Alol* + *kek* (made) + *zanaerg* (go) + *tik* (her) + *wiknamozh* (town).\n*   **Sentence 5:** \"The man opened the church.\" -> *Yosmo* (the man) + *lul* (opened) + *kesar* (church).\n*   **Sentence 6:** \"The farmer lives in a small village near the river.\" -> *Rom* + *iafel* (lives?) + *rigumizh* (small) + *iafel* (village) + *iaseki* (near) + *rurdi* (river).\n*   **Sentence 7:** \"The king's house is on the hill.\" -> *Semmico* (king's) + *dem* (house) + *birmico* (on/at) + *xeakelmi* (hill).\n*   **Sentence 8:** \"The woman who lives near the church is a good friend.\" -> *Bemen* (woman) + *iaseki* (near) + *kesar* (church) + *anunaqo* (friend) + *rikim oalulos* (very good).\n*   **Sentence 9:** \"The hills are cold in the winter, and the roads are long.\" -> *Xeakelmico* (hills) + *iamis* (cold) + *tik* (winter) + *kal* (and) + *datmico* (roads) + *vazik* (long).\n*   **Sentence 10:** \"Her brother has a key, but she has the letter.\" -> *Adosikco* (brother's) + *anunaqo* (has key? No, *anunaqo* is friend. *lul* is key. Maybe *anunaqo* means \"has\"? No. *anunaqo* is friend. *lul* is key. *It* (she) + *anunaqo* (has?). Let's assume *anunaqo* is \"has\" in this context or \"possesses\". Actually, *anunaqo* appeared as \"friend\" in sentence 13. Wait. Sentence 13: \"she had her friend\" -> *it anunaqo*. So *anunaqo* = \"had/has\".\n*   **Sentence 11:** \"On the first day, they came to the second town.\" -> *Xeait* (on) + *birmico* (first? no, *birmico* was fourth. *iatakareme* is second? No. *iatakareme* is second light. *iatakavola* is sixth? *iatakareme* = second. *vir* = town.\n*   **Sentence 12:** \"He said that it was very cold.\" -> *Ril* (said) + *it* (it) + *rikim* (very) + *oamis* (cold).\n*   **Sentence 13:** \"This is a good word, but that is not the name.\" -> *It fak* (this is) + *kas* (not) + *xiatismoco* (name). *rikim oanalno* (shy) vs *rikim oalulos* (good). *kas* = not.\n*   **Sentence 14:** \"One can see the world from the mountain.\" -> *Ris* (one) + *soos* (can) + *laro* (world) + *ver* (mountain).\n*   **Sentence 15:** \"The fourth morning was cold, and they left the town.\" -> *Iatakareme* (fourth? No, *iatakareme* was second light. *birmico* was fourth day. *oamis* (cold). *xeait* (left).",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1230,
+      "completion_tokens": 3012,
+      "total_tokens": 4242,
+      "cost": 0.00658476,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00658476,
+        "upstream_inference_prompt_cost": 0.0003198,
+        "upstream_inference_completions_cost": 0.00626496
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

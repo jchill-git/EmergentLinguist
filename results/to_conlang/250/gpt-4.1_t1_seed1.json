@@ -1,0 +1,96 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "openai/gpt-4.1",
+  "temperature": 1,
+  "seed": 1,
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "openai/gpt-4.1",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "openai"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1114,
+    "completion_tokens": 2014,
+    "total_tokens": 3128,
+    "cost": 0.01834,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01834,
+      "upstream_inference_prompt_cost": 0.002228,
+      "upstream_inference_completions_cost": 0.016112
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.01834,
+  "seconds": 12.4,
+  "date": "2026-11-27 14:00:47",
+  "reply": "Let's analyze the sentences and the invented language.\nI'll translate each sentence, then provide the rules I worked out.\n\n---\n\n**1. The house was found by the farmer.**\n\n- \"House\" = dem (or demqo for 'the house')\n- \"was found\" = nis ... tik (see 'A letter was found': foyemo nis kesar tik)\n- \"the farmer\" = rom (her father was a farmer: Alol rom tik)\n- Passive: '[subject] nis [agent] tik' (A letter was found by them: foyemo nis kesar tik)\n\n*Translation:*  \n**Demqo nis rom tik.**\n\n---\n\n**2. Can the old man see the mountain?**\n\n- \"Can\"=Soos\n- \"the old man\" = yos ialon (man = yosmo, old = ialon)\n- \"see\" = laro (wanted to see: nidurimoqo laro)\n- \"mountain\" = oadilos (a tall man who knew the mountain road: ver yos oadilos kesar)\n- In yes/no questions, 'rapo' is appended.\n\n*Translation:*  \n**Soos yosmo ialon laro oadilos rapo?**\n\n---\n\n**3. She wrote her mother a letter.**\n\n- \u201cShe wrote\u201d = itqo ... (she wrote/gave: itqo bhumos, etc)\n- \"her mother\" = avono (her mother: avono pake)\n- \"a letter\" = lalna\n- SVO order: Subject \u2013 verb \u2013 indirect object \u2013 direct object (he gave it to her: it itph itqo bhumos)\n- For \u201cto someone\u201d: itph [indirect obj]\n\n*Translation:*  \n**Itqo avono itph lalna.**\n\n---\n\n**4. The father made her go to the town.**\n\n- \u201cFather\u201d = alol\n- \u201cmade her go to\" = kek [object] ... (then he made her learn: It kek zanaerg itph ...)\n- \u201cher go to the town\u201d = [her] vir wiknamozh (they came to town: wiknamoph vir)\n- Possibly: \"her\" = direct object, \"go to the town\" = infinitive or nominalized phrase.\n\n*Translation:*  \n**Alol kek itph wiknamozh vir.**  \n(or, possibly, 'wiknamozh' as \"to go\", since \"-ozh\" is used for verbs, e.g. avonozh, looked at)\n\n---\n\n**5. The man opened the church.**\n\n- \"man\" = yosmo\n- \"opened\" = lul (key opened: lul semmico demqo)\n- \"church\" = kesar\n\n*Translation:*  \n**Yosmo lul kesar.**\n\n---\n\n**6. The farmer lives in a small village near the river.**\n\n- \"farmer\" = rom\n- \"lives\" = rigumizh (lived: rigumizh iaseki)\n- \"in a small village near the river\" = tismo winhak rurdi (village by river: tismo winhak rurdi)\n\n*Translation:*  \n**Rom rigumizh tismo winhak rurdi.**\n\n---\n\n**7. The king's house is on the hill.**\n\n- \"king's house\" = semmico demqo\n- \"is on the hill\" = [location] (not always given explicit verb; \u201con the\u201d not directly shown, but \u201con\u201d may be \u201ciak\u201d or omitted, cf. 'at the end of the sixth day': birmico iatakavola)\n- \"hill\" = xeakel (the hills = xeakelmi)\n\n*Translation:*  \n**Semmico demqo xeakel.**\n\n---\n\n**8. The woman who lives near the church is a good friend.**\n\n- \"woman\" = buka\n- \"who lives near the church\" = [lives near church] = rigumizh kesar nis\n- \"is a good friend\" = [is] anunaqo oageslan ('good' = oageslan)\n- Relative clause follows the noun.\n\n*Translation:*  \n**Buka rigumizh kesar nis anunaqo oageslan.**\n\n---\n\n**9. The hills are cold in the winter, and the roads are long.**\n\n- \"hills\" = xeakelmi\n- \"are cold\" = iamis tik (were cold: iamis tik)\n- \"in the winter\" = kesar rapo (but 'kesae' used for 'in winter'? 'in winter' in question: kesar rapo; 'datmi' = winter? But 'datmi' is 'road')\n- \"roads\" = datmi\n- \"are long\" = iafel tik\n\nFrom 'The hills were cold and the roads were long' (kal datmi iafel tik sor xeakelmi iamis tik). Reverse order!\n\n*Translation:*  \n**Xeakelmi iamis tik, kal datmi iafel tik.**\n\n---\n\n**10. Her brother has a key, but she has the letter.**\n\n- \"Her brother\" = adosik\n- \"has a key\" = yipok ren ('held a key': lulqo yipok; possession: yipok ren)\n- \"but she has the letter\" = kal it lalna ren.\n\n*Translation:*  \n**Adosik yipok ren, kal it lalna ren.**\n\n---\n\n**11. On the first day, they came to the second town.**\n\n- \"On the first day\" = birmizh iabugir\n  - \"first\" = iabugir, \"day\" = birmizh\n- \"they came\" = wiknamoph vir (they came: wiknamoph vir)\n- \u201cto the second town\u201d = iatakareme tata (the second [light] of morning: pekfamizh iatakareme tata); town: galotbi, wiknamozh\n\nAssume 'iatakareme' is \"second\", \"tata\" is \"town\".\n\n*Translation:*  \n**Birmizh iabugir, wiknamoph iatakareme tata.**\n\n---\n\n**12. He said that it was very cold.**\n\n- \"He said that\" = vus ... ril\n- \"it was very cold\" = rikim oamis tik (he had a cold/was cold: oamis ren, but 'very cold': rikim oamis tik)\n- Or, more grammatically, vus it rikim oamis tik ril.\n\n*Translation:*  \n**Vus it rikim oamis tik ril.**\n\n---\n\n**13. This is a good word, but that is not the name.**\n\n- \"This is a good word\" = it fak [good word], 'word' from 'Her father did not speak a word': har yal kas.\n- 'good word' = oageslan har (good = oageslan, word = har)\n- \"but that is not the name\" = kal it kas kosi (that is not the name), 'name' = kosi (learn the names: zanaerg ... kosi)\n\n*Translation:*  \n**It fak oageslan har, kal it kas kosi.**\n\n---\n\n**14. One can see the world from the mountain.**\n\n- 'one can see' = 'ris ... laro'\n- the world = zatafa\n- from [location] = nanruk (written by her brother: adosik itqo nanruk) or perhaps use 'from' structure\n- mountain = oadilos\n\n*Translation:*  \n**Ris oadilos laro zatafa.**\n\n---\n\n**15. The fourth morning was cold, and they left the town.**\n\n- fourth morning = lalna birmizh iatakalale\n- \"morning\" = lalna\n- \"cold\" = iamis tik\n- \"they left the town\" = xeait dokmoco vir (they left at the second light of the morning: xeait dokmoco pekfamizh iatakareme tata); but more likely, 'they left' = xeait vir.\n\n*Translation:*  \n**Lalna iatakalale iamis tik, kal xeait vir.**\n\n---\n\n### LANGUAGE RULES (SUMMARY)\n\n#### 1. **Word Order**\n- SVO is standard.\n- Relative clauses follow the noun.\n- Indirect object is marked with 'itph' between verb and object.\n\n#### 2. **Modifiers**\n- Adjectives follow nouns: 'anunaqo oageslan' (good friend), 'yosmo ialon' (old man).\n\n#### 3. **Definites & Possessives**\n- Possessive formed with '[possessor]co [noun]' (e.g., 'semico demqo' = the king's house).\n- \"Her\" is often omitted or implied.\n\n#### 4. **Passive**\n- 'Nis [agent] tik' = \"[subject] was [verb] by [agent]\"\n\n#### 5. **Questions**\n- 'Soos' at the start, 'rapo' at the end for yes/no questions.\n\n#### 6. **Tense**\n- No obvious tense markers; relies on context.\n\n#### 7. **Conjunctions**\n- 'Kal' = 'but/and', 'sor' = 'and'\n\n#### 8. **Other**\n- 'It' = he/she/it (contextual).\n- 'Fak' = this, 'it' = that.\n\n---\n\nIf you want to check or adjust any particular detail or have specific grammatical questions, let me know!",
+  "response": {
+    "id": "gen-1795813235-wRbo0GUAKT87IMeKn9Fi",
+    "object": "chat.completion",
+    "created": 1795813235,
+    "model": "openai/gpt-4.1",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Let's analyze the sentences and the invented language.\nI'll translate each sentence, then provide the rules I worked out.\n\n---\n\n**1. The house was found by the farmer.**\n\n- \"House\" = dem (or demqo for 'the house')\n- \"was found\" = nis ... tik (see 'A letter was found': foyemo nis kesar tik)\n- \"the farmer\" = rom (her father was a farmer: Alol rom tik)\n- Passive: '[subject] nis [agent] tik' (A letter was found by them: foyemo nis kesar tik)\n\n*Translation:*  \n**Demqo nis rom tik.**\n\n---\n\n**2. Can the old man see the mountain?**\n\n- \"Can\"=Soos\n- \"the old man\" = yos ialon (man = yosmo, old = ialon)\n- \"see\" = laro (wanted to see: nidurimoqo laro)\n- \"mountain\" = oadilos (a tall man who knew the mountain road: ver yos oadilos kesar)\n- In yes/no questions, 'rapo' is appended.\n\n*Translation:*  \n**Soos yosmo ialon laro oadilos rapo?**\n\n---\n\n**3. She wrote her mother a letter.**\n\n- \u201cShe wrote\u201d = itqo ... (she wrote/gave: itqo bhumos, etc)\n- \"her mother\" = avono (her mother: avono pake)\n- \"a letter\" = lalna\n- SVO order: Subject \u2013 verb \u2013 indirect object \u2013 direct object (he gave it to her: it itph itqo bhumos)\n- For \u201cto someone\u201d: itph [indirect obj]\n\n*Translation:*  \n**Itqo avono itph lalna.**\n\n---\n\n**4. The father made her go to the town.**\n\n- \u201cFather\u201d = alol\n- \u201cmade her go to\" = kek [object] ... (then he made her learn: It kek zanaerg itph ...)\n- \u201cher go to the town\u201d = [her] vir wiknamozh (they came to town: wiknamoph vir)\n- Possibly: \"her\" = direct object, \"go to the town\" = infinitive or nominalized phrase.\n\n*Translation:*  \n**Alol kek itph wiknamozh vir.**  \n(or, possibly, 'wiknamozh' as \"to go\", since \"-ozh\" is used for verbs, e.g. avonozh, looked at)\n\n---\n\n**5. The man opened the church.**\n\n- \"man\" = yosmo\n- \"opened\" = lul (key opened: lul semmico demqo)\n- \"church\" = kesar\n\n*Translation:*  \n**Yosmo lul kesar.**\n\n---\n\n**6. The farmer lives in a small village near the river.**\n\n- \"farmer\" = rom\n- \"lives\" = rigumizh (lived: rigumizh iaseki)\n- \"in a small village near the river\" = tismo winhak rurdi (village by river: tismo winhak rurdi)\n\n*Translation:*  \n**Rom rigumizh tismo winhak rurdi.**\n\n---\n\n**7. The king's house is on the hill.**\n\n- \"king's house\" = semmico demqo\n- \"is on the hill\" = [location] (not always given explicit verb; \u201con the\u201d not directly shown, but \u201con\u201d may be \u201ciak\u201d or omitted, cf. 'at the end of the sixth day': birmico iatakavola)\n- \"hill\" = xeakel (the hills = xeakelmi)\n\n*Translation:*  \n**Semmico demqo xeakel.**\n\n---\n\n**8. The woman who lives near the church is a good friend.**\n\n- \"woman\" = buka\n- \"who lives near the church\" = [lives near church] = rigumizh kesar nis\n- \"is a good friend\" = [is] anunaqo oageslan ('good' = oageslan)\n- Relative clause follows the noun.\n\n*Translation:*  \n**Buka rigumizh kesar nis anunaqo oageslan.**\n\n---\n\n**9. The hills are cold in the winter, and the roads are long.**\n\n- \"hills\" = xeakelmi\n- \"are cold\" = iamis tik (were cold: iamis tik)\n- \"in the winter\" = kesar rapo (but 'kesae' used for 'in winter'? 'in winter' in question: kesar rapo; 'datmi' = winter? But 'datmi' is 'road')\n- \"roads\" = datmi\n- \"are long\" = iafel tik\n\nFrom 'The hills were cold and the roads were long' (kal datmi iafel tik sor xeakelmi iamis tik). Reverse order!\n\n*Translation:*  \n**Xeakelmi iamis tik, kal datmi iafel tik.**\n\n---\n\n**10. Her brother has a key, but she has the letter.**\n\n- \"Her brother\" = adosik\n- \"has a key\" = yipok ren ('held a key': lulqo yipok; possession: yipok ren)\n- \"but she has the letter\" = kal it lalna ren.\n\n*Translation:*  \n**Adosik yipok ren, kal it lalna ren.**\n\n---\n\n**11. On the first day, they came to the second town.**\n\n- \"On the first day\" = birmizh iabugir\n  - \"first\" = iabugir, \"day\" = birmizh\n- \"they came\" = wiknamoph vir (they came: wiknamoph vir)\n- \u201cto the second town\u201d = iatakareme tata (the second [light] of morning: pekfamizh iatakareme tata); town: galotbi, wiknamozh\n\nAssume 'iatakareme' is \"second\", \"tata\" is \"town\".\n\n*Translation:*  \n**Birmizh iabugir, wiknamoph iatakareme tata.**\n\n---\n\n**12. He said that it was very cold.**\n\n- \"He said that\" = vus ... ril\n- \"it was very cold\" = rikim oamis tik (he had a cold/was cold: oamis ren, but 'very cold': rikim oamis tik)\n- Or, more grammatically, vus it rikim oamis tik ril.\n\n*Translation:*  \n**Vus it rikim oamis tik ril.**\n\n---\n\n**13. This is a good word, but that is not the name.**\n\n- \"This is a good word\" = it fak [good word], 'word' from 'Her father did not speak a word': har yal kas.\n- 'good word' = oageslan har (good = oageslan, word = har)\n- \"but that is not the name\" = kal it kas kosi (that is not the name), 'name' = kosi (learn the names: zanaerg ... kosi)\n\n*Translation:*  \n**It fak oageslan har, kal it kas kosi.**\n\n---\n\n**14. One can see the world from the mountain.**\n\n- 'one can see' = 'ris ... laro'\n- the world = zatafa\n- from [location] = nanruk (written by her brother: adosik itqo nanruk) or perhaps use 'from' structure\n- mountain = oadilos\n\n*Translation:*  \n**Ris oadilos laro zatafa.**\n\n---\n\n**15. The fourth morning was cold, and they left the town.**\n\n- fourth morning = lalna birmizh iatakalale\n- \"morning\" = lalna\n- \"cold\" = iamis tik\n- \"they left the town\" = xeait dokmoco vir (they left at the second light of the morning: xeait dokmoco pekfamizh iatakareme tata); but more likely, 'they left' = xeait vir.\n\n*Translation:*  \n**Lalna iatakalale iamis tik, kal xeait vir.**\n\n---\n\n### LANGUAGE RULES (SUMMARY)\n\n#### 1. **Word Order**\n- SVO is standard.\n- Relative clauses follow the noun.\n- Indirect object is marked with 'itph' between verb and object.\n\n#### 2. **Modifiers**\n- Adjectives follow nouns: 'anunaqo oageslan' (good friend), 'yosmo ialon' (old man).\n\n#### 3. **Definites & Possessives**\n- Possessive formed with '[possessor]co [noun]' (e.g., 'semico demqo' = the king's house).\n- \"Her\" is often omitted or implied.\n\n#### 4. **Passive**\n- 'Nis [agent] tik' = \"[subject] was [verb] by [agent]\"\n\n#### 5. **Questions**\n- 'Soos' at the start, 'rapo' at the end for yes/no questions.\n\n#### 6. **Tense**\n- No obvious tense markers; relies on context.\n\n#### 7. **Conjunctions**\n- 'Kal' = 'but/and', 'sor' = 'and'\n\n#### 8. **Other**\n- 'It' = he/she/it (contextual).\n- 'Fak' = this, 'it' = that.\n\n---\n\nIf you want to check or adjust any particular detail or have specific grammatical questions, let me know!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1114,
+      "completion_tokens": 2014,
+      "total_tokens": 3128,
+      "cost": 0.01834,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.01834,
+        "upstream_inference_prompt_cost": 0.002228,
+        "upstream_inference_completions_cost": 0.016112
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

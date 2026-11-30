@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 3,
+  "thinking": "off",
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2075,
+    "completion_tokens": 711,
+    "total_tokens": 2786,
+    "cost": 0.001729875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.001729875,
+      "upstream_inference_prompt_cost": 0.000130125,
+      "upstream_inference_completions_cost": 0.00159975
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.001729875,
+  "seconds": 3.2,
+  "date": "2026-11-29 20:04:11",
+  "reply": "1. Alolgo bhumos itqo fas maweqo bhumos.  \n2. Itqo lalnaqo bhumos.  \n3. Liyimoqo ver sesmi fus.  \n4. Soos \" ito tilladokgo laro? \"  \n5. Datmi iafel ril?  \n6. Melismi rukmiqo kum.  \n7. Yos atakqo tesim.  \n8. Itqo lalnaqo monlatmozh.  \n9. Liyimoqo ver bemen ialon foemo nis tik sor iadek rurdi tik.  \n10. Xeait kaloqo iazombos xeaworqo fas tik.  \n11. Fak vur demph tik.  \n12. Vus vur oalulos demph yal kas.  \n13. Tikpo vos kum xeapekfamiph laro kas.  \n14. It birmico iatakavola, ris xeakelmi laro kut.  \n15. It birmico iatakareme, it kalte tismo rar.  \n16. Rukmi birmico iatakareme, xeait kopiqo vir.  \n17. Xeakelmi alolgo tik.  \n18. It melismico redamo tik.  \n19. Rukmi axeapinin oagiyar tik.  \n20. It birmizh itqo fas maweqo xeaitqo bhumos.  \n21. Vur ruko kopakmizh lirle.  \n22. Rukmi sor tilladokgo foemo nis tik.  \n23. Vur it puvil bawa femleta.  \n24. It qosmo iadek sesmi sor lulmi tik.  \n25. Akam oanalno tik, kal it xeaitqo kirqo ril.  \n26. Hitya iatakamozh, alolgo lelri iageslan lirle.  \n27. Hitya monlatmozh, xeait kaloqo tata sor lirgo rar.  \n28. Alolgo lulmi qo it qo demph fus.  \n29. Rukmi iatakamozh, kar xeakelmi xeayesirmi retu kum.  \n30. Alolgo itph bul alolgo qo vir.  \n\nRules worked out:\n- Word order is flexible, but modifiers usually follow the noun: \u201csmall girl\u201d = noun + adjective.\n- Possession often uses a following possessor: \u201cfather\u2019s hand\u201d / \u201chis hand\u201d patterns like noun + possessor.\n- The particle **qo** marks \u201cto/for/of\u201d in many contexts.\n- **hitya** = in/after/when-time framing for seasons; **hitya monlatmozh** = after the fire.\n- **sor** = and/but; **kal** = but.\n- **ril** marks reported speech (\u201csaid\u201d).\n- **yal kas** = not.\n- **vus** = that/this as a demonstrative in clauses; **fak** = this.\n- Questions use sentence-final question marking/patterns like **Soos** for \u201cIs/Did\u2026?\u201d and **?** appears in the English alignment, but the invented language often keeps the question structure in place.\n- Verb forms don\u2019t inflect much for tense; time is mainly shown by separate words/phrases.\n- Passive/agent phrases use **nis** (\u201cby/near\u201d depending on context) and related constructions.",
+  "response": {
+    "id": "gen-1796007848-xN3ZjBHYdtQruveaPlzC",
+    "object": "chat.completion",
+    "created": 1796007848,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Alolgo bhumos itqo fas maweqo bhumos.  \n2. Itqo lalnaqo bhumos.  \n3. Liyimoqo ver sesmi fus.  \n4. Soos \" ito tilladokgo laro? \"  \n5. Datmi iafel ril?  \n6. Melismi rukmiqo kum.  \n7. Yos atakqo tesim.  \n8. Itqo lalnaqo monlatmozh.  \n9. Liyimoqo ver bemen ialon foemo nis tik sor iadek rurdi tik.  \n10. Xeait kaloqo iazombos xeaworqo fas tik.  \n11. Fak vur demph tik.  \n12. Vus vur oalulos demph yal kas.  \n13. Tikpo vos kum xeapekfamiph laro kas.  \n14. It birmico iatakavola, ris xeakelmi laro kut.  \n15. It birmico iatakareme, it kalte tismo rar.  \n16. Rukmi birmico iatakareme, xeait kopiqo vir.  \n17. Xeakelmi alolgo tik.  \n18. It melismico redamo tik.  \n19. Rukmi axeapinin oagiyar tik.  \n20. It birmizh itqo fas maweqo xeaitqo bhumos.  \n21. Vur ruko kopakmizh lirle.  \n22. Rukmi sor tilladokgo foemo nis tik.  \n23. Vur it puvil bawa femleta.  \n24. It qosmo iadek sesmi sor lulmi tik.  \n25. Akam oanalno tik, kal it xeaitqo kirqo ril.  \n26. Hitya iatakamozh, alolgo lelri iageslan lirle.  \n27. Hitya monlatmozh, xeait kaloqo tata sor lirgo rar.  \n28. Alolgo lulmi qo it qo demph fus.  \n29. Rukmi iatakamozh, kar xeakelmi xeayesirmi retu kum.  \n30. Alolgo itph bul alolgo qo vir.  \n\nRules worked out:\n- Word order is flexible, but modifiers usually follow the noun: \u201csmall girl\u201d = noun + adjective.\n- Possession often uses a following possessor: \u201cfather\u2019s hand\u201d / \u201chis hand\u201d patterns like noun + possessor.\n- The particle **qo** marks \u201cto/for/of\u201d in many contexts.\n- **hitya** = in/after/when-time framing for seasons; **hitya monlatmozh** = after the fire.\n- **sor** = and/but; **kal** = but.\n- **ril** marks reported speech (\u201csaid\u201d).\n- **yal kas** = not.\n- **vus** = that/this as a demonstrative in clauses; **fak** = this.\n- Questions use sentence-final question marking/patterns like **Soos** for \u201cIs/Did\u2026?\u201d and **?** appears in the English alignment, but the invented language often keeps the question structure in place.\n- Verb forms don\u2019t inflect much for tense; time is mainly shown by separate words/phrases.\n- Passive/agent phrases use **nis** (\u201cby/near\u201d depending on context) and related constructions.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2075,
+      "completion_tokens": 711,
+      "total_tokens": 2786,
+      "cost": 0.001729875,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001729875,
+        "upstream_inference_prompt_cost": 0.000130125,
+        "upstream_inference_completions_cost": 0.00159975
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

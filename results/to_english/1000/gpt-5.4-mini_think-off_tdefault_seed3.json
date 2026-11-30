@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 3,
+  "thinking": "off",
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4170,
+    "completion_tokens": 796,
+    "total_tokens": 4966,
+    "cost": 0.00205875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 3840,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00205875,
+      "upstream_inference_prompt_cost": 0.00026775,
+      "upstream_inference_completions_cost": 0.001791
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00205875,
+  "seconds": 3.1,
+  "date": "2026-11-29 20:00:08",
+  "reply": "1. The river was cold.  \n2. Maria taught the children the song.  \n3. Is the river deep?  \n4. The father\u2019s hands were strong.  \n5. Louise played the dwarf\u2019s song.  \n6. The king gave the people music.  \n7. The chair was iron.  \n8. The mountain near the village was old.  \n9. I know the friend of the king.  \n10. The girl left at dawn.  \n11. The dwarf lives on the mountain.  \n12. It cannot go to the third summer.  \n13. Summer will come again.  \n14. The second day was cool.  \n15. The day was warm and cold.  \n16. Who is the butterfly?  \n17. That was the king\u2019s song.  \n18. One does not trust a dead man\u2019s words.  \n19. One cannot forget the friend.  \n20. She gave him her cup of tea.  \n21. I went into the mine.  \n22. He lives near the river.  \n23. The tiger moved behind the rock.  \n24. The farmers gave the river the fish.  \n25. The wind was cold in the hills.  \n26. The mother\u2019s voice was low.  \n27. The widow\u2019s hands were old.  \n28. The dwarf sat on the chair of iron.  \n29. The tiger\u2019s eyes were golden.  \n30. For many years the people liked the music.  \n31. The butterfly came back.  \n32. The girl went into the forest.  \n33. The rock became large.  \n34. The widow cannot give the honey.  \n35. Does the tiger know the fish?  \n36. Did her father go to the top?  \n37. Teach the child the song.  \n38. The old song was good.  \n39. The girl\u2019s song was dead.  \n40. The good man returned to the river.  \n41. The farmers trusted them.  \n42. The king\u2019s friend is dead.  \n43. The mine was deep, and the air was cold.  \n44. The tiger was not large.  \n45. The dwarf flew away.  \n46. They spoke to the girl.  \n47. He carried the morning to the village road.  \n48. Teach the children.  \n49. The people of the valley were cold.  \n50. The village was old in summer.  \n51. The river was high.  \n52. The people of the village did not want the dwarf, but the dwarf did not leave.  \n53. The face of marble was in the middle of the mine.  \n54. Louise and her father went.  \n55. It was good for the people.  \n56. She gave the cup to the woman.  \n57. The life of the village was like a tiger.  \n58. The people did not stop the song.  \n59. Who is the child of the river?  \n60. The wind made the rock fall.\n\nRules/worked out:\n- Basic sentence order is usually Subject\u2013Verb\u2013Object, with modifiers often following the noun.\n- Possession is shown with forms like `X-qo Y` = \u201cY of X\u201d or \u201cX\u2019s Y\u201d.\n- `tik` often marks a clause/state like \u201cis/was\u201d.\n- `ril` is \u201csaid\u201d; quoted speech follows naturally.\n- `vus` can mean \u201ccan/may\u201d or is used in statements like \u201cI know/there is\u201d.\n- Negation uses `yal kas` after the verb phrase.\n- Questions often start with `Soos`.\n- Time/place phrases are often formed by special nouns/particles at the start or before the verb.\n- Some adjectives follow the noun; compounds like `oalupo` = \u201cgolden,\u201d `oamis` = \u201ccold,\u201d `oapilfor` = \u201cdeep.\u201d",
+  "response": {
+    "id": "gen-1796007605-Doj3uYDGkChXYOY4Sbtv",
+    "object": "chat.completion",
+    "created": 1796007605,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. The river was cold.  \n2. Maria taught the children the song.  \n3. Is the river deep?  \n4. The father\u2019s hands were strong.  \n5. Louise played the dwarf\u2019s song.  \n6. The king gave the people music.  \n7. The chair was iron.  \n8. The mountain near the village was old.  \n9. I know the friend of the king.  \n10. The girl left at dawn.  \n11. The dwarf lives on the mountain.  \n12. It cannot go to the third summer.  \n13. Summer will come again.  \n14. The second day was cool.  \n15. The day was warm and cold.  \n16. Who is the butterfly?  \n17. That was the king\u2019s song.  \n18. One does not trust a dead man\u2019s words.  \n19. One cannot forget the friend.  \n20. She gave him her cup of tea.  \n21. I went into the mine.  \n22. He lives near the river.  \n23. The tiger moved behind the rock.  \n24. The farmers gave the river the fish.  \n25. The wind was cold in the hills.  \n26. The mother\u2019s voice was low.  \n27. The widow\u2019s hands were old.  \n28. The dwarf sat on the chair of iron.  \n29. The tiger\u2019s eyes were golden.  \n30. For many years the people liked the music.  \n31. The butterfly came back.  \n32. The girl went into the forest.  \n33. The rock became large.  \n34. The widow cannot give the honey.  \n35. Does the tiger know the fish?  \n36. Did her father go to the top?  \n37. Teach the child the song.  \n38. The old song was good.  \n39. The girl\u2019s song was dead.  \n40. The good man returned to the river.  \n41. The farmers trusted them.  \n42. The king\u2019s friend is dead.  \n43. The mine was deep, and the air was cold.  \n44. The tiger was not large.  \n45. The dwarf flew away.  \n46. They spoke to the girl.  \n47. He carried the morning to the village road.  \n48. Teach the children.  \n49. The people of the valley were cold.  \n50. The village was old in summer.  \n51. The river was high.  \n52. The people of the village did not want the dwarf, but the dwarf did not leave.  \n53. The face of marble was in the middle of the mine.  \n54. Louise and her father went.  \n55. It was good for the people.  \n56. She gave the cup to the woman.  \n57. The life of the village was like a tiger.  \n58. The people did not stop the song.  \n59. Who is the child of the river?  \n60. The wind made the rock fall.\n\nRules/worked out:\n- Basic sentence order is usually Subject\u2013Verb\u2013Object, with modifiers often following the noun.\n- Possession is shown with forms like `X-qo Y` = \u201cY of X\u201d or \u201cX\u2019s Y\u201d.\n- `tik` often marks a clause/state like \u201cis/was\u201d.\n- `ril` is \u201csaid\u201d; quoted speech follows naturally.\n- `vus` can mean \u201ccan/may\u201d or is used in statements like \u201cI know/there is\u201d.\n- Negation uses `yal kas` after the verb phrase.\n- Questions often start with `Soos`.\n- Time/place phrases are often formed by special nouns/particles at the start or before the verb.\n- Some adjectives follow the noun; compounds like `oalupo` = \u201cgolden,\u201d `oamis` = \u201ccold,\u201d `oapilfor` = \u201cdeep.\u201d",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4170,
+      "completion_tokens": 796,
+      "total_tokens": 4966,
+      "cost": 0.00205875,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 3840,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00205875,
+        "upstream_inference_prompt_cost": 0.00026775,
+        "upstream_inference_completions_cost": 0.001791
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

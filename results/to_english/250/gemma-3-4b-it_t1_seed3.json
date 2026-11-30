@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 1,
+  "seed": 3,
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1256,
+    "completion_tokens": 1143,
+    "total_tokens": 2399,
+    "cost": 0.0001771,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001771,
+      "upstream_inference_prompt_cost": 6.28e-05,
+      "upstream_inference_completions_cost": 0.0001143
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0001771,
+  "seconds": 28.4,
+  "date": "2026-11-27 13:54:34",
+  "reply": "Okay, let\u2019s break down this invented language and translate the final sentences.\n\n**Language Rules (Based on the Parallel Text)**\n\nHere's a breakdown of the rules I\u2019ve observed, recognizing that this is an invented language and likely has many nuances not explicitly stated:\n\n*   **Word Order:** Primarily Subject-Verb-Object (SVO), but with flexibility for emphasis.  Adjectives usually follow the noun they modify.\n*   **Case Marking (Implied):**  The language appears to rely on word order and context for case marking (nominative, accusative, etc.) rather than explicit suffixes or prefixes.  \u201cTik\u201d seems to frequently denote \u201cthe\u201d or \u201cthis,\u201d acting as a definite article.\n*   **Verb Conjugation:**  The verb \u201cwas\u201d is frequently expressed with the form \u201cit\u201d (meaning \u201che/she/it\u201d). The verb tenses are determined mostly by context, adverbs, and sequencing of events.\n*   **Nouns:**  Nouns don\u2019t seem to have gendered articles (like \"the\" in English).  \"Tik\" is used for definite articles (the)\n*   **\u201cSor\u201d and \u201cIt\u201d:** \"Sor\" generally acts as \"and\" or \"also\". \"It\" frequently represents a pronoun but also often functions as a conjunction.\n*   **\"Bemen\"** - This appears to be a key word relating to \"woman\" or \"person,\" and is sometimes used in compound terms (e.g., \"Bemenmi\" - woman's).\n*   **\u201cLaro\u201d:** This appears to be associated with a journey or path.\n*   **\u201cXeakelmico\u201d** - This seems to be a complex word meaning \u201crelated to knowledge, learning, or education.\u201d\n\n**Translations of the Final Sentences**\n\nNow, let\u2019s translate the sentences you provided:\n\n1.  **Rommo demmiqo kesar.**\n    *   Translation: \"The king is there.\" (or \"The king is present.\")  The \u201crommo\u201d implies a location\u2014\"there.\"\n\n2.  **Soos yosmo oalon telmiqo laro rapo?**\n    *   Translation: \u201cDoes the man know the way to the road?\u201d (The \u201coalon\u201d means \"to know\").\n\n3.  **It avonoqo lalnaqo bhunanruk.**\n    *   Translation: \u201cShe was looking at the forest.\u201d (or \"She gazed at the forest.\") \u201cBhunanruk\u201d suggests looking/gazing.\n\n4.  **Lolmo zanaerg itqo wiknamoph rar.**\n    *   Translation: \u201cThen he learned the name of the path.\u201d (A more literal: \"Then he learned the name of the path\").\n\n5.  **Yosmo foyemoqo fus.**\n    *   Translation: \u201cThe man had a cloak.\u201d (\u201cFus\u201d means something worn - like a cloak or coat.)\n\n6.  **Rommo tismo nis lukzh oadek rurdi.**\n     *Translation: \"There is a river that is not like the bank.\u201d (This is a little ambiguous and somewhat poetic; emphasizes a distinction.)\n\n7.  **Semmico dem kelmizh tik.**\n    *   Translation: \u201cIt is a key to the house.\u201d ( \u201cDem\u201d means house, \u201ckelmizh\u201d means key).\n\n8.  **Foyemo nis rurdi bemenmi nuna ialulos tik.**\n    *   Translation: \u201cThe woman had a warning that she told her friend.\u201d\n\n9.  **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.**\n     *Translation: \"The education was for a person, and he learned about it.\u201d\n\n10. **Adosik lulqo ren, kal it lalnamoqo ren.**\n    *   Translation: \u201cHe spoke of the way, but she spoke of the name.\u201d\n\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.**\n    *   Translation: \"At the end of the sixth day, he continued his journey.\u201d\n\n12. **It vus it rikim oamis tik ril.**\n    *   Translation: \u201cHe was very weak that day.\u201d ( \u201cRil\u201d probably indicates \"that day.\")\n\n13. **Fak kir ialulos tik, kal vus bukami tik kas.**\n    *   Translation: \u201cThen he found a warning, but he took it with him.\u201d\n\n14. **Ris telmiko nidurimoqo laro rapo.**\n    *   Translation: \u201cThe journey to the world is long.\u201d ( \u201cTelmiko\u201d suggests a path, or road - \u201cnidurimoqo\u201d \u2013 world, and \u201claro\u201d \u2013 journey.)\n\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.**\n    *   Translation: \"The journey was found, and at the end, he came to the town.\"\n\n\n---\n\nI've done my best to infer the language's rules based on the limited data.  It's a fascinating puzzle!  If you can provide more example sentences, I could refine the analysis further.  Do you have more text you would like to translate?",
+  "response": {
+    "id": "gen-1795812846-bs9CHGgZ3J5TlrL6infV",
+    "object": "chat.completion",
+    "created": 1795812846,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let\u2019s break down this invented language and translate the final sentences.\n\n**Language Rules (Based on the Parallel Text)**\n\nHere's a breakdown of the rules I\u2019ve observed, recognizing that this is an invented language and likely has many nuances not explicitly stated:\n\n*   **Word Order:** Primarily Subject-Verb-Object (SVO), but with flexibility for emphasis.  Adjectives usually follow the noun they modify.\n*   **Case Marking (Implied):**  The language appears to rely on word order and context for case marking (nominative, accusative, etc.) rather than explicit suffixes or prefixes.  \u201cTik\u201d seems to frequently denote \u201cthe\u201d or \u201cthis,\u201d acting as a definite article.\n*   **Verb Conjugation:**  The verb \u201cwas\u201d is frequently expressed with the form \u201cit\u201d (meaning \u201che/she/it\u201d). The verb tenses are determined mostly by context, adverbs, and sequencing of events.\n*   **Nouns:**  Nouns don\u2019t seem to have gendered articles (like \"the\" in English).  \"Tik\" is used for definite articles (the)\n*   **\u201cSor\u201d and \u201cIt\u201d:** \"Sor\" generally acts as \"and\" or \"also\". \"It\" frequently represents a pronoun but also often functions as a conjunction.\n*   **\"Bemen\"** - This appears to be a key word relating to \"woman\" or \"person,\" and is sometimes used in compound terms (e.g., \"Bemenmi\" - woman's).\n*   **\u201cLaro\u201d:** This appears to be associated with a journey or path.\n*   **\u201cXeakelmico\u201d** - This seems to be a complex word meaning \u201crelated to knowledge, learning, or education.\u201d\n\n**Translations of the Final Sentences**\n\nNow, let\u2019s translate the sentences you provided:\n\n1.  **Rommo demmiqo kesar.**\n    *   Translation: \"The king is there.\" (or \"The king is present.\")  The \u201crommo\u201d implies a location\u2014\"there.\"\n\n2.  **Soos yosmo oalon telmiqo laro rapo?**\n    *   Translation: \u201cDoes the man know the way to the road?\u201d (The \u201coalon\u201d means \"to know\").\n\n3.  **It avonoqo lalnaqo bhunanruk.**\n    *   Translation: \u201cShe was looking at the forest.\u201d (or \"She gazed at the forest.\") \u201cBhunanruk\u201d suggests looking/gazing.\n\n4.  **Lolmo zanaerg itqo wiknamoph rar.**\n    *   Translation: \u201cThen he learned the name of the path.\u201d (A more literal: \"Then he learned the name of the path\").\n\n5.  **Yosmo foyemoqo fus.**\n    *   Translation: \u201cThe man had a cloak.\u201d (\u201cFus\u201d means something worn - like a cloak or coat.)\n\n6.  **Rommo tismo nis lukzh oadek rurdi.**\n     *Translation: \"There is a river that is not like the bank.\u201d (This is a little ambiguous and somewhat poetic; emphasizes a distinction.)\n\n7.  **Semmico dem kelmizh tik.**\n    *   Translation: \u201cIt is a key to the house.\u201d ( \u201cDem\u201d means house, \u201ckelmizh\u201d means key).\n\n8.  **Foyemo nis rurdi bemenmi nuna ialulos tik.**\n    *   Translation: \u201cThe woman had a warning that she told her friend.\u201d\n\n9.  **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.**\n     *Translation: \"The education was for a person, and he learned about it.\u201d\n\n10. **Adosik lulqo ren, kal it lalnamoqo ren.**\n    *   Translation: \u201cHe spoke of the way, but she spoke of the name.\u201d\n\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.**\n    *   Translation: \"At the end of the sixth day, he continued his journey.\u201d\n\n12. **It vus it rikim oamis tik ril.**\n    *   Translation: \u201cHe was very weak that day.\u201d ( \u201cRil\u201d probably indicates \"that day.\")\n\n13. **Fak kir ialulos tik, kal vus bukami tik kas.**\n    *   Translation: \u201cThen he found a warning, but he took it with him.\u201d\n\n14. **Ris telmiko nidurimoqo laro rapo.**\n    *   Translation: \u201cThe journey to the world is long.\u201d ( \u201cTelmiko\u201d suggests a path, or road - \u201cnidurimoqo\u201d \u2013 world, and \u201claro\u201d \u2013 journey.)\n\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.**\n    *   Translation: \"The journey was found, and at the end, he came to the town.\"\n\n\n---\n\nI've done my best to infer the language's rules based on the limited data.  It's a fascinating puzzle!  If you can provide more example sentences, I could refine the analysis further.  Do you have more text you would like to translate?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1256,
+      "completion_tokens": 1143,
+      "total_tokens": 2399,
+      "cost": 0.0001771,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001771,
+        "upstream_inference_prompt_cost": 6.28e-05,
+        "upstream_inference_completions_cost": 0.0001143
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

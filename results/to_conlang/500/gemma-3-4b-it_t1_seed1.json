@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 1,
+  "seed": 1,
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2223,
+    "completion_tokens": 1422,
+    "total_tokens": 3645,
+    "cost": 0.00025335,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00025335,
+      "upstream_inference_prompt_cost": 0.00011115,
+      "upstream_inference_completions_cost": 0.0001422
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00025335,
+  "seconds": 30.2,
+  "date": "2026-11-27 14:01:25",
+  "reply": "Okay, let's break down the invented language based on the provided parallel text. Here\u2019s a proposed grammar and vocabulary, followed by the translations of the sentences.\n\n**Language Rules (as inferred):**\n\n1.  **Word Order:** Generally Subject-Object-Verb (SOV), but with flexibility for emphasis. Adjectives often precede the nouns they modify.\n2.  **Nouns:**  Appear to have no grammatical gender.  Pluralization is not indicated directly; context seems to determine plurality.\n3.  **Verbs:**  Verbs are inflected for tense and potentially aspect (ongoing/completed), but not clearly marked in the examples. \"tik\" seems to be a general \u201cis/was/are/were\u201d marker.\n4.  **Pronouns:** \u201cit\u201d seems to be a very common pronoun \u2013 possibly the most frequently used. \"kal\" seems to be a possessive marker (like \u201cher\u201d or \u201chis\u201d).\n5.  **Prepositions:**  Prepositions are often incorporated into nouns (e.g., \u201calolgo kopakzh\u201d - \u201con the island\u201d). \u201cmol\u201d often indicates \u201cto\u201d or \u201ctowards.\u201d\n6.  **Adjectives:**  Adjectives typically precede the noun they describe (e.g., \"alolgo kopakzh\" - \"small island\").\n7.  **Particles:** \u201ctik\u201d is a common marker of a question, similar to an interrogative particle. \u201char\u201d indicates negation (not).\n8. **Unique Vocabulary:** The language appears to utilize distinct root words for concepts \u2013 no straightforward one-to-one correspondence with English. Words like \"hok\" for \"fire\", \"demmiqo\" for \"river,\" and \"kek\" for \"letter\" are distinct. \u201czaneerg\u201d (to follow) and \u201catulph\u201d (mirror) seem to be single-word constructions.\n\n**Translations of the Sentences:**\n\n1.  The girl gave her father a cup of tea.\n    *   Invented: Rukmi Olga alolqo lalon itqo suta tas maweqo bhumos.\n2.  She wrote him a letter.\n    *   Invented: It kek Olgaqo lalnaqo har.\n3.  The box was opened by the old woman.\n    *   Invented: Sesmi liyimoqo riak palat.\n4.  Did the child see the tiger?\n    *   Invented:  It kek firos kis lokki?\n5.  Is the river long?\n    *   Invented: It xeait gilwis?\n6.  The wizard made the falcon fly.\n    *   Invented: It melismi rukmi itph kum.\n7.  The man raised his hand.\n    *   Invented: It yos atakqo tesim.\n8.  She burned the letter.\n    *   Invented: It har it qo riak riam.\n9.  The woman who lives near the church has a small farm.\n    *   Invented: Liyimoqo foyemo nizar, alolgo kopakqo tik.\n10. The people in the valley have many fish.\n    *   Invented: Xeadiren vus it paksko tasit.\n11. This is my house.\n    *   Invented: It fakit olal.\n12. That is not a good place.\n    *   Invented: It har puwelpo tik.\n13. Some people could not see the mountain.\n    *   Invented: Tikpo vus it pilsko.\n14. One could see the sixth hill from the inn.\n    *   Invented: Ris it pilsiko datmi itaks.\n15. He went along the river on the second day.\n    *   Invented: It har mol xeait birmico.\n16. On the third day, they came to the inn.\n    *   Invented: Rukmi Juneco ilaalok dos.\n17. The fourth girl was tall.\n    *   Invented: It pirsiko yos.\n18. It is the wizard's mirror.\n    *   Invented: It fak melismi atulph.\n19. The wings of the falcon were grey.\n    *   Invented: Rukmi axeapinin wilupolgo bunsa tik.\n20. He gave them tea in the morning.\n    *   Invented: It vus itqo suta fas morn, porem.\n21. My friend lives on an island.\n    *   Invented: It kal sokmol kopakmoph lifri.\n22. The tiger and the unicorn were in the forest.\n    *   Invented: Tikpo fyrri konva faqs.\n23. I hope he is well.\n    *   Invented: Vur it puvil bawa tik.\n24. The child has a small box with a key.\n    *   Invented: It kek firos iadek sesmi ko.\n25. Her voice was shy, but she spoke to the people.\n    *   Invented: Akam oanalno, kal it lokki har.\n26. When summer came, the old falconer grew weak.\n    *   Invented: Hok porem, it lelri isu.\n27. After the fire, the people left the farm and went home.\n    *   Invented: Hok alal, it people kopakqo firlek saku rar.\n28. The girl who had the key opened the house.\n     *   Invented: It kal it qo lulpo, it demmiqo riak palat.\n29. Each year, the falcon flew over the hills.\n     *   Invented: Rukmi tik, it itph pilsikolbi.\n30. The girl was held by her father.\n    *   Invented: It alol Olga hakal.\n\n**Important Notes:**\n\n*   These translations are *interpretations* based on the limited data. The language could be more complex than it appears.\n*   The vocabulary is relatively small, and many words are likely to have multiple meanings depending on context.\n*  Consistency is key when building a language, and I have tried to maintain a consistent approach to word order and inflection.\n\nDo you want me to:\n\n*   Expand on any of the rules?\n*   Provide alternative translations for any of the sentences?\n*   Generate more invented sentences for you to translate?",
+  "response": {
+    "id": "gen-1795813255-8m2z0w2cXKU6TjffXXZx",
+    "object": "chat.completion",
+    "created": 1795813255,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let's break down the invented language based on the provided parallel text. Here\u2019s a proposed grammar and vocabulary, followed by the translations of the sentences.\n\n**Language Rules (as inferred):**\n\n1.  **Word Order:** Generally Subject-Object-Verb (SOV), but with flexibility for emphasis. Adjectives often precede the nouns they modify.\n2.  **Nouns:**  Appear to have no grammatical gender.  Pluralization is not indicated directly; context seems to determine plurality.\n3.  **Verbs:**  Verbs are inflected for tense and potentially aspect (ongoing/completed), but not clearly marked in the examples. \"tik\" seems to be a general \u201cis/was/are/were\u201d marker.\n4.  **Pronouns:** \u201cit\u201d seems to be a very common pronoun \u2013 possibly the most frequently used. \"kal\" seems to be a possessive marker (like \u201cher\u201d or \u201chis\u201d).\n5.  **Prepositions:**  Prepositions are often incorporated into nouns (e.g., \u201calolgo kopakzh\u201d - \u201con the island\u201d). \u201cmol\u201d often indicates \u201cto\u201d or \u201ctowards.\u201d\n6.  **Adjectives:**  Adjectives typically precede the noun they describe (e.g., \"alolgo kopakzh\" - \"small island\").\n7.  **Particles:** \u201ctik\u201d is a common marker of a question, similar to an interrogative particle. \u201char\u201d indicates negation (not).\n8. **Unique Vocabulary:** The language appears to utilize distinct root words for concepts \u2013 no straightforward one-to-one correspondence with English. Words like \"hok\" for \"fire\", \"demmiqo\" for \"river,\" and \"kek\" for \"letter\" are distinct. \u201czaneerg\u201d (to follow) and \u201catulph\u201d (mirror) seem to be single-word constructions.\n\n**Translations of the Sentences:**\n\n1.  The girl gave her father a cup of tea.\n    *   Invented: Rukmi Olga alolqo lalon itqo suta tas maweqo bhumos.\n2.  She wrote him a letter.\n    *   Invented: It kek Olgaqo lalnaqo har.\n3.  The box was opened by the old woman.\n    *   Invented: Sesmi liyimoqo riak palat.\n4.  Did the child see the tiger?\n    *   Invented:  It kek firos kis lokki?\n5.  Is the river long?\n    *   Invented: It xeait gilwis?\n6.  The wizard made the falcon fly.\n    *   Invented: It melismi rukmi itph kum.\n7.  The man raised his hand.\n    *   Invented: It yos atakqo tesim.\n8.  She burned the letter.\n    *   Invented: It har it qo riak riam.\n9.  The woman who lives near the church has a small farm.\n    *   Invented: Liyimoqo foyemo nizar, alolgo kopakqo tik.\n10. The people in the valley have many fish.\n    *   Invented: Xeadiren vus it paksko tasit.\n11. This is my house.\n    *   Invented: It fakit olal.\n12. That is not a good place.\n    *   Invented: It har puwelpo tik.\n13. Some people could not see the mountain.\n    *   Invented: Tikpo vus it pilsko.\n14. One could see the sixth hill from the inn.\n    *   Invented: Ris it pilsiko datmi itaks.\n15. He went along the river on the second day.\n    *   Invented: It har mol xeait birmico.\n16. On the third day, they came to the inn.\n    *   Invented: Rukmi Juneco ilaalok dos.\n17. The fourth girl was tall.\n    *   Invented: It pirsiko yos.\n18. It is the wizard's mirror.\n    *   Invented: It fak melismi atulph.\n19. The wings of the falcon were grey.\n    *   Invented: Rukmi axeapinin wilupolgo bunsa tik.\n20. He gave them tea in the morning.\n    *   Invented: It vus itqo suta fas morn, porem.\n21. My friend lives on an island.\n    *   Invented: It kal sokmol kopakmoph lifri.\n22. The tiger and the unicorn were in the forest.\n    *   Invented: Tikpo fyrri konva faqs.\n23. I hope he is well.\n    *   Invented: Vur it puvil bawa tik.\n24. The child has a small box with a key.\n    *   Invented: It kek firos iadek sesmi ko.\n25. Her voice was shy, but she spoke to the people.\n    *   Invented: Akam oanalno, kal it lokki har.\n26. When summer came, the old falconer grew weak.\n    *   Invented: Hok porem, it lelri isu.\n27. After the fire, the people left the farm and went home.\n    *   Invented: Hok alal, it people kopakqo firlek saku rar.\n28. The girl who had the key opened the house.\n     *   Invented: It kal it qo lulpo, it demmiqo riak palat.\n29. Each year, the falcon flew over the hills.\n     *   Invented: Rukmi tik, it itph pilsikolbi.\n30. The girl was held by her father.\n    *   Invented: It alol Olga hakal.\n\n**Important Notes:**\n\n*   These translations are *interpretations* based on the limited data. The language could be more complex than it appears.\n*   The vocabulary is relatively small, and many words are likely to have multiple meanings depending on context.\n*  Consistency is key when building a language, and I have tried to maintain a consistent approach to word order and inflection.\n\nDo you want me to:\n\n*   Expand on any of the rules?\n*   Provide alternative translations for any of the sentences?\n*   Generate more invented sentences for you to translate?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2223,
+      "completion_tokens": 1422,
+      "total_tokens": 3645,
+      "cost": 0.00025335,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025335,
+        "upstream_inference_prompt_cost": 0.00011115,
+        "upstream_inference_completions_cost": 0.0001422
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

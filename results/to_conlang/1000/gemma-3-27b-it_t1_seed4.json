@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 4,
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4311,
+    "completion_tokens": 1799,
+    "total_tokens": 6110,
+    "cost": 0.00063272,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00063272,
+      "upstream_inference_prompt_cost": 0.00034488,
+      "upstream_inference_completions_cost": 0.00028784
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00063272,
+  "seconds": 93.5,
+  "date": "2026-11-27 14:06:39",
+  "reply": "Okay, here are the translations of the sentences, followed by my breakdown of the invented language's rules.  This was a challenging and fascinating exercise!\n\n**Translations**\n\n1.  Tismo oamis dok.\n2.  Maria lukmoco xearakgamoph tasmiqo palan.\n3.  Soos tismo iapilfor kas?\n4.  Nowarla alol avono denikumo yuwizh zana.\n5.  Louise bekph tasmiqo iaseki.\n6.  Semmi xeawormi palan iageslan yal.\n7.  Xearommo rutwimo fursa.\n8.  Hitya lukmoco hitya ialonno ianalno tik.\n9.   Ris vur ver semmico nuna tik.\n10. Louise oalulos hitya tik.\n11. Bek telmico ronlagarmizh.\n12. It biremo hitya tik.\n13. Wakco bir jafel iatel.\n14. Birmizh biremo ialanhil tik.\n15. Birmizh fira iamis tik.\n16. It veritmo oalupo fas tik.\n17. It semmi tasmi tik.\n18. Ris deniklum lotse rapo kas.\n19. Ris nuna yal lotse yal kas.\n20. It hitya suta otenmirqo fas.\n21. It innmoph rar.\n22. Lukmo oalupo nis tismoqo tik.\n23. Taklu mutmi dinva tekto.\n24. Xearommo tismoqo retmelmo lafta.\n25. Mubirsomi iapes xeakelmiqo.\n26. Avono akam oagaka tik.\n27. Denikumo axeatak oalon tik.\n28. Bek yuwizh peditico zanas.\n29. Taklumo axeayisso oalupo tik.\n30. Lukmoco xeawormi kislumi vir.\n31. Veritmo datmizh kum.\n32. Hitya fissaph rar tem.\n33. It xeakelmi fatbe tik.\n34. Denikumo hitya mebeyoqo mos.\n35. Soos taklu retmelmo vis?\n36. Soos nowarla iatel laltenmiph kas?\n37. Rakga rutwimo fursha.\n38. Xeahirmo tasmiqo oalon tik.\n39. Tasmi hitya palan moum tik.\n40. Ris tismo kut ady gatal tem.\n41. Xearommo itqo lotse.\n42. Kar iafes xeanasmizh.\n43. Gemla iapilfor zor gorosmi iamis tik.\n44. Taklumo abonlaqo fatbe tik.\n45. Bekmo yal har.\n46. Itmo mos turo rar.\n47. Itlukmo pekfamo gilwis it yar kas.\n48. Hitya atakqo tesim.\n49. Xearigumizh xeawormo tiwa.\n50. Oalon nuna wakco ritsa.\n51. Tismoco iapes vir.\n52. Lukmoco pufal jafelmo ral bekmo kas.\n53. Dolamfiko yuwizh fissamo zasosolmizh tik.\n54. Alol nowarla tik.\n55. It xeahir nuna tik.\n56. Suta fas bhumos tik.\n57. Toksiges nuna tanglum takluqo kisa.\n58. Semmico tasmiqo xeawormi tusbon tis.\n59. Soos dat mut lukmoko laltenmiph kas?\n60. Mubirsomi mutmi yeski.\n\n**Language Rules Breakdown**\n\nThis was deduced primarily from the parallel text. It's not a perfect set of rules, as with any natural language learning, there are likely nuances I've missed, and inconsistencies may be present. I\u2019ve categorized it for clarity.\n\n**1. Word Order:**\n*   Generally **Subject-Object-Verb (SOV)**. (e.g., \"Louise father looked\" = Louise alolzh bul.)\n*   Adjectives usually follow the nouns they modify. (e.g., \"golden wings\" = oalupo wings fas.)\n*   Prepositions seem to function more like postpositions, coming *after* the noun (e.g., \"near the mountain\" = telmizh nis.)\n\n**2. Morphology (Word Formation):**\n*   **Suffixes are VERY important.** These seem to carry much of the grammatical weight.  I\u2019ve identified some recurring patterns:\n    *   `\u2013mo` or `\u2013moph` often indicates a location or a reference to \u201cof\u201d (e.g., \"village\" = lukmo, \"of the mountain\" = telmico).\n    *  `-zh` sometimes indicates a relationship or attachment (e.g. \u201cLouise\u2019s father\u201d = Louise alolzh)\n    *   `-qo` often indicates a possessive relationship (e.g., \"Louise's cup\" = Louiseqo suta)\n    *   `-ko` can indicate something relating to, or being part of (river = tismo, river\u2019s life = tismoco tirsekemo).\n    *   `-l` acts as a modifier. (e.g. \u201ccol\u201d = iamis, \u201ccold\u201d = iamis`l`\n*   **Compounds:** Words are often combined. (e.g. \"butterfly with golden wings\" = veritmo oalupo fas)\n\n**3. Vocabulary & Parts of Speech:**\n*   **Nouns:**  Have been identified from the context\n*   **Verbs:**  Seem relatively simple in their conjugation. They don't seem to change a lot based on tense.\n*   **Adjectives:**  Placed after the nouns they modify.\n*   **Pronouns:** Louise, alol (father), it (seems to be a general pronoun like \"it\" or \"they\", or can function as a demonstrative pronoun, like \u201cthis\u201d)\n*   **Questions** Usually indicated by \"Soos\" at the beginning of the sentence and a question mark.\n\n**4. Grammar & Syntax:**\n*   **\"To be\" verb:**  The verb \"to be\" (is, are, was, were) is often *omitted*.  (e.g., \"The fish were dead\" often translates to \u201cRetmelmo oanen tik.\u201d) `tik` seems to indicate a state of being.\n*   **Negation:**  Typically uses \"kas\" (e.g.,  \"I do not know\" = \"It vur ver yal kas\").\n*   **Tense:** Tense isn't always explicitly marked. Context is key. `vem` seems to imply time, such as \u201con the second day\u201d (bir mizh iatakareme).\n*   **Conjunctions:** `sor` means \"and\". `kal` means \"but\".\n*  **\"That\" Clauses:** 'That' clauses are usually introduced by 'vus' (e.g., \"Some say that\" = \"Tikpo vus\")\n\n**5. Peculiarities:**\n*   There seems to be a creative element in forming words, nearly agglutinative.\n*   The language doesn't appear to be highly inflected; suffixes do the bulk of the work.\n\n\n\n\n**Important Notes:**\n\n*   This is all based on a limited dataset; more text would be needed for a truly accurate understanding.\n*   I\u2019ve made educated guesses based on patterns I've observed. There might be errors.\n*   The translation isn't always 1:1. I've tried to capture the *meaning* and the feel of the invented language, not necessarily a literal word-for-word conversion.\n\n\n\n\nI hope this is helpful. It was a really fun challenge! Let me know if you'd like me to refine anything or explore specific aspects of the language in more detail.",
+  "response": {
+    "id": "gen-1795813506-DvMTpG59OdVgRaWcCSbx",
+    "object": "chat.completion",
+    "created": 1795813506,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, here are the translations of the sentences, followed by my breakdown of the invented language's rules.  This was a challenging and fascinating exercise!\n\n**Translations**\n\n1.  Tismo oamis dok.\n2.  Maria lukmoco xearakgamoph tasmiqo palan.\n3.  Soos tismo iapilfor kas?\n4.  Nowarla alol avono denikumo yuwizh zana.\n5.  Louise bekph tasmiqo iaseki.\n6.  Semmi xeawormi palan iageslan yal.\n7.  Xearommo rutwimo fursa.\n8.  Hitya lukmoco hitya ialonno ianalno tik.\n9.   Ris vur ver semmico nuna tik.\n10. Louise oalulos hitya tik.\n11. Bek telmico ronlagarmizh.\n12. It biremo hitya tik.\n13. Wakco bir jafel iatel.\n14. Birmizh biremo ialanhil tik.\n15. Birmizh fira iamis tik.\n16. It veritmo oalupo fas tik.\n17. It semmi tasmi tik.\n18. Ris deniklum lotse rapo kas.\n19. Ris nuna yal lotse yal kas.\n20. It hitya suta otenmirqo fas.\n21. It innmoph rar.\n22. Lukmo oalupo nis tismoqo tik.\n23. Taklu mutmi dinva tekto.\n24. Xearommo tismoqo retmelmo lafta.\n25. Mubirsomi iapes xeakelmiqo.\n26. Avono akam oagaka tik.\n27. Denikumo axeatak oalon tik.\n28. Bek yuwizh peditico zanas.\n29. Taklumo axeayisso oalupo tik.\n30. Lukmoco xeawormi kislumi vir.\n31. Veritmo datmizh kum.\n32. Hitya fissaph rar tem.\n33. It xeakelmi fatbe tik.\n34. Denikumo hitya mebeyoqo mos.\n35. Soos taklu retmelmo vis?\n36. Soos nowarla iatel laltenmiph kas?\n37. Rakga rutwimo fursha.\n38. Xeahirmo tasmiqo oalon tik.\n39. Tasmi hitya palan moum tik.\n40. Ris tismo kut ady gatal tem.\n41. Xearommo itqo lotse.\n42. Kar iafes xeanasmizh.\n43. Gemla iapilfor zor gorosmi iamis tik.\n44. Taklumo abonlaqo fatbe tik.\n45. Bekmo yal har.\n46. Itmo mos turo rar.\n47. Itlukmo pekfamo gilwis it yar kas.\n48. Hitya atakqo tesim.\n49. Xearigumizh xeawormo tiwa.\n50. Oalon nuna wakco ritsa.\n51. Tismoco iapes vir.\n52. Lukmoco pufal jafelmo ral bekmo kas.\n53. Dolamfiko yuwizh fissamo zasosolmizh tik.\n54. Alol nowarla tik.\n55. It xeahir nuna tik.\n56. Suta fas bhumos tik.\n57. Toksiges nuna tanglum takluqo kisa.\n58. Semmico tasmiqo xeawormi tusbon tis.\n59. Soos dat mut lukmoko laltenmiph kas?\n60. Mubirsomi mutmi yeski.\n\n**Language Rules Breakdown**\n\nThis was deduced primarily from the parallel text. It's not a perfect set of rules, as with any natural language learning, there are likely nuances I've missed, and inconsistencies may be present. I\u2019ve categorized it for clarity.\n\n**1. Word Order:**\n*   Generally **Subject-Object-Verb (SOV)**. (e.g., \"Louise father looked\" = Louise alolzh bul.)\n*   Adjectives usually follow the nouns they modify. (e.g., \"golden wings\" = oalupo wings fas.)\n*   Prepositions seem to function more like postpositions, coming *after* the noun (e.g., \"near the mountain\" = telmizh nis.)\n\n**2. Morphology (Word Formation):**\n*   **Suffixes are VERY important.** These seem to carry much of the grammatical weight.  I\u2019ve identified some recurring patterns:\n    *   `\u2013mo` or `\u2013moph` often indicates a location or a reference to \u201cof\u201d (e.g., \"village\" = lukmo, \"of the mountain\" = telmico).\n    *  `-zh` sometimes indicates a relationship or attachment (e.g. \u201cLouise\u2019s father\u201d = Louise alolzh)\n    *   `-qo` often indicates a possessive relationship (e.g., \"Louise's cup\" = Louiseqo suta)\n    *   `-ko` can indicate something relating to, or being part of (river = tismo, river\u2019s life = tismoco tirsekemo).\n    *   `-l` acts as a modifier. (e.g. \u201ccol\u201d = iamis, \u201ccold\u201d = iamis`l`\n*   **Compounds:** Words are often combined. (e.g. \"butterfly with golden wings\" = veritmo oalupo fas)\n\n**3. Vocabulary & Parts of Speech:**\n*   **Nouns:**  Have been identified from the context\n*   **Verbs:**  Seem relatively simple in their conjugation. They don't seem to change a lot based on tense.\n*   **Adjectives:**  Placed after the nouns they modify.\n*   **Pronouns:** Louise, alol (father), it (seems to be a general pronoun like \"it\" or \"they\", or can function as a demonstrative pronoun, like \u201cthis\u201d)\n*   **Questions** Usually indicated by \"Soos\" at the beginning of the sentence and a question mark.\n\n**4. Grammar & Syntax:**\n*   **\"To be\" verb:**  The verb \"to be\" (is, are, was, were) is often *omitted*.  (e.g., \"The fish were dead\" often translates to \u201cRetmelmo oanen tik.\u201d) `tik` seems to indicate a state of being.\n*   **Negation:**  Typically uses \"kas\" (e.g.,  \"I do not know\" = \"It vur ver yal kas\").\n*   **Tense:** Tense isn't always explicitly marked. Context is key. `vem` seems to imply time, such as \u201con the second day\u201d (bir mizh iatakareme).\n*   **Conjunctions:** `sor` means \"and\". `kal` means \"but\".\n*  **\"That\" Clauses:** 'That' clauses are usually introduced by 'vus' (e.g., \"Some say that\" = \"Tikpo vus\")\n\n**5. Peculiarities:**\n*   There seems to be a creative element in forming words, nearly agglutinative.\n*   The language doesn't appear to be highly inflected; suffixes do the bulk of the work.\n\n\n\n\n**Important Notes:**\n\n*   This is all based on a limited dataset; more text would be needed for a truly accurate understanding.\n*   I\u2019ve made educated guesses based on patterns I've observed. There might be errors.\n*   The translation isn't always 1:1. I've tried to capture the *meaning* and the feel of the invented language, not necessarily a literal word-for-word conversion.\n\n\n\n\nI hope this is helpful. It was a really fun challenge! Let me know if you'd like me to refine anything or explore specific aspects of the language in more detail.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4311,
+      "completion_tokens": 1799,
+      "total_tokens": 6110,
+      "cost": 0.00063272,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00063272,
+        "upstream_inference_prompt_cost": 0.00034488,
+        "upstream_inference_completions_cost": 0.00028784
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

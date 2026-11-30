@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 3,
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2223,
+    "completion_tokens": 970,
+    "total_tokens": 3193,
+    "cost": 0.00033304,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00033304,
+      "upstream_inference_prompt_cost": 0.00017784,
+      "upstream_inference_completions_cost": 0.0001552
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00033304,
+  "seconds": 36.8,
+  "date": "2026-11-27 14:03:02",
+  "reply": "Okay, here are the translations of the sentences into the invented language, based on the patterns observed in the provided text.  I've followed this process:\n\n*   **Word Order:**  Subject-Object-Verb seems common, but flexibility exists, especially with adverbs/modifiers.  Important elements shift for emphasis.\n*   **Possession:** Use of \"qo\" to indicate possession after the noun.\n*   **Definite/Indefinite Articles:** No clear article system.  Context is key.\n*   **Prepositions:** Prepositions are often postpositions, following the noun.\n*   **Tense/Aspect:** Tense is often indicated by adverbs like \"kek\" (then) & \"birmizh\" (day), or by context.\n*  **Negation:** Use of \"yal kas\" to negate elements.\n\nHere are the translations:\n\n1.  Olga alolqo suta fas itqo bhumos.\n2.  It Olgaqo lalnaqo ril.\n3.  Liyimoqo sesmiqo fus.\n4.  Soos itqo tiladmico ren yal kas?\n5.  Soos tismo yal it?\n6.  Melismi rukmi kum bhumos.\n7.  It atakqo tesim.\n8.  It lalnaqo nemanqo ril.\n9.  Foyemo nis liyimoqo xeaworqo iazombos alik.\n10. Xeaworqo liyimoqo retmelqo xeaworqo fas.\n11. Vus vur iltmoqo demph tik.\n12. Vus vur oalulos gilwis tik.\n13. Tikpo xeaworqo xeakelmi yal kas.\n14. Ris xeait birmizeo xeayesirmi rar.\n15. It birmiqo tismoqo rar.\n16. It birmizh iatakavola, fissa vir.\n17. Birmico Olgaqo yos tik.\n18. It melismicqo redamoqo tik.\n19. Axeapinin rukmico oagiyar tik.\n20. It itqo suta fas\n21. Itq friendo kopakmoph vir.\n22. Ren sor tilladokgo rutwiqo vir.\n23. Vur it puvil bawa tik, femleta.\n24. Itqo tiladmico sesmizh lulqo fas.\n25. Akam oanalno tik, kal it laro fas.\n26. Gatal xearigumizh, lelri oadilos tutzor.\n27. It kek, xeawosqe demmiqo rar,\n28. Olgaqo lulmiqo demph fus.\n29. Rukmi xeayt xeayesirmi kum.\n30. Olga alolqo itqo gis.\n\n---\n\n**Rules of the Language (based on the text):**\n\n*   **Basic Word Order:** Relatively flexible, but tends towards Subject-Object-Verb. Modifiers often come before the word they modify; Adverbs can shift for emphasis.\n*   **Possession:**  Indicated with \"qo\" after the possessor: *Olgaqo* (Olga's).\n*   **Question Formation:** Questions often begin with \"Soos\".\n*   **Negation:** \"Yal kas\" means \"not\" or \"did not\".  It often follows the verb.\n*   **Tense/Aspect:** Primarily indicated by context or adverbs (e.g., *kek* - then, *birmizh* - on the day...).\n*   **Pronouns:** *It* is a flexible pronoun, used for he, she, it depending on context\n*   **Prepositions/Postpositions:** \"Nis\" is a common postposition, similar to 'near'.  \"Ko\" and \"qo\" are common suffixes indicating various connections.\n*   **Pluralization:**  No consistent plural marker, context likely determines plurality.\n*  **Compound Words** Many concepts are expressed through longer combined words.\n*   **Verb Conjugation:**  Appears minimal; tense is primarily indicated by adverbs.\n*   **Articles:** Absent.\n\n\n\n**Important Note:** This analysis is based on a limited dataset.  More text would be needed for a complete and accurate understanding of the language's rules.  I\u2019ve aimed for consistency with the patterns observed in the provided story.",
+  "response": {
+    "id": "gen-1795813346-ASOJCQLRcRZIvDRxcEVY",
+    "object": "chat.completion",
+    "created": 1795813346,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, here are the translations of the sentences into the invented language, based on the patterns observed in the provided text.  I've followed this process:\n\n*   **Word Order:**  Subject-Object-Verb seems common, but flexibility exists, especially with adverbs/modifiers.  Important elements shift for emphasis.\n*   **Possession:** Use of \"qo\" to indicate possession after the noun.\n*   **Definite/Indefinite Articles:** No clear article system.  Context is key.\n*   **Prepositions:** Prepositions are often postpositions, following the noun.\n*   **Tense/Aspect:** Tense is often indicated by adverbs like \"kek\" (then) & \"birmizh\" (day), or by context.\n*  **Negation:** Use of \"yal kas\" to negate elements.\n\nHere are the translations:\n\n1.  Olga alolqo suta fas itqo bhumos.\n2.  It Olgaqo lalnaqo ril.\n3.  Liyimoqo sesmiqo fus.\n4.  Soos itqo tiladmico ren yal kas?\n5.  Soos tismo yal it?\n6.  Melismi rukmi kum bhumos.\n7.  It atakqo tesim.\n8.  It lalnaqo nemanqo ril.\n9.  Foyemo nis liyimoqo xeaworqo iazombos alik.\n10. Xeaworqo liyimoqo retmelqo xeaworqo fas.\n11. Vus vur iltmoqo demph tik.\n12. Vus vur oalulos gilwis tik.\n13. Tikpo xeaworqo xeakelmi yal kas.\n14. Ris xeait birmizeo xeayesirmi rar.\n15. It birmiqo tismoqo rar.\n16. It birmizh iatakavola, fissa vir.\n17. Birmico Olgaqo yos tik.\n18. It melismicqo redamoqo tik.\n19. Axeapinin rukmico oagiyar tik.\n20. It itqo suta fas\n21. Itq friendo kopakmoph vir.\n22. Ren sor tilladokgo rutwiqo vir.\n23. Vur it puvil bawa tik, femleta.\n24. Itqo tiladmico sesmizh lulqo fas.\n25. Akam oanalno tik, kal it laro fas.\n26. Gatal xearigumizh, lelri oadilos tutzor.\n27. It kek, xeawosqe demmiqo rar,\n28. Olgaqo lulmiqo demph fus.\n29. Rukmi xeayt xeayesirmi kum.\n30. Olga alolqo itqo gis.\n\n---\n\n**Rules of the Language (based on the text):**\n\n*   **Basic Word Order:** Relatively flexible, but tends towards Subject-Object-Verb. Modifiers often come before the word they modify; Adverbs can shift for emphasis.\n*   **Possession:**  Indicated with \"qo\" after the possessor: *Olgaqo* (Olga's).\n*   **Question Formation:** Questions often begin with \"Soos\".\n*   **Negation:** \"Yal kas\" means \"not\" or \"did not\".  It often follows the verb.\n*   **Tense/Aspect:** Primarily indicated by context or adverbs (e.g., *kek* - then, *birmizh* - on the day...).\n*   **Pronouns:** *It* is a flexible pronoun, used for he, she, it depending on context\n*   **Prepositions/Postpositions:** \"Nis\" is a common postposition, similar to 'near'.  \"Ko\" and \"qo\" are common suffixes indicating various connections.\n*   **Pluralization:**  No consistent plural marker, context likely determines plurality.\n*  **Compound Words** Many concepts are expressed through longer combined words.\n*   **Verb Conjugation:**  Appears minimal; tense is primarily indicated by adverbs.\n*   **Articles:** Absent.\n\n\n\n**Important Note:** This analysis is based on a limited dataset.  More text would be needed for a complete and accurate understanding of the language's rules.  I\u2019ve aimed for consistency with the patterns observed in the provided story.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2223,
+      "completion_tokens": 970,
+      "total_tokens": 3193,
+      "cost": 0.00033304,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00033304,
+        "upstream_inference_prompt_cost": 0.00017784,
+        "upstream_inference_completions_cost": 0.0001552
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

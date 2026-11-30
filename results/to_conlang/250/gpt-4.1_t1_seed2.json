@@ -1,0 +1,96 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "openai/gpt-4.1",
+  "temperature": 1,
+  "seed": 2,
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "openai/gpt-4.1",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "openai"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1114,
+    "completion_tokens": 1936,
+    "total_tokens": 3050,
+    "cost": 0.017716,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.017716,
+      "upstream_inference_prompt_cost": 0.002228,
+      "upstream_inference_completions_cost": 0.015488
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.017716,
+  "seconds": 11.7,
+  "date": "2026-11-27 14:00:50",
+  "reply": "Let\u2019s analyze and translate your sentences, item by item, and then explain the rules seen in the invented language.\n\n---\n\n### 1. The house was found by the farmer.\n\nFrom:  \n- \u201cA letter was found near the church.\u201d \u2192 \"foyemo nis kesar tik.\"\n- Passive: Pattern is [object] [location] [verb passive] [\"tik\"].\n\n\"House\" = dem (\"the king\u2019s house\" = semmico demqo fus)\n\"Farmer\" = rom\n\"Found\" = foyemo (was found)\n\"by\" is not explicit, but agent can be added at start or end.\n\n**Invented:** Dem foyemo rom tik.\n\n---\n\n### 2. Can the old man see the mountain?\n\nFrom:  \n- \u201cCan she find the road in winter?\u201d \u2192 \"Soos it fafozh datmiqo kesar rapo?\"\n- \u201cman\u201d = yos, \u201cold\u201d = yirilatmiqo, \u201cmountain\u201d = oadil\n\nSo, \"Can [the old man] see [the mountain]?\"\n\"See\" = laro\n\n**Invented:** Soos yirilatmiqo yos laro oadil rapo?\n\n---\n\n### 3. She wrote her mother a letter.\n\nFrom:\n- \u201cIt was written by her brother.\u201d \u2192 \"Adosik itqo nanruk.\"\n- Letter = lalna, mother = avono, write = nanru\n- \u201cShe (did action)\u201d = [Subject] [verb + tense marker] [object]. Recipient is sometimes \"-ph\" ending.\n\n**Invented:** It nanruqo avonoph lalna.\n\n---\n\n### 4. The father made her go to the town.\n\nFrom:\n- Making someone do = \"It kek zanaerg itph...\"  (\"He made her learn...\")\n- Father = alol, to go = vir, her = itph, to the town = galotbi\n\n\u201c[Father] made [her] [go] [to the town]\u201d\n\"make someone do\" = kek [verb infinitive][object/recipient-\u2018ph\u2019 (her)] [other elements] [final object]\n\n**Invented:** Alol kek vir itph galotbi.\n\n---\n\n### 5. The man opened the church.\n\nFrom:\n- \u201cThat key opened the king\u2019s house, he said.\u201d \u2192 \"It vus lul semmico demqo fus, ril.\"\n- Man = yos, church = kesar, open = lul\n\n**Invented:** Yosmo lulqo kesar.\n\n---\n\n### 6. The farmer lives in a small village near the river.\n\nFrom:  \n- \u201c...in a small village by the river\u201d = \"lukzh oadek tismo winhak rurdi\"\n- Farmer = rom\n- Lives = rigumizh (lived), so rigumizho for \u201clives\u201d\n\n**Invented:** Rom rigumizho lukzh oadek tismo winhak rurdi.\n\n---\n\n### 7. The king's house is on the hill.\n\nFrom:  \n- \u201cthe king\u2019s house\u201d = semmico demqo fus\n- \u201con the hill\u201d = iamis (the hills/cold?); likely \"xeakelmi\" (hills); 'on' can be \"ia\" or \"bi\" or as locative ending.\n\n*Let\u2019s pick \"on the hill\" = \"xeakelmi\"\n\n**Invented:** Semmico demqo fus xeakelmi tik.\n\n---\n\n### 8. The woman who lives near the church is a good friend.\n\nFrom:\n- Relative clauses use \"who/that\" = yos (for 'who'), or \"ver\" (who), from \"a tall man who knew...\"\n- \"good friend\" = lamamqo (place), anuna (friend), oalulos (good)\n\n\"bemen\" = woman  \n\"who lives near the church\": \"rigumizh nis kesar\"  \n\"is a good friend\" = oalulos anuna tik\n\n**Invented:** Bemen rigumizho nis kesar oalulos anuna tik.\n\n---\n\n### 9. The hills are cold in the winter, and the roads are long.\n\nFrom:\n- \"the hills were cold\" = xeakelmi iamis tik\n- \"the roads were long\" = datmi iafel tik\n- \"in the winter\" = kesar rapo / iabuginrer (first year of the long winter)\n- In the winter = \"kesar rapo\" (from Q8)\n\n**Invented:** Xeakelmi iamis kesar rapo tik, kal datmi iafel tik.\n\n---\n\n### 10. Her brother has a key, but she has the letter.\n\nFrom:\n- \"Had\" = anunaqo, oamis (has/cold)\n- Her brother = adosik\n- Key = yipok\n- Letter = lalna, has = ren\n- \"But\" = kal\n\n**Invented:** Adosik yipok ren, kal it lalna ren.\n\n---\n\n### 11. On the first day, they came to the second town.\n\nFrom:\n- \u201cOn the fourth day they found her a friend...\u201d = \"It birmizh iatakalale...\"\n- \u201cat the second light of the morning\u201d = \"pekfamizh iatakareme...\"\n- \u201cthey came to the town\u201d = \"wiknamoph vir\"\n\n- Day = birmizh (fourth day), so \"first day\" is iabuginrer\n- They = xeait, came = vir, town = galotbi, \"second\" = iatakareme, so second town = galotbime\n\n**Invented:** Xeait iabuginrer galotbime vir.\n\n---\n\n### 12. He said that it was very cold.\n\nFrom:\n- \"He said that X\" = \"vus [statement] ril\"\n- Very cold = rikim oageslan tik\n- He = it\n\n**Invented:** It vus rikim oageslan tik ril.\n\n---\n\n### 13. This is a good word, but that is not the name.\n\nFrom:\n- \"This is the woman\" = \"it fak bemenmi tik\"\n- \"but\" = kal\n- \"Not the name\" = kas at the end, name = kosi\n\n\"word\" = har (from \u2018did not speak a word\u2019)\n\"this/that\" = it/fus\n\"not\" = kas\n\n**Invented:** It fak oalulos har tik, kal fus kas kosi.\n\n---\n\n### 14. One can see the world from the mountain.\n\nFrom:\n- \"One can [verb]\" = \"ris [verb]\", as in \"One morning\" = \"lalna ris\"\n- \"world\" = laro\n- \"see\" = fafozh\n- \"from the mountain\" - location markers use \"ia\"/\"bi\" or locative endings\n- Mountain = oadil\n\n**Invented:** Ris fafozh laro oadil bi.\n\n---\n\n### 15. The fourth morning was cold, and they left the town.\n\nFrom:\n- \"Fourth\" = birmizh\n- \"Morning\" = lalna\n- \"Was cold\" = iamis tik\n- \"They left at the second light of the morning\" = \"Xeait dokmoco pekfamizh iatakareme tata.\"\n- \"They left\" = tata\n\n**Invented:** Birmizh lalna iamis tik, kal xeait galotbi tata.\n\n---\n\n## Language Rules Observed\n\n1. **Word Order:** Subject-Verb-Object (SVO), but sometimes subject and object are fused, or omitted if understood.\n2. **Tense/Aspect Marking:** Verbs often end in \"-qo\" or \"-mi\" for past, \"-ho\"/\"-zo\" for present, and \"-ko\" for future?\n3. **Agent Marking/Passive:** Passive sentences mark subject, often with agent after verb or at sentence end.\n4. **Possessive/Genitive:** Possessor prefixes (e.g., \u201csemmi-\u201d is king\u2019s, \"adosik\" is brother, \"lalna\" is letter).\n5. **Questions:** Insert \"soos\" at start, change verb form, add \"rapo\" at end.\n6. **Relative Clauses:** Use verb+subject directly; \"who\" = yos/ver/mico.\n7. **Adjectives:** Often follow nouns (e.g., \"oalulos anuna\" = good friend).\n8. **Conjunctions:** \"kal\" = \"but/and\".\n9. **Prepositions/Locations:** Use noun + location marker (bi/ia/noun ending).\n10. **Negation:** \"kas\" at the end of the verb phrase.\n11. **Articles:** None; definite-ness by context.\n12. **Pronouns:** \"it\" (he/she), \u201cxeait\u201d (they), person marking attached as \"-ph\" (her/his).\n13. **Numbers/Quantifiers:** \u201cris\u201d (one/some), ordinal prefixes (\u201ciabugi-\u201d = first, \u201cbirmizh\u201d = fourth, etc.)\n14. **Indirect Object:** -ph suffix.\n15. **To have:** \"[Noun] [object] ren\"\n\n---",
+  "response": {
+    "id": "gen-1795813238-LdNhkyxwd4rVrBFFL68u",
+    "object": "chat.completion",
+    "created": 1795813238,
+    "model": "openai/gpt-4.1",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Let\u2019s analyze and translate your sentences, item by item, and then explain the rules seen in the invented language.\n\n---\n\n### 1. The house was found by the farmer.\n\nFrom:  \n- \u201cA letter was found near the church.\u201d \u2192 \"foyemo nis kesar tik.\"\n- Passive: Pattern is [object] [location] [verb passive] [\"tik\"].\n\n\"House\" = dem (\"the king\u2019s house\" = semmico demqo fus)\n\"Farmer\" = rom\n\"Found\" = foyemo (was found)\n\"by\" is not explicit, but agent can be added at start or end.\n\n**Invented:** Dem foyemo rom tik.\n\n---\n\n### 2. Can the old man see the mountain?\n\nFrom:  \n- \u201cCan she find the road in winter?\u201d \u2192 \"Soos it fafozh datmiqo kesar rapo?\"\n- \u201cman\u201d = yos, \u201cold\u201d = yirilatmiqo, \u201cmountain\u201d = oadil\n\nSo, \"Can [the old man] see [the mountain]?\"\n\"See\" = laro\n\n**Invented:** Soos yirilatmiqo yos laro oadil rapo?\n\n---\n\n### 3. She wrote her mother a letter.\n\nFrom:\n- \u201cIt was written by her brother.\u201d \u2192 \"Adosik itqo nanruk.\"\n- Letter = lalna, mother = avono, write = nanru\n- \u201cShe (did action)\u201d = [Subject] [verb + tense marker] [object]. Recipient is sometimes \"-ph\" ending.\n\n**Invented:** It nanruqo avonoph lalna.\n\n---\n\n### 4. The father made her go to the town.\n\nFrom:\n- Making someone do = \"It kek zanaerg itph...\"  (\"He made her learn...\")\n- Father = alol, to go = vir, her = itph, to the town = galotbi\n\n\u201c[Father] made [her] [go] [to the town]\u201d\n\"make someone do\" = kek [verb infinitive][object/recipient-\u2018ph\u2019 (her)] [other elements] [final object]\n\n**Invented:** Alol kek vir itph galotbi.\n\n---\n\n### 5. The man opened the church.\n\nFrom:\n- \u201cThat key opened the king\u2019s house, he said.\u201d \u2192 \"It vus lul semmico demqo fus, ril.\"\n- Man = yos, church = kesar, open = lul\n\n**Invented:** Yosmo lulqo kesar.\n\n---\n\n### 6. The farmer lives in a small village near the river.\n\nFrom:  \n- \u201c...in a small village by the river\u201d = \"lukzh oadek tismo winhak rurdi\"\n- Farmer = rom\n- Lives = rigumizh (lived), so rigumizho for \u201clives\u201d\n\n**Invented:** Rom rigumizho lukzh oadek tismo winhak rurdi.\n\n---\n\n### 7. The king's house is on the hill.\n\nFrom:  \n- \u201cthe king\u2019s house\u201d = semmico demqo fus\n- \u201con the hill\u201d = iamis (the hills/cold?); likely \"xeakelmi\" (hills); 'on' can be \"ia\" or \"bi\" or as locative ending.\n\n*Let\u2019s pick \"on the hill\" = \"xeakelmi\"\n\n**Invented:** Semmico demqo fus xeakelmi tik.\n\n---\n\n### 8. The woman who lives near the church is a good friend.\n\nFrom:\n- Relative clauses use \"who/that\" = yos (for 'who'), or \"ver\" (who), from \"a tall man who knew...\"\n- \"good friend\" = lamamqo (place), anuna (friend), oalulos (good)\n\n\"bemen\" = woman  \n\"who lives near the church\": \"rigumizh nis kesar\"  \n\"is a good friend\" = oalulos anuna tik\n\n**Invented:** Bemen rigumizho nis kesar oalulos anuna tik.\n\n---\n\n### 9. The hills are cold in the winter, and the roads are long.\n\nFrom:\n- \"the hills were cold\" = xeakelmi iamis tik\n- \"the roads were long\" = datmi iafel tik\n- \"in the winter\" = kesar rapo / iabuginrer (first year of the long winter)\n- In the winter = \"kesar rapo\" (from Q8)\n\n**Invented:** Xeakelmi iamis kesar rapo tik, kal datmi iafel tik.\n\n---\n\n### 10. Her brother has a key, but she has the letter.\n\nFrom:\n- \"Had\" = anunaqo, oamis (has/cold)\n- Her brother = adosik\n- Key = yipok\n- Letter = lalna, has = ren\n- \"But\" = kal\n\n**Invented:** Adosik yipok ren, kal it lalna ren.\n\n---\n\n### 11. On the first day, they came to the second town.\n\nFrom:\n- \u201cOn the fourth day they found her a friend...\u201d = \"It birmizh iatakalale...\"\n- \u201cat the second light of the morning\u201d = \"pekfamizh iatakareme...\"\n- \u201cthey came to the town\u201d = \"wiknamoph vir\"\n\n- Day = birmizh (fourth day), so \"first day\" is iabuginrer\n- They = xeait, came = vir, town = galotbi, \"second\" = iatakareme, so second town = galotbime\n\n**Invented:** Xeait iabuginrer galotbime vir.\n\n---\n\n### 12. He said that it was very cold.\n\nFrom:\n- \"He said that X\" = \"vus [statement] ril\"\n- Very cold = rikim oageslan tik\n- He = it\n\n**Invented:** It vus rikim oageslan tik ril.\n\n---\n\n### 13. This is a good word, but that is not the name.\n\nFrom:\n- \"This is the woman\" = \"it fak bemenmi tik\"\n- \"but\" = kal\n- \"Not the name\" = kas at the end, name = kosi\n\n\"word\" = har (from \u2018did not speak a word\u2019)\n\"this/that\" = it/fus\n\"not\" = kas\n\n**Invented:** It fak oalulos har tik, kal fus kas kosi.\n\n---\n\n### 14. One can see the world from the mountain.\n\nFrom:\n- \"One can [verb]\" = \"ris [verb]\", as in \"One morning\" = \"lalna ris\"\n- \"world\" = laro\n- \"see\" = fafozh\n- \"from the mountain\" - location markers use \"ia\"/\"bi\" or locative endings\n- Mountain = oadil\n\n**Invented:** Ris fafozh laro oadil bi.\n\n---\n\n### 15. The fourth morning was cold, and they left the town.\n\nFrom:\n- \"Fourth\" = birmizh\n- \"Morning\" = lalna\n- \"Was cold\" = iamis tik\n- \"They left at the second light of the morning\" = \"Xeait dokmoco pekfamizh iatakareme tata.\"\n- \"They left\" = tata\n\n**Invented:** Birmizh lalna iamis tik, kal xeait galotbi tata.\n\n---\n\n## Language Rules Observed\n\n1. **Word Order:** Subject-Verb-Object (SVO), but sometimes subject and object are fused, or omitted if understood.\n2. **Tense/Aspect Marking:** Verbs often end in \"-qo\" or \"-mi\" for past, \"-ho\"/\"-zo\" for present, and \"-ko\" for future?\n3. **Agent Marking/Passive:** Passive sentences mark subject, often with agent after verb or at sentence end.\n4. **Possessive/Genitive:** Possessor prefixes (e.g., \u201csemmi-\u201d is king\u2019s, \"adosik\" is brother, \"lalna\" is letter).\n5. **Questions:** Insert \"soos\" at start, change verb form, add \"rapo\" at end.\n6. **Relative Clauses:** Use verb+subject directly; \"who\" = yos/ver/mico.\n7. **Adjectives:** Often follow nouns (e.g., \"oalulos anuna\" = good friend).\n8. **Conjunctions:** \"kal\" = \"but/and\".\n9. **Prepositions/Locations:** Use noun + location marker (bi/ia/noun ending).\n10. **Negation:** \"kas\" at the end of the verb phrase.\n11. **Articles:** None; definite-ness by context.\n12. **Pronouns:** \"it\" (he/she), \u201cxeait\u201d (they), person marking attached as \"-ph\" (her/his).\n13. **Numbers/Quantifiers:** \u201cris\u201d (one/some), ordinal prefixes (\u201ciabugi-\u201d = first, \u201cbirmizh\u201d = fourth, etc.)\n14. **Indirect Object:** -ph suffix.\n15. **To have:** \"[Noun] [object] ren\"\n\n---",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1114,
+      "completion_tokens": 1936,
+      "total_tokens": 3050,
+      "cost": 0.017716,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.017716,
+        "upstream_inference_prompt_cost": 0.002228,
+        "upstream_inference_completions_cost": 0.015488
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

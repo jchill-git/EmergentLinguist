@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 3,
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4497,
+    "completion_tokens": 1046,
+    "total_tokens": 5543,
+    "cost": 0.00052712,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00052712,
+      "upstream_inference_prompt_cost": 0.00035976,
+      "upstream_inference_completions_cost": 0.00016736
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00052712,
+  "seconds": 48.5,
+  "date": "2026-11-27 13:58:53",
+  "reply": "## Translations of Sentences\n\nHere are the translations of the provided sentences into English, based on the patterns observed in the Rosetta Stone text:\n\n1. The river is small.\n2. Maria taught the song to the children.\n3. Is the river deep?\n4. The woodsman made a gift.\n5. Louise liked the dwarf\u2019s face.\n6. Then the people remembered the music.\n7. The road is long.\n8. The village is shy not weak.\n9. I do not know the old friend.\n10. Louise left in the morning.\n11. The dwarf came from the mountain.\n12. It is a child\u2019s name.\n13. The summer gave light.\n14. On the second day it was cool.\n15. The morning was cold.\n16. That butterfly is golden.\n17. That was the old song. \n18. One cannot trust a widow\u2019s word.\n19. One does not forget a gift.\n20. She gave the old woman a cup of tea.\n21. The inn was full.\n22. It is a village near the river.\n23. The tiger lay on the rock.\n24. The farmers came for the fish.\n25. The wind was high in the hills.\n26. Her mother was kind.\n27. The widow's hands were cold.\n28. The dwarf made a gift for the chair.\n29. The tiger's eyes were golden.\n30. For many years the people liked the music.\n31. The butterfly flew ahead.\n32. The girl came from the forest.\n33. The rock was made by those hands.\n34. The child gave a gift to the honey.\n35. Is the tiger coming for the fish?\n36. Is the woodsman going to the top?\n37. The child's hand is burning.\n38. The song is for the oldest woman.\n39. The girl learned the old song.\n40. Its light is a sign of the river.\n41. The farmers trusted.\n42. Each stone has a name.\n43. The mine is deep, and it is cold within.\n44. The tiger's face is golden.\n45. The dwarf did not speak.\n46. The people will speak of the story.\n47. It is morning when the village leaves.\n48. Child, raise your hand.\n49. The people spoke for many years.\n50. Its old mountain summer.\n51. The stone is high.\n52. The people forgot the old music, but not the dwarf.\n53. The marble made a chair in the middle.\n54. Louise is the daughter of the woodsman.\n55. It is the people\u2019s time.\n56. The tea was full of honey.\n57. The witch made a gift for the tiger.\n58. The people remembered the old song.\n59. Who will take the village down?\n60. The wind fell over the rock.\n\n## Language Rules (Observations)\n\nHere's a breakdown of the apparent rules of this invented language, assembled from the provided text:\n\n*   **Word Order:** The language seems to be fairly flexible, but general structure leans towards Subject-Object-Verb, (SOV) or modifiers generally *precede* the noun. Phrases are not necessarily aligned to English phrasing.\n*   **Nouns:**  Nouns seem to have suffixes that denote qualities or belongigns. (ie: \"itelmico\" -> of the mountain).\n*   **Verbs:** Verbs have suffixes too to denote tense. (ie: \"rar\" often at the end means \"going\" or \"doing\")\n*   **Adjectives:** Appear before the noun they modify. (\"oalon\" meaning \u201cold\u201d appears before nouns like \"telmico.\")\n*   **Prepositions:**  Prepositions are often incorporated into noun endings or are implied. (\"lukmoph\" is near the village)\n*   **Pronouns:** Pronouns are often dropped where context makes it clear.\n*   **Questions:** Questions often begin with \"Soos\" meaning \u201cDo/Is\u201d.\n*   **Negation:** \"Yal kas\u201c usually means \u201cnot\u201d.\n*   **Possession:** Possession is indicated by appending suffixes, or placing nouns together. (\"Louiseqo suta\" - Louise's Cup.)\n*  **Repetition & Emphasis:** Often, words are repeated for emphasis.\n\n**Important Note:** This analysis is based on a limited parallel corpus. More text would be needed to confirm these rules rigorously and uncover more nuanced aspects of the language's grammar and vocabulary.",
+  "response": {
+    "id": "gen-1795813085-mCvdHaV85frEdgWqLM9v",
+    "object": "chat.completion",
+    "created": 1795813085,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## Translations of Sentences\n\nHere are the translations of the provided sentences into English, based on the patterns observed in the Rosetta Stone text:\n\n1. The river is small.\n2. Maria taught the song to the children.\n3. Is the river deep?\n4. The woodsman made a gift.\n5. Louise liked the dwarf\u2019s face.\n6. Then the people remembered the music.\n7. The road is long.\n8. The village is shy not weak.\n9. I do not know the old friend.\n10. Louise left in the morning.\n11. The dwarf came from the mountain.\n12. It is a child\u2019s name.\n13. The summer gave light.\n14. On the second day it was cool.\n15. The morning was cold.\n16. That butterfly is golden.\n17. That was the old song. \n18. One cannot trust a widow\u2019s word.\n19. One does not forget a gift.\n20. She gave the old woman a cup of tea.\n21. The inn was full.\n22. It is a village near the river.\n23. The tiger lay on the rock.\n24. The farmers came for the fish.\n25. The wind was high in the hills.\n26. Her mother was kind.\n27. The widow's hands were cold.\n28. The dwarf made a gift for the chair.\n29. The tiger's eyes were golden.\n30. For many years the people liked the music.\n31. The butterfly flew ahead.\n32. The girl came from the forest.\n33. The rock was made by those hands.\n34. The child gave a gift to the honey.\n35. Is the tiger coming for the fish?\n36. Is the woodsman going to the top?\n37. The child's hand is burning.\n38. The song is for the oldest woman.\n39. The girl learned the old song.\n40. Its light is a sign of the river.\n41. The farmers trusted.\n42. Each stone has a name.\n43. The mine is deep, and it is cold within.\n44. The tiger's face is golden.\n45. The dwarf did not speak.\n46. The people will speak of the story.\n47. It is morning when the village leaves.\n48. Child, raise your hand.\n49. The people spoke for many years.\n50. Its old mountain summer.\n51. The stone is high.\n52. The people forgot the old music, but not the dwarf.\n53. The marble made a chair in the middle.\n54. Louise is the daughter of the woodsman.\n55. It is the people\u2019s time.\n56. The tea was full of honey.\n57. The witch made a gift for the tiger.\n58. The people remembered the old song.\n59. Who will take the village down?\n60. The wind fell over the rock.\n\n## Language Rules (Observations)\n\nHere's a breakdown of the apparent rules of this invented language, assembled from the provided text:\n\n*   **Word Order:** The language seems to be fairly flexible, but general structure leans towards Subject-Object-Verb, (SOV) or modifiers generally *precede* the noun. Phrases are not necessarily aligned to English phrasing.\n*   **Nouns:**  Nouns seem to have suffixes that denote qualities or belongigns. (ie: \"itelmico\" -> of the mountain).\n*   **Verbs:** Verbs have suffixes too to denote tense. (ie: \"rar\" often at the end means \"going\" or \"doing\")\n*   **Adjectives:** Appear before the noun they modify. (\"oalon\" meaning \u201cold\u201d appears before nouns like \"telmico.\")\n*   **Prepositions:**  Prepositions are often incorporated into noun endings or are implied. (\"lukmoph\" is near the village)\n*   **Pronouns:** Pronouns are often dropped where context makes it clear.\n*   **Questions:** Questions often begin with \"Soos\" meaning \u201cDo/Is\u201d.\n*   **Negation:** \"Yal kas\u201c usually means \u201cnot\u201d.\n*   **Possession:** Possession is indicated by appending suffixes, or placing nouns together. (\"Louiseqo suta\" - Louise's Cup.)\n*  **Repetition & Emphasis:** Often, words are repeated for emphasis.\n\n**Important Note:** This analysis is based on a limited parallel corpus. More text would be needed to confirm these rules rigorously and uncover more nuanced aspects of the language's grammar and vocabulary.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4497,
+      "completion_tokens": 1046,
+      "total_tokens": 5543,
+      "cost": 0.00052712,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00052712,
+        "upstream_inference_prompt_cost": 0.00035976,
+        "upstream_inference_completions_cost": 0.00016736
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

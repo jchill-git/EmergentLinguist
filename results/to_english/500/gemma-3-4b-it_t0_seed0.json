@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 0,
+  "seed": 0,
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2326,
+    "completion_tokens": 1215,
+    "total_tokens": 3541,
+    "cost": 0.0002378,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002378,
+      "upstream_inference_prompt_cost": 0.0001163,
+      "upstream_inference_completions_cost": 0.0001215
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0002378,
+  "seconds": 19.8,
+  "date": "2026-11-27 13:55:18",
+  "reply": "Okay, let\u2019s break down this invented language and then translate the final sentences.\n\n**Language Rules (Based on the Provided Text)**\n\nHere\u2019s a breakdown of the rules I\u2019ve observed, keeping in mind this is based on a limited sample:\n\n*   **Word Order:** Generally Subject-Object-Verb (SOV). However, it\u2019s flexible, and emphasis can shift the order.\n*   **Suffixes:**  Suffixes are *crucial* for grammatical function.\n    *   `-qo` seems to be a common plural marker.\n    *   `-zh` often indicates past tense or completed action.\n    *   `-mi` seems to indicate possession or belonging (e.g., \u201cOlgaqo\u201d \u2013 Olga\u2019s).\n    *   `-tik` seems to be a general marker of affirmation or existence (like \u201cis\u201d or \u201cthere is\u201d).\n    *   `-mos` seems to be a marker of location (e.g., \u201cmaweqo\u201d \u2013 in the valley).\n*   **Verbs:** Verbs are often incorporated into nouns.  \u201cIt\u201d seems to be a general verb form, meaning \u201cto be\u201d or \u201cto do.\u201d  Tense is indicated by suffixes.\n*   **Pronouns:** \u201cIt\u201d is a very versatile pronoun \u2013 it can mean \u201che,\u201d \u201cshe,\u201d \u201cthey,\u201d \u201cthis,\u201d \u201cthat,\u201d etc. Context is key. \u201cOlga\u201d is a proper noun.\n*   **Adjectives:** Adjectives typically precede the nouns they modify.\n*   **Particles:** \u201cSoos\u201d (like \u201cthen\u201d) and \u201cVur\u201d (like \u201cnow\u201d) are used as discourse markers.\n*   **\u201cRil\u201d:**  This seems to be a general marker of statement or declaration.  It\u2019s like saying \u201csaid\u201d or \u201cit is.\u201d\n*   **\u201cTik\u201d:**  Frequently used to indicate a question or affirmation.\n\n**Translations of the Final Sentences**\n\nNow, let\u2019s translate the final 30 sentences:\n\n1.  Hityami alolqo suta fas maweqo bhumos.  (Olga looked at the valley in the morning.)\n2.  It itqo lalnaqo bhunanruk. (It was a letter.)\n3.  Bemenmi ialon sesmiqo fus. (An old woman gave her a cup of tea.)\n4.  Soos rakgamo taklumoqo laro? (Then did you see it?)\n5.  Soos tismo oafel tik? (Then did it leave?)\n6.  Melismi kummoqo ruk zana. (The falcon was a good friend.)\n7.  Yosmo atakqo tesim. (He raised his hand.)\n8.  It lalnamoqo puros. (It was the wizard\u2019s.)\n9.  Foyemo nis rurdi bemenmi yesirqo iadek ren. (Near the church, an old woman gave her a word of gratitude.)\n10. Liyimozh xeawormi retmelqo oazombos ren. (The road led to a valley with a tiger.)\n11. Fak udem tik. (It came.)\n12. Vus lamam oalulos tik kas. (Now it is well.)\n13. Tikpo xeawor telmiqo laro roske kas. (Some wizards came to the valley.)\n14. Ris innmoko kelmiqo iatakavola laro roske. (A wizard came to the inn.)\n15. It tismo kut birmizh iatakareme rar. (The house was at the end of the second day.)\n16. Xeait birmizh iatakamigis, innmoph vir. (They came to the inn, and they went to the island.)\n17. Hityami iatakalale iadilos tik. (Olga reached the house.)\n18. It melismico reda tik. (It was seen.)\n19. Rukmico xeapininmo oagiyar tik. (His eyes were full of tears.)\n20. It dokmozh xeaitqo sutaqo bhumos. (On the fourth morning, Olga reached the house.)\n21. Ununa kopakzh rurdi. (A small island.)\n22. Taklumo sor tilladokmi fissamozh tik. (The falcon was covered in soot.)\n23. Vur it oabawa tik femleta. (Now it is well, I hope.)\n24. Rakgamo lulgo sesqo iadek ren. (A word of gratitude was given.)\n25. Akam oanalno tik, kal it xeawormiph har. (Her voice was shy, but she gave him a look.)\n26. Gatal wak vir, lelrimi ialon iageslan kazo. (When it grew old, it became a falconer.)\n27. Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar. (The valley was on fire, and the wizard came to the island.)\n28. Lulmiqo ren hityami demmiqo fus. (Olga left the house and followed the river.)\n29. Rukmi kar rigu, xeakelmi retu kum. (Each morning the falcon flew over the farms.)\n30. Alol hityamiqo yipok. (Her father was near the church.)\n\n---\n\nDo you want me to elaborate on any of these rules or translations, or perhaps create more sentences for you to translate?",
+  "response": {
+    "id": "gen-1795812898-dIwGsaaZHX5xHrMCe7vX",
+    "object": "chat.completion",
+    "created": 1795812898,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let\u2019s break down this invented language and then translate the final sentences.\n\n**Language Rules (Based on the Provided Text)**\n\nHere\u2019s a breakdown of the rules I\u2019ve observed, keeping in mind this is based on a limited sample:\n\n*   **Word Order:** Generally Subject-Object-Verb (SOV). However, it\u2019s flexible, and emphasis can shift the order.\n*   **Suffixes:**  Suffixes are *crucial* for grammatical function.\n    *   `-qo` seems to be a common plural marker.\n    *   `-zh` often indicates past tense or completed action.\n    *   `-mi` seems to indicate possession or belonging (e.g., \u201cOlgaqo\u201d \u2013 Olga\u2019s).\n    *   `-tik` seems to be a general marker of affirmation or existence (like \u201cis\u201d or \u201cthere is\u201d).\n    *   `-mos` seems to be a marker of location (e.g., \u201cmaweqo\u201d \u2013 in the valley).\n*   **Verbs:** Verbs are often incorporated into nouns.  \u201cIt\u201d seems to be a general verb form, meaning \u201cto be\u201d or \u201cto do.\u201d  Tense is indicated by suffixes.\n*   **Pronouns:** \u201cIt\u201d is a very versatile pronoun \u2013 it can mean \u201che,\u201d \u201cshe,\u201d \u201cthey,\u201d \u201cthis,\u201d \u201cthat,\u201d etc. Context is key. \u201cOlga\u201d is a proper noun.\n*   **Adjectives:** Adjectives typically precede the nouns they modify.\n*   **Particles:** \u201cSoos\u201d (like \u201cthen\u201d) and \u201cVur\u201d (like \u201cnow\u201d) are used as discourse markers.\n*   **\u201cRil\u201d:**  This seems to be a general marker of statement or declaration.  It\u2019s like saying \u201csaid\u201d or \u201cit is.\u201d\n*   **\u201cTik\u201d:**  Frequently used to indicate a question or affirmation.\n\n**Translations of the Final Sentences**\n\nNow, let\u2019s translate the final 30 sentences:\n\n1.  Hityami alolqo suta fas maweqo bhumos.  (Olga looked at the valley in the morning.)\n2.  It itqo lalnaqo bhunanruk. (It was a letter.)\n3.  Bemenmi ialon sesmiqo fus. (An old woman gave her a cup of tea.)\n4.  Soos rakgamo taklumoqo laro? (Then did you see it?)\n5.  Soos tismo oafel tik? (Then did it leave?)\n6.  Melismi kummoqo ruk zana. (The falcon was a good friend.)\n7.  Yosmo atakqo tesim. (He raised his hand.)\n8.  It lalnamoqo puros. (It was the wizard\u2019s.)\n9.  Foyemo nis rurdi bemenmi yesirqo iadek ren. (Near the church, an old woman gave her a word of gratitude.)\n10. Liyimozh xeawormi retmelqo oazombos ren. (The road led to a valley with a tiger.)\n11. Fak udem tik. (It came.)\n12. Vus lamam oalulos tik kas. (Now it is well.)\n13. Tikpo xeawor telmiqo laro roske kas. (Some wizards came to the valley.)\n14. Ris innmoko kelmiqo iatakavola laro roske. (A wizard came to the inn.)\n15. It tismo kut birmizh iatakareme rar. (The house was at the end of the second day.)\n16. Xeait birmizh iatakamigis, innmoph vir. (They came to the inn, and they went to the island.)\n17. Hityami iatakalale iadilos tik. (Olga reached the house.)\n18. It melismico reda tik. (It was seen.)\n19. Rukmico xeapininmo oagiyar tik. (His eyes were full of tears.)\n20. It dokmozh xeaitqo sutaqo bhumos. (On the fourth morning, Olga reached the house.)\n21. Ununa kopakzh rurdi. (A small island.)\n22. Taklumo sor tilladokmi fissamozh tik. (The falcon was covered in soot.)\n23. Vur it oabawa tik femleta. (Now it is well, I hope.)\n24. Rakgamo lulgo sesqo iadek ren. (A word of gratitude was given.)\n25. Akam oanalno tik, kal it xeawormiph har. (Her voice was shy, but she gave him a look.)\n26. Gatal wak vir, lelrimi ialon iageslan kazo. (When it grew old, it became a falconer.)\n27. Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar. (The valley was on fire, and the wizard came to the island.)\n28. Lulmiqo ren hityami demmiqo fus. (Olga left the house and followed the river.)\n29. Rukmi kar rigu, xeakelmi retu kum. (Each morning the falcon flew over the farms.)\n30. Alol hityamiqo yipok. (Her father was near the church.)\n\n---\n\nDo you want me to elaborate on any of these rules or translations, or perhaps create more sentences for you to translate?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2326,
+      "completion_tokens": 1215,
+      "total_tokens": 3541,
+      "cost": 0.0002378,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002378,
+        "upstream_inference_prompt_cost": 0.0001163,
+        "upstream_inference_completions_cost": 0.0001215
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

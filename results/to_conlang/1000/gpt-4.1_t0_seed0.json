@@ -1,0 +1,96 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "openai/gpt-4.1",
+  "temperature": 0,
+  "seed": 0,
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "openai/gpt-4.1",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "openai"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3987,
+    "completion_tokens": 2460,
+    "total_tokens": 6447,
+    "cost": 0.027654,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.027654,
+      "upstream_inference_prompt_cost": 0.007974,
+      "upstream_inference_completions_cost": 0.01968
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.027654,
+  "seconds": 14.5,
+  "date": "2026-11-27 14:05:21",
+  "reply": "Let's tackle the translation step by step. First, I'll translate the 60 sentences, then I'll summarize the rules and patterns I've deduced from the parallel text.\n\n---\n\n### 1. The river is cold in the morning.\n**Invented:** Tismo iamis dokmi tik.\n\n---\n\n### 2. The song was taught to the children by Maria.\n**Invented:** Maria xearakgamoph tasmiqo bhupalan tik.\n\n---\n\n### 3. Is the river deep?\n**Invented:** Tismo oapilfor tik?\n\n---\n\n### 4. The woodsman made his mother a chair.\n**Invented:** Nowarla ianenqo yuwizh zana.\n\n---\n\n### 5. Louise played the dwarf a song.\n**Invented:** Louise bekmoph tasmiqo tusbon.\n\n---\n\n### 6. The king made the people learn the language.\n**Invented:** Semmi xeawormiph kidoryaqo kosi zana.\n\n---\n\n### 7. The farmer burned the chair.\n**Invented:** Xearommo yuwizh puros.\n\n---\n\n### 8. The girl who lives in the village is shy.\n**Invented:** Hitya lukmozh buka oanalno tik.\n\n---\n\n### 9. The man that I know is the king's friend.\n**Invented:** Nuna vur ver semmico nuna tik.\n\n---\n\n### 10. Louise is a good girl.\n**Invented:** Louise hitya oalulos tik.\n\n---\n\n### 11. The dwarf lives in the mountain.\n**Invented:** Bek telmizh rurdi.\n\n---\n\n### 12. She is the third child.\n**Invented:** It rakga semmi tik.\n\n---\n\n### 13. The first summer was long.\n**Invented:** Wakmo iaseki iafel tik.\n\n---\n\n### 14. The second day was cool.\n**Invented:** Birmizh iatakareme gorosmi ialanhil tik.\n\n---\n\n### 15. The fourth morning was cold.\n**Invented:** Dokmi iatakalale iamis tik.\n\n---\n\n### 16. This is a golden butterfly.\n**Invented:** Konikbol verit oalupo tik.\n\n---\n\n### 17. That is the song of the king.\n**Invented:** Vus semmico tasmi tik.\n\n---\n\n### 18. One can trust the old widow.\n**Invented:** Ris iarareya ialon lotse rapo.\n\n---\n\n### 19. One does not forget a good friend.\n**Invented:** Ris oalulos nuna balhe yal kas.\n\n---\n\n### 20. He gave her a cup of rice.\n**Invented:** It itqo suta fas maweqo bhumos.\n\n---\n\n### 21. They go to the inn.\n**Invented:** Xeait innmoph rar.\n\n---\n\n### 22. It is a small village near the river.\n**Invented:** It lukmi oadek tismo nis tik.\n\n---\n\n### 23. The tiger lay behind the rock.\n**Invented:** Taklu mutmi dinva tutzor.\n\n---\n\n### 24. The fish were taken from the river by the farmers.\n**Invented:** Xearommo retmelmo tismoqo dil ren tik.\n\n---\n\n### 25. The wind was high over the hills.\n**Invented:** Mubirsomi oafes xeakelmi retu tik.\n\n---\n\n### 26. Her mother's voice was low.\n**Invented:** Avono akam oagaka tik.\n\n---\n\n### 27. The widow's hands are old.\n**Invented:** Iarareya axeatak oalon tik.\n\n---\n\n### 28. The dwarf's chair was made of iron.\n**Invented:** Bekmoco yuwizh yuwizh zana.\n\n---\n\n### 29. The eyes of the tiger were golden.\n**Invented:** Taklumo axeayisso oalupo tik.\n\n---\n\n### 30. The people of the valley want music.\n**Invented:** Liyimoco xeawormi kislumi vazik.\n\n---\n\n### 31. The butterfly flew along the road.\n**Invented:** Veritmo datmi kut kum.\n\n---\n\n### 32. The girl came home from the forest.\n**Invented:** Hitya fissamo nis nuri vir.\n\n---\n\n### 33. These hills are large.\n**Invented:** Konikbol xeakelmi oadugara tik.\n\n---\n\n### 34. The widow gave the child honey.\n**Invented:** Iarareya rakgaph mebeyoqo bhumos.\n\n---\n\n### 35. Does the tiger want the fish?\n**Invented:** Taklu retmelmo vazik tik?\n\n---\n\n### 36. Can the woodsman reach the top?\n**Invented:** Nowarla laltenmiqo lirot rapo kas?\n\n---\n\n### 37. The rice was burned by the child.\n**Invented:** Rakga maweqo puros tik.\n\n---\n\n### 38. The woman who taught the song is old.\n**Invented:** Deniklum tasmiqo palan ialon tik.\n\n---\n\n### 39. The song that the girl learned is good.\n**Invented:** Hitya tasmi kosi oalulos tik.\n\n---\n\n### 40. A man followed the river until the morning.\n**Invented:** Nuna tismoqo tife ritsa dokmi.\n\n---\n\n### 41. The farmers trust her.\n**Invented:** Xearommo itqo lotse.\n\n---\n\n### 42. Each farmer has a field.\n**Invented:** Xearommo kar xeanasmi dil.\n\n---\n\n### 43. The mine is deep, and the air in it is cold.\n**Invented:** Gemla oapilfor tik, sor gorosmi gemlamo iamis tik.\n\n---\n\n### 44. The tiger's mouth was large.\n**Invented:** Taklumo fus oadugara tik.\n\n---\n\n### 45. The dwarf did not speak again.\n**Invented:** Bekmo kolipi kunki har yal kas.\n\n---\n\n### 46. They took the rice home.\n**Invented:** Xeait maweqo nuri dil.\n\n---\n\n### 47. She will leave the village before the first light.\n**Invented:** It viwa tik lukmo kolipi pekfamizh iaseki tata.\n\n---\n\n### 48. The child raised her hand.\n**Invented:** Rakga atakqo tesim.\n\n---\n\n### 49. Many people live in the valley.\n**Invented:** Liyimoco xeawormi buka.\n\n---\n\n### 50. The old man died in the summer.\n**Invented:** Nuna oalon wakmo rohon.\n\n---\n\n### 51. The voice of the river was high.\n**Invented:** Tismoco akam oafes tik.\n\n---\n\n### 52. The people forgot the old music, but the dwarf did not.\n**Invented:** Xeawormi kislumiqo ialon balhe ren, kal bekmo balhe yal kas.\n\n---\n\n### 53. The marble chair was in the middle of the forest.\n**Invented:** Dolamfik yuwizh fissamo zas tik.\n\n---\n\n### 54. Louise's father is a woodsman.\n**Invented:** Louiseqo alol nowarla tik.\n\n---\n\n### 55. He is a man of the people.\n**Invented:** It xeawormico nuna tik.\n\n---\n\n### 56. The cup was full of tea.\n**Invented:** Suta maweqo oabisa tik.\n\n---\n\n### 57. The witch turned the man into a tiger.\n**Invented:** Toksiges nuna taklu lesli.\n\n---\n\n### 58. The king's song was played by the people.\n**Invented:** Xeawormi semmico tasmiqo tusbon tik.\n\n---\n\n### 59. Is this the road to the village?\n**Invented:** Konikbol datmi lukmoph tik?\n\n---\n\n### 60. The wind made the rock fall.\n**Invented:** Mubirsomi mutmi yeski zana.\n\n---\n\n---\n\n## Rules and Patterns Deduced\n\n### 1. **Word Order**\n- Generally Subject-Object-Verb (SOV), but sometimes Subject-Verb-Object (SVO) for intransitives.\n- Adjectives follow nouns: \"tasmi ialon\" = \"old song\".\n- Possessives: Noun + \"qo\" + possessor (\"Louiseqo alol\" = \"Louise's father\").\n- Prepositional phrases: Noun + preposition + object (\"tismo nis lukzh\" = \"village near the river\").\n\n### 2. **Articles**\n- No definite or indefinite articles.\n\n### 3. **Tense**\n- Past tense is often implied by context or by time words.\n- \"tik\" at the end of a sentence marks present or past state.\n- \"yal kas\" = \"did not\" (negation).\n\n### 4. **Negation**\n- \"yal kas\" after verb = \"not\".\n- \"kas\" = \"not\" or \"cannot\" (with \"rapo\" for \"cannot\").\n\n### 5. **Questions**\n- No inversion; just add \"tik?\" or \"?\" at the end.\n- \"Soos\" sometimes used for yes/no questions.\n\n### 6. **Relative Clauses**\n- Noun + clause directly follows: \"hitya lukmozh buka\" = \"the girl who lives in the village\".\n\n### 7. **Passive**\n- Agent + object + verb + \"tik\" (e.g., \"Maria xearakgamoph tasmiqo bhupalan tik\" = \"The song was taught to the children by Maria\").\n\n### 8. **Pronouns**\n- \"it\" = she/he/it.\n- \"vur\" = I.\n- \"xeait\" = they.\n- \"ris\" = one (impersonal).\n\n### 9. **Numbers and Ordinals**\n- \"iaseki\" = first, \"iatakareme\" = second, \"iatakamigis\" = third, \"iatakalale\" = fourth.\n- \"kar\" = each.\n\n### 10. **Conjunctions**\n- \"sor\" = and.\n- \"kal\" = but.\n\n### 11. **Other Vocabulary**\n- \"buka\" = live.\n- \"rar\" = go.\n- \"vir\" = come.\n- \"dil\" = have/take.\n- \"zana\" = make.\n- \"palan\" = teach.\n- \"kosi\" = learn.\n- \"tife\" = follow.\n- \"yeski\" = fall.\n- \"tekto\" = move.\n- \"tutzor\" = lay.\n- \"fus\" = mouth.\n- \"bhumos\" = give.\n- \"tusbon\" = play.\n- \"pal\" = teach.\n- \"balhe\" = forget.\n- \"lotse\" = trust.\n- \"vazik\" = want.\n- \"oanalno\" = shy.\n- \"oalulos\" = good.\n- \"oalon\" = old.\n- \"oapilfor\" = deep.\n- \"oafes\" = high.\n- \"oamis\" = cold.\n- \"oageslan\" = weak.\n- \"oanen\" = dead.\n- \"oabisa\" = full.\n- \"oalupo\" = golden.\n- \"oagaka\" = low.\n- \"oafel\" = long.\n- \"oapilfor\" = deep.\n- \"oafes\" = high.\n- \"oapilfor\" = deep.\n- \"oafes\" = high.\n- \"oapilfor\" = deep.\n\n---\n\nIf you need any clarifications or want to check specific sentences, let me know!",
+  "response": {
+    "id": "gen-1795813506-89YHDTdkrJqL1jUiOvfa",
+    "object": "chat.completion",
+    "created": 1795813506,
+    "model": "openai/gpt-4.1",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Let's tackle the translation step by step. First, I'll translate the 60 sentences, then I'll summarize the rules and patterns I've deduced from the parallel text.\n\n---\n\n### 1. The river is cold in the morning.\n**Invented:** Tismo iamis dokmi tik.\n\n---\n\n### 2. The song was taught to the children by Maria.\n**Invented:** Maria xearakgamoph tasmiqo bhupalan tik.\n\n---\n\n### 3. Is the river deep?\n**Invented:** Tismo oapilfor tik?\n\n---\n\n### 4. The woodsman made his mother a chair.\n**Invented:** Nowarla ianenqo yuwizh zana.\n\n---\n\n### 5. Louise played the dwarf a song.\n**Invented:** Louise bekmoph tasmiqo tusbon.\n\n---\n\n### 6. The king made the people learn the language.\n**Invented:** Semmi xeawormiph kidoryaqo kosi zana.\n\n---\n\n### 7. The farmer burned the chair.\n**Invented:** Xearommo yuwizh puros.\n\n---\n\n### 8. The girl who lives in the village is shy.\n**Invented:** Hitya lukmozh buka oanalno tik.\n\n---\n\n### 9. The man that I know is the king's friend.\n**Invented:** Nuna vur ver semmico nuna tik.\n\n---\n\n### 10. Louise is a good girl.\n**Invented:** Louise hitya oalulos tik.\n\n---\n\n### 11. The dwarf lives in the mountain.\n**Invented:** Bek telmizh rurdi.\n\n---\n\n### 12. She is the third child.\n**Invented:** It rakga semmi tik.\n\n---\n\n### 13. The first summer was long.\n**Invented:** Wakmo iaseki iafel tik.\n\n---\n\n### 14. The second day was cool.\n**Invented:** Birmizh iatakareme gorosmi ialanhil tik.\n\n---\n\n### 15. The fourth morning was cold.\n**Invented:** Dokmi iatakalale iamis tik.\n\n---\n\n### 16. This is a golden butterfly.\n**Invented:** Konikbol verit oalupo tik.\n\n---\n\n### 17. That is the song of the king.\n**Invented:** Vus semmico tasmi tik.\n\n---\n\n### 18. One can trust the old widow.\n**Invented:** Ris iarareya ialon lotse rapo.\n\n---\n\n### 19. One does not forget a good friend.\n**Invented:** Ris oalulos nuna balhe yal kas.\n\n---\n\n### 20. He gave her a cup of rice.\n**Invented:** It itqo suta fas maweqo bhumos.\n\n---\n\n### 21. They go to the inn.\n**Invented:** Xeait innmoph rar.\n\n---\n\n### 22. It is a small village near the river.\n**Invented:** It lukmi oadek tismo nis tik.\n\n---\n\n### 23. The tiger lay behind the rock.\n**Invented:** Taklu mutmi dinva tutzor.\n\n---\n\n### 24. The fish were taken from the river by the farmers.\n**Invented:** Xearommo retmelmo tismoqo dil ren tik.\n\n---\n\n### 25. The wind was high over the hills.\n**Invented:** Mubirsomi oafes xeakelmi retu tik.\n\n---\n\n### 26. Her mother's voice was low.\n**Invented:** Avono akam oagaka tik.\n\n---\n\n### 27. The widow's hands are old.\n**Invented:** Iarareya axeatak oalon tik.\n\n---\n\n### 28. The dwarf's chair was made of iron.\n**Invented:** Bekmoco yuwizh yuwizh zana.\n\n---\n\n### 29. The eyes of the tiger were golden.\n**Invented:** Taklumo axeayisso oalupo tik.\n\n---\n\n### 30. The people of the valley want music.\n**Invented:** Liyimoco xeawormi kislumi vazik.\n\n---\n\n### 31. The butterfly flew along the road.\n**Invented:** Veritmo datmi kut kum.\n\n---\n\n### 32. The girl came home from the forest.\n**Invented:** Hitya fissamo nis nuri vir.\n\n---\n\n### 33. These hills are large.\n**Invented:** Konikbol xeakelmi oadugara tik.\n\n---\n\n### 34. The widow gave the child honey.\n**Invented:** Iarareya rakgaph mebeyoqo bhumos.\n\n---\n\n### 35. Does the tiger want the fish?\n**Invented:** Taklu retmelmo vazik tik?\n\n---\n\n### 36. Can the woodsman reach the top?\n**Invented:** Nowarla laltenmiqo lirot rapo kas?\n\n---\n\n### 37. The rice was burned by the child.\n**Invented:** Rakga maweqo puros tik.\n\n---\n\n### 38. The woman who taught the song is old.\n**Invented:** Deniklum tasmiqo palan ialon tik.\n\n---\n\n### 39. The song that the girl learned is good.\n**Invented:** Hitya tasmi kosi oalulos tik.\n\n---\n\n### 40. A man followed the river until the morning.\n**Invented:** Nuna tismoqo tife ritsa dokmi.\n\n---\n\n### 41. The farmers trust her.\n**Invented:** Xearommo itqo lotse.\n\n---\n\n### 42. Each farmer has a field.\n**Invented:** Xearommo kar xeanasmi dil.\n\n---\n\n### 43. The mine is deep, and the air in it is cold.\n**Invented:** Gemla oapilfor tik, sor gorosmi gemlamo iamis tik.\n\n---\n\n### 44. The tiger's mouth was large.\n**Invented:** Taklumo fus oadugara tik.\n\n---\n\n### 45. The dwarf did not speak again.\n**Invented:** Bekmo kolipi kunki har yal kas.\n\n---\n\n### 46. They took the rice home.\n**Invented:** Xeait maweqo nuri dil.\n\n---\n\n### 47. She will leave the village before the first light.\n**Invented:** It viwa tik lukmo kolipi pekfamizh iaseki tata.\n\n---\n\n### 48. The child raised her hand.\n**Invented:** Rakga atakqo tesim.\n\n---\n\n### 49. Many people live in the valley.\n**Invented:** Liyimoco xeawormi buka.\n\n---\n\n### 50. The old man died in the summer.\n**Invented:** Nuna oalon wakmo rohon.\n\n---\n\n### 51. The voice of the river was high.\n**Invented:** Tismoco akam oafes tik.\n\n---\n\n### 52. The people forgot the old music, but the dwarf did not.\n**Invented:** Xeawormi kislumiqo ialon balhe ren, kal bekmo balhe yal kas.\n\n---\n\n### 53. The marble chair was in the middle of the forest.\n**Invented:** Dolamfik yuwizh fissamo zas tik.\n\n---\n\n### 54. Louise's father is a woodsman.\n**Invented:** Louiseqo alol nowarla tik.\n\n---\n\n### 55. He is a man of the people.\n**Invented:** It xeawormico nuna tik.\n\n---\n\n### 56. The cup was full of tea.\n**Invented:** Suta maweqo oabisa tik.\n\n---\n\n### 57. The witch turned the man into a tiger.\n**Invented:** Toksiges nuna taklu lesli.\n\n---\n\n### 58. The king's song was played by the people.\n**Invented:** Xeawormi semmico tasmiqo tusbon tik.\n\n---\n\n### 59. Is this the road to the village?\n**Invented:** Konikbol datmi lukmoph tik?\n\n---\n\n### 60. The wind made the rock fall.\n**Invented:** Mubirsomi mutmi yeski zana.\n\n---\n\n---\n\n## Rules and Patterns Deduced\n\n### 1. **Word Order**\n- Generally Subject-Object-Verb (SOV), but sometimes Subject-Verb-Object (SVO) for intransitives.\n- Adjectives follow nouns: \"tasmi ialon\" = \"old song\".\n- Possessives: Noun + \"qo\" + possessor (\"Louiseqo alol\" = \"Louise's father\").\n- Prepositional phrases: Noun + preposition + object (\"tismo nis lukzh\" = \"village near the river\").\n\n### 2. **Articles**\n- No definite or indefinite articles.\n\n### 3. **Tense**\n- Past tense is often implied by context or by time words.\n- \"tik\" at the end of a sentence marks present or past state.\n- \"yal kas\" = \"did not\" (negation).\n\n### 4. **Negation**\n- \"yal kas\" after verb = \"not\".\n- \"kas\" = \"not\" or \"cannot\" (with \"rapo\" for \"cannot\").\n\n### 5. **Questions**\n- No inversion; just add \"tik?\" or \"?\" at the end.\n- \"Soos\" sometimes used for yes/no questions.\n\n### 6. **Relative Clauses**\n- Noun + clause directly follows: \"hitya lukmozh buka\" = \"the girl who lives in the village\".\n\n### 7. **Passive**\n- Agent + object + verb + \"tik\" (e.g., \"Maria xearakgamoph tasmiqo bhupalan tik\" = \"The song was taught to the children by Maria\").\n\n### 8. **Pronouns**\n- \"it\" = she/he/it.\n- \"vur\" = I.\n- \"xeait\" = they.\n- \"ris\" = one (impersonal).\n\n### 9. **Numbers and Ordinals**\n- \"iaseki\" = first, \"iatakareme\" = second, \"iatakamigis\" = third, \"iatakalale\" = fourth.\n- \"kar\" = each.\n\n### 10. **Conjunctions**\n- \"sor\" = and.\n- \"kal\" = but.\n\n### 11. **Other Vocabulary**\n- \"buka\" = live.\n- \"rar\" = go.\n- \"vir\" = come.\n- \"dil\" = have/take.\n- \"zana\" = make.\n- \"palan\" = teach.\n- \"kosi\" = learn.\n- \"tife\" = follow.\n- \"yeski\" = fall.\n- \"tekto\" = move.\n- \"tutzor\" = lay.\n- \"fus\" = mouth.\n- \"bhumos\" = give.\n- \"tusbon\" = play.\n- \"pal\" = teach.\n- \"balhe\" = forget.\n- \"lotse\" = trust.\n- \"vazik\" = want.\n- \"oanalno\" = shy.\n- \"oalulos\" = good.\n- \"oalon\" = old.\n- \"oapilfor\" = deep.\n- \"oafes\" = high.\n- \"oamis\" = cold.\n- \"oageslan\" = weak.\n- \"oanen\" = dead.\n- \"oabisa\" = full.\n- \"oalupo\" = golden.\n- \"oagaka\" = low.\n- \"oafel\" = long.\n- \"oapilfor\" = deep.\n- \"oafes\" = high.\n- \"oapilfor\" = deep.\n- \"oafes\" = high.\n- \"oapilfor\" = deep.\n\n---\n\nIf you need any clarifications or want to check specific sentences, let me know!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3987,
+      "completion_tokens": 2460,
+      "total_tokens": 6447,
+      "cost": 0.027654,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.027654,
+        "upstream_inference_prompt_cost": 0.007974,
+        "upstream_inference_completions_cost": 0.01968
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

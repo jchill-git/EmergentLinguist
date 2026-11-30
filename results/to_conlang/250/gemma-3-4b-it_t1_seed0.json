@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 1,
+  "seed": 0,
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1207,
+    "completion_tokens": 1120,
+    "total_tokens": 2327,
+    "cost": 0.00017235,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00017235,
+      "upstream_inference_prompt_cost": 6.035e-05,
+      "upstream_inference_completions_cost": 0.000112
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00017235,
+  "seconds": 21.3,
+  "date": "2026-11-27 13:59:14",
+  "reply": "Okay, let's break down this invented language and translate the final sentences.\n\n**Language Rules (Based on Observation)**\n\nHere\u2019s what I\u2019ve gathered about the invented language, \u201cXel\u2019thari\u201d (for the sake of it):\n\n*   **Word Order:**  Subject-Object-Verb (SOV) is the dominant word order.  Adjectives generally precede the noun.\n*   **Case Marking:**  Suffixes are used to indicate grammatical roles (subject, object, etc.). This is crucial to understanding the relationships between words.\n*   **Verb Conjugation:** Verbs appear to be relatively simple in terms of conjugation, likely relying on suffixes to indicate tense and aspect.\n*   **Pronouns:** \u201cAnnazh\u201d is clearly the definite form of \"Anna\". \u201cIt\u201d is used frequently and likely represents \"he\" and \"she\".\n*   **Particles/Connectors:** \u201cTik\u201d is a frequent particle, possibly indicating a statement or conclusion. \u201cRil\u201d suggests emphasis.\n*   **Spatial Relationships:** \"Iafel\" seems to relate to \"by\" or \"near.\" \"Xeabukamiqo\" signifies a \u201clocation\u201d or \u201cplace.\u201d\n*   **Repetition for Emphasis:** Repeating words (e.g., \"Tik tik\") seems to intensify a statement.\n*   **\"Ko\" suffix:** seems to denote possession/belonging to. \n\nLet's look at some examples from the original text to confirm:\n\n*   \u201cBemen iabuginrer Anna buka fafomico iafel rigumizh iaseki\u201d \u2013 \u201cIn the first year of the long winter, a young woman named Anna lived in a small village by the river.\u201d (Notice the placing of \u2018Iafel\u2019 at the beginning and \u201cBuka\u201d being after \u2018Anna\u2019)\n*   \u201cAdosik itqo nanruk\u201d \u2013 \u201cIt was written by her brother.\u201d ( \u201cItqo\u201d attaches to \u201cit\u201d to show that \u201cit\u201d is the subject.)\n\n\n\n**Translations of the Final Sentences**\n\nNow, let\u2019s translate the provided sentences into Xel\u2019thari:\n\n1.  **The house was found by the farmer.**\n    *   \u201cDemmizh fak alol ilul.\u201d (House-found farmer-by.)\n\n2.  **Can the old man see the mountain?**\n    *   \u201cYosmo it xeabirir ko ris?\u201d (Man-old mountain-see-can?)\n\n3.  **She wrote her mother a letter.**\n    *   \u201cAnnazh it adosik bul alol pako.\u201d (Anna it letter write mother-to.)\n\n4.  **The father made her go to the town.**\n    *   \u201cAlol it wiknamoph ikmik annazh.\u201d (Father it town-to take-make Anna.)\n\n5.  **The man opened the church.**\n    *   \u201cYosmo it foyemo ilul.\u201d (Man it church-open.)\n\n6.  **The farmer lives in a small village near the river.**\n    *   \u201cAlol it xeabukamiqo besmi iafel rigumizh.\u201d (Farmer it village-place by river-near.)\n\n7.  **The king\u2019s house is on the hill.**\n    *   \u201cDemmizh it xeabirir tik.\u201d (House-king it hill-on.)\n\n8.  **The woman who lives near the church is a good friend.**\n    *   \u201cRis foyemo iafel besmi it shokul.\u201d (Woman church-near place it good-friend.)\n\n9.  **The hills are cold in the winter, and the roads are long.**\n    *   \u201cXeabirir tik it xeadiren, ikmik imik tik.\u201d (Hills-are cold it emphasis, roads-are long.)\n\n10. **Her brother has a key, but she has the letter.**\n    *   \u201cAdosik ko it itph, annazh ko lalna ren.\u201d (Brother-to key it, Anna-to letter it.)\n\n11. **On the first day, they came to the second town.**\n    *   \u201cFak migis it wiknamoph  dubem alol.\u201d (First day it town-second come.)\n\n12. **He said that it was very cold.**\n    *   \u201cIt ril it xeadiren.\u201d (It emphasis cold.)\n\n13. **This is a good word, but that is not the name.**\n    *   \u201cIt shokul rik, tik alol kin.\u201d (It good word, but that not name.)\n\n14. **One can see the world from the mountain.**\n    *   \u201cRis it laro xeabirir.\u201d (One it world see-mountain.)\n\n15. **The fourth morning was cold, and they left the town.**\n    *   \u201cIt birmizh it xeadiren, tik wiknamoph.\u201d (Fourth morning it cold, and they town-left.)\n\n\n\nWould you like me to elaborate on any aspect of the language, such as specific grammar points, potential expansions, or explore how these translations could be refined based on further observations of the story?",
+  "response": {
+    "id": "gen-1795813133-56lQhtXVxBEesh5qZli2",
+    "object": "chat.completion",
+    "created": 1795813133,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let's break down this invented language and translate the final sentences.\n\n**Language Rules (Based on Observation)**\n\nHere\u2019s what I\u2019ve gathered about the invented language, \u201cXel\u2019thari\u201d (for the sake of it):\n\n*   **Word Order:**  Subject-Object-Verb (SOV) is the dominant word order.  Adjectives generally precede the noun.\n*   **Case Marking:**  Suffixes are used to indicate grammatical roles (subject, object, etc.). This is crucial to understanding the relationships between words.\n*   **Verb Conjugation:** Verbs appear to be relatively simple in terms of conjugation, likely relying on suffixes to indicate tense and aspect.\n*   **Pronouns:** \u201cAnnazh\u201d is clearly the definite form of \"Anna\". \u201cIt\u201d is used frequently and likely represents \"he\" and \"she\".\n*   **Particles/Connectors:** \u201cTik\u201d is a frequent particle, possibly indicating a statement or conclusion. \u201cRil\u201d suggests emphasis.\n*   **Spatial Relationships:** \"Iafel\" seems to relate to \"by\" or \"near.\" \"Xeabukamiqo\" signifies a \u201clocation\u201d or \u201cplace.\u201d\n*   **Repetition for Emphasis:** Repeating words (e.g., \"Tik tik\") seems to intensify a statement.\n*   **\"Ko\" suffix:** seems to denote possession/belonging to. \n\nLet's look at some examples from the original text to confirm:\n\n*   \u201cBemen iabuginrer Anna buka fafomico iafel rigumizh iaseki\u201d \u2013 \u201cIn the first year of the long winter, a young woman named Anna lived in a small village by the river.\u201d (Notice the placing of \u2018Iafel\u2019 at the beginning and \u201cBuka\u201d being after \u2018Anna\u2019)\n*   \u201cAdosik itqo nanruk\u201d \u2013 \u201cIt was written by her brother.\u201d ( \u201cItqo\u201d attaches to \u201cit\u201d to show that \u201cit\u201d is the subject.)\n\n\n\n**Translations of the Final Sentences**\n\nNow, let\u2019s translate the provided sentences into Xel\u2019thari:\n\n1.  **The house was found by the farmer.**\n    *   \u201cDemmizh fak alol ilul.\u201d (House-found farmer-by.)\n\n2.  **Can the old man see the mountain?**\n    *   \u201cYosmo it xeabirir ko ris?\u201d (Man-old mountain-see-can?)\n\n3.  **She wrote her mother a letter.**\n    *   \u201cAnnazh it adosik bul alol pako.\u201d (Anna it letter write mother-to.)\n\n4.  **The father made her go to the town.**\n    *   \u201cAlol it wiknamoph ikmik annazh.\u201d (Father it town-to take-make Anna.)\n\n5.  **The man opened the church.**\n    *   \u201cYosmo it foyemo ilul.\u201d (Man it church-open.)\n\n6.  **The farmer lives in a small village near the river.**\n    *   \u201cAlol it xeabukamiqo besmi iafel rigumizh.\u201d (Farmer it village-place by river-near.)\n\n7.  **The king\u2019s house is on the hill.**\n    *   \u201cDemmizh it xeabirir tik.\u201d (House-king it hill-on.)\n\n8.  **The woman who lives near the church is a good friend.**\n    *   \u201cRis foyemo iafel besmi it shokul.\u201d (Woman church-near place it good-friend.)\n\n9.  **The hills are cold in the winter, and the roads are long.**\n    *   \u201cXeabirir tik it xeadiren, ikmik imik tik.\u201d (Hills-are cold it emphasis, roads-are long.)\n\n10. **Her brother has a key, but she has the letter.**\n    *   \u201cAdosik ko it itph, annazh ko lalna ren.\u201d (Brother-to key it, Anna-to letter it.)\n\n11. **On the first day, they came to the second town.**\n    *   \u201cFak migis it wiknamoph  dubem alol.\u201d (First day it town-second come.)\n\n12. **He said that it was very cold.**\n    *   \u201cIt ril it xeadiren.\u201d (It emphasis cold.)\n\n13. **This is a good word, but that is not the name.**\n    *   \u201cIt shokul rik, tik alol kin.\u201d (It good word, but that not name.)\n\n14. **One can see the world from the mountain.**\n    *   \u201cRis it laro xeabirir.\u201d (One it world see-mountain.)\n\n15. **The fourth morning was cold, and they left the town.**\n    *   \u201cIt birmizh it xeadiren, tik wiknamoph.\u201d (Fourth morning it cold, and they town-left.)\n\n\n\nWould you like me to elaborate on any aspect of the language, such as specific grammar points, potential expansions, or explore how these translations could be refined based on further observations of the story?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1207,
+      "completion_tokens": 1120,
+      "total_tokens": 2327,
+      "cost": 0.00017235,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017235,
+        "upstream_inference_prompt_cost": 6.035e-05,
+        "upstream_inference_completions_cost": 0.000112
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

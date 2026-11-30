@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "openai/gpt-5.4",
+  "temperature": "default",
+  "seed": 1,
+  "thinking": "off",
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "openai/gpt-5.4",
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 1.5,
+        "completion": 9
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2171,
+    "completion_tokens": 761,
+    "total_tokens": 2932,
+    "cost": 0.00611725,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 2048,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00611725,
+      "upstream_inference_prompt_cost": 0.00040975,
+      "upstream_inference_completions_cost": 0.0057075
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00611725,
+  "seconds": 12.1,
+  "date": "2026-11-29 20:02:53",
+  "reply": "1. In the summer, her father gave an old woman a cup of tea.\n\n2. He wrote him a letter.\n\n3. The woman knew that the box opened.\n\n4. Was the child seen by the tiger?\n\n5. Is the river cold?\n\n6. The wizard can make the falcon follow.\n\n7. A good man raised his hand.\n\n8. He wrote with fire.\n\n9. Near the church, the woman gave his friend a small fish.\n\n10. In the valley, many people gave the woman fish.\n\n11. This is my house.\n\n12. That place is not good.\n\n13. Some saw that the people followed him.\n\n14. One trusted that the unicorn came from the inn.\n\n15. She went back along the river at the end of the second day.\n\n16. On the fifth day, they came to the inn.\n\n17. In the summer, there was a tall bird.\n\n18. He was in the wizard's chair.\n\n19. At the end, its wings were grey.\n\n20. On the fourth morning, she gave them tea.\n\n21. The unicorn lived on the island.\n\n22. The tiger and the unicorn were at the forest.\n\n23. Now it is alive, I hope.\n\n24. The child has the key to the small house.\n\n25. Her voice was shy, but she spoke to the people.\n\n26. After the fire, the falconer became old and weak.\n\n27. In the summer after the fire, the friend left the farm and went home.\n\n28. The key opened the house in the summer.\n\n29. Every year, the hills could fly.\n\n30. Olga saw her summer.\n\nRules worked out:\n- Basic copula/predicate pattern: \u201cX tik\u201d = \u201cX is/was \u2026\u201d.\n- Questions are marked by **Soos**.\n- Negation is **kas**.\n- **ril** = \u201csaid\u201d; **har** = \u201cspeak\u201d.\n- **vir** often means \u201cto/toward/back to hand/home depending on noun phrase\u201d; with motion verbs it marks destination.\n- **ren** marks possession/existence like \u201chas/with/there is\u201d.\n- **qo** often marks an oblique/object/possessive relation:  \n  - **itqo** = his/her,  \n  - noun+**qo** before another noun often means \u201cof/to/for\u201d.\n- **-zh** often marks location/time \u201cin/on/at\u201d:\n  - **hityazh** summer, **kopakzh** island, **sesmizh** in the box.\n- **rukmi** = in/on/at; also used in time expressions like \u201con the third day\u201d.\n- **birmi / dokmozh / iatakareme / iatakamigis / iatakavola** are ordinal/day expressions: first/fourth/second/fifth/sixth etc.\n- **mol** = come/go back; **rar** = go; **demmiqo** = reach/leave toward house depending construction.\n- **bhumos** = gave; **laro** = saw; **torwi** = know; **fus** = open; **tesim** = raise; **zana** = make follow.\n- Adjectives often follow the noun: **iadek** small, **oadilos** tall, **iageslan** weak, **oagiyar** grey, **bawa** well/alive.\n- **melismi** = wizard, **taklugo/taklumo** = tiger, **tilladokgo/innmoko** = unicorn, **lirot** = forest/inn-context noun? inferred by context.\n",
+  "response": {
+    "id": "gen-1796007761-4p3Mx8lteL4RHYG0eEDD",
+    "object": "chat.completion",
+    "created": 1796007761,
+    "model": "openai/gpt-5.4",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. In the summer, her father gave an old woman a cup of tea.\n\n2. He wrote him a letter.\n\n3. The woman knew that the box opened.\n\n4. Was the child seen by the tiger?\n\n5. Is the river cold?\n\n6. The wizard can make the falcon follow.\n\n7. A good man raised his hand.\n\n8. He wrote with fire.\n\n9. Near the church, the woman gave his friend a small fish.\n\n10. In the valley, many people gave the woman fish.\n\n11. This is my house.\n\n12. That place is not good.\n\n13. Some saw that the people followed him.\n\n14. One trusted that the unicorn came from the inn.\n\n15. She went back along the river at the end of the second day.\n\n16. On the fifth day, they came to the inn.\n\n17. In the summer, there was a tall bird.\n\n18. He was in the wizard's chair.\n\n19. At the end, its wings were grey.\n\n20. On the fourth morning, she gave them tea.\n\n21. The unicorn lived on the island.\n\n22. The tiger and the unicorn were at the forest.\n\n23. Now it is alive, I hope.\n\n24. The child has the key to the small house.\n\n25. Her voice was shy, but she spoke to the people.\n\n26. After the fire, the falconer became old and weak.\n\n27. In the summer after the fire, the friend left the farm and went home.\n\n28. The key opened the house in the summer.\n\n29. Every year, the hills could fly.\n\n30. Olga saw her summer.\n\nRules worked out:\n- Basic copula/predicate pattern: \u201cX tik\u201d = \u201cX is/was \u2026\u201d.\n- Questions are marked by **Soos**.\n- Negation is **kas**.\n- **ril** = \u201csaid\u201d; **har** = \u201cspeak\u201d.\n- **vir** often means \u201cto/toward/back to hand/home depending on noun phrase\u201d; with motion verbs it marks destination.\n- **ren** marks possession/existence like \u201chas/with/there is\u201d.\n- **qo** often marks an oblique/object/possessive relation:  \n  - **itqo** = his/her,  \n  - noun+**qo** before another noun often means \u201cof/to/for\u201d.\n- **-zh** often marks location/time \u201cin/on/at\u201d:\n  - **hityazh** summer, **kopakzh** island, **sesmizh** in the box.\n- **rukmi** = in/on/at; also used in time expressions like \u201con the third day\u201d.\n- **birmi / dokmozh / iatakareme / iatakamigis / iatakavola** are ordinal/day expressions: first/fourth/second/fifth/sixth etc.\n- **mol** = come/go back; **rar** = go; **demmiqo** = reach/leave toward house depending construction.\n- **bhumos** = gave; **laro** = saw; **torwi** = know; **fus** = open; **tesim** = raise; **zana** = make follow.\n- Adjectives often follow the noun: **iadek** small, **oadilos** tall, **iageslan** weak, **oagiyar** grey, **bawa** well/alive.\n- **melismi** = wizard, **taklugo/taklumo** = tiger, **tilladokgo/innmoko** = unicorn, **lirot** = forest/inn-context noun? inferred by context.\n",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2171,
+      "completion_tokens": 761,
+      "total_tokens": 2932,
+      "cost": 0.00611725,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 2048,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00611725,
+        "upstream_inference_prompt_cost": 0.00040975,
+        "upstream_inference_completions_cost": 0.0057075
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

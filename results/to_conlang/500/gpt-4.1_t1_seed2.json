@@ -1,0 +1,96 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "openai/gpt-4.1",
+  "temperature": 1,
+  "seed": 2,
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "openai/gpt-4.1",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "openai"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2076,
+    "completion_tokens": 1428,
+    "total_tokens": 3504,
+    "cost": 0.012696,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.012696,
+      "upstream_inference_prompt_cost": 0.001272,
+      "upstream_inference_completions_cost": 0.011424
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.012696,
+  "seconds": 8.8,
+  "date": "2026-11-27 14:03:11",
+  "reply": "Let\u2019s go step by step! For each translation, I\u2019ll match the style and constructions in the parallel text. Afterward, I\u2019ll list the main grammar and word order rules derived from analysis.\n\n---\n\n### 1. The girl gave her father a cup of tea.\n**Invented**: Buka itqo alolqo fas maweqo bhumos.\n\n### 2. She wrote him a letter.\n**Invented**: It itqo lalnaqo bhumos.\n\n### 3. The box was opened by the old woman.\n**Invented**: Sesmi liyimiph fus.\n\n### 4. Did the child see the tiger?\n**Invented**: Tilladok laro tik?\n\n### 5. Is the river long?\n**Invented**: Tismio iafel tik?\n\n### 6. The wizard made the falcon fly.\n**Invented**: Melismi rukmiph kum zanaerg.\n\n### 7. The man raised his hand.\n**Invented**: Yos atakqo tesim.\n\n### 8. She burned the letter.\n**Invented**: It bhunam puros.\n\n### 9. The woman who lives near the church has a small farm.\n**Invented**: Fis ver sesen nis foyemi iadek kopak tik.\n\n### 10. The people in the valley have many fish.\n**Invented**: Xeanasmizh liyimi xearetmel tik.\n\n### 11. This is my house.\n**Invented**: It fak ver demph tik.\n\n### 12. That is not a good place.\n**Invented**: Vus fak oalul lamam yal tik.\n\n### 13. Some people could not see the mountain.\n**Invented**: Tikpo xeanasmizh tife laro roske kas.\n\n### 14. One could see the sixth hill from the inn.\n**Invented**: Ris xeakelmoph dokmoqo xeawor laro tik.\n\n### 15. He went along the river on the second day.\n**Invented**: It tismo kut rar birmico iatakareme.\n\n### 16. On the third day, they came to the inn.\n**Invented**: Xeait birmizh iatakamigis nebamozh, viwa vir.\n\n### 17. The fourth girl was tall.\n**Invented**: Buka dokmozh oalulos tik.\n\n### 18. It is the wizard's mirror.\n**Invented**: It fak melismiph reda tik.\n\n### 19. The wings of the falcon were grey.\n**Invented**: Axeapinin rukmiph oagiyar tik.\n\n### 20. He gave them tea in the morning.\n**Invented**: It xeaitqo maweqo bhumos rukmi dok.\n\n### 21. My friend lives on an island.\n**Invented**: Nunami ver kopakzh rurdi.\n\n### 22. The tiger and the unicorn were in the forest.\n**Invented**: Ren sor kir fo sil tik.\n\n### 23. I hope he is well.\n**Invented**: Vur it puvil bawa tik, femleta.\n\n### 24. The child has a small box with a key.\n**Invented**: Tilladok iadek sesmi lulgo tik.\n\n### 25. Her voice was shy, but she spoke to the people.\n**Invented**: Akam oanalno tik, kal it xeanasmizh fas har.\n\n### 26. When summer came, the old falconer grew weak.\n**Invented**: Gatal hitya lelri liyimi xearigumizh iageslan tutzor.\n\n### 27. After the fire, the people left the farm and went home.\n**Invented**: Monlatmo sesen, xeanasmizh kopak tata sor dil rar.\n\n### 28. The girl who had the key opened the house.\n**Invented**: Buka ver lulmi ren demph fus.\n\n### 29. Each year, the falcon flew over the hills.\n**Invented**: Rukmi tife xeakelmi kum.\n\n### 30. The girl was held by her father.\n**Invented**: Buka alolzh yipok.\n\n---\n\n## DEDUCED RULES OF THE INVENTED LANGUAGE\n\n**Word Order**:\n- Generally SVO (Subject-Object-Verb), but context sometimes modifies this.\n- Attributes come after the noun (e.g., \"falcon's wings\" is \"axeapinin rukmiph\").\n- Direct and indirect objects go before verb or before the main verb.\n\n**Pronouns and Possession**:\n- \"itqo\" = 'her/his/their' (object form)\n- \"ver\" = 'my'\n- \"ph\" on the noun marks possession: \"atalkph\" = 'his hand', so \"rurdi\" = 'lives', \"o\" as a genitive marker\n- \"[Noun]ph\" = 'of the [Noun]' (possession).\n\n**Verbs & Tense/Aspect**:\n- No explicit tense marking; relies on context, time phrases, or particles like \"dok,\" \"birmizh\" (day markers).\n- Verbs often at the end of clause or sentence (but sometimes not).\n\n**Questions**:\n- End with \"tik?\" or keep the 'tik' from statements. Questions don't invert.\n\n**Negation**:\n- \"yal\" = 'not' or 'no'.\n\n**Conjunctions**:\n- \"sor\" = 'and'\n- \"kal\" = 'but'\n- \"lizos\"/'so' = 'so'\n\n**Other Grammar Points**:\n- Adjectives appear after the noun being described.\n- \"go\" or \"qo\" as a connector for objects (\"with,\" \"to\").\n- \"tik\" at end of sentences for 'was,' 'is,' etc.\n- \"ph\"/\"qo\" for marking the noun being possessed or the recipient of the action.\n\n**People/Things**:\n- Buka = girl; Yos = man; Fis = woman\n- Olga = proper noun, stays unchanged\n- Rukmi = falcon; Melismi = wizard; Tilladok = child; Xeanasmizh = people; Liyimi = valley; Tismio = river; Tife = mountain; Xeakelmi = hills\n\n**Other**:\n- Reuse of elements (e.g., \"bhumos\" for indirect obj in many phrases)\n- \"fus\" = 'opened' (past participle), \"puros\" = 'burned', \"lalnaqo\" = 'letter', \"maweqo\" = 'tea'\n\nIf you wish to verify or adjust any translations, just let me know!",
+  "response": {
+    "id": "gen-1795813382-ZOPxgUgqMQFZ4fcxsPxS",
+    "object": "chat.completion",
+    "created": 1795813382,
+    "model": "openai/gpt-4.1",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Let\u2019s go step by step! For each translation, I\u2019ll match the style and constructions in the parallel text. Afterward, I\u2019ll list the main grammar and word order rules derived from analysis.\n\n---\n\n### 1. The girl gave her father a cup of tea.\n**Invented**: Buka itqo alolqo fas maweqo bhumos.\n\n### 2. She wrote him a letter.\n**Invented**: It itqo lalnaqo bhumos.\n\n### 3. The box was opened by the old woman.\n**Invented**: Sesmi liyimiph fus.\n\n### 4. Did the child see the tiger?\n**Invented**: Tilladok laro tik?\n\n### 5. Is the river long?\n**Invented**: Tismio iafel tik?\n\n### 6. The wizard made the falcon fly.\n**Invented**: Melismi rukmiph kum zanaerg.\n\n### 7. The man raised his hand.\n**Invented**: Yos atakqo tesim.\n\n### 8. She burned the letter.\n**Invented**: It bhunam puros.\n\n### 9. The woman who lives near the church has a small farm.\n**Invented**: Fis ver sesen nis foyemi iadek kopak tik.\n\n### 10. The people in the valley have many fish.\n**Invented**: Xeanasmizh liyimi xearetmel tik.\n\n### 11. This is my house.\n**Invented**: It fak ver demph tik.\n\n### 12. That is not a good place.\n**Invented**: Vus fak oalul lamam yal tik.\n\n### 13. Some people could not see the mountain.\n**Invented**: Tikpo xeanasmizh tife laro roske kas.\n\n### 14. One could see the sixth hill from the inn.\n**Invented**: Ris xeakelmoph dokmoqo xeawor laro tik.\n\n### 15. He went along the river on the second day.\n**Invented**: It tismo kut rar birmico iatakareme.\n\n### 16. On the third day, they came to the inn.\n**Invented**: Xeait birmizh iatakamigis nebamozh, viwa vir.\n\n### 17. The fourth girl was tall.\n**Invented**: Buka dokmozh oalulos tik.\n\n### 18. It is the wizard's mirror.\n**Invented**: It fak melismiph reda tik.\n\n### 19. The wings of the falcon were grey.\n**Invented**: Axeapinin rukmiph oagiyar tik.\n\n### 20. He gave them tea in the morning.\n**Invented**: It xeaitqo maweqo bhumos rukmi dok.\n\n### 21. My friend lives on an island.\n**Invented**: Nunami ver kopakzh rurdi.\n\n### 22. The tiger and the unicorn were in the forest.\n**Invented**: Ren sor kir fo sil tik.\n\n### 23. I hope he is well.\n**Invented**: Vur it puvil bawa tik, femleta.\n\n### 24. The child has a small box with a key.\n**Invented**: Tilladok iadek sesmi lulgo tik.\n\n### 25. Her voice was shy, but she spoke to the people.\n**Invented**: Akam oanalno tik, kal it xeanasmizh fas har.\n\n### 26. When summer came, the old falconer grew weak.\n**Invented**: Gatal hitya lelri liyimi xearigumizh iageslan tutzor.\n\n### 27. After the fire, the people left the farm and went home.\n**Invented**: Monlatmo sesen, xeanasmizh kopak tata sor dil rar.\n\n### 28. The girl who had the key opened the house.\n**Invented**: Buka ver lulmi ren demph fus.\n\n### 29. Each year, the falcon flew over the hills.\n**Invented**: Rukmi tife xeakelmi kum.\n\n### 30. The girl was held by her father.\n**Invented**: Buka alolzh yipok.\n\n---\n\n## DEDUCED RULES OF THE INVENTED LANGUAGE\n\n**Word Order**:\n- Generally SVO (Subject-Object-Verb), but context sometimes modifies this.\n- Attributes come after the noun (e.g., \"falcon's wings\" is \"axeapinin rukmiph\").\n- Direct and indirect objects go before verb or before the main verb.\n\n**Pronouns and Possession**:\n- \"itqo\" = 'her/his/their' (object form)\n- \"ver\" = 'my'\n- \"ph\" on the noun marks possession: \"atalkph\" = 'his hand', so \"rurdi\" = 'lives', \"o\" as a genitive marker\n- \"[Noun]ph\" = 'of the [Noun]' (possession).\n\n**Verbs & Tense/Aspect**:\n- No explicit tense marking; relies on context, time phrases, or particles like \"dok,\" \"birmizh\" (day markers).\n- Verbs often at the end of clause or sentence (but sometimes not).\n\n**Questions**:\n- End with \"tik?\" or keep the 'tik' from statements. Questions don't invert.\n\n**Negation**:\n- \"yal\" = 'not' or 'no'.\n\n**Conjunctions**:\n- \"sor\" = 'and'\n- \"kal\" = 'but'\n- \"lizos\"/'so' = 'so'\n\n**Other Grammar Points**:\n- Adjectives appear after the noun being described.\n- \"go\" or \"qo\" as a connector for objects (\"with,\" \"to\").\n- \"tik\" at end of sentences for 'was,' 'is,' etc.\n- \"ph\"/\"qo\" for marking the noun being possessed or the recipient of the action.\n\n**People/Things**:\n- Buka = girl; Yos = man; Fis = woman\n- Olga = proper noun, stays unchanged\n- Rukmi = falcon; Melismi = wizard; Tilladok = child; Xeanasmizh = people; Liyimi = valley; Tismio = river; Tife = mountain; Xeakelmi = hills\n\n**Other**:\n- Reuse of elements (e.g., \"bhumos\" for indirect obj in many phrases)\n- \"fus\" = 'opened' (past participle), \"puros\" = 'burned', \"lalnaqo\" = 'letter', \"maweqo\" = 'tea'\n\nIf you wish to verify or adjust any translations, just let me know!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2076,
+      "completion_tokens": 1428,
+      "total_tokens": 3504,
+      "cost": 0.012696,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.012696,
+        "upstream_inference_prompt_cost": 0.001272,
+        "upstream_inference_completions_cost": 0.011424
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

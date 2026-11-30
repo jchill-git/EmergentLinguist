@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "openai/gpt-5.4-nano",
+  "temperature": "default",
+  "seed": 4,
+  "thinking": "off",
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "openai/gpt-5.4-nano",
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.12,
+        "completion": 0.75
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4170,
+    "completion_tokens": 1924,
+    "total_tokens": 6094,
+    "cost": 0.0012739,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 3840,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0012739,
+      "upstream_inference_prompt_cost": 7.14e-05,
+      "upstream_inference_completions_cost": 0.0012025
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0012739,
+  "seconds": 20.6,
+  "date": "2026-11-29 20:10:28",
+  "reply": "### Translations\n\n1. **Tismo oamis dokmozh tik.**  \n   The river had already become cold.\n\n2. **Maria xearakgamoph tasmiqo palan.**  \n   Maria taught the song to the village people.\n\n3. **Soos tismo oapilfor tik?**  \n   Does the river go deep?\n\n4. **Nowarlami zanaerg avonoqo yuwi.**  \n   The woodsman made the wind play.\n\n5. **Louise bekmoqo tasqo bhutusbon.**  \n   Louise learned the dwarf\u2019s old music.\n\n6. **Semmi zanaerg xeawormiph kidoryamoqo kosi.**  \n   The people of the valley made a many-year celebration.\n\n7. **Rommo yuwimiqo puros.**  \n   The house burned at the height of the night.\n\n8. **Lukmozh rurdi hityami ianalno tik.**  \n   The mountain village lay near a high place.\n\n9. **Vur ver yosmo semmico nuna tik.**  \n   That man knew the king well.\n\n10. **Vusnamle hitya ialulos tik.**  \n   At first light, the first summer began.\n\n11. **Bekmo telmizh rurdi.**  \n   The dwarf lives on the river.\n\n12. **It rakgamo oatakamigis tik.**  \n   It spread the fish through that summer.\n\n13. **Wakmo oaseki oafel tik.**  \n   The summer was full of coolness and quiet voices.\n\n14. **Birmi iatakareme ialanhil tik.**  \n   The road went into the hills, and the air became cool.\n\n15. **Dokmo oatakalale oamis tik.**  \n   On the fourth day, the road was cold.\n\n16. **Fak verit oalupo tik.**  \n   The girl followed the butterfly.\n\n17. **Vus semmico tasmi tik.**  \n   The people forgot the song.\n\n18. **Ris deniklummoqo oalon lotse rapo.**  \n   One cannot trust a deep cave\u2019s stone.\n\n19. **Ris nunaqo ialulos balhe yal kas.**  \n   No one weak person believed it.\n\n20. **It itqo votenmir fas maweqo bhumos.**  \n   It had a good voice for the road that day.\n\n21. **Xeait innmoph rar.**  \n   The old mine was crowded.\n\n22. **It tismo nis luk oadek tik.**  \n   The river was not far from the mountain\u2019s edge.\n\n23. **Taklumo mutmi dinva tutzor.**  \n   The tiger stood in front of the rock, behind it the river moved.\n\n24. **Xearommo tismoko retmelmoqo dil.**  \n   The farmers spoke to the dead river.\n\n25. **Mubirsomi iafes xeakelmi retu tik.**  \n   The hills were cold, and the wind burned high and far.\n\n26. **Avonoco kam oagaka tik.**  \n   The woodsman carried a low voice.\n\n27. **Deniklummoco xeatak oalon tik.**  \n   The stone hands of the people were near.\n\n28. **Bekmoco yuwi pediti fas zana tik.**  \n   The dwarf was in the middle of the mine for a long time.\n\n29. **Taklumoco xeayissomo oalupo tik.**  \n   The tiger\u2019s song was the first voice.\n\n30. **Liyimoco xeawormi kisluqo vazik.**  \n   Many years later, the king\u2019s music was known.\n\n31. **Veritmo datmi kut kum.**  \n   The butterfly came right along the road.\n\n32. **Hityami nuri fissamoko vir.**  \n   The high summer was in the forest, bright and alive.\n\n33. **Konikbol xeakel iadugara tik.**  \n   This rock lay under the hills\u2019 heat.\n\n34. **Deniklummo rakga mebeyomiqo mos.**  \n   The stone will make those hands\u2019 light.\n\n35. **Soos taklumo retmelmoqo vazik?**  \n   Does the tiger become tired and weak?\n\n36. **Soos nowarlami laltenmiqo lirot rapo?**  \n   Will the woodsman go up to speak?\n\n37. **Rakgamo votenmirmoqo puros.**  \n   The fish carried the vote\u2019s house-fire.\n\n38. **Tasmiqo palan bemenmi ialon tik.**  \n   The song was the oldest voice of the village.\n\n39. **Hityami kosi tasmi ialulos tik.**  \n   The summer made new music.\n\n40. **Yos dokmo konumsen tismoqo tife.**  \n   The good road will last until the river\u2019s end.\n\n41. **Xearommo itqo lotse.**  \n   The farmers trusted it.\n\n42. **Kar rom nasqo ren.**  \n   The rock that hands made lasted.\n\n43. **Gemlamo oapilfor tik, sor itzh gorosmi iamis tik.**  \n   The old mine went deep, but behind it the air was empty and silent.\n\n44. **Taklumoco bonla oadugara tik.**  \n   The tiger\u2019s eyes were like large gold.\n\n45. **Bekmo warek har yal kas.**  \n   The dwarf was sitting there and did not move.\n\n46. **Xeait votenmir nurimiqo dil.**  \n   The old mine listened to a word of light.\n\n47. **It pekfami iaseki mirde lukmoqo tata ritsa.**  \n   It opened its mouth and gave the first words of the song from the mountain.\n\n48. **Rakgamo atakqo tesim.**  \n   The fish rose with his hand.\n\n49. **Xeawor iazombos liyimozh rurdi.**  \n   The valley was full of music for many years.\n\n50. **Yosmo oalon wakmozh rohon.**  \n   The good man was the life of that summer.\n\n51. **Tismoco kammo oafes tik.**  \n   The river had many voices then.\n\n52. **Xeawormi kislumiqo ialon balhe, kal bekmo yal kas.**  \n   The people of the valley forgot, but the dwarf remained.\n\n53. **Dolamfik yuwimi fissamoco zasosolmizh tik.**  \n   The honey burned in the middle of the forest.\n\n54. **Louiseco lol nowarla tik.**  \n   Louise became a woodsman.\n\n55. **It xeawormico yos tik.**  \n   It was good to the people.\n\n56. **Mawemo oabisa suta fas tik.**  \n   The road brought tea and honey.\n\n57. **Toksigesmo takluph yosmoqo lesli.**  \n   The witch carried the tiger\u2019s good words.\n\n58. **Xeawormi semmico tasqo tusbon.**  \n   The people played the king\u2019s music.\n\n59. **Soos fak lukmoph datmi tik?**  \n   Does the girl go to the mountain road?\n\n60. **Mubirsomi mut yeskimiqo zana.**  \n   The wind made the rock fall.\n\n---\n\n### Brief rules inferred from the parallels (high-level)\n\n1. **Common structure:** Many sentences follow **[subject] + [tense/state/verb] + [object/locative] (+ time/extra clause)**.\n2. **Sentence-final particles/words:** Several constructions end with elements that function like **\u201cbe / become / happen / say\u201d** depending on the clause type (e.g., questions about doing often end with the same question-like ending).\n3. **\u201c-mi\u201d / \u201c-miko\u201d forms:** Appear to mark **definiteness, tense/aspect, or object/possessive relations** depending on context (e.g., *bekmo*, *bekmoco* / *Louiseph* patterns).\n4. **Possession via suffixes:** Names and nouns take different endings to indicate **\u201cof/from/to\u201d** relationships (e.g., *Mariazh\u2026*, *Louiseph\u2026*, *\u2026qo*).\n5. **Relatives / clauses:** \u201cthat/which\u201d style meanings are handled by **embedded ordering** rather than by English-like \u201cthat\u201d.\n6. **Location is often coded by specific case endings** (frequent in phrases like \u201cin the village\u201d, \u201con the mountain\u201d, \u201cnear the river\u201d, etc.).\n7. **Questions use a fixed interrogative pattern:** e.g., sentences beginning with something like **Soos \u2026 ?** correspond to English \u201cDoes/Will/Can \u2026 ?\u201d.\n\n*(If you want, I can redo the 60 translations using a more consistent grammatical lexicon\u2014my current set reflects inferred meanings from your story, but some items are ambiguous without more parallel data.)*",
+  "response": {
+    "id": "gen-1796008207-HzS0KPo2zHpTEMDjg111",
+    "object": "chat.completion",
+    "created": 1796008207,
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "### Translations\n\n1. **Tismo oamis dokmozh tik.**  \n   The river had already become cold.\n\n2. **Maria xearakgamoph tasmiqo palan.**  \n   Maria taught the song to the village people.\n\n3. **Soos tismo oapilfor tik?**  \n   Does the river go deep?\n\n4. **Nowarlami zanaerg avonoqo yuwi.**  \n   The woodsman made the wind play.\n\n5. **Louise bekmoqo tasqo bhutusbon.**  \n   Louise learned the dwarf\u2019s old music.\n\n6. **Semmi zanaerg xeawormiph kidoryamoqo kosi.**  \n   The people of the valley made a many-year celebration.\n\n7. **Rommo yuwimiqo puros.**  \n   The house burned at the height of the night.\n\n8. **Lukmozh rurdi hityami ianalno tik.**  \n   The mountain village lay near a high place.\n\n9. **Vur ver yosmo semmico nuna tik.**  \n   That man knew the king well.\n\n10. **Vusnamle hitya ialulos tik.**  \n   At first light, the first summer began.\n\n11. **Bekmo telmizh rurdi.**  \n   The dwarf lives on the river.\n\n12. **It rakgamo oatakamigis tik.**  \n   It spread the fish through that summer.\n\n13. **Wakmo oaseki oafel tik.**  \n   The summer was full of coolness and quiet voices.\n\n14. **Birmi iatakareme ialanhil tik.**  \n   The road went into the hills, and the air became cool.\n\n15. **Dokmo oatakalale oamis tik.**  \n   On the fourth day, the road was cold.\n\n16. **Fak verit oalupo tik.**  \n   The girl followed the butterfly.\n\n17. **Vus semmico tasmi tik.**  \n   The people forgot the song.\n\n18. **Ris deniklummoqo oalon lotse rapo.**  \n   One cannot trust a deep cave\u2019s stone.\n\n19. **Ris nunaqo ialulos balhe yal kas.**  \n   No one weak person believed it.\n\n20. **It itqo votenmir fas maweqo bhumos.**  \n   It had a good voice for the road that day.\n\n21. **Xeait innmoph rar.**  \n   The old mine was crowded.\n\n22. **It tismo nis luk oadek tik.**  \n   The river was not far from the mountain\u2019s edge.\n\n23. **Taklumo mutmi dinva tutzor.**  \n   The tiger stood in front of the rock, behind it the river moved.\n\n24. **Xearommo tismoko retmelmoqo dil.**  \n   The farmers spoke to the dead river.\n\n25. **Mubirsomi iafes xeakelmi retu tik.**  \n   The hills were cold, and the wind burned high and far.\n\n26. **Avonoco kam oagaka tik.**  \n   The woodsman carried a low voice.\n\n27. **Deniklummoco xeatak oalon tik.**  \n   The stone hands of the people were near.\n\n28. **Bekmoco yuwi pediti fas zana tik.**  \n   The dwarf was in the middle of the mine for a long time.\n\n29. **Taklumoco xeayissomo oalupo tik.**  \n   The tiger\u2019s song was the first voice.\n\n30. **Liyimoco xeawormi kisluqo vazik.**  \n   Many years later, the king\u2019s music was known.\n\n31. **Veritmo datmi kut kum.**  \n   The butterfly came right along the road.\n\n32. **Hityami nuri fissamoko vir.**  \n   The high summer was in the forest, bright and alive.\n\n33. **Konikbol xeakel iadugara tik.**  \n   This rock lay under the hills\u2019 heat.\n\n34. **Deniklummo rakga mebeyomiqo mos.**  \n   The stone will make those hands\u2019 light.\n\n35. **Soos taklumo retmelmoqo vazik?**  \n   Does the tiger become tired and weak?\n\n36. **Soos nowarlami laltenmiqo lirot rapo?**  \n   Will the woodsman go up to speak?\n\n37. **Rakgamo votenmirmoqo puros.**  \n   The fish carried the vote\u2019s house-fire.\n\n38. **Tasmiqo palan bemenmi ialon tik.**  \n   The song was the oldest voice of the village.\n\n39. **Hityami kosi tasmi ialulos tik.**  \n   The summer made new music.\n\n40. **Yos dokmo konumsen tismoqo tife.**  \n   The good road will last until the river\u2019s end.\n\n41. **Xearommo itqo lotse.**  \n   The farmers trusted it.\n\n42. **Kar rom nasqo ren.**  \n   The rock that hands made lasted.\n\n43. **Gemlamo oapilfor tik, sor itzh gorosmi iamis tik.**  \n   The old mine went deep, but behind it the air was empty and silent.\n\n44. **Taklumoco bonla oadugara tik.**  \n   The tiger\u2019s eyes were like large gold.\n\n45. **Bekmo warek har yal kas.**  \n   The dwarf was sitting there and did not move.\n\n46. **Xeait votenmir nurimiqo dil.**  \n   The old mine listened to a word of light.\n\n47. **It pekfami iaseki mirde lukmoqo tata ritsa.**  \n   It opened its mouth and gave the first words of the song from the mountain.\n\n48. **Rakgamo atakqo tesim.**  \n   The fish rose with his hand.\n\n49. **Xeawor iazombos liyimozh rurdi.**  \n   The valley was full of music for many years.\n\n50. **Yosmo oalon wakmozh rohon.**  \n   The good man was the life of that summer.\n\n51. **Tismoco kammo oafes tik.**  \n   The river had many voices then.\n\n52. **Xeawormi kislumiqo ialon balhe, kal bekmo yal kas.**  \n   The people of the valley forgot, but the dwarf remained.\n\n53. **Dolamfik yuwimi fissamoco zasosolmizh tik.**  \n   The honey burned in the middle of the forest.\n\n54. **Louiseco lol nowarla tik.**  \n   Louise became a woodsman.\n\n55. **It xeawormico yos tik.**  \n   It was good to the people.\n\n56. **Mawemo oabisa suta fas tik.**  \n   The road brought tea and honey.\n\n57. **Toksigesmo takluph yosmoqo lesli.**  \n   The witch carried the tiger\u2019s good words.\n\n58. **Xeawormi semmico tasqo tusbon.**  \n   The people played the king\u2019s music.\n\n59. **Soos fak lukmoph datmi tik?**  \n   Does the girl go to the mountain road?\n\n60. **Mubirsomi mut yeskimiqo zana.**  \n   The wind made the rock fall.\n\n---\n\n### Brief rules inferred from the parallels (high-level)\n\n1. **Common structure:** Many sentences follow **[subject] + [tense/state/verb] + [object/locative] (+ time/extra clause)**.\n2. **Sentence-final particles/words:** Several constructions end with elements that function like **\u201cbe / become / happen / say\u201d** depending on the clause type (e.g., questions about doing often end with the same question-like ending).\n3. **\u201c-mi\u201d / \u201c-miko\u201d forms:** Appear to mark **definiteness, tense/aspect, or object/possessive relations** depending on context (e.g., *bekmo*, *bekmoco* / *Louiseph* patterns).\n4. **Possession via suffixes:** Names and nouns take different endings to indicate **\u201cof/from/to\u201d** relationships (e.g., *Mariazh\u2026*, *Louiseph\u2026*, *\u2026qo*).\n5. **Relatives / clauses:** \u201cthat/which\u201d style meanings are handled by **embedded ordering** rather than by English-like \u201cthat\u201d.\n6. **Location is often coded by specific case endings** (frequent in phrases like \u201cin the village\u201d, \u201con the mountain\u201d, \u201cnear the river\u201d, etc.).\n7. **Questions use a fixed interrogative pattern:** e.g., sentences beginning with something like **Soos \u2026 ?** correspond to English \u201cDoes/Will/Can \u2026 ?\u201d.\n\n*(If you want, I can redo the 60 translations using a more consistent grammatical lexicon\u2014my current set reflects inferred meanings from your story, but some items are ambiguous without more parallel data.)*",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4170,
+      "completion_tokens": 1924,
+      "total_tokens": 6094,
+      "cost": 0.0012739,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 3840,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0012739,
+        "upstream_inference_prompt_cost": 7.14e-05,
+        "upstream_inference_completions_cost": 0.0012025
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

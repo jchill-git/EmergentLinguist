@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 4,
+  "thinking": "off",
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1113,
+    "completion_tokens": 524,
+    "total_tokens": 1637,
+    "cost": 0.001596375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.001596375,
+      "upstream_inference_prompt_cost": 0.000417375,
+      "upstream_inference_completions_cost": 0.001179
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.001596375,
+  "seconds": 2.7,
+  "date": "2026-11-29 20:02:28",
+  "reply": "1. Demmizh tikqo alol.  \n2. Datmiqo yosmo kesar oamis?  \n3. Ril itph alul lalna ren.  \n4. Alol it kek itph vir iatkalotbiqo.  \n5. Yosmo demqo fus.  \n6. Alol lukzh oadek tismo winhak rurdi iaseki.  \n7. Semmico demmizh iatakaremeqo tis.  \n8. Bemenmo lukzh oadek tismo winhak rurdi oalulos anuna tik.  \n9. Xeakelmi sor datmico iafel tik zim.  \n10. Adosik alul yipok, kal it lalna ren.  \n11. Bemen iatakareme, xeait dokmoco wiknamozh vir.  \n12. Ril vus oamis rikim tik, ril.  \n13. It fak alolmi kas, kal it vus lalna kas.  \n14. Ris datmiqo iasekiqo vir.  \n15. Birmizh dok, xeait rikim tik, sor xeait wiknamoph rar.  \n\nRules worked out:\n- Word order is generally Subject\u2013Object\u2013Verb, with time/location phrases often placed at the start.\n- Adjectives usually follow the noun: e.g. *alol tik* = \u201cfather old/man old,\u201d *bemen lukzh* = \u201cwoman young.\u201d\n- Possession uses the suffix **-co** on the possessor: *adosikco lalna* = \u201cbrother\u2019s letter,\u201d *semmico demmizh* = \u201cking\u2019s house.\u201d\n- The verb **qo** often marks \u201cto have / to possess\u201d or is used in constructions like \u201cwas found.\u201d\n- Relative clauses follow the noun they modify and often use **mo** for \u201cwho/which\u201d: e.g. *bemenmo ... tik*.\n- Negation uses **kas** after the verb or predicate.\n- Questions are formed with **soos** at the start or by question intonation plus question form, as in *Soos it fafozh datmiqo kesar rapo?*\n- Some common roots: *alol* father/man, *bemen* woman, *rurdi* river, *wiknamozh* town, *fus* house, *datmi* mountain, *xeakelmi* hill, *lalna* letter, *yipok* key.",
+  "response": {
+    "id": "gen-1796007746-7xLhm2cmbUtlwdT9lpBv",
+    "object": "chat.completion",
+    "created": 1796007746,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Demmizh tikqo alol.  \n2. Datmiqo yosmo kesar oamis?  \n3. Ril itph alul lalna ren.  \n4. Alol it kek itph vir iatkalotbiqo.  \n5. Yosmo demqo fus.  \n6. Alol lukzh oadek tismo winhak rurdi iaseki.  \n7. Semmico demmizh iatakaremeqo tis.  \n8. Bemenmo lukzh oadek tismo winhak rurdi oalulos anuna tik.  \n9. Xeakelmi sor datmico iafel tik zim.  \n10. Adosik alul yipok, kal it lalna ren.  \n11. Bemen iatakareme, xeait dokmoco wiknamozh vir.  \n12. Ril vus oamis rikim tik, ril.  \n13. It fak alolmi kas, kal it vus lalna kas.  \n14. Ris datmiqo iasekiqo vir.  \n15. Birmizh dok, xeait rikim tik, sor xeait wiknamoph rar.  \n\nRules worked out:\n- Word order is generally Subject\u2013Object\u2013Verb, with time/location phrases often placed at the start.\n- Adjectives usually follow the noun: e.g. *alol tik* = \u201cfather old/man old,\u201d *bemen lukzh* = \u201cwoman young.\u201d\n- Possession uses the suffix **-co** on the possessor: *adosikco lalna* = \u201cbrother\u2019s letter,\u201d *semmico demmizh* = \u201cking\u2019s house.\u201d\n- The verb **qo** often marks \u201cto have / to possess\u201d or is used in constructions like \u201cwas found.\u201d\n- Relative clauses follow the noun they modify and often use **mo** for \u201cwho/which\u201d: e.g. *bemenmo ... tik*.\n- Negation uses **kas** after the verb or predicate.\n- Questions are formed with **soos** at the start or by question intonation plus question form, as in *Soos it fafozh datmiqo kesar rapo?*\n- Some common roots: *alol* father/man, *bemen* woman, *rurdi* river, *wiknamozh* town, *fus* house, *datmi* mountain, *xeakelmi* hill, *lalna* letter, *yipok* key.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1113,
+      "completion_tokens": 524,
+      "total_tokens": 1637,
+      "cost": 0.001596375,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001596375,
+        "upstream_inference_prompt_cost": 0.000417375,
+        "upstream_inference_completions_cost": 0.001179
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

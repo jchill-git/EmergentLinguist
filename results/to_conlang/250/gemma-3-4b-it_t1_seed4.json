@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 1,
+  "seed": 4,
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1207,
+    "completion_tokens": 1169,
+    "total_tokens": 2376,
+    "cost": 0.00017725,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00017725,
+      "upstream_inference_prompt_cost": 6.035e-05,
+      "upstream_inference_completions_cost": 0.0001169
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00017725,
+  "seconds": 28.3,
+  "date": "2026-11-27 13:59:43",
+  "reply": "Okay, let\u2019s break down this invented language and then translate those sentences.\n\n**Language Rules (Based on the Parallel Text)**\n\nHere\u2019s a breakdown of the rules I\u2019ve observed, recognizing that this is an invented language and these are interpretations based on the provided data:\n\n*   **Word Order:**  The primary word order appears to be Subject-Object-Verb (SOV).  This is a significant departure from English.\n*   **Case Marking (Implied):**  Suffixes seem to indicate grammatical roles.  I\u2019ve tentatively identified the following:\n    *   `-ko` :  Often indicates the object of a verb (accusative case).\n    *   `-mi` : Appears to indicate a location (genitive case).\n    *   `-o` :  Seems to mark the possessor (genitive).\n    *   `-ir` : Indicates a past tense.\n*   **Pluralization:**  I haven\u2019t seen a direct plural marker, but context suggests that \u201ctik\u201d (one) might imply singularity, and repeated instances suggest it\u2019s used for singular concepts.\n*   **Verb Conjugation:** There are no explicit verb conjugations based on the provided data. Tense is likely indicated through adverbs (like \"tik\" - \u201con,\u201d \u201cril\u201d - \u201cthen\u201d) or by past tense markers (-ir).\n*   **Articles:** There are no definite or indefinite articles (like \u201cthe\u201d or \u201ca\u201d).\n*   **Pronouns:** \u201cAnna\u201d is a proper name and remains the same.  \u201cSor\u201d (and) seems to connect elements. \u201cIt\u201d (that/it) is a general demonstrative.\n*   **Adjectives:** Appear to precede the nouns they modify (e.g., \"tel datmiqo\" - \"tall\").\n*   **\u201cTik\u201d and \u201cRil\u201d** These words frequently appear to indicate \u201con/in/at\u201d and \u201cthen/at that time\u201d respectively.\n\n**Translations of the New Sentences**\n\nNow, let\u2019s translate the sentences you provided into the invented language, applying the rules above:\n\n1.  **The house was found by the farmer.**\n    *   *Bemen ilu gurmiz alolko.* (House found farmer-by) -  I'm opting for a simpler phrasing based on the observed structure.\n\n2.  **Can the old man see the mountain?**\n    *   *Yosmo ver oadilos xeait koeso?* (Man old mountain see-can?)\n\n3.  **She wrote her mother a letter.**\n    *   *Nanruk it adosiko.* (Letter she mother-to)\n\n4.  **The father made her go to the town.**\n    *   *Alol sikmur qo it wiknamoko.* (Father made her town-to)\n\n5.  **The man opened the church.**\n    *   *Yosmo foyemo lul.* (Man church opened)\n\n6.  **The farmer lives in a small village near the river.**\n    *   *Alolmi it fafomico iaseki la.* (Farmer location small village near river-in)\n\n7.  **The king's house is on the hill.**\n    *   *Fus demqo iafel xaikala.* (King house hill-on)\n\n8.  **The woman who lives near the church is a good friend.**\n     *   *Fas iasemo, la foyemo jara sik.* (Woman near church good friend-is)\n\n9.  **The hills are cold in the winter, and the roads are long.**\n    *   *Xaikala rikim oanalno, iake imir tik.* (Hills cold winter-in, roads long on)\n\n10. **Her brother has a key, but she has the letter.**\n    *   *Adosik alul it lul, kal Annazh it lalna ren.* (Brother key has, but Anna letter has)\n\n11. **On the first day, they came to the second town.**\n    *   *Tik iatek keit wiknamoko.* (Day first town second to)\n\n12. **He said that it was very cold.**\n    *   *Ril it oamis ren tik, kal it oanalsiko.* (Then it cold was, but it cold-is)\n\n13. **This is a good word, but that is not the name.**\n     * *it sik bemen, kal it sik rak* (It good word, but it good name-not)\n\n14. **One can see the world from the mountain.**\n    *   *Tik it taflir xeatzo* (One world see from mountain-can)\n\n15. **The fourth morning was cold, and they left the town.**\n   * *It birmizh it oamis ren tik, kal it wiknamo.* (Day fourth morning cold was, but they town left)\n\n\n\n**Important Note:**  This is a highly interpretive exercise.  The rules I\u2019ve established are based on a limited dataset, and there could be many other valid grammatical structures within this invented language.  More data would be needed to refine and formalize the rules.  I have aimed for grammatical plausibility based on the existing patterns.  Let me know if you\u2019d like me to explore any of these aspects in more detail!",
+  "response": {
+    "id": "gen-1795813154-4rREg0VuJBKAkpWZED2V",
+    "object": "chat.completion",
+    "created": 1795813154,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let\u2019s break down this invented language and then translate those sentences.\n\n**Language Rules (Based on the Parallel Text)**\n\nHere\u2019s a breakdown of the rules I\u2019ve observed, recognizing that this is an invented language and these are interpretations based on the provided data:\n\n*   **Word Order:**  The primary word order appears to be Subject-Object-Verb (SOV).  This is a significant departure from English.\n*   **Case Marking (Implied):**  Suffixes seem to indicate grammatical roles.  I\u2019ve tentatively identified the following:\n    *   `-ko` :  Often indicates the object of a verb (accusative case).\n    *   `-mi` : Appears to indicate a location (genitive case).\n    *   `-o` :  Seems to mark the possessor (genitive).\n    *   `-ir` : Indicates a past tense.\n*   **Pluralization:**  I haven\u2019t seen a direct plural marker, but context suggests that \u201ctik\u201d (one) might imply singularity, and repeated instances suggest it\u2019s used for singular concepts.\n*   **Verb Conjugation:** There are no explicit verb conjugations based on the provided data. Tense is likely indicated through adverbs (like \"tik\" - \u201con,\u201d \u201cril\u201d - \u201cthen\u201d) or by past tense markers (-ir).\n*   **Articles:** There are no definite or indefinite articles (like \u201cthe\u201d or \u201ca\u201d).\n*   **Pronouns:** \u201cAnna\u201d is a proper name and remains the same.  \u201cSor\u201d (and) seems to connect elements. \u201cIt\u201d (that/it) is a general demonstrative.\n*   **Adjectives:** Appear to precede the nouns they modify (e.g., \"tel datmiqo\" - \"tall\").\n*   **\u201cTik\u201d and \u201cRil\u201d** These words frequently appear to indicate \u201con/in/at\u201d and \u201cthen/at that time\u201d respectively.\n\n**Translations of the New Sentences**\n\nNow, let\u2019s translate the sentences you provided into the invented language, applying the rules above:\n\n1.  **The house was found by the farmer.**\n    *   *Bemen ilu gurmiz alolko.* (House found farmer-by) -  I'm opting for a simpler phrasing based on the observed structure.\n\n2.  **Can the old man see the mountain?**\n    *   *Yosmo ver oadilos xeait koeso?* (Man old mountain see-can?)\n\n3.  **She wrote her mother a letter.**\n    *   *Nanruk it adosiko.* (Letter she mother-to)\n\n4.  **The father made her go to the town.**\n    *   *Alol sikmur qo it wiknamoko.* (Father made her town-to)\n\n5.  **The man opened the church.**\n    *   *Yosmo foyemo lul.* (Man church opened)\n\n6.  **The farmer lives in a small village near the river.**\n    *   *Alolmi it fafomico iaseki la.* (Farmer location small village near river-in)\n\n7.  **The king's house is on the hill.**\n    *   *Fus demqo iafel xaikala.* (King house hill-on)\n\n8.  **The woman who lives near the church is a good friend.**\n     *   *Fas iasemo, la foyemo jara sik.* (Woman near church good friend-is)\n\n9.  **The hills are cold in the winter, and the roads are long.**\n    *   *Xaikala rikim oanalno, iake imir tik.* (Hills cold winter-in, roads long on)\n\n10. **Her brother has a key, but she has the letter.**\n    *   *Adosik alul it lul, kal Annazh it lalna ren.* (Brother key has, but Anna letter has)\n\n11. **On the first day, they came to the second town.**\n    *   *Tik iatek keit wiknamoko.* (Day first town second to)\n\n12. **He said that it was very cold.**\n    *   *Ril it oamis ren tik, kal it oanalsiko.* (Then it cold was, but it cold-is)\n\n13. **This is a good word, but that is not the name.**\n     * *it sik bemen, kal it sik rak* (It good word, but it good name-not)\n\n14. **One can see the world from the mountain.**\n    *   *Tik it taflir xeatzo* (One world see from mountain-can)\n\n15. **The fourth morning was cold, and they left the town.**\n   * *It birmizh it oamis ren tik, kal it wiknamo.* (Day fourth morning cold was, but they town left)\n\n\n\n**Important Note:**  This is a highly interpretive exercise.  The rules I\u2019ve established are based on a limited dataset, and there could be many other valid grammatical structures within this invented language.  More data would be needed to refine and formalize the rules.  I have aimed for grammatical plausibility based on the existing patterns.  Let me know if you\u2019d like me to explore any of these aspects in more detail!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1207,
+      "completion_tokens": 1169,
+      "total_tokens": 2376,
+      "cost": 0.00017725,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017725,
+        "upstream_inference_prompt_cost": 6.035e-05,
+        "upstream_inference_completions_cost": 0.0001169
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

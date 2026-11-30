@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 4,
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2223,
+    "completion_tokens": 1383,
+    "total_tokens": 3606,
+    "cost": 0.0003186,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0003186,
+      "upstream_inference_prompt_cost": 0.00011115,
+      "upstream_inference_completions_cost": 0.00020745
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0003186,
+  "seconds": 25.4,
+  "date": "2026-11-27 14:02:26",
+  "reply": "Okay, this is a fun challenge! Here's my attempt at translating the sentences and outlining the rules of the invented language.  It's based on the provided parallel text, so there's still a lot of guesswork involved.\n\n**Translations of the Sentences:**\n\n1.  The girl gave her father a cup of tea. - *Olga alolzh maweqo bhumos.*\n2.  She wrote him a letter. - *It lalnaqo ral Olga.*\n3.  The box was opened by the old woman. - *Liyimoqo ver sesmiqo fus.*\n4.  Did the child see the tiger? - *Tildokgo ral iatakamigis liyis vus?*\n5.  Is the river long? - *Telmiph iafel kusma?*\n6.  The wizard made the falcon fly. - *Melismi rukmi kum kas.*\n7.  The man raised his hand. - *Yos atakqo tesim.*\n8.  She burned the letter. - *It lalnaqo oamis.*\n9.  The woman who lives near the church has a small farm. - *Foyemo nis liyis, tilmiph taklugo kazo.*\n10. The people in the valley have many fish. - *Liyimoqo ren xeaworqo xaenmos.*\n11. This is my house. - *It demph kusma.*\n12. That is not a good place. - *Vus oalulos kusma.*\n13. Some people could not see the mountain. - *Xeaworqo iatakalale ren kuske kas.*\n14. One could see the sixth hill from the inn. - *Neomizh xeakelmi kuske kas.*\n15. He went along the river on the second day. - *It birmico iatakareme telmiph kut rar.*\n16. On the third day, they came to the inn. - *Rukmi birmizh nebamozh vir.*\n17. The fourth girl was tall. - *Firimzh ilgon Olga.*\n18. It is the wizard's mirror. - *It melismico yipok.*\n19. The wings of the falcon were grey. - *Axeapinin oagiyar rukmi.*\n20. He gave them tea in the morning. - *It dokmozh maweqo bhumos.*\n21. My friend lives on an island. - *Rosbi kopakmozh kusma.*\n22. The tiger and the unicorn were in the forest. - *Tilladokgo sor ren liyimoph tilmiph vir.*\n23. I hope he is well. - *Lizos vur puvil femleta.*\n24. The child has a small box with a key. - *Liyis lulqo fak kusma.*\n25. Her voice was shy, but she spoke to the people. - *Akam oanalno tik, kal it xeaworqo har.*\n26. When summer came, the old falconer grew weak. - *Monlatmozh udemph lirli lelri oamis.*\n27. After the fire, the people left the farm and went home. - *Monlatmozh xeaworqo kopakmoph tata rar.*\n28. The girl who had the key opened the house. - *Lulqo Olga demmiqo fus.*\n29. Each year, the falcon flew over the hills. - *Rukmi xeakelmi vir.*\n30. The girl was held by her father. - *Alolzh Olga bunasa.*\n\n**Language Rules (Tentative and Based on Limited Data):**\n\nThis is where things get tricky! I've attempted to discern some patterns, but there's much ambiguity.\n\n1.  **Word Order:** Seems to be largely Subject-Object-Verb (SOV), but with significant flexibility.  Adjectives generally follow the noun they modify.  Prepositions are present.\n2.  **Case System:** There\u2019s likely a case system, though not clearly marked with affixes in the provided text. Position in the sentence and the presence of particles like \"qo\" and \"zh\" seem to indicate case.\n3.  **Verbs:** Verbs are generally at the end of the phrase.  They seem to be conjugated, but I can't define the conjugation rules yet.  \"Kas\" likely marks some kind of action, similar to \"did\".\n4.  **Nouns:** Nouns have different endings or combinations of characters denoting plurality or definiteness. \"mozh\" and \"moph\" seem to mark plural forms. \"zh\" seems to mark subject\n5.  **Adjectives:** Generally follow the noun.\n6.  **\"It\":** This word appears to be a general demonstrative pronoun meaning \"it\" or \"this.\" It also seems to occasionally act as a copula (\"is\").\n7.  **\"Sor\":**  This seems to be a conjunction or separator.  I suspect it can mean \"and.\"\n8.  **\"Vus\":**  Likely means \"that\" or introduces a clause. Possibly indicates a definite relative pronoun.\n9. **Question Formation:** Question formation is signalled by ending the sentence with \"ral\"\n10. **Possessive Markers:** \"qo\" seems to indicate possession. For example, \"melismoqo demph\" = \"the wizard's house.\"\n11. **Tense Markers:** Absence of tense markers might indicate simple present or habitual tense. \u201cUdemph\u201d signals past tense.\n\n**Important Notes & Limitations:**\n\n*   **Small Sample Size:**  The 30 sentences provide a *very* limited dataset.  Many rules are speculative.\n*   **Ambiguity:**  Word meanings are inferred, and several words could have multiple roles.\n*   **Subtleties:**  The invented language likely has subtle nuances that are impossible to grasp without a much larger corpus.\n*   **Missing Information:** I don't know the full grammar or phonology of the language.  For example, I don't know if there are tones or other phonetic features.\n\n\n\nThis was a very interesting exercise!  I'd love to hear feedback on my translations and proposed rules. Do you have any more sentences or information about the language?",
+  "response": {
+    "id": "gen-1795813321-7uIAyz5WGESggZagr7z1",
+    "object": "chat.completion",
+    "created": 1795813321,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fun challenge! Here's my attempt at translating the sentences and outlining the rules of the invented language.  It's based on the provided parallel text, so there's still a lot of guesswork involved.\n\n**Translations of the Sentences:**\n\n1.  The girl gave her father a cup of tea. - *Olga alolzh maweqo bhumos.*\n2.  She wrote him a letter. - *It lalnaqo ral Olga.*\n3.  The box was opened by the old woman. - *Liyimoqo ver sesmiqo fus.*\n4.  Did the child see the tiger? - *Tildokgo ral iatakamigis liyis vus?*\n5.  Is the river long? - *Telmiph iafel kusma?*\n6.  The wizard made the falcon fly. - *Melismi rukmi kum kas.*\n7.  The man raised his hand. - *Yos atakqo tesim.*\n8.  She burned the letter. - *It lalnaqo oamis.*\n9.  The woman who lives near the church has a small farm. - *Foyemo nis liyis, tilmiph taklugo kazo.*\n10. The people in the valley have many fish. - *Liyimoqo ren xeaworqo xaenmos.*\n11. This is my house. - *It demph kusma.*\n12. That is not a good place. - *Vus oalulos kusma.*\n13. Some people could not see the mountain. - *Xeaworqo iatakalale ren kuske kas.*\n14. One could see the sixth hill from the inn. - *Neomizh xeakelmi kuske kas.*\n15. He went along the river on the second day. - *It birmico iatakareme telmiph kut rar.*\n16. On the third day, they came to the inn. - *Rukmi birmizh nebamozh vir.*\n17. The fourth girl was tall. - *Firimzh ilgon Olga.*\n18. It is the wizard's mirror. - *It melismico yipok.*\n19. The wings of the falcon were grey. - *Axeapinin oagiyar rukmi.*\n20. He gave them tea in the morning. - *It dokmozh maweqo bhumos.*\n21. My friend lives on an island. - *Rosbi kopakmozh kusma.*\n22. The tiger and the unicorn were in the forest. - *Tilladokgo sor ren liyimoph tilmiph vir.*\n23. I hope he is well. - *Lizos vur puvil femleta.*\n24. The child has a small box with a key. - *Liyis lulqo fak kusma.*\n25. Her voice was shy, but she spoke to the people. - *Akam oanalno tik, kal it xeaworqo har.*\n26. When summer came, the old falconer grew weak. - *Monlatmozh udemph lirli lelri oamis.*\n27. After the fire, the people left the farm and went home. - *Monlatmozh xeaworqo kopakmoph tata rar.*\n28. The girl who had the key opened the house. - *Lulqo Olga demmiqo fus.*\n29. Each year, the falcon flew over the hills. - *Rukmi xeakelmi vir.*\n30. The girl was held by her father. - *Alolzh Olga bunasa.*\n\n**Language Rules (Tentative and Based on Limited Data):**\n\nThis is where things get tricky! I've attempted to discern some patterns, but there's much ambiguity.\n\n1.  **Word Order:** Seems to be largely Subject-Object-Verb (SOV), but with significant flexibility.  Adjectives generally follow the noun they modify.  Prepositions are present.\n2.  **Case System:** There\u2019s likely a case system, though not clearly marked with affixes in the provided text. Position in the sentence and the presence of particles like \"qo\" and \"zh\" seem to indicate case.\n3.  **Verbs:** Verbs are generally at the end of the phrase.  They seem to be conjugated, but I can't define the conjugation rules yet.  \"Kas\" likely marks some kind of action, similar to \"did\".\n4.  **Nouns:** Nouns have different endings or combinations of characters denoting plurality or definiteness. \"mozh\" and \"moph\" seem to mark plural forms. \"zh\" seems to mark subject\n5.  **Adjectives:** Generally follow the noun.\n6.  **\"It\":** This word appears to be a general demonstrative pronoun meaning \"it\" or \"this.\" It also seems to occasionally act as a copula (\"is\").\n7.  **\"Sor\":**  This seems to be a conjunction or separator.  I suspect it can mean \"and.\"\n8.  **\"Vus\":**  Likely means \"that\" or introduces a clause. Possibly indicates a definite relative pronoun.\n9. **Question Formation:** Question formation is signalled by ending the sentence with \"ral\"\n10. **Possessive Markers:** \"qo\" seems to indicate possession. For example, \"melismoqo demph\" = \"the wizard's house.\"\n11. **Tense Markers:** Absence of tense markers might indicate simple present or habitual tense. \u201cUdemph\u201d signals past tense.\n\n**Important Notes & Limitations:**\n\n*   **Small Sample Size:**  The 30 sentences provide a *very* limited dataset.  Many rules are speculative.\n*   **Ambiguity:**  Word meanings are inferred, and several words could have multiple roles.\n*   **Subtleties:**  The invented language likely has subtle nuances that are impossible to grasp without a much larger corpus.\n*   **Missing Information:** I don't know the full grammar or phonology of the language.  For example, I don't know if there are tones or other phonetic features.\n\n\n\nThis was a very interesting exercise!  I'd love to hear feedback on my translations and proposed rules. Do you have any more sentences or information about the language?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2223,
+      "completion_tokens": 1383,
+      "total_tokens": 3606,
+      "cost": 0.0003186,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003186,
+        "upstream_inference_prompt_cost": 0.00011115,
+        "upstream_inference_completions_cost": 0.00020745
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

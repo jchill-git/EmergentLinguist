@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 2,
+  "thinking": "off",
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1153,
+    "completion_tokens": 350,
+    "total_tokens": 1503,
+    "cost": 0.000874275,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000874275,
+      "upstream_inference_prompt_cost": 8.6775e-05,
+      "upstream_inference_completions_cost": 0.0007875
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.000874275,
+  "seconds": 2.0,
+  "date": "2026-11-29 19:55:47",
+  "reply": "1. He walked to the road.\n\n2. Can the man find the tall friend?\n\n3. She looked at the morning.\n\n4. The king made the woman go away.\n\n5. The man opened the house.\n\n6. He lived in the small village by the river.\n\n7. The letter opened the king\u2019s house.\n\n8. A woman from the village saw the mother.\n\n9. The hills are cold, and the road is long.\n\n10. Her brother wrote it, but it was not her brother\u2019s letter.\n\n11. On the first day, the town was reached.\n\n12. He said that he was very weak.\n\n13. This took him three days, but the key was his.\n\n14. One morning, she wanted to see the world.\n\n15. At the third light of the morning, they went to the mountain road.\n\n### Rules worked out\n- **Word order is often different from English**; verbs commonly come early or in the middle, and objects may follow after them.\n- **`it`** = he / she / it depending on context.\n- **Possessive/genitive forms** are marked with **`-qo`** on the possessor, e.g. \u201cbrother\u2019s letter.\u201d\n- **Negation** uses **`kas`**.\n- **Questions** often use **`soos`** at the start.\n- **`ril`** can mark quoted speech / \u201csaid\u201d.\n- **`tik`** is a very common noun/pronoun reference point, often \u201cwoman,\u201d \u201cthing,\u201d or \u201cit\u201d depending on context.\n- **`kesar`** = road, and **`rurdi`** = river.",
+  "response": {
+    "id": "gen-1796007345-YjYfsgelXfBx2KEL9lR5",
+    "object": "chat.completion",
+    "created": 1796007345,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. He walked to the road.\n\n2. Can the man find the tall friend?\n\n3. She looked at the morning.\n\n4. The king made the woman go away.\n\n5. The man opened the house.\n\n6. He lived in the small village by the river.\n\n7. The letter opened the king\u2019s house.\n\n8. A woman from the village saw the mother.\n\n9. The hills are cold, and the road is long.\n\n10. Her brother wrote it, but it was not her brother\u2019s letter.\n\n11. On the first day, the town was reached.\n\n12. He said that he was very weak.\n\n13. This took him three days, but the key was his.\n\n14. One morning, she wanted to see the world.\n\n15. At the third light of the morning, they went to the mountain road.\n\n### Rules worked out\n- **Word order is often different from English**; verbs commonly come early or in the middle, and objects may follow after them.\n- **`it`** = he / she / it depending on context.\n- **Possessive/genitive forms** are marked with **`-qo`** on the possessor, e.g. \u201cbrother\u2019s letter.\u201d\n- **Negation** uses **`kas`**.\n- **Questions** often use **`soos`** at the start.\n- **`ril`** can mark quoted speech / \u201csaid\u201d.\n- **`tik`** is a very common noun/pronoun reference point, often \u201cwoman,\u201d \u201cthing,\u201d or \u201cit\u201d depending on context.\n- **`kesar`** = road, and **`rurdi`** = river.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1153,
+      "completion_tokens": 350,
+      "total_tokens": 1503,
+      "cost": 0.000874275,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1024,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000874275,
+        "upstream_inference_prompt_cost": 8.6775e-05,
+        "upstream_inference_completions_cost": 0.0007875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

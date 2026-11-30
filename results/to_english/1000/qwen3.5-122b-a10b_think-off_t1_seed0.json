@@ -1,0 +1,101 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "qwen/qwen3.5-122b-a10b",
+  "temperature": 1,
+  "seed": 0,
+  "thinking": "off",
+  "pilot": true,
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "qwen/qwen3.5-122b-a10b",
+    "temperature": 1,
+    "max_tokens": 64000,
+    "seed": 0,
+    "reasoning": {
+      "enabled": false
+    },
+    "provider": {
+      "order": [
+        "alibaba"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4643,
+    "completion_tokens": 2646,
+    "total_tokens": 7289,
+    "cost": 0.00671086,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00671086,
+      "upstream_inference_prompt_cost": 0.00120718,
+      "upstream_inference_completions_cost": 0.00550368
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00671086,
+  "seconds": 22.8,
+  "date": "2026-11-29 15:55:53",
+  "reply": "1. The river was cold near the mountain.\n2. Maria taught the song to the children of the village.\n3. Is the river deep?\n4. In the third summer, the father's house.\n5. Louise gave the dwarf the words of the song.\n6. For many years, the people of the valley sang the old music.\n7. Every morning, there is a golden light.\n8. The woman of the village is a girl.\n9. I am not the one who used to be the king's friend.\n10. He did not speak when the girl came.\n11. The dwarf lives on the mountain.\n12. The child grew up in the village.\n13. In the summer, he walks for a long time.\n14. On the second day, the air was cool.\n15. His hands were cold in the morning.\n16. A butterfly flew out near the road.\n17. This is the song that was once the king's.\n18. No word was spoken by the voice of the widow.\n19. No one remembers the one who was an old man.\n20. She ran towards her with the cup of tea.\n21. Each day comes to the inn.\n22. I do not know the name of this girl.\n23. The tiger lies behind a great rock.\n24. Each morning the farmers go to the river for the fish.\n25. The wind blows back from the high hills.\n26. The houses are small because they are low.\n27. The voices of the widows are old.\n28. In the middle of the house, iron sits on the chair.\n29. The eyes of the tigers look at the forest.\n30. The people of the valley liked to play the music for the little king.\n31. The butterfly flew along the road every day.\n32. Some girls come into the forest.\n33. This rock blocks the way up the hill.\n34. No child can take the honey from the bees.\n35. Does the tiger like the fishermen?\n36. Do you want to climb to the top of the third mountain?\n37. A child raises his hand to the morning.\n38. The teaching of the song belongs to the oldest women.\n39. Some girls learn the song quickly.\n40. If you sing the song, the river will not stop flowing.\n41. Each morning they ask her.\n42. Every day brings a new story to the river.\n43. The mine is deep, and inside it the air is high.\n44. The tigers turn their heads away from the path.\n45. The dwarf stayed in the inn all day.\n46. Every day comes to the house where the song is kept.\n47. He left before the first light of the morning reached the people.\n48. A child raises his hand to the sky.\n49. Many songs are sung in the valleys of the mountains.\n50. If you sing, your voice is old in the third summer.\n51. The rivers run through the high and deep places.\n52. They remember the old music of the king, but the dwarf is not here.\n53. An iron chair sits in the middle of the deep forest.\n54. Louise has three brothers.\n55. The people sing her name.\n56. The cup was full of honey tea.\n57. Some say that the tigers have the words of the singer.\n58. The people forget the songs that the king taught.\n59. What does the woman want from the road?\n60. The wind made the rock fall from the high place.\n\n### Rules of the Language\n\n**1. Noun Phrases & Possession (Head-Initial):**\n*   The head noun comes **before** the modifier/possessor.\n*   Structure: `[Noun] [Modifier/Possessor]`.\n*   Example: `Tismo lukmoqo` = \"The river (of) the village\" -> \"The village river\".\n*   Example: `Lukmoco xearakgamoph` = \"People (of) the children\" -> \"The children of the village\" (Note: Plural markers often affect the possessed or the possessor depending on context, but the order remains Noun + Modifier).\n*   Specific case: `Telmico Dwarfmo` (\"Mountain of Dwarf\") -> \"Dwarf of the Mountain\" (Here \"Dwarfmo\" seems to be the specific name/title, but generally `A B` means \"B's A\" or \"A of B\"). Actually, looking closer: `Telmico` (Mountain) `Dwarfmo` (Dwarf). English: \"The Dwarf of the Mountain\".\n    *   Correction: It appears to be `[Location/Nature] [Subject]` or `[Modifier] [Noun]`.\n    *   Let's re-examine: `Hityami nuri fissamoko vir` -> \"Some girls come into the forest\". `Fissamoko` (Forest-LOC?).\n    *   Let's look at `Tismo nis lukmoph rurdi`. `Nis` (near), `lukmoph` (village-pl?), `rurdi` (high). English: \"...a village near a high mountain\". Wait, `Tismo` (River) `nis` (near) `lukmoph` (village) `rurdi` (mountain?).\n    *   Re-evaluating Sentence 1: `Tismo oamis dokmozh tik`. `Tismo` (River), `oamis` (cold), `dokmozh` (mountain-near?). English: \"The river was cold near the mountain.\"\n    *   Pattern: Adjective follows Noun. `Tismo oamis` = River cold.\n    *   Pattern: Prepositional phrases follow the verb/adjective.\n\n**2. Word Order (SVO):**\n*   Standard sentence structure is **Subject - Verb - Object**.\n*   Example: `Louise alolzh bul.` (Louise looked at father).\n*   Example: `It ril.` (She said).\n\n**3. Tense and Time Markers:**\n*   **Past:** Often indicated by context or specific suffixes like `-ko`, `-ph`, or specific time words (`birmizh` = day/plural? No, `birmizh` = day? `xel` = day? `xearommo` = each morning).\n*   Actually, looking at `Xearommo` (Each morning) vs `Vusnamle` (At first light).\n*   The past tense seems to be marked by the context of the narrative or specific particles like `rik` (die? no `rohon`).\n*   Wait, `rohon` means died. `tal`?\n*   Let's look at verb conjugation: `bul` (looked), `ril` (said), `vir` (was/came). The verbs seem invariant or rely on aspect markers.\n*   However, `oamis` (cold - adj), `oalon` (old - adj).\n*   `oafel` = went/walk. `oagaka` = grew lower? `oananakta` = take (future)?\n*   Future: `ritsa`? `Will die` = `ritsa`. `Ritsa` seems to be a future marker or \"will\".\n*   Negative: `Yal kas` = Not / No. `Yal` (No) `kas` (not). `Vur yal kas` (I do not know).\n\n**4. Pronouns:**\n*   `It` = She/He/It (3rd person singular). Context determines gender.\n*   `Vur` = I.\n*   `Ris` = One/Person.\n\n**5. Modifiers (Adjectives):**\n*   Adjectives follow the noun.\n*   Example: `Tismo oamis` (River cold). `Alol fas` (Father ... wait `fas` is rice/honey? No `suta fas` = cup of tea. `fas` might be drink? Or `bhumos` is voice? `suta fas` -> cup of tea. `fas` = tea? No, `fasi`?\n*   Let's re-read: `Maria zh suta fas maweqo bhumos`. `suta` (cup) `fas` (tea?) `maweqo` (give?).\n*   Adjective placement: `Bimenmi ialon` (Oldest woman). `Ialon` = old. `Bimenmi` = woman? No `bimen` = woman? `bemenmi` = oldest?\n*   Actually: `belen` = old? `bemenmi` = oldest woman. `ialon` = old?\n*   Let's check `Xeanasmizh fitbe mennalas iadek tik`. `fitbe` = small? `mennalas` = line?\n*   Adjectives generally follow nouns.\n\n**6. Possessive/Genitive Construction:**\n*   Suffixes like `-qo`, `-zo`, `-co` seem to indicate possession or relationship.\n*   `Louiseqo` = Louise's.\n*   `Xearommo kar dok tismoph vir` -> Each morning the farmers came to the river. `Tismoph` = River (plural/location?).\n*   `Retmelmo oanen` (Fish dead). `Retmelmo` = Fish.\n*   `Sor tismo kar dok oagaka` (But the river was lower). `Oagaka` = lower/grew small.\n\n**7. Negation:**\n*   `Yal kas` placed after the verb phrase or subject to negate.\n*   `It rakgamo oatakamigis tik` -> \"A child cannot go\". `Rakga` = child? `Rakgamo` = child (subject). `Oatakamigis` = cannot go?\n*   `Vur ver yal kas` -> \"I do not know\". `Ver` = know. `Yal kas` = not.\n\n**8. Question Formation:**\n*   Sentences starting with `Soos` are questions.\n*   Example: `Soos tismo fak gemlazh yipok tik?` -> \"Is the river held in this mine?\"\n*   `Soos` = Is/Are/Does?\n\n**9. Plurals:**\n*   Suffixes like `-mo`, `-phi`, `-co`, `-zo` often appear on nouns.\n*   `Xearommo` (Each morning) vs `Xearom`?\n*   `Lukmozh` (Village?) `lukumoph` (Villagers?).\n*   `Retmelmo` (Fish). `Retmel`?\n*   `Bimenmi` (Woman). `Bimenmo`?\n\n**10. Vocabulary Highlights:**\n*   `Tismo`: River\n*   `Lukmo`: Village\n*   `Telmico`: Mountain\n*   `Bekmo`: Dwarf\n*   `Hitya`: Girl\n*   `Alol`: Father\n*   `Sor`: But/And\n*   `It`: She/He/It\n*   `Vur`: I\n*   `Yal kas`: Not/No\n*   `Oamis`: Cold\n*   `Oalon`: Old\n*   `Ialon`: Old (used as adjective too?)\n*   `Kosi`: Teach/Learn?\n*   `Bhumos`: Voice? `maweqo bhumos` = gave voice.\n*   `Ril`: Said.\n*   `Bul`: Looked.\n*   `Rit`: Die? `ritsa` = will die.\n*   `Rapo`: Trust. `lotse rapo` = trust a word.",
+  "response": {
+    "id": "gen-1795992931-P0cLnCG7sHMsC0ltieaJ",
+    "object": "chat.completion",
+    "created": 1795992931,
+    "model": "qwen/qwen3.5-122b-a10b",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "1. The river was cold near the mountain.\n2. Maria taught the song to the children of the village.\n3. Is the river deep?\n4. In the third summer, the father's house.\n5. Louise gave the dwarf the words of the song.\n6. For many years, the people of the valley sang the old music.\n7. Every morning, there is a golden light.\n8. The woman of the village is a girl.\n9. I am not the one who used to be the king's friend.\n10. He did not speak when the girl came.\n11. The dwarf lives on the mountain.\n12. The child grew up in the village.\n13. In the summer, he walks for a long time.\n14. On the second day, the air was cool.\n15. His hands were cold in the morning.\n16. A butterfly flew out near the road.\n17. This is the song that was once the king's.\n18. No word was spoken by the voice of the widow.\n19. No one remembers the one who was an old man.\n20. She ran towards her with the cup of tea.\n21. Each day comes to the inn.\n22. I do not know the name of this girl.\n23. The tiger lies behind a great rock.\n24. Each morning the farmers go to the river for the fish.\n25. The wind blows back from the high hills.\n26. The houses are small because they are low.\n27. The voices of the widows are old.\n28. In the middle of the house, iron sits on the chair.\n29. The eyes of the tigers look at the forest.\n30. The people of the valley liked to play the music for the little king.\n31. The butterfly flew along the road every day.\n32. Some girls come into the forest.\n33. This rock blocks the way up the hill.\n34. No child can take the honey from the bees.\n35. Does the tiger like the fishermen?\n36. Do you want to climb to the top of the third mountain?\n37. A child raises his hand to the morning.\n38. The teaching of the song belongs to the oldest women.\n39. Some girls learn the song quickly.\n40. If you sing the song, the river will not stop flowing.\n41. Each morning they ask her.\n42. Every day brings a new story to the river.\n43. The mine is deep, and inside it the air is high.\n44. The tigers turn their heads away from the path.\n45. The dwarf stayed in the inn all day.\n46. Every day comes to the house where the song is kept.\n47. He left before the first light of the morning reached the people.\n48. A child raises his hand to the sky.\n49. Many songs are sung in the valleys of the mountains.\n50. If you sing, your voice is old in the third summer.\n51. The rivers run through the high and deep places.\n52. They remember the old music of the king, but the dwarf is not here.\n53. An iron chair sits in the middle of the deep forest.\n54. Louise has three brothers.\n55. The people sing her name.\n56. The cup was full of honey tea.\n57. Some say that the tigers have the words of the singer.\n58. The people forget the songs that the king taught.\n59. What does the woman want from the road?\n60. The wind made the rock fall from the high place.\n\n### Rules of the Language\n\n**1. Noun Phrases & Possession (Head-Initial):**\n*   The head noun comes **before** the modifier/possessor.\n*   Structure: `[Noun] [Modifier/Possessor]`.\n*   Example: `Tismo lukmoqo` = \"The river (of) the village\" -> \"The village river\".\n*   Example: `Lukmoco xearakgamoph` = \"People (of) the children\" -> \"The children of the village\" (Note: Plural markers often affect the possessed or the possessor depending on context, but the order remains Noun + Modifier).\n*   Specific case: `Telmico Dwarfmo` (\"Mountain of Dwarf\") -> \"Dwarf of the Mountain\" (Here \"Dwarfmo\" seems to be the specific name/title, but generally `A B` means \"B's A\" or \"A of B\"). Actually, looking closer: `Telmico` (Mountain) `Dwarfmo` (Dwarf). English: \"The Dwarf of the Mountain\".\n    *   Correction: It appears to be `[Location/Nature] [Subject]` or `[Modifier] [Noun]`.\n    *   Let's re-examine: `Hityami nuri fissamoko vir` -> \"Some girls come into the forest\". `Fissamoko` (Forest-LOC?).\n    *   Let's look at `Tismo nis lukmoph rurdi`. `Nis` (near), `lukmoph` (village-pl?), `rurdi` (high). English: \"...a village near a high mountain\". Wait, `Tismo` (River) `nis` (near) `lukmoph` (village) `rurdi` (mountain?).\n    *   Re-evaluating Sentence 1: `Tismo oamis dokmozh tik`. `Tismo` (River), `oamis` (cold), `dokmozh` (mountain-near?). English: \"The river was cold near the mountain.\"\n    *   Pattern: Adjective follows Noun. `Tismo oamis` = River cold.\n    *   Pattern: Prepositional phrases follow the verb/adjective.\n\n**2. Word Order (SVO):**\n*   Standard sentence structure is **Subject - Verb - Object**.\n*   Example: `Louise alolzh bul.` (Louise looked at father).\n*   Example: `It ril.` (She said).\n\n**3. Tense and Time Markers:**\n*   **Past:** Often indicated by context or specific suffixes like `-ko`, `-ph`, or specific time words (`birmizh` = day/plural? No, `birmizh` = day? `xel` = day? `xearommo` = each morning).\n*   Actually, looking at `Xearommo` (Each morning) vs `Vusnamle` (At first light).\n*   The past tense seems to be marked by the context of the narrative or specific particles like `rik` (die? no `rohon`).\n*   Wait, `rohon` means died. `tal`?\n*   Let's look at verb conjugation: `bul` (looked), `ril` (said), `vir` (was/came). The verbs seem invariant or rely on aspect markers.\n*   However, `oamis` (cold - adj), `oalon` (old - adj).\n*   `oafel` = went/walk. `oagaka` = grew lower? `oananakta` = take (future)?\n*   Future: `ritsa`? `Will die` = `ritsa`. `Ritsa` seems to be a future marker or \"will\".\n*   Negative: `Yal kas` = Not / No. `Yal` (No) `kas` (not). `Vur yal kas` (I do not know).\n\n**4. Pronouns:**\n*   `It` = She/He/It (3rd person singular). Context determines gender.\n*   `Vur` = I.\n*   `Ris` = One/Person.\n\n**5. Modifiers (Adjectives):**\n*   Adjectives follow the noun.\n*   Example: `Tismo oamis` (River cold). `Alol fas` (Father ... wait `fas` is rice/honey? No `suta fas` = cup of tea. `fas` might be drink? Or `bhumos` is voice? `suta fas` -> cup of tea. `fas` = tea? No, `fasi`?\n*   Let's re-read: `Maria zh suta fas maweqo bhumos`. `suta` (cup) `fas` (tea?) `maweqo` (give?).\n*   Adjective placement: `Bimenmi ialon` (Oldest woman). `Ialon` = old. `Bimenmi` = woman? No `bimen` = woman? `bemenmi` = oldest?\n*   Actually: `belen` = old? `bemenmi` = oldest woman. `ialon` = old?\n*   Let's check `Xeanasmizh fitbe mennalas iadek tik`. `fitbe` = small? `mennalas` = line?\n*   Adjectives generally follow nouns.\n\n**6. Possessive/Genitive Construction:**\n*   Suffixes like `-qo`, `-zo`, `-co` seem to indicate possession or relationship.\n*   `Louiseqo` = Louise's.\n*   `Xearommo kar dok tismoph vir` -> Each morning the farmers came to the river. `Tismoph` = River (plural/location?).\n*   `Retmelmo oanen` (Fish dead). `Retmelmo` = Fish.\n*   `Sor tismo kar dok oagaka` (But the river was lower). `Oagaka` = lower/grew small.\n\n**7. Negation:**\n*   `Yal kas` placed after the verb phrase or subject to negate.\n*   `It rakgamo oatakamigis tik` -> \"A child cannot go\". `Rakga` = child? `Rakgamo` = child (subject). `Oatakamigis` = cannot go?\n*   `Vur ver yal kas` -> \"I do not know\". `Ver` = know. `Yal kas` = not.\n\n**8. Question Formation:**\n*   Sentences starting with `Soos` are questions.\n*   Example: `Soos tismo fak gemlazh yipok tik?` -> \"Is the river held in this mine?\"\n*   `Soos` = Is/Are/Does?\n\n**9. Plurals:**\n*   Suffixes like `-mo`, `-phi`, `-co`, `-zo` often appear on nouns.\n*   `Xearommo` (Each morning) vs `Xearom`?\n*   `Lukmozh` (Village?) `lukumoph` (Villagers?).\n*   `Retmelmo` (Fish). `Retmel`?\n*   `Bimenmi` (Woman). `Bimenmo`?\n\n**10. Vocabulary Highlights:**\n*   `Tismo`: River\n*   `Lukmo`: Village\n*   `Telmico`: Mountain\n*   `Bekmo`: Dwarf\n*   `Hitya`: Girl\n*   `Alol`: Father\n*   `Sor`: But/And\n*   `It`: She/He/It\n*   `Vur`: I\n*   `Yal kas`: Not/No\n*   `Oamis`: Cold\n*   `Oalon`: Old\n*   `Ialon`: Old (used as adjective too?)\n*   `Kosi`: Teach/Learn?\n*   `Bhumos`: Voice? `maweqo bhumos` = gave voice.\n*   `Ril`: Said.\n*   `Bul`: Looked.\n*   `Rit`: Die? `ritsa` = will die.\n*   `Rapo`: Trust. `lotse rapo` = trust a word.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4643,
+      "completion_tokens": 2646,
+      "total_tokens": 7289,
+      "cost": 0.00671086,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00671086,
+        "upstream_inference_prompt_cost": 0.00120718,
+        "upstream_inference_completions_cost": 0.00550368
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

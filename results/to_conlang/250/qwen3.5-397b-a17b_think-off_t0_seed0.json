@@ -1,0 +1,100 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "qwen/qwen3.5-397b-a17b",
+  "temperature": 0,
+  "seed": 0,
+  "thinking": "off",
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "qwen/qwen3.5-397b-a17b",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "alibaba"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "enabled": false
+    }
+  },
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1230,
+    "completion_tokens": 2798,
+    "total_tokens": 4028,
+    "cost": 0.00702702,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00702702,
+      "upstream_inference_prompt_cost": 0.0004797,
+      "upstream_inference_completions_cost": 0.00654732
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00702702,
+  "seconds": 47.5,
+  "date": "2026-11-29 18:02:33",
+  "reply": "Based on the analysis of the parallel text, here are the translations for the requested sentences, followed by the deduced grammatical rules.\n\n### Translations\n\n1. **Demmi nis alolmo.**\n   *(Literal: House found farmer-by.)*\n\n2. **Soos oadilos fafozh xeakelmo?**\n   *(Literal: Can old-man see mountain?)*\n\n3. **It lalnamiqo avono bhumos.**\n   *(Literal: She wrote-letter mother-to her.)*\n\n4. **Alol kek it wiknamoph vir.**\n   *(Literal: Father made she town-to go.)*\n\n5. **Yosmo fusqo kesar.**\n   *(Literal: Man opened church.)*\n\n6. **Alol buka fafomico iafel rigumizh iaseki.**\n   *(Literal: Farmer lives small-village by river.)*\n\n7. **Semmico dem xeakelmi tik.**\n   *(Literal: King's house hill-on is.)*\n\n8. **Bemenmi tik kesar rililomizh unamo oanalno.**\n   *(Literal: Woman who-is church near-living friend good.)*\n\n9. **Xeakelmi oamis tik rapo, sor datmi iafel tik.**\n   *(Literal: Hills cold are winter-in, and roads long are.)*\n\n10. **Adosik anuloqo, kal it ren lalna.**\n    *(Literal: Her-brother has-key, but she has letter.)*\n\n11. **Birmizh iatakalale, xeait wiknamoph nebamozh vir.**\n    *(Literal: Fourth day-on, they town-to second came.)*\n\n12. **It ril oamis rikim tik.**\n    *(Literal: He said that cold very is.)*\n\n13. **Fak yal oanalno tik, kal fak kas bukami.**\n    *(Literal: This word good is, but that not name-is.)*\n\n14. **Zatafa fafozh xeakelmoril.**\n    *(Literal: World can-see from-mountain.)*\n\n15. **Birmico iatakareme oamis tik, sor xeait wiknamoph rar.**\n    *(Literal: Morning-fourth cold is, and they town-from left.)*\n\n***\n\n### Deduced Language Rules\n\n**1. Word Order (Syntax)**\n*   **Basic Structure:** The language generally follows a **Subject-Object-Verb (SOV)** or **Subject-Adverbial-Verb** order.\n    *   Example: *Anna avonozh bul* (Anna mother-at looked).\n    *   Example: *Alol kirqo har yal kas* (Father not spoke any word).\n*   **Adjectives:** Adjectives usually follow the noun they modify.\n    *   Example: *fafomico iafel* (small village), *xadiren... rikim* (very weak).\n*   **Prepositions/Postpositions:** Location markers function as postpositions (coming after the noun).\n    *   Example: *rigumizh iaseki* (by the river), *xeakelmi iamis* (on the hills).\n\n**2. Nouns and Possession**\n*   **Possessive Suffix `-co`:** To indicate possession (\"X's Y\"), the suffix `-co` is added to the possessor.\n    *   *adosik* (brother) \u2192 *adosikco* (brother's).\n    *   *semmi* (king) \u2192 *semmico* (king's).\n    *   *yos* (man) \u2192 *yosmo* (Note: There seems to be a vowel shift or specific form for \"man\" in some contexts, e.g., *yosmo* vs *yos*, but `-co` is the clear genitive marker seen in *adosikco*, *lalnaco* implied, *demco*). Actually, looking closer at *yosmo lulqo* (The man held), *yosmo* might be the definite subject form, while *yos* is the root. However, *-co* is definitely possessive (*adosikco*, *semmico*).\n*   **Agentive/Instrumental Suffix `-mo`:** Used to mark the doer in passive constructions or specific agent roles.\n    *   *alol* (farmer) \u2192 *alolmo* (by the farmer).\n    *   *yos* (man) \u2192 *yosmo* (the man [subject]).\n\n**3. Verbs and Tense/Aspect**\n*   **Past Tense Suffix `-qo`:** Indicates a completed action in the past.\n    *   *nidurimo* (want) \u2192 *nidurimoqo* (wanted).\n    *   *fus* (open) \u2192 *fusqo* (opened).\n    *   *lalna* (letter/write?) \u2192 *lalnamiqo* (wrote a letter - note the *-mi-* infix might be causative or applicative, or part of the stem). Let's re-evaluate *lalna*. Sentence 4: *lalna ris dok* (A letter was found). Sentence 5: *Adosik itqo nanruk* (It was written by...). Wait, *nanruk* looks like \"written\".\n    *   Correction on Sentence 3 translation logic: In sentence 5, *itqo* is \"was/written\"? No, *itqo* appears in \"It was written\" (*Adosik itqo nanruk*). Actually, *itqo* likely means \"was\" (past of *tik*?).\n    *   Let's look at *give*: *bhumos* (gave). *hold*: *lulqo* (held).\n    *   The suffix `-qo` is consistently used for past tense verbs (*nidurimoqo*, *lulqo*, *fusqo*, *puros*? No, *puros* is burned. Maybe `-os` is also past? Or irregular. *rar* (went away). *vir* (came).\n    *   Refined Rule: Past tense often uses **-qo**, **-os**, or vowel changes. *bhumos* (gave), *puros* (burned). It seems there are two past forms or conjugations.\n*   **Passive Voice:** Formed by placing the object first and using the agentive suffix `-mo` on the actor, often with the verb in a passive participle form or specific construction.\n    *   *Demmi nis alolmo* (House found farmer-by). *nis* = found (from *dok*? No, *dok* is morning/time? Sentence 4: *foyemo nis kesar* (letter was found near church). So *nis* = was found.\n*   **Causative (\"Made someone do\"):** Uses the verb **`kek`**.\n    *   *It kek zanaerg...* (He made [her] learn...).\n    *   *Alol kek it...* (Father made her...).\n\n**4. Pronouns and Articles**\n*   **Definite Article:** Often omitted or indicated by context/suffixes. *tik* acts as \"is/was\" (copula).\n*   **Pronouns:**\n    *   *it* = he/she/it (context dependent).\n    *   *xeait* = they.\n    *   *bul* = at/to (preposition) or maybe \"her\"? No, *avonozh bul* (looked at mother). *bul* is likely \"at\".\n    *   *ren* = her/him (object pronoun)? *oamis ren* (had a cold [it] to her?). *bhumos* (gave to her). *ren* appears in *oamis ren* (had a cold? or was good to her?). Sentence: *It oalulos itph tik* (He was good to her). *itph* = to/her?\n    *   Let's refine pronouns based on Sentence 3: \"She wrote her mother a letter.\"\n        *   Subject: *It* (She).\n        *   Verb: *lalnamiqo* (wrote letter).\n        *   Indirect Object: *avono* (mother) + *bhumos*? No, *bhumos* is \"gave\".\n        *   Looking at *It itqo demmizh lamamqo bhumos* (He gave her a place...). Here *bhumos* is the verb \"gave\".\n        *   In \"She wrote her mother a letter\": *It lalnamiqo avono bhumos*? No, that would be \"She letter-wrote mother gave\".\n        *   Better fit: *It lalnamiqo avono [dative marker]*.\n        *   Let's look at *bhumos* again. In sentence 15 (invented): *It itqo demmizh lamamqo bhumos*. Translation: \"He gave her a place\". So *bhumos* = gave.\n        *   How to say \"wrote to\"? Maybe just juxtaposition. *It lalnamiqo avono.* (She letter-wrote mother). But we need \"her mother\". *avono* seems to be \"mother\". *bul* was \"at\".\n        *   Re-evaluating Sentence 3 Translation: *It lalnamiqo avono.* (She wrote-letter mother). To include \"her\", maybe *avono* implies \"her mother\" contextually, or *avonozh* is \"her mother\"? Sentence 7 English: \"Anna looked at her mother.\" Invented: *Anna avonozh bul*. So *avonozh* = her mother. *bul* = at.\n        *   So Sentence 3: *It lalnamiqo avonozh.* (She wrote-letter her-mother).\n\n**5. Key Vocabulary Identified**\n*   *tik* = is / are (copula).\n*   *kas* = not / no.\n*   *kal* = but.\n*   *sor* = and.\n*   *ril* = that (conjunction) / said (marker).\n*   *soos* = can.\n*   *fafozh* = see.\n*   *kek* = make/force.\n*   *vir* = come.\n*   *rar* = go/leave.\n*   *nis* = found.\n*   *datmi* = road(s).\n*   *xeakelmi* = hills/mountains.\n*   *rapo* = winter.\n*   *iafel* = long.\n*   *oamis* = cold.\n*   *wiknamo* = town.\n*   *kesar* = church.\n*   *dem* = house.\n*   *semmi* = king.\n*   *alol* = farmer.\n*   *yos* = man.\n*   *bemen* = woman.\n*   *adosik* = brother.\n*   *avono(zh)* = mother (her).\n*   *lalna* = letter.\n*   *yipok/lul* = key.\n*   *fus* = open.\n*   *birmizh* = fourth.\n*   *nebamo* = second.\n*   *tata* = light/morning (specifically \"second light\").\n*   *iakareme* = morning (general).\n\n**6. Numbers and Ordinals**\n*   Ordinals seem to use suffixes like *-mizh* or *-mo*.\n    *   *birmizh* = fourth.\n    *   *nebamozh* = second (in \"second town\").\n    *   *migis* = three? *Fak migis* = This three? No, *Fak migis xeabirqo dil* = This took three days. *migis* = three.\n    *   *iabuginrer* = first (in \"first year\").\n\n**7. Relative Clauses**\n*   Relative clauses seem to be formed by placing the descriptive phrase before the noun or using a particle like *rik* or just adjacency.\n    *   \"woman who lives...\" \u2192 *Bemenmi tik kesar rililomizh...* (Woman is church near-living...). It seems the relative clause follows the noun and uses the copula *tik* or a participial form *-mizh* (living).",
+  "response": {
+    "id": "gen-1796000506-yqUZTObDUgEbzVVmEzhi",
+    "object": "chat.completion",
+    "created": 1796000506,
+    "model": "qwen/qwen3.5-397b-a17b",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Based on the analysis of the parallel text, here are the translations for the requested sentences, followed by the deduced grammatical rules.\n\n### Translations\n\n1. **Demmi nis alolmo.**\n   *(Literal: House found farmer-by.)*\n\n2. **Soos oadilos fafozh xeakelmo?**\n   *(Literal: Can old-man see mountain?)*\n\n3. **It lalnamiqo avono bhumos.**\n   *(Literal: She wrote-letter mother-to her.)*\n\n4. **Alol kek it wiknamoph vir.**\n   *(Literal: Father made she town-to go.)*\n\n5. **Yosmo fusqo kesar.**\n   *(Literal: Man opened church.)*\n\n6. **Alol buka fafomico iafel rigumizh iaseki.**\n   *(Literal: Farmer lives small-village by river.)*\n\n7. **Semmico dem xeakelmi tik.**\n   *(Literal: King's house hill-on is.)*\n\n8. **Bemenmi tik kesar rililomizh unamo oanalno.**\n   *(Literal: Woman who-is church near-living friend good.)*\n\n9. **Xeakelmi oamis tik rapo, sor datmi iafel tik.**\n   *(Literal: Hills cold are winter-in, and roads long are.)*\n\n10. **Adosik anuloqo, kal it ren lalna.**\n    *(Literal: Her-brother has-key, but she has letter.)*\n\n11. **Birmizh iatakalale, xeait wiknamoph nebamozh vir.**\n    *(Literal: Fourth day-on, they town-to second came.)*\n\n12. **It ril oamis rikim tik.**\n    *(Literal: He said that cold very is.)*\n\n13. **Fak yal oanalno tik, kal fak kas bukami.**\n    *(Literal: This word good is, but that not name-is.)*\n\n14. **Zatafa fafozh xeakelmoril.**\n    *(Literal: World can-see from-mountain.)*\n\n15. **Birmico iatakareme oamis tik, sor xeait wiknamoph rar.**\n    *(Literal: Morning-fourth cold is, and they town-from left.)*\n\n***\n\n### Deduced Language Rules\n\n**1. Word Order (Syntax)**\n*   **Basic Structure:** The language generally follows a **Subject-Object-Verb (SOV)** or **Subject-Adverbial-Verb** order.\n    *   Example: *Anna avonozh bul* (Anna mother-at looked).\n    *   Example: *Alol kirqo har yal kas* (Father not spoke any word).\n*   **Adjectives:** Adjectives usually follow the noun they modify.\n    *   Example: *fafomico iafel* (small village), *xadiren... rikim* (very weak).\n*   **Prepositions/Postpositions:** Location markers function as postpositions (coming after the noun).\n    *   Example: *rigumizh iaseki* (by the river), *xeakelmi iamis* (on the hills).\n\n**2. Nouns and Possession**\n*   **Possessive Suffix `-co`:** To indicate possession (\"X's Y\"), the suffix `-co` is added to the possessor.\n    *   *adosik* (brother) \u2192 *adosikco* (brother's).\n    *   *semmi* (king) \u2192 *semmico* (king's).\n    *   *yos* (man) \u2192 *yosmo* (Note: There seems to be a vowel shift or specific form for \"man\" in some contexts, e.g., *yosmo* vs *yos*, but `-co` is the clear genitive marker seen in *adosikco*, *lalnaco* implied, *demco*). Actually, looking closer at *yosmo lulqo* (The man held), *yosmo* might be the definite subject form, while *yos* is the root. However, *-co* is definitely possessive (*adosikco*, *semmico*).\n*   **Agentive/Instrumental Suffix `-mo`:** Used to mark the doer in passive constructions or specific agent roles.\n    *   *alol* (farmer) \u2192 *alolmo* (by the farmer).\n    *   *yos* (man) \u2192 *yosmo* (the man [subject]).\n\n**3. Verbs and Tense/Aspect**\n*   **Past Tense Suffix `-qo`:** Indicates a completed action in the past.\n    *   *nidurimo* (want) \u2192 *nidurimoqo* (wanted).\n    *   *fus* (open) \u2192 *fusqo* (opened).\n    *   *lalna* (letter/write?) \u2192 *lalnamiqo* (wrote a letter - note the *-mi-* infix might be causative or applicative, or part of the stem). Let's re-evaluate *lalna*. Sentence 4: *lalna ris dok* (A letter was found). Sentence 5: *Adosik itqo nanruk* (It was written by...). Wait, *nanruk* looks like \"written\".\n    *   Correction on Sentence 3 translation logic: In sentence 5, *itqo* is \"was/written\"? No, *itqo* appears in \"It was written\" (*Adosik itqo nanruk*). Actually, *itqo* likely means \"was\" (past of *tik*?).\n    *   Let's look at *give*: *bhumos* (gave). *hold*: *lulqo* (held).\n    *   The suffix `-qo` is consistently used for past tense verbs (*nidurimoqo*, *lulqo*, *fusqo*, *puros*? No, *puros* is burned. Maybe `-os` is also past? Or irregular. *rar* (went away). *vir* (came).\n    *   Refined Rule: Past tense often uses **-qo**, **-os**, or vowel changes. *bhumos* (gave), *puros* (burned). It seems there are two past forms or conjugations.\n*   **Passive Voice:** Formed by placing the object first and using the agentive suffix `-mo` on the actor, often with the verb in a passive participle form or specific construction.\n    *   *Demmi nis alolmo* (House found farmer-by). *nis* = found (from *dok*? No, *dok* is morning/time? Sentence 4: *foyemo nis kesar* (letter was found near church). So *nis* = was found.\n*   **Causative (\"Made someone do\"):** Uses the verb **`kek`**.\n    *   *It kek zanaerg...* (He made [her] learn...).\n    *   *Alol kek it...* (Father made her...).\n\n**4. Pronouns and Articles**\n*   **Definite Article:** Often omitted or indicated by context/suffixes. *tik* acts as \"is/was\" (copula).\n*   **Pronouns:**\n    *   *it* = he/she/it (context dependent).\n    *   *xeait* = they.\n    *   *bul* = at/to (preposition) or maybe \"her\"? No, *avonozh bul* (looked at mother). *bul* is likely \"at\".\n    *   *ren* = her/him (object pronoun)? *oamis ren* (had a cold [it] to her?). *bhumos* (gave to her). *ren* appears in *oamis ren* (had a cold? or was good to her?). Sentence: *It oalulos itph tik* (He was good to her). *itph* = to/her?\n    *   Let's refine pronouns based on Sentence 3: \"She wrote her mother a letter.\"\n        *   Subject: *It* (She).\n        *   Verb: *lalnamiqo* (wrote letter).\n        *   Indirect Object: *avono* (mother) + *bhumos*? No, *bhumos* is \"gave\".\n        *   Looking at *It itqo demmizh lamamqo bhumos* (He gave her a place...). Here *bhumos* is the verb \"gave\".\n        *   In \"She wrote her mother a letter\": *It lalnamiqo avono bhumos*? No, that would be \"She letter-wrote mother gave\".\n        *   Better fit: *It lalnamiqo avono [dative marker]*.\n        *   Let's look at *bhumos* again. In sentence 15 (invented): *It itqo demmizh lamamqo bhumos*. Translation: \"He gave her a place\". So *bhumos* = gave.\n        *   How to say \"wrote to\"? Maybe just juxtaposition. *It lalnamiqo avono.* (She letter-wrote mother). But we need \"her mother\". *avono* seems to be \"mother\". *bul* was \"at\".\n        *   Re-evaluating Sentence 3 Translation: *It lalnamiqo avono.* (She wrote-letter mother). To include \"her\", maybe *avono* implies \"her mother\" contextually, or *avonozh* is \"her mother\"? Sentence 7 English: \"Anna looked at her mother.\" Invented: *Anna avonozh bul*. So *avonozh* = her mother. *bul* = at.\n        *   So Sentence 3: *It lalnamiqo avonozh.* (She wrote-letter her-mother).\n\n**5. Key Vocabulary Identified**\n*   *tik* = is / are (copula).\n*   *kas* = not / no.\n*   *kal* = but.\n*   *sor* = and.\n*   *ril* = that (conjunction) / said (marker).\n*   *soos* = can.\n*   *fafozh* = see.\n*   *kek* = make/force.\n*   *vir* = come.\n*   *rar* = go/leave.\n*   *nis* = found.\n*   *datmi* = road(s).\n*   *xeakelmi* = hills/mountains.\n*   *rapo* = winter.\n*   *iafel* = long.\n*   *oamis* = cold.\n*   *wiknamo* = town.\n*   *kesar* = church.\n*   *dem* = house.\n*   *semmi* = king.\n*   *alol* = farmer.\n*   *yos* = man.\n*   *bemen* = woman.\n*   *adosik* = brother.\n*   *avono(zh)* = mother (her).\n*   *lalna* = letter.\n*   *yipok/lul* = key.\n*   *fus* = open.\n*   *birmizh* = fourth.\n*   *nebamo* = second.\n*   *tata* = light/morning (specifically \"second light\").\n*   *iakareme* = morning (general).\n\n**6. Numbers and Ordinals**\n*   Ordinals seem to use suffixes like *-mizh* or *-mo*.\n    *   *birmizh* = fourth.\n    *   *nebamozh* = second (in \"second town\").\n    *   *migis* = three? *Fak migis* = This three? No, *Fak migis xeabirqo dil* = This took three days. *migis* = three.\n    *   *iabuginrer* = first (in \"first year\").\n\n**7. Relative Clauses**\n*   Relative clauses seem to be formed by placing the descriptive phrase before the noun or using a particle like *rik* or just adjacency.\n    *   \"woman who lives...\" \u2192 *Bemenmi tik kesar rililomizh...* (Woman is church near-living...). It seems the relative clause follows the noun and uses the copula *tik* or a participial form *-mizh* (living).",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1230,
+      "completion_tokens": 2798,
+      "total_tokens": 4028,
+      "cost": 0.00702702,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00702702,
+        "upstream_inference_prompt_cost": 0.0004797,
+        "upstream_inference_completions_cost": 0.00654732
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

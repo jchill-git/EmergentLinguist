@@ -1,0 +1,96 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "openai/gpt-4.1",
+  "temperature": 0,
+  "seed": 0,
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "openai/gpt-4.1",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "openai"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1154,
+    "completion_tokens": 2603,
+    "total_tokens": 3757,
+    "cost": 0.023132,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.023132,
+      "upstream_inference_prompt_cost": 0.002308,
+      "upstream_inference_completions_cost": 0.020824
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.023132,
+  "seconds": 11.1,
+  "date": "2026-11-27 13:55:00",
+  "reply": "Let's translate each sentence, then summarize the rules.\n\n---\n\n### 1. Rommo demmiqo kesar.\n\n- **Rommo** = \"the house\" (from \"demmiqo\" = \"in the house\" in sentence 27, and \"rom\" = \"her\" in sentence 2, but here \"rommo\" is likely \"the house\")\n- **demmiqo** = \"in the house\" (from sentence 27)\n- **kesar** = \"church\" (from sentence 4: \"near the church\")\n\n**Translation:**  \nThe house is near the church.\n\n---\n\n### 2. Soos yosmo oalon telmiqo laro rapo?\n\n- **Soos** = \"can\" (from sentence 8)\n- **yosmo** = \"the man\" (from sentence 15)\n- **oalon** = \"old\" (from sentence 18: \"old wood\" = \"ialon puros\")\n- **telmiqo** = \"find\" (from \"found\" = \"ris dok\" in sentence 4, but \"tel\" in sentence 14 is \"friend\", so \"telmiqo\" may be \"find\")\n- **laro** = \"see\" (from sentence 3)\n- **rapo** = \"?\" (from sentence 8, question marker)\n\n**Translation:**  \nCan the man find the old road?\n\n---\n\n### 3. It avonoqo lalnaqo bhunanruk.\n\n- **It** = \"he/she/it\" (from many sentences)\n- **avonoqo** = \"asked\" (from sentence 9: \"her mother asked\" = \"Avono pake\")\n- **lalnaqo** = \"morning\" (from sentence 4: \"Lalna ris dok\" = \"One morning\")\n- **bhunanruk** = \"question\" or \"letter\" (from \"nanruk\" = \"by her brother\" in sentence 5, but \"bhunanruk\" is likely \"question\")\n\n**Translation:**  \nShe asked a question in the morning.\n\n---\n\n### 4. Lolmo zanaerg itqo wiknamoph rar.\n\n- **Lolmo** = \"the child\" or \"the girl\" (not directly seen, but \"lalna\" = \"morning\", \"lolmo\" could be \"child\")\n- **zanaerg** = \"learn\" (from sentence 11: \"he made her learn\")\n- **itqo** = \"by\" (from sentence 5: \"written by her brother\")\n- **wiknamoph** = \"town\" (from sentence 20: \"they came to the town\")\n- **rar** = \"away\" (from sentence 19: \"went away\")\n\n**Translation:**  \nThe child learned from the town and went away.\n\n---\n\n### 5. Yosmo foyemoqo fus.\n\n- **Yosmo** = \"the man\"\n- **foyemoqo** = \"found\" (from sentence 4: \"found\" = \"ris dok\", but \"foyemo\" = \"letter\" in sentence 4, so \"foyemoqo\" could be \"found\")\n- **fus** = \"house\" (from sentence 17: \"the king's house\" = \"semmico demqo fus\")\n\n**Translation:**  \nThe man found the house.\n\n---\n\n### 6. Rommo tismo nis lukzh oadek rurdi.\n\n- **Rommo** = \"the house\"\n- **tismo** = \"village\" (from sentence 1: \"tismo winhak rurdi\" = \"village by the river\")\n- **nis** = \"near\" (from sentence 4: \"near the church\")\n- **lukzh** = \"small\" (from sentence 1: \"small village\")\n- **oadek** = \"river\" (from sentence 1)\n- **rurdi** = \"by\" (from sentence 1: \"by the river\")\n\n**Translation:**  \nThe house is near the small village by the river.\n\n---\n\n### 7. Semmico dem kelmizh tik.\n\n- **Semmico** = \"the king's\" (from sentence 17: \"the king's house\" = \"semmico demqo fus\")\n- **dem** = \"house\"\n- **kelmizh** = \"open\" (from sentence 17: \"opened\" = \"lul semmico demqo fus\")\n- **tik** = \"was\" or \"is\" (from many sentences)\n\n**Translation:**  \nThe king's house was open.\n\n---\n\n### 8. Foyemo nis rurdi bemenmi nuna ialulos tik.\n\n- **Foyemo** = \"letter\"\n- **nis** = \"near\"\n- **rurdi** = \"by\"\n- **bemenmi** = \"woman\" (from sentence 1: \"bemen iabuginrer Anna\" = \"a young woman named Anna\")\n- **nuna** = \"friend\" (from sentence 14: \"he found her a friend\" = \"it birmizh iatakalale it nuna\")\n- **ialulos** = \"cold\" (from sentence 3: \"the hills were cold\" = \"xeakelmi iamis tik sor xeakelmmi iamis tik\")\n- **tik** = \"was\"\n\n**Translation:**  \nA letter was near the river by the woman's cold friend.\n\n---\n\n### 9. Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.\n\n- **Xeakelmi** = \"hill\"\n- **iamis** = \"cold\"\n- **fafomizh** = \"long\"\n- **tik** = \"was\"\n- **sor** = \"and\"\n- **xeadatmi** = \"road\"\n- **iafel** = \"long\"\n- **tik** = \"was\"\n\n**Translation:**  \nThe hill was cold and long, and the road was long.\n\n---\n\n### 10. Adosik lulqo ren, kal it lalnamoqo ren.\n\n- **Adosik** = \"her brother\"\n- **lulqo** = \"held\" (from sentence 16: \"the man held a key\" = \"yosmo lulqo yipok\")\n- **ren** = \"letter\" (from sentence 25: \"her brother's letter\" = \"sor adosikco lalna ren\")\n- **kal** = \"but\"\n- **it** = \"he/she/it\"\n- **lalnamoqo** = \"morning\" (from sentence 4: \"lalna ris dok\" = \"one morning\")\n- **ren** = \"letter\"\n\n**Translation:**  \nHer brother held the letter, but she had the letter in the morning.\n\n---\n\n### 11. Xeait birmizh iaseki, wiknamoph oatakareme vir.\n\n- **Xeait** = \"they\"\n- **birmizh** = \"found\" (from sentence 14: \"he found her a friend\" = \"it birmizh iatakalale it nuna\")\n- **iaseki** = \"first year\" (from sentence 1: \"iabuginrer Anna buka fafomico iafel rigumizh iaseki\")\n- **wiknamoph** = \"town\"\n- **oatakareme** = \"came to\" (from sentence 20: \"they came to the town\" = \"wiknamoph vir\")\n- **vir** = \"came\"\n\n**Translation:**  \nThey found the first year, and came to the town.\n\n---\n\n### 12. It vus it rikim oamis tik ril.\n\n- **It** = \"he/she/it\"\n- **vus** = \"said\" (from sentence 17: \"he said\" = \"ril\")\n- **rikim** = \"very\"\n- **oamis** = \"cold\" (from sentence 26: \"he had a cold\" = \"it oamis ren\")\n- **tik** = \"was\"\n- **ril** = \"he said\"\n\n**Translation:**  \nHe said it was very cold.\n\n---\n\n### 13. Fak kir ialulos tik, kal vus bukami tik kas.\n\n- **Fak** = \"this\"\n- **kir** = \"not\"\n- **ialulos** = \"cold\"\n- **tik** = \"was\"\n- **kal** = \"but\"\n- **vus** = \"said\"\n- **bukami** = \"woman\" (from sentence 1: \"buka fafomico\" = \"young woman\")\n- **tik** = \"was\"\n- **kas** = \"not\" (from sentence 11: \"was not dead\" = \"kas\")\n\n**Translation:**  \nThis was not cold, but the woman said it was not.\n\n---\n\n### 14. Ris telmiko nidurimoqo laro rapo.\n\n- **Ris** = \"one\"\n- **telmiko** = \"friend\"\n- **nidurimoqo** = \"wanted\" (from sentence 3: \"Anna wanted to see the world\" = \"Anna nidurimoqo laro zatafa vazik\")\n- **laro** = \"see\"\n- **rapo** = \"?\"\n\n**Translation:**  \nDid one friend want to see?\n\n---\n\n### 15. Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.\n\n- **Dokmo** = \"morning\"\n- **oatakalale** = \"fourth day\" (from sentence 14: \"on the fourth day\" = \"it birmizh iatakalale it nuna\")\n- **oamis** = \"cold\"\n- **tik** = \"was\"\n- **sor** = \"and\"\n- **xeait** = \"they\"\n- **wiknamoqo** = \"town\"\n- **tata** = \"left\" (from sentence 15: \"they left at the second light of the morning\" = \"xeait dokmoco pekfamizh iatakareme tata\")\n\n**Translation:**  \nOn the fourth cold morning, they left for the town.\n\n---\n\n## Rules of the Language\n\n### 1. **Word Order**\n- Generally Subject-Verb-Object, but sometimes Subject-Object-Verb.\n- Modifiers (adjectives) follow the noun: \"village by the river\" = \"tismo winhak rurdi\".\n- Possessives are formed by adding \"co\" or \"qo\" to the possessor: \"her brother\" = \"adosik\", \"her brother's letter\" = \"adosikco lalna ren\".\n\n### 2. **Particles and Connectors**\n- \"sor\" = \"and\", \"kal\" = \"but\".\n- \"tik\" = \"was/is\", \"kas\" = \"not\".\n- \"rapo\" = question marker.\n\n### 3. **Verb Endings**\n- \"-qo\" or \"-mizh\" often marks verbs: \"avonoqo\" = \"asked\", \"nidurimoqo\" = \"wanted\", \"birmizh\" = \"found\".\n- \"-mi\" or \"-mizh\" can indicate past tense or completed action.\n\n### 4. **Pronouns**\n- \"it\" = \"he/she/it\", \"xeait\" = \"they\", \"yosmo\" = \"the man\", \"bemenmi\" = \"the woman\".\n\n### 5. **Negation**\n- \"kir\" and \"kas\" are used for negation.\n\n### 6. **Questions**\n- \"rapo\" at the end of a sentence marks a question.\n\n### 7. **Numbers and Time**\n- \"lalna\" = \"morning\", \"dok\" = \"found\", \"iatakalale\" = \"fourth day\", \"iaseki\" = \"first year\".\n\n### 8. **Other Vocabulary**\n- \"dem\" = \"house\", \"wiknamoph\" = \"town\", \"oadek\" = \"river\", \"kesar\" = \"church\", \"xeakelmi\" = \"hill\", \"iamis\" = \"cold\", \"fafomizh\" = \"long\", \"nuna\" = \"friend\", \"ren\" = \"letter\", \"lulqo\" = \"held\", \"oamis\" = \"cold\", \"rikim\" = \"very\".\n\n---\n\nIf you want any sentence explained in more detail, let me know!",
+  "response": {
+    "id": "gen-1795812889-4GpBUKZqTAdVuhDegpeG",
+    "object": "chat.completion",
+    "created": 1795812889,
+    "model": "openai/gpt-4.1",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Let's translate each sentence, then summarize the rules.\n\n---\n\n### 1. Rommo demmiqo kesar.\n\n- **Rommo** = \"the house\" (from \"demmiqo\" = \"in the house\" in sentence 27, and \"rom\" = \"her\" in sentence 2, but here \"rommo\" is likely \"the house\")\n- **demmiqo** = \"in the house\" (from sentence 27)\n- **kesar** = \"church\" (from sentence 4: \"near the church\")\n\n**Translation:**  \nThe house is near the church.\n\n---\n\n### 2. Soos yosmo oalon telmiqo laro rapo?\n\n- **Soos** = \"can\" (from sentence 8)\n- **yosmo** = \"the man\" (from sentence 15)\n- **oalon** = \"old\" (from sentence 18: \"old wood\" = \"ialon puros\")\n- **telmiqo** = \"find\" (from \"found\" = \"ris dok\" in sentence 4, but \"tel\" in sentence 14 is \"friend\", so \"telmiqo\" may be \"find\")\n- **laro** = \"see\" (from sentence 3)\n- **rapo** = \"?\" (from sentence 8, question marker)\n\n**Translation:**  \nCan the man find the old road?\n\n---\n\n### 3. It avonoqo lalnaqo bhunanruk.\n\n- **It** = \"he/she/it\" (from many sentences)\n- **avonoqo** = \"asked\" (from sentence 9: \"her mother asked\" = \"Avono pake\")\n- **lalnaqo** = \"morning\" (from sentence 4: \"Lalna ris dok\" = \"One morning\")\n- **bhunanruk** = \"question\" or \"letter\" (from \"nanruk\" = \"by her brother\" in sentence 5, but \"bhunanruk\" is likely \"question\")\n\n**Translation:**  \nShe asked a question in the morning.\n\n---\n\n### 4. Lolmo zanaerg itqo wiknamoph rar.\n\n- **Lolmo** = \"the child\" or \"the girl\" (not directly seen, but \"lalna\" = \"morning\", \"lolmo\" could be \"child\")\n- **zanaerg** = \"learn\" (from sentence 11: \"he made her learn\")\n- **itqo** = \"by\" (from sentence 5: \"written by her brother\")\n- **wiknamoph** = \"town\" (from sentence 20: \"they came to the town\")\n- **rar** = \"away\" (from sentence 19: \"went away\")\n\n**Translation:**  \nThe child learned from the town and went away.\n\n---\n\n### 5. Yosmo foyemoqo fus.\n\n- **Yosmo** = \"the man\"\n- **foyemoqo** = \"found\" (from sentence 4: \"found\" = \"ris dok\", but \"foyemo\" = \"letter\" in sentence 4, so \"foyemoqo\" could be \"found\")\n- **fus** = \"house\" (from sentence 17: \"the king's house\" = \"semmico demqo fus\")\n\n**Translation:**  \nThe man found the house.\n\n---\n\n### 6. Rommo tismo nis lukzh oadek rurdi.\n\n- **Rommo** = \"the house\"\n- **tismo** = \"village\" (from sentence 1: \"tismo winhak rurdi\" = \"village by the river\")\n- **nis** = \"near\" (from sentence 4: \"near the church\")\n- **lukzh** = \"small\" (from sentence 1: \"small village\")\n- **oadek** = \"river\" (from sentence 1)\n- **rurdi** = \"by\" (from sentence 1: \"by the river\")\n\n**Translation:**  \nThe house is near the small village by the river.\n\n---\n\n### 7. Semmico dem kelmizh tik.\n\n- **Semmico** = \"the king's\" (from sentence 17: \"the king's house\" = \"semmico demqo fus\")\n- **dem** = \"house\"\n- **kelmizh** = \"open\" (from sentence 17: \"opened\" = \"lul semmico demqo fus\")\n- **tik** = \"was\" or \"is\" (from many sentences)\n\n**Translation:**  \nThe king's house was open.\n\n---\n\n### 8. Foyemo nis rurdi bemenmi nuna ialulos tik.\n\n- **Foyemo** = \"letter\"\n- **nis** = \"near\"\n- **rurdi** = \"by\"\n- **bemenmi** = \"woman\" (from sentence 1: \"bemen iabuginrer Anna\" = \"a young woman named Anna\")\n- **nuna** = \"friend\" (from sentence 14: \"he found her a friend\" = \"it birmizh iatakalale it nuna\")\n- **ialulos** = \"cold\" (from sentence 3: \"the hills were cold\" = \"xeakelmi iamis tik sor xeakelmmi iamis tik\")\n- **tik** = \"was\"\n\n**Translation:**  \nA letter was near the river by the woman's cold friend.\n\n---\n\n### 9. Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.\n\n- **Xeakelmi** = \"hill\"\n- **iamis** = \"cold\"\n- **fafomizh** = \"long\"\n- **tik** = \"was\"\n- **sor** = \"and\"\n- **xeadatmi** = \"road\"\n- **iafel** = \"long\"\n- **tik** = \"was\"\n\n**Translation:**  \nThe hill was cold and long, and the road was long.\n\n---\n\n### 10. Adosik lulqo ren, kal it lalnamoqo ren.\n\n- **Adosik** = \"her brother\"\n- **lulqo** = \"held\" (from sentence 16: \"the man held a key\" = \"yosmo lulqo yipok\")\n- **ren** = \"letter\" (from sentence 25: \"her brother's letter\" = \"sor adosikco lalna ren\")\n- **kal** = \"but\"\n- **it** = \"he/she/it\"\n- **lalnamoqo** = \"morning\" (from sentence 4: \"lalna ris dok\" = \"one morning\")\n- **ren** = \"letter\"\n\n**Translation:**  \nHer brother held the letter, but she had the letter in the morning.\n\n---\n\n### 11. Xeait birmizh iaseki, wiknamoph oatakareme vir.\n\n- **Xeait** = \"they\"\n- **birmizh** = \"found\" (from sentence 14: \"he found her a friend\" = \"it birmizh iatakalale it nuna\")\n- **iaseki** = \"first year\" (from sentence 1: \"iabuginrer Anna buka fafomico iafel rigumizh iaseki\")\n- **wiknamoph** = \"town\"\n- **oatakareme** = \"came to\" (from sentence 20: \"they came to the town\" = \"wiknamoph vir\")\n- **vir** = \"came\"\n\n**Translation:**  \nThey found the first year, and came to the town.\n\n---\n\n### 12. It vus it rikim oamis tik ril.\n\n- **It** = \"he/she/it\"\n- **vus** = \"said\" (from sentence 17: \"he said\" = \"ril\")\n- **rikim** = \"very\"\n- **oamis** = \"cold\" (from sentence 26: \"he had a cold\" = \"it oamis ren\")\n- **tik** = \"was\"\n- **ril** = \"he said\"\n\n**Translation:**  \nHe said it was very cold.\n\n---\n\n### 13. Fak kir ialulos tik, kal vus bukami tik kas.\n\n- **Fak** = \"this\"\n- **kir** = \"not\"\n- **ialulos** = \"cold\"\n- **tik** = \"was\"\n- **kal** = \"but\"\n- **vus** = \"said\"\n- **bukami** = \"woman\" (from sentence 1: \"buka fafomico\" = \"young woman\")\n- **tik** = \"was\"\n- **kas** = \"not\" (from sentence 11: \"was not dead\" = \"kas\")\n\n**Translation:**  \nThis was not cold, but the woman said it was not.\n\n---\n\n### 14. Ris telmiko nidurimoqo laro rapo.\n\n- **Ris** = \"one\"\n- **telmiko** = \"friend\"\n- **nidurimoqo** = \"wanted\" (from sentence 3: \"Anna wanted to see the world\" = \"Anna nidurimoqo laro zatafa vazik\")\n- **laro** = \"see\"\n- **rapo** = \"?\"\n\n**Translation:**  \nDid one friend want to see?\n\n---\n\n### 15. Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.\n\n- **Dokmo** = \"morning\"\n- **oatakalale** = \"fourth day\" (from sentence 14: \"on the fourth day\" = \"it birmizh iatakalale it nuna\")\n- **oamis** = \"cold\"\n- **tik** = \"was\"\n- **sor** = \"and\"\n- **xeait** = \"they\"\n- **wiknamoqo** = \"town\"\n- **tata** = \"left\" (from sentence 15: \"they left at the second light of the morning\" = \"xeait dokmoco pekfamizh iatakareme tata\")\n\n**Translation:**  \nOn the fourth cold morning, they left for the town.\n\n---\n\n## Rules of the Language\n\n### 1. **Word Order**\n- Generally Subject-Verb-Object, but sometimes Subject-Object-Verb.\n- Modifiers (adjectives) follow the noun: \"village by the river\" = \"tismo winhak rurdi\".\n- Possessives are formed by adding \"co\" or \"qo\" to the possessor: \"her brother\" = \"adosik\", \"her brother's letter\" = \"adosikco lalna ren\".\n\n### 2. **Particles and Connectors**\n- \"sor\" = \"and\", \"kal\" = \"but\".\n- \"tik\" = \"was/is\", \"kas\" = \"not\".\n- \"rapo\" = question marker.\n\n### 3. **Verb Endings**\n- \"-qo\" or \"-mizh\" often marks verbs: \"avonoqo\" = \"asked\", \"nidurimoqo\" = \"wanted\", \"birmizh\" = \"found\".\n- \"-mi\" or \"-mizh\" can indicate past tense or completed action.\n\n### 4. **Pronouns**\n- \"it\" = \"he/she/it\", \"xeait\" = \"they\", \"yosmo\" = \"the man\", \"bemenmi\" = \"the woman\".\n\n### 5. **Negation**\n- \"kir\" and \"kas\" are used for negation.\n\n### 6. **Questions**\n- \"rapo\" at the end of a sentence marks a question.\n\n### 7. **Numbers and Time**\n- \"lalna\" = \"morning\", \"dok\" = \"found\", \"iatakalale\" = \"fourth day\", \"iaseki\" = \"first year\".\n\n### 8. **Other Vocabulary**\n- \"dem\" = \"house\", \"wiknamoph\" = \"town\", \"oadek\" = \"river\", \"kesar\" = \"church\", \"xeakelmi\" = \"hill\", \"iamis\" = \"cold\", \"fafomizh\" = \"long\", \"nuna\" = \"friend\", \"ren\" = \"letter\", \"lulqo\" = \"held\", \"oamis\" = \"cold\", \"rikim\" = \"very\".\n\n---\n\nIf you want any sentence explained in more detail, let me know!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1154,
+      "completion_tokens": 2603,
+      "total_tokens": 3757,
+      "cost": 0.023132,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.023132,
+        "upstream_inference_prompt_cost": 0.002308,
+        "upstream_inference_completions_cost": 0.020824
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

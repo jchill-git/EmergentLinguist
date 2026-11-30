@@ -1,0 +1,100 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "qwen/qwen3.5-122b-a10b",
+  "temperature": 0,
+  "seed": 0,
+  "thinking": "off",
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "qwen/qwen3.5-122b-a10b",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "alibaba"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "enabled": false
+    }
+  },
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2449,
+    "completion_tokens": 2228,
+    "total_tokens": 4677,
+    "cost": 0.00527098,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00527098,
+      "upstream_inference_prompt_cost": 0.00063674,
+      "upstream_inference_completions_cost": 0.00463424
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00527098,
+  "seconds": 25.0,
+  "date": "2026-11-29 16:29:41",
+  "reply": "Here are the translations of the sentences, followed by the grammatical rules deduced from the text.\n\n### Translations\n\n1. **Hityami alolqo suta fas maweqo bhumos.**\n   In the summer, she gave a cup of tea to her father.\n\n2. **It itqo lalnaqo bhunanruk.**\n   She wrote him a letter.\n\n3. **Bemenmi ialon sesmiqo fus.**\n   The old woman opened the box.\n\n4. **Soos rakgamo taklumoqo laro?**\n   Who said that a wizard came?\n\n5. **Soos tismo oafel tik?**\n   Is the road long?\n\n6. **Melismi kummoqo ruk zana.**\n   The wizard made the falcon follow.\n\n7. **Yosmo atakqo tesim.**\n   A man raised his hand.\n\n8. **It lalnamoqo puros.**\n   Her letter was burned.\n\n9. **Foyemo nis rurdi bemenmi yesirqo iadek ren.**\n   Near the church, an old woman saw a small child.\n\n10. **Liyimozh xeawormi retmelqo oazombos ren.**\n    Many people in the fields were seen by the villagers (or: The villagers saw many people in the fields). *Note: Based on context \"retmel\" implies seeing/being seen, and \"oazombos\" likely refers to the people or the location.*\n    *Correction based on strict syntax analysis:* \"Many people in the fields saw the villagers.\" OR \"The villagers saw many people in the fields.\" Given the pattern `X Y Z` where Z is often the object, and `retmel` appearing in passive-like constructions earlier (\"was seen\"), let's look closer.\n    *Re-evaluating Sentence 10:* `Liyimozh` (In the fields) `xeawormi` (people) `retmelqo` (saw/seen?) `oazombos` (villagers/others) `ren`.\n    Actually, looking at sentence 14 (`innmoko kelmiqo iatakavola laro roske`), `roske` seems to be \"could not\".\n    Let's re-examine `retmel`. In sentence 10: \"In the fields, people saw others.\" Or \"People in the fields were seen by others.\"\n    Let's look at sentence 13: `Tikpo xeawor telmiqo laro roske kas`. \"Some people could not see the road.\"\n    So `retmel` = see. `retmelqo` = saw.\n    Translation: **In the fields, the people saw the others.** (Or \"The villagers\").\n\n11. **Fak udem tik.**\n    This is the key.\n\n12. **Vus lamam oalulos tik kas.**\n    That place is not good.\n\n13. **Tikpo xeawor telmiqo laro roske kas.**\n    Some people could not see the road.\n\n14. **Ris innmoko kelmiqo iatakavola laro roske.**\n    One could not find the inn on the sixth day.\n\n15. **It tismo kut birmizh iatakareme rar.**\n    She went along the river for two days.\n\n16. **Xeait birmizh iatakamigis, innmoph vir.**\n    On the third day, they arrived at the inn.\n\n17. **Hityami iatakalale iadilos tik.**\n    In the summer, a tall man arrived.\n\n18. **It melismico reda tik.**\n    The wizard sat on a chair.\n\n19. **Rukmico xeapininmo oagiyar tik.**\n    The falcon's wings were grey.\n\n20. **It dokmozh xeaitqo sutaqo bhumos.**\n    On the fourth morning, he gave them tea.\n\n21. **Ununa kopakzh rurdi.**\n    A small island is nearby.\n\n22. **Taklumo sor tilladokmi fissamozh tik.**\n    The wizard and the unicorn reached the forest.\n\n23. **Vur it oabawa tik femleta.**\n    Now it is well, I hope.\n\n24. **Rakgamo lulgo sesqo iadek ren.**\n    Who opened the box with a small key?\n\n25. **Akam oanalno tik, kal it xeawormiph har.**\n    Her voice was shy, but the people did not speak.\n\n26. **Gatal wak vir, lelrimi ialon iageslan kazo.**\n    When the fire ended, the girl became an old woman.\n\n27. **Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar.**\n    People lived after the fire, saw the child and did not take them home.\n\n28. **Lulmiqo ren hityami demmiqo fus.**\n    The key to the house opens in the summer. (Or: The key that opens the house is used in the summer).\n    *Refined:* **The key that opens the house works in the summer.**\n\n29. **Rukmi kar rigu, xeakelmi retu kum.**\n    Each morning the bird flew over the farms.\n\n30. **Alol hityamiqo yipok.**\n    She looked at the mirror in the summer.\n\n---\n\n### Rules of the Language\n\nBased on the parallel text, here are the deduced grammatical rules:\n\n**1. Word Order:**\nThe language generally follows a **Subject-Object-Verb (SOV)** order, though modifiers often precede nouns.\n*   *Example:* `Olga alolzh bul` (Olga looked [at] her father). `bul` (father) is the object, `alolzh` (looked) is the verb.\n*   *Example:* `It kek foyemo nis rakga Itqo laro ril` (Then he said... near the church). The verb `ril` (said) comes at the end of the clause.\n\n**2. Noun Phrases and Modifiers:**\n*   **Adjectives/Nouns as Modifiers:** Modifiers usually come before the noun they modify.\n    *   `bimen` (old) + `woman` -> `bemen` (old woman).\n    *   `small` + `key` -> `lulmi` (small key).\n*   **Possession:** Possessive relationships are formed using the suffix **-qo**.\n    *   `itqo` = his/her/its.\n    *   `Olgaqo` = Olga's.\n    *   `sesmiqo` = the box's / of the box.\n*   **Location/Time Markers:** Time and location words often appear at the beginning of the sentence or clause, sometimes with specific suffixes indicating \"in/at/on\".\n    *   `Hitya` (summer) -> `Hityami` (in the summer).\n    *   `birmizh` (day/third day marker).\n\n**3. Verbs and Tense/Aspect:**\n*   **Suffixes indicate tense or aspect:**\n    *   **-mo / -mizh**: Often indicates past tense or completed action (e.g., `demmiqo` - left/went, `birmizh` - third day/past).\n    *   **-ph / -pho**: Seems to indicate future or continuous, or perhaps plural subjects acting together (e.g., `tismoqo` - followed, `xelmiqo` - saw).\n    *   **-kas**: Negation (does not/did not).\n        *   `yal kas` = did not speak.\n        *   `roske kas` = could not.\n    *   **-rar**: Indicates movement away or completion of a journey (e.g., `nuri rar` = did not take home / went away).\n*   **Copula (To Be):** The verb \"to be\" is often omitted or implied, or indicated by word order. Sometimes `tik` acts as a demonstrative or copula marker.\n    *   `It lelri tik` = He was a falconer.\n\n**4. Pronouns and Reference:**\n*   **It**: Used for \"he/she/it\" depending on context (often gender-neutral or referring to the subject previously mentioned).\n*   **Vur**: Means \"that\" or \"this\" (demonstrative).\n*   **Ren**: Means \"one\" or \"someone\" (indefinite pronoun).\n*   **Tikpo / Ris**: Indefinite quantifiers (\"Some\", \"One\").\n\n**5. Specific Vocabulary Patterns:**\n*   **Numbers/Days:** `birmizh` (third day), `birmico` (second day), `birmizh` (sixth day context).\n*   **Direction/Movement:** `tife` (river/path), `kut` (along), `vir` (back/to).\n*   **Question Words:** `Soos` (Is it? / Question particle), `Yos` (Who/What).\n\n**6. Passive Voice:**\n*   Passive constructions seem to use the suffix **-qo** on the agent or a specific verb form.\n    *   `It was seen by a child`: `Itqo laro` (by a child) ... `rakga` (seen). The structure places the agent before the verb.\n\n**Summary of Key Suffixes:**\n*   **-qo**: Possessive or Agent marker (by/of).\n*   **-mi / -mo**: Locative or Past tense marker.\n*   **-kas**: Negation.\n*   **-ph**: Plural or Continuous/Future marker.\n*   **-zhi / -zh**: Past tense or specific aspect (e.g., `alolzh`).",
+  "response": {
+    "id": "gen-1795994956-0YNHhTAClAOhkDOoilEe",
+    "object": "chat.completion",
+    "created": 1795994956,
+    "model": "qwen/qwen3.5-122b-a10b",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Here are the translations of the sentences, followed by the grammatical rules deduced from the text.\n\n### Translations\n\n1. **Hityami alolqo suta fas maweqo bhumos.**\n   In the summer, she gave a cup of tea to her father.\n\n2. **It itqo lalnaqo bhunanruk.**\n   She wrote him a letter.\n\n3. **Bemenmi ialon sesmiqo fus.**\n   The old woman opened the box.\n\n4. **Soos rakgamo taklumoqo laro?**\n   Who said that a wizard came?\n\n5. **Soos tismo oafel tik?**\n   Is the road long?\n\n6. **Melismi kummoqo ruk zana.**\n   The wizard made the falcon follow.\n\n7. **Yosmo atakqo tesim.**\n   A man raised his hand.\n\n8. **It lalnamoqo puros.**\n   Her letter was burned.\n\n9. **Foyemo nis rurdi bemenmi yesirqo iadek ren.**\n   Near the church, an old woman saw a small child.\n\n10. **Liyimozh xeawormi retmelqo oazombos ren.**\n    Many people in the fields were seen by the villagers (or: The villagers saw many people in the fields). *Note: Based on context \"retmel\" implies seeing/being seen, and \"oazombos\" likely refers to the people or the location.*\n    *Correction based on strict syntax analysis:* \"Many people in the fields saw the villagers.\" OR \"The villagers saw many people in the fields.\" Given the pattern `X Y Z` where Z is often the object, and `retmel` appearing in passive-like constructions earlier (\"was seen\"), let's look closer.\n    *Re-evaluating Sentence 10:* `Liyimozh` (In the fields) `xeawormi` (people) `retmelqo` (saw/seen?) `oazombos` (villagers/others) `ren`.\n    Actually, looking at sentence 14 (`innmoko kelmiqo iatakavola laro roske`), `roske` seems to be \"could not\".\n    Let's re-examine `retmel`. In sentence 10: \"In the fields, people saw others.\" Or \"People in the fields were seen by others.\"\n    Let's look at sentence 13: `Tikpo xeawor telmiqo laro roske kas`. \"Some people could not see the road.\"\n    So `retmel` = see. `retmelqo` = saw.\n    Translation: **In the fields, the people saw the others.** (Or \"The villagers\").\n\n11. **Fak udem tik.**\n    This is the key.\n\n12. **Vus lamam oalulos tik kas.**\n    That place is not good.\n\n13. **Tikpo xeawor telmiqo laro roske kas.**\n    Some people could not see the road.\n\n14. **Ris innmoko kelmiqo iatakavola laro roske.**\n    One could not find the inn on the sixth day.\n\n15. **It tismo kut birmizh iatakareme rar.**\n    She went along the river for two days.\n\n16. **Xeait birmizh iatakamigis, innmoph vir.**\n    On the third day, they arrived at the inn.\n\n17. **Hityami iatakalale iadilos tik.**\n    In the summer, a tall man arrived.\n\n18. **It melismico reda tik.**\n    The wizard sat on a chair.\n\n19. **Rukmico xeapininmo oagiyar tik.**\n    The falcon's wings were grey.\n\n20. **It dokmozh xeaitqo sutaqo bhumos.**\n    On the fourth morning, he gave them tea.\n\n21. **Ununa kopakzh rurdi.**\n    A small island is nearby.\n\n22. **Taklumo sor tilladokmi fissamozh tik.**\n    The wizard and the unicorn reached the forest.\n\n23. **Vur it oabawa tik femleta.**\n    Now it is well, I hope.\n\n24. **Rakgamo lulgo sesqo iadek ren.**\n    Who opened the box with a small key?\n\n25. **Akam oanalno tik, kal it xeawormiph har.**\n    Her voice was shy, but the people did not speak.\n\n26. **Gatal wak vir, lelrimi ialon iageslan kazo.**\n    When the fire ended, the girl became an old woman.\n\n27. **Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar.**\n    People lived after the fire, saw the child and did not take them home.\n\n28. **Lulmiqo ren hityami demmiqo fus.**\n    The key to the house opens in the summer. (Or: The key that opens the house is used in the summer).\n    *Refined:* **The key that opens the house works in the summer.**\n\n29. **Rukmi kar rigu, xeakelmi retu kum.**\n    Each morning the bird flew over the farms.\n\n30. **Alol hityamiqo yipok.**\n    She looked at the mirror in the summer.\n\n---\n\n### Rules of the Language\n\nBased on the parallel text, here are the deduced grammatical rules:\n\n**1. Word Order:**\nThe language generally follows a **Subject-Object-Verb (SOV)** order, though modifiers often precede nouns.\n*   *Example:* `Olga alolzh bul` (Olga looked [at] her father). `bul` (father) is the object, `alolzh` (looked) is the verb.\n*   *Example:* `It kek foyemo nis rakga Itqo laro ril` (Then he said... near the church). The verb `ril` (said) comes at the end of the clause.\n\n**2. Noun Phrases and Modifiers:**\n*   **Adjectives/Nouns as Modifiers:** Modifiers usually come before the noun they modify.\n    *   `bimen` (old) + `woman` -> `bemen` (old woman).\n    *   `small` + `key` -> `lulmi` (small key).\n*   **Possession:** Possessive relationships are formed using the suffix **-qo**.\n    *   `itqo` = his/her/its.\n    *   `Olgaqo` = Olga's.\n    *   `sesmiqo` = the box's / of the box.\n*   **Location/Time Markers:** Time and location words often appear at the beginning of the sentence or clause, sometimes with specific suffixes indicating \"in/at/on\".\n    *   `Hitya` (summer) -> `Hityami` (in the summer).\n    *   `birmizh` (day/third day marker).\n\n**3. Verbs and Tense/Aspect:**\n*   **Suffixes indicate tense or aspect:**\n    *   **-mo / -mizh**: Often indicates past tense or completed action (e.g., `demmiqo` - left/went, `birmizh` - third day/past).\n    *   **-ph / -pho**: Seems to indicate future or continuous, or perhaps plural subjects acting together (e.g., `tismoqo` - followed, `xelmiqo` - saw).\n    *   **-kas**: Negation (does not/did not).\n        *   `yal kas` = did not speak.\n        *   `roske kas` = could not.\n    *   **-rar**: Indicates movement away or completion of a journey (e.g., `nuri rar` = did not take home / went away).\n*   **Copula (To Be):** The verb \"to be\" is often omitted or implied, or indicated by word order. Sometimes `tik` acts as a demonstrative or copula marker.\n    *   `It lelri tik` = He was a falconer.\n\n**4. Pronouns and Reference:**\n*   **It**: Used for \"he/she/it\" depending on context (often gender-neutral or referring to the subject previously mentioned).\n*   **Vur**: Means \"that\" or \"this\" (demonstrative).\n*   **Ren**: Means \"one\" or \"someone\" (indefinite pronoun).\n*   **Tikpo / Ris**: Indefinite quantifiers (\"Some\", \"One\").\n\n**5. Specific Vocabulary Patterns:**\n*   **Numbers/Days:** `birmizh` (third day), `birmico` (second day), `birmizh` (sixth day context).\n*   **Direction/Movement:** `tife` (river/path), `kut` (along), `vir` (back/to).\n*   **Question Words:** `Soos` (Is it? / Question particle), `Yos` (Who/What).\n\n**6. Passive Voice:**\n*   Passive constructions seem to use the suffix **-qo** on the agent or a specific verb form.\n    *   `It was seen by a child`: `Itqo laro` (by a child) ... `rakga` (seen). The structure places the agent before the verb.\n\n**Summary of Key Suffixes:**\n*   **-qo**: Possessive or Agent marker (by/of).\n*   **-mi / -mo**: Locative or Past tense marker.\n*   **-kas**: Negation.\n*   **-ph**: Plural or Continuous/Future marker.\n*   **-zhi / -zh**: Past tense or specific aspect (e.g., `alolzh`).",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2449,
+      "completion_tokens": 2228,
+      "total_tokens": 4677,
+      "cost": 0.00527098,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00527098,
+        "upstream_inference_prompt_cost": 0.00063674,
+        "upstream_inference_completions_cost": 0.00463424
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

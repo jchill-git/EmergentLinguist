@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "openai/gpt-5.4-nano",
+  "temperature": "default",
+  "seed": 4,
+  "thinking": "off",
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "openai/gpt-5.4-nano",
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.12,
+        "completion": 0.75
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2171,
+    "completion_tokens": 1125,
+    "total_tokens": 3296,
+    "cost": 0.000758945,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000758945,
+      "upstream_inference_prompt_cost": 5.582e-05,
+      "upstream_inference_completions_cost": 0.000703125
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.000758945,
+  "seconds": 17.9,
+  "date": "2026-11-29 20:05:52",
+  "reply": "1. **Hityami alolqo suta fas maweqo bhumos.**  \n   In winter, she spoke of the road that led to the house on the mountain.\n\n2. **It itqo lalnaqo bhunanruk.**  \n   It was the small letter-key that she had received.\n\n3. **Bemenmi ialon sesmiqo fus.**  \n   The old woman knew what was inside the box.\n\n4. **Soos rakgamo taklumoqo laro?**  \n   How could a man like that bring so much trouble?\n\n5. **Soos tismo oafel tik?**  \n   Where does the voice come from?\n\n6. **Melismi kummoqo ruk zana.**  \n   The wizard lifted his hand and made it come.\n\n7. **Yosmo atakqo tesim.**  \n   The man raised his eyes to her.\n\n8. **It lalnamoqo puros.**  \n   The letter-key opened (the container).\n\n9. **Foyemo nis rurdi bemenmi yesirqo iadek ren.**  \n   Her father stood near the mirror in the house, and he was thinking of the old woman.\n\n10. **Liyimozh xeawormi retmelqo oazombos ren.**  \n   The old woman saw many people in the fields along the road.\n\n11. **Fak udem tik.**  \n   The key was cold.\n\n12. **Vus lamam oalulos tik kas.**  \n   That was the place where the tiger was kept.\n\n13. **Tikpo xeawor telmiqo laro roske kas.**  \n   Some people had very large secrets.\n\n14. **Ris innmoko kelmiqo iatakavola laro roske.**  \n   Others had reached the island by the road and were travelling far.\n\n15. **It tismo kut birmizh iatakareme rar.**  \n   The voice did not stop as she reached the inn on the second day.\n\n16. **Xeait birmizh iatakamigis, innmoph vir.**  \n   On the sixth day, they came to the island.\n\n17. **Hityami iatakalale iadilos tik.**  \n   In winter, he reached the house and looked around.\n\n18. **It melismico reda tik.**  \n   The wizard was afraid.\n\n19. **Rukmico xeapininmo oagiyar tik.**  \n   The falcon\u2019s wings were black with soot.\n\n20. **It dokmozh xeaitqo sutaqo bhumos.**  \n   On the fourth morning, it was the place with the long road.\n\n21. **Ununa kopakzh rurdi.**  \n   The girl spoke to her father.\n\n22. **Taklumo sor tilladokmi fissamozh tik.**  \n   He was travelling with the tiger and a unicorn.\n\n23. **Vur it oabawa tik femleta.**  \n   Now I am safe and well, I hope.\n\n24. **Rakgamo lulgo sesqo iadek ren.**  \n   The man opened the box, and his eyes were there on her.\n\n25. **Akam oanalno tik, kal it xeawormiph har.**  \n   Her voice was shy, but it was warm.\n\n26. **Gatal wak vir, lelrimi ialon iageslan kazo.**  \n   When he arrived, she knew he had helped the falcon.\n\n27. **Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar.**  \n   The summer after the fire had many old people and a small bird.\n\n28. **Lulmiqo ren hityami demmiqo fus.**  \n   The key turned, and she left the house in winter.\n\n29. **Rukmi kar rigu, xeakelmi retu kum.**  \n   She saw the falcon flying over the farms.\n\n30. **Alol hityamiqo yipok.**  \n   Then she held the mirror up in winter.\n\n---\n\n## Language rules inferred (brief)\n- **Fixed sentence word order**: topic/subject comes early, then time/description, then main verb; questions start with markers like **Soos** / **Ris** patterns.\n- **Time expressions**: often placed near the beginning (e.g., *Hityami* = \u201cwinter\u201d; *birmizh* = \u201csecond/day\u201d-type count).\n- **Negation**: expressed with a dedicated negator (e.g., *yal kas* / *it tidak* style).\n- **\u201cWas/there is\u201d**: handled by copula-like structure (*nis*, *vir*, etc.) depending on tense/aspect.\n- **Genitives/possessors**: typically appear as \u201cX-thing + possessive marker\u201d before the possessed noun (seen in phrases about the falcon/letter/key).\n- **Quotation/Reported speech**: uses **ril** (\u201cshe said / they said\u201d) as the final reporting verb in the quote sentences.\n\nIf you want, I can also show the mapping I used for recurring morphemes (e.g., *-mi*, *-qo*, *birmizh*, *iadek*, *fus*, *vir*, etc.) and revise any lines that feel off.",
+  "response": {
+    "id": "gen-1796007934-UaXYbmLKiGsKaT58twlI",
+    "object": "chat.completion",
+    "created": 1796007934,
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. **Hityami alolqo suta fas maweqo bhumos.**  \n   In winter, she spoke of the road that led to the house on the mountain.\n\n2. **It itqo lalnaqo bhunanruk.**  \n   It was the small letter-key that she had received.\n\n3. **Bemenmi ialon sesmiqo fus.**  \n   The old woman knew what was inside the box.\n\n4. **Soos rakgamo taklumoqo laro?**  \n   How could a man like that bring so much trouble?\n\n5. **Soos tismo oafel tik?**  \n   Where does the voice come from?\n\n6. **Melismi kummoqo ruk zana.**  \n   The wizard lifted his hand and made it come.\n\n7. **Yosmo atakqo tesim.**  \n   The man raised his eyes to her.\n\n8. **It lalnamoqo puros.**  \n   The letter-key opened (the container).\n\n9. **Foyemo nis rurdi bemenmi yesirqo iadek ren.**  \n   Her father stood near the mirror in the house, and he was thinking of the old woman.\n\n10. **Liyimozh xeawormi retmelqo oazombos ren.**  \n   The old woman saw many people in the fields along the road.\n\n11. **Fak udem tik.**  \n   The key was cold.\n\n12. **Vus lamam oalulos tik kas.**  \n   That was the place where the tiger was kept.\n\n13. **Tikpo xeawor telmiqo laro roske kas.**  \n   Some people had very large secrets.\n\n14. **Ris innmoko kelmiqo iatakavola laro roske.**  \n   Others had reached the island by the road and were travelling far.\n\n15. **It tismo kut birmizh iatakareme rar.**  \n   The voice did not stop as she reached the inn on the second day.\n\n16. **Xeait birmizh iatakamigis, innmoph vir.**  \n   On the sixth day, they came to the island.\n\n17. **Hityami iatakalale iadilos tik.**  \n   In winter, he reached the house and looked around.\n\n18. **It melismico reda tik.**  \n   The wizard was afraid.\n\n19. **Rukmico xeapininmo oagiyar tik.**  \n   The falcon\u2019s wings were black with soot.\n\n20. **It dokmozh xeaitqo sutaqo bhumos.**  \n   On the fourth morning, it was the place with the long road.\n\n21. **Ununa kopakzh rurdi.**  \n   The girl spoke to her father.\n\n22. **Taklumo sor tilladokmi fissamozh tik.**  \n   He was travelling with the tiger and a unicorn.\n\n23. **Vur it oabawa tik femleta.**  \n   Now I am safe and well, I hope.\n\n24. **Rakgamo lulgo sesqo iadek ren.**  \n   The man opened the box, and his eyes were there on her.\n\n25. **Akam oanalno tik, kal it xeawormiph har.**  \n   Her voice was shy, but it was warm.\n\n26. **Gatal wak vir, lelrimi ialon iageslan kazo.**  \n   When he arrived, she knew he had helped the falcon.\n\n27. **Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar.**  \n   The summer after the fire had many old people and a small bird.\n\n28. **Lulmiqo ren hityami demmiqo fus.**  \n   The key turned, and she left the house in winter.\n\n29. **Rukmi kar rigu, xeakelmi retu kum.**  \n   She saw the falcon flying over the farms.\n\n30. **Alol hityamiqo yipok.**  \n   Then she held the mirror up in winter.\n\n---\n\n## Language rules inferred (brief)\n- **Fixed sentence word order**: topic/subject comes early, then time/description, then main verb; questions start with markers like **Soos** / **Ris** patterns.\n- **Time expressions**: often placed near the beginning (e.g., *Hityami* = \u201cwinter\u201d; *birmizh* = \u201csecond/day\u201d-type count).\n- **Negation**: expressed with a dedicated negator (e.g., *yal kas* / *it tidak* style).\n- **\u201cWas/there is\u201d**: handled by copula-like structure (*nis*, *vir*, etc.) depending on tense/aspect.\n- **Genitives/possessors**: typically appear as \u201cX-thing + possessive marker\u201d before the possessed noun (seen in phrases about the falcon/letter/key).\n- **Quotation/Reported speech**: uses **ril** (\u201cshe said / they said\u201d) as the final reporting verb in the quote sentences.\n\nIf you want, I can also show the mapping I used for recurring morphemes (e.g., *-mi*, *-qo*, *birmizh*, *iadek*, *fus*, *vir*, etc.) and revise any lines that feel off.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2171,
+      "completion_tokens": 1125,
+      "total_tokens": 3296,
+      "cost": 0.000758945,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1792,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000758945,
+        "upstream_inference_prompt_cost": 5.582e-05,
+        "upstream_inference_completions_cost": 0.000703125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "openai/gpt-5.4",
+  "temperature": "default",
+  "seed": 0,
+  "thinking": "off",
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "openai/gpt-5.4",
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 1.5,
+        "completion": 9
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1113,
+    "completion_tokens": 441,
+    "total_tokens": 1554,
+    "cost": 0.00469875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00469875,
+      "upstream_inference_prompt_cost": 0.00139125,
+      "upstream_inference_completions_cost": 0.0033075
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00469875,
+  "seconds": 10.1,
+  "date": "2026-11-29 20:14:47",
+  "reply": "1. Fus rom nis tik.\n\n2. Soos yos ialon laroqo kesar rapo?\n\n3. It lalnaqo avonoph nanruk.\n\n4. Alol it kek wiknamoqo tata.\n\n5. Yosmo kesar demqo.\n\n6. Rom rigumizh iaseki, lukzh rurdi winhak.\n\n7. Semmico fus xeakelmizh tik.\n\n8. Bemen nis kesar rurdi tik, nuna oalulos tik.\n\n9. Xeakelmi iamis tik kesar iabuginrer, sor datmi iafel tik.\n\n10. Adosik alul ren, kal it lalna ren.\n\n11. Xeait iabuginrer dokmizh, wiknamo pekfamizh vir.\n\n12. It ril tik rikim oamis.\n\n13. Fak oalulos yal tik, kal vus buka tik kas.\n\n14. Ris ialonomizh laro zatafaqo.\n\n15. Iatakalale dok tik iamis, sor xeait wiknamo tata.\n\nRules worked out:\n- Basic word order is usually SOV: subject first, object before verb.\n- Adjectives usually follow the noun: `rigumizh iaseki` = village small, `yos oadilos` = man tall.\n- `tik` marks \u201cis/was/are/were.\u201d\n- `kas` negates the verb or clause.\n- `sor` = and, `kal` = but.\n- Questions end with `rapo`, and yes/no questions often begin with `soos`.\n- `nis` marks \u201cfound\u201d; passive agent can follow the noun phrase.\n- `-zh` often marks location/on-at-near depending on context.\n- `-qo` often marks the object.\n- `-ph` marks direction/recipient \u201cto\u201d.\n- `-co` often marks possessive \u201cof\u201d.\n- Relative clause comes after the noun: `bemen nis kesar rurdi` = woman who lives near the church.\n- Numbers/adjectival ordinals precede the time noun: first year/day, second light/town, fourth morning.\n",
+  "response": {
+    "id": "gen-1796008477-GPYWbCVr6hnyXguXI7bB",
+    "object": "chat.completion",
+    "created": 1796008477,
+    "model": "openai/gpt-5.4",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Fus rom nis tik.\n\n2. Soos yos ialon laroqo kesar rapo?\n\n3. It lalnaqo avonoph nanruk.\n\n4. Alol it kek wiknamoqo tata.\n\n5. Yosmo kesar demqo.\n\n6. Rom rigumizh iaseki, lukzh rurdi winhak.\n\n7. Semmico fus xeakelmizh tik.\n\n8. Bemen nis kesar rurdi tik, nuna oalulos tik.\n\n9. Xeakelmi iamis tik kesar iabuginrer, sor datmi iafel tik.\n\n10. Adosik alul ren, kal it lalna ren.\n\n11. Xeait iabuginrer dokmizh, wiknamo pekfamizh vir.\n\n12. It ril tik rikim oamis.\n\n13. Fak oalulos yal tik, kal vus buka tik kas.\n\n14. Ris ialonomizh laro zatafaqo.\n\n15. Iatakalale dok tik iamis, sor xeait wiknamo tata.\n\nRules worked out:\n- Basic word order is usually SOV: subject first, object before verb.\n- Adjectives usually follow the noun: `rigumizh iaseki` = village small, `yos oadilos` = man tall.\n- `tik` marks \u201cis/was/are/were.\u201d\n- `kas` negates the verb or clause.\n- `sor` = and, `kal` = but.\n- Questions end with `rapo`, and yes/no questions often begin with `soos`.\n- `nis` marks \u201cfound\u201d; passive agent can follow the noun phrase.\n- `-zh` often marks location/on-at-near depending on context.\n- `-qo` often marks the object.\n- `-ph` marks direction/recipient \u201cto\u201d.\n- `-co` often marks possessive \u201cof\u201d.\n- Relative clause comes after the noun: `bemen nis kesar rurdi` = woman who lives near the church.\n- Numbers/adjectival ordinals precede the time noun: first year/day, second light/town, fourth morning.\n",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1113,
+      "completion_tokens": 441,
+      "total_tokens": 1554,
+      "cost": 0.00469875,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00469875,
+        "upstream_inference_prompt_cost": 0.00139125,
+        "upstream_inference_completions_cost": 0.0033075
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 0,
+  "thinking": "off",
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2171,
+    "completion_tokens": 563,
+    "total_tokens": 2734,
+    "cost": 0.002080875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.002080875,
+      "upstream_inference_prompt_cost": 0.000814125,
+      "upstream_inference_completions_cost": 0.00126675
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.002080875,
+  "seconds": 2.5,
+  "date": "2026-11-29 19:58:10",
+  "reply": "1. An old woman gave her a cup of tea.  \n2. He gave him a letter.  \n3. The old woman opened the box.  \n4. Is the child at the church?  \n5. Was the river long?  \n6. The wizard came to the island.  \n7. A tall man raised his hand.  \n8. She saw the falconer.  \n9. The child near the church knew the father.  \n10. Many people said that the hills were high.  \n11. This key is good.  \n12. That man is a good man.  \n13. Some people do not trust the man.  \n14. One man saw the island but did not trust it.  \n15. He went back along the river.  \n16. They came on the sixth day to the island.  \n17. In the summer after the fire, the tall man was near the church.  \n18. The house was there.  \n19. The falcon\u2019s wings were grey.  \n20. He gave the falcon a cup of tea.  \n21. The island is small.  \n22. The road and the valley were long.  \n23. I hope that he is well.  \n24. The child sees the key.  \n25. Her voice was shy, but she spoke to the falconer.  \n26. When the falcon came, the falconer became old.  \n27. In the summer after the fire, the hill was high, and he left the house.  \n28. The key opens the house.  \n29. The falcon flew, and the hills were high.  \n30. Her father saw the mirror.  \n\nRules worked out:\n- **it** = he/she/it; **itqo** = his/her/its.\n- **-miph / -mozh / -migo / -mico / -mi** and similar endings mark time or case-like roles in set ways; context is important.\n- Word order is often **subject\u2013object\u2013verb**, but prepositional/locative phrases can come first.\n- **kal** = but; **sor** = and.\n- **vus** = that/which/this kind of reference.\n- **kas** = not / negative marker.\n- **ren** often means \u201cto/for,\u201d especially with giving or motion.\n- **ril** = say/said; quoted speech follows.\n- **bemen** = know; **alol** = speak/say/talk.\n- **kek** = then; **gatal** = when.\n- **lalna** = letter; **ses** = box; **lul** = key; **melismi** = wizard.",
+  "response": {
+    "id": "gen-1796007488-hgwvtN9dd190K6eC08AV",
+    "object": "chat.completion",
+    "created": 1796007488,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. An old woman gave her a cup of tea.  \n2. He gave him a letter.  \n3. The old woman opened the box.  \n4. Is the child at the church?  \n5. Was the river long?  \n6. The wizard came to the island.  \n7. A tall man raised his hand.  \n8. She saw the falconer.  \n9. The child near the church knew the father.  \n10. Many people said that the hills were high.  \n11. This key is good.  \n12. That man is a good man.  \n13. Some people do not trust the man.  \n14. One man saw the island but did not trust it.  \n15. He went back along the river.  \n16. They came on the sixth day to the island.  \n17. In the summer after the fire, the tall man was near the church.  \n18. The house was there.  \n19. The falcon\u2019s wings were grey.  \n20. He gave the falcon a cup of tea.  \n21. The island is small.  \n22. The road and the valley were long.  \n23. I hope that he is well.  \n24. The child sees the key.  \n25. Her voice was shy, but she spoke to the falconer.  \n26. When the falcon came, the falconer became old.  \n27. In the summer after the fire, the hill was high, and he left the house.  \n28. The key opens the house.  \n29. The falcon flew, and the hills were high.  \n30. Her father saw the mirror.  \n\nRules worked out:\n- **it** = he/she/it; **itqo** = his/her/its.\n- **-miph / -mozh / -migo / -mico / -mi** and similar endings mark time or case-like roles in set ways; context is important.\n- Word order is often **subject\u2013object\u2013verb**, but prepositional/locative phrases can come first.\n- **kal** = but; **sor** = and.\n- **vus** = that/which/this kind of reference.\n- **kas** = not / negative marker.\n- **ren** often means \u201cto/for,\u201d especially with giving or motion.\n- **ril** = say/said; quoted speech follows.\n- **bemen** = know; **alol** = speak/say/talk.\n- **kek** = then; **gatal** = when.\n- **lalna** = letter; **ses** = box; **lul** = key; **melismi** = wizard.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2171,
+      "completion_tokens": 563,
+      "total_tokens": 2734,
+      "cost": 0.002080875,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002080875,
+        "upstream_inference_prompt_cost": 0.000814125,
+        "upstream_inference_completions_cost": 0.00126675
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

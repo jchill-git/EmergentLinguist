@@ -1,0 +1,96 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "openai/gpt-4.1",
+  "temperature": 1,
+  "seed": 0,
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "openai/gpt-4.1",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "openai"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3987,
+    "completion_tokens": 1926,
+    "total_tokens": 5913,
+    "cost": 0.017622,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 3840,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.017622,
+      "upstream_inference_prompt_cost": 0.002214,
+      "upstream_inference_completions_cost": 0.015408
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.017622,
+  "seconds": 13.7,
+  "date": "2026-11-27 14:05:32",
+  "reply": "Sure! Below you'll find translations for each of the 60 sentences, followed by a concise \"Rosetta Stone\" grammar/vocabulary summary with rules I deduced from the text.  \nEach answer explanation is brief, and word/grammar deduction is shown in the rules below.\n\n---\n\n### TRANSLATIONS\n\n**1.** Tismo iamis tata.\n\n**2.** Maria bhupalanph tasmiqo palan tik.\n\n**3.** Soos tismo oapilfor tik? \n\n**4.** Nowarla atanes atako yuwizh zana.\n\n**5.** Louise bekmoph tasmiqo tusbon.\n\n**6.** Semmi xeawormiph kidorya zanaerg.\n\n**7.** Xearen rutwimo puros.\n\n**8.** Hitya lukmo nis vesbelik oanalno tik.\n\n**9.** Nuna vus vur ver semmico tik.\n\n**10.** Louise hitya yos tik.\n\n**11.** Bekmo telmi rurdi tik.\n\n**12.** It rakgamu migis.\n\n**13.** Wakmo iaseki iafel tik.\n\n**14.** Birmizh iatakareme, ialanhil tik.\n\n**15.** Tata birmizh iatakalale, iamis tik.\n\n**16.** Konikbol veritmo oalupo tik.\n\n**17.** Vus semmico tasmi tik.\n\n**18.** Ris iarareya ialon lotse rapo kas.\n\n**19.** Ris yosmunan balhe yal kas.\n\n**20.** It Louiseqo suta avotenmirqo bhumos.\n\n**21.** Xeait innmoph rar.\n\n**22.** Tismo nis lukmoco oadek tik.\n\n**23.** Taklumo mutmi dinva tutzor.\n\n**24.** Retmelmo xearommoph tismoqo dil ren.\n\n**25.** Mubirsomi oafes retu xeakelmo tik.\n\n**26.** Avolen akam oagaka tik.\n\n**27.** Iarareya atak oalon tik.\n\n**28.** Bekmoco yuwizh iaran zana tik.\n\n**29.** Taklumo axeayisso oalupo tik.\n\n**30.** Xearigu xeawormi kislum vazik.\n\n**31.** Veritmo datmi kut kum.\n\n**32.** Hitya fissamo nis nuri vir.\n\n**33.** Xeakelmi konikbol oadugara tik.\n\n**34.** Iarareya rakgaph mebeyoqo bhumos.\n\n**35.** Soos taklumo retmelmo vazik?\n\n**36.** Nowarla laltenmiph lirot rapo kas?\n\n**37.** Avotenmir puros rakga ren.\n\n**38.** Xeyi palanha tasmiqo bemenmi ialon tik.\n\n**39.** Tasmi vus hitya tusban yos tik.\n\n**40.** Nuna tismo tife ritsa tata.\n\n**41.** Xeait itqo lotse.\n\n**42.** Xearen kar xeanasmi tik.\n\n**43.** Gemla oapilfor tik, sor gorosmi gemlazh iamis tik.\n\n**44.** Taklumo fus oadugara tik.\n\n**45.** Bekmo har kum yal kas.\n\n**46.** Xeait avotenmirqo nuri dil.\n\n**47.** It vusnamle dokmoco pekfamizh iaseki tata rapo.\n\n**48.** Rakga axeatakqo tesim.\n\n**49.** Xeawormi oadugara xearigu rurdi.\n\n**50.** Nuna ialon wakmo rohon tik.\n\n**51.** Tismoco akam oafes tik.\n\n**52.** Xeawormi kislumqo ialon balhe ren, kal bekmo yal kas.\n\n**53.** Dolamfim yuwizh fissamo zasosol tik.\n\n**54.** Louiseqo alol nowarla tik.\n\n**55.** It xeawormiko nuna tik.\n\n**56.** Suta tea oabisa tik.\n\n**57.** Toksiges nunaqo taklu rirle.\n\n**58.** Simmik tasmi xeawormiph tusbon tik.\n\n**59.** Soos konikbol datmi lukmo rar?\n\n**60.** Mubirsomi mutmi yeski zana.\n\n---\n\n### MAJOR RULES AND VOCABULARY\n\n#### **Word Order**\n- **SVO** is most common: Subject\u2013Verb\u2013Object\n- Attributes and genitives: **Noun-genitive** order (e.g., semmico nuna = king's friend, tismo nis lukmo = river near the village)\n- Modifiers usually **follows** or modifies compound forms (e.g., axeayisso oadugara = eyes large)\n- Adjectives follow nouns: **hitya yos** = good girl, **tismo iamis** = river cold\n\n#### **Nouns**\n- **-mo** often marks plural (**xeawormi** = people from singular **xeaworm**), but sometimes plural is not marked overtly.\n- **-pa/-phi/-ph** marks dative or recipient (e.g., Louiseph = \"to Louise\", bhupalanph = to children).\n- **-qo** means **of** or **'s** possessive (atako = hand, atakqo = \"his/her hand\").\n- **-ni/-mi/-si/-shi** for adjectives and relational forms.\n- **-mizh** day indicator, esp. for ordinal (**birmizh iatakareme** = 'on the second day').\n\n#### **Articles and Demonstratives**\n- **konikbol** = this/these\n- **vus** = that/those\n- **xeadiren** = others\n- **tik** as a copular ending (is/are/was), also for statements, **yal kas** for not (negation).\n\n#### **Verbs/Tenses**\n- Present/future: verb **stem** plus direct object/subject; **tik** for 'is', **tikpo** for 'some say'\n- **-le** or **mol** for 'back', 'again' or return verbs.\n- **Verb + tik** = \"was\" (past)\n- **nus/nuz/ko/kas** are negation or question markers (yal kas).\n- **ril** = 'said', often placed after statements (e.g., \"___,\" ril.)\n\n#### **Pronouns**\n- **it** = she/he/it (contextual)\n- **vur** = \"I am\"/first person\n- **sor** = 'and'\n- **ris** = 'one/anyone'\n- **xeait** = 'they' (with plural verb/object)\n\n#### **Questions/Negations**\n- **Soos** = \"Is...?\" or \"Does...?\"\n- **yal kas** = 'not'\n- **rapo kas** = 'cannot'\n\n#### **Possession**\n- **Noun + -qo** attaches for 's: e.g., **Louiseqo** = Louise's, **atakqo** = (his/her) hand.\n\n#### **Adjectival Clauses**\n- **vus** = that/which, used for relative clauses: **Tasmi vus hitya tusban yos tik** (the song that the girl learned is good)\n- **rosbi** = \"like\"/which is as (comparatives)\n\n#### **Giving/By agent**\n- **bhumos** = 'to/for' marks dative indirect object: \"gave x to y\"\n- **-ph/-phi/-ph** with agents passes dative\n- **ren** = by/instrumental marker for passive (taken by...)\n\n#### **Common vocabulary**\n- tismo = river\n- wakmo = summer\n- hitya = girl\n- Louise = Louise\n- nowarla = woodsman\n- alol = her father\n- avono = mother\n- retmel = fish\n- xearen = farmer\n- xeanasmi = field\n- datmi = road\n- gemla = mine\n- fissamo = forest\n- taklu = tiger\n- yuwizh = chair\n- atul = face\n- akam = voice\n- rakga = child\n- iarareya = widow\n- bemenmi = old woman\n- yos = good\n- oalon = old\n- palan = teach\n- kislum = music/song\n- balhe = forget\n- oadek = small\n- oafes = high\n- oapilfor = deep\n- iamis = cold\n- vena = learn\n- zana = make\n- nuri = return/come home\n- tutzor = lie (as in 'lie down')\n- tesim = raise\n- yeski = fell\n- suta = cup\n- tea = tea\n- avotenmir = rice\n- mebeyo = honey\n\n---\n\nYou can ask for breakdowns of specific sentences or further explanations!\n",
+  "response": {
+    "id": "gen-1795813518-m6jnqRkQKO7QAac9NyJi",
+    "object": "chat.completion",
+    "created": 1795813518,
+    "model": "openai/gpt-4.1",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Sure! Below you'll find translations for each of the 60 sentences, followed by a concise \"Rosetta Stone\" grammar/vocabulary summary with rules I deduced from the text.  \nEach answer explanation is brief, and word/grammar deduction is shown in the rules below.\n\n---\n\n### TRANSLATIONS\n\n**1.** Tismo iamis tata.\n\n**2.** Maria bhupalanph tasmiqo palan tik.\n\n**3.** Soos tismo oapilfor tik? \n\n**4.** Nowarla atanes atako yuwizh zana.\n\n**5.** Louise bekmoph tasmiqo tusbon.\n\n**6.** Semmi xeawormiph kidorya zanaerg.\n\n**7.** Xearen rutwimo puros.\n\n**8.** Hitya lukmo nis vesbelik oanalno tik.\n\n**9.** Nuna vus vur ver semmico tik.\n\n**10.** Louise hitya yos tik.\n\n**11.** Bekmo telmi rurdi tik.\n\n**12.** It rakgamu migis.\n\n**13.** Wakmo iaseki iafel tik.\n\n**14.** Birmizh iatakareme, ialanhil tik.\n\n**15.** Tata birmizh iatakalale, iamis tik.\n\n**16.** Konikbol veritmo oalupo tik.\n\n**17.** Vus semmico tasmi tik.\n\n**18.** Ris iarareya ialon lotse rapo kas.\n\n**19.** Ris yosmunan balhe yal kas.\n\n**20.** It Louiseqo suta avotenmirqo bhumos.\n\n**21.** Xeait innmoph rar.\n\n**22.** Tismo nis lukmoco oadek tik.\n\n**23.** Taklumo mutmi dinva tutzor.\n\n**24.** Retmelmo xearommoph tismoqo dil ren.\n\n**25.** Mubirsomi oafes retu xeakelmo tik.\n\n**26.** Avolen akam oagaka tik.\n\n**27.** Iarareya atak oalon tik.\n\n**28.** Bekmoco yuwizh iaran zana tik.\n\n**29.** Taklumo axeayisso oalupo tik.\n\n**30.** Xearigu xeawormi kislum vazik.\n\n**31.** Veritmo datmi kut kum.\n\n**32.** Hitya fissamo nis nuri vir.\n\n**33.** Xeakelmi konikbol oadugara tik.\n\n**34.** Iarareya rakgaph mebeyoqo bhumos.\n\n**35.** Soos taklumo retmelmo vazik?\n\n**36.** Nowarla laltenmiph lirot rapo kas?\n\n**37.** Avotenmir puros rakga ren.\n\n**38.** Xeyi palanha tasmiqo bemenmi ialon tik.\n\n**39.** Tasmi vus hitya tusban yos tik.\n\n**40.** Nuna tismo tife ritsa tata.\n\n**41.** Xeait itqo lotse.\n\n**42.** Xearen kar xeanasmi tik.\n\n**43.** Gemla oapilfor tik, sor gorosmi gemlazh iamis tik.\n\n**44.** Taklumo fus oadugara tik.\n\n**45.** Bekmo har kum yal kas.\n\n**46.** Xeait avotenmirqo nuri dil.\n\n**47.** It vusnamle dokmoco pekfamizh iaseki tata rapo.\n\n**48.** Rakga axeatakqo tesim.\n\n**49.** Xeawormi oadugara xearigu rurdi.\n\n**50.** Nuna ialon wakmo rohon tik.\n\n**51.** Tismoco akam oafes tik.\n\n**52.** Xeawormi kislumqo ialon balhe ren, kal bekmo yal kas.\n\n**53.** Dolamfim yuwizh fissamo zasosol tik.\n\n**54.** Louiseqo alol nowarla tik.\n\n**55.** It xeawormiko nuna tik.\n\n**56.** Suta tea oabisa tik.\n\n**57.** Toksiges nunaqo taklu rirle.\n\n**58.** Simmik tasmi xeawormiph tusbon tik.\n\n**59.** Soos konikbol datmi lukmo rar?\n\n**60.** Mubirsomi mutmi yeski zana.\n\n---\n\n### MAJOR RULES AND VOCABULARY\n\n#### **Word Order**\n- **SVO** is most common: Subject\u2013Verb\u2013Object\n- Attributes and genitives: **Noun-genitive** order (e.g., semmico nuna = king's friend, tismo nis lukmo = river near the village)\n- Modifiers usually **follows** or modifies compound forms (e.g., axeayisso oadugara = eyes large)\n- Adjectives follow nouns: **hitya yos** = good girl, **tismo iamis** = river cold\n\n#### **Nouns**\n- **-mo** often marks plural (**xeawormi** = people from singular **xeaworm**), but sometimes plural is not marked overtly.\n- **-pa/-phi/-ph** marks dative or recipient (e.g., Louiseph = \"to Louise\", bhupalanph = to children).\n- **-qo** means **of** or **'s** possessive (atako = hand, atakqo = \"his/her hand\").\n- **-ni/-mi/-si/-shi** for adjectives and relational forms.\n- **-mizh** day indicator, esp. for ordinal (**birmizh iatakareme** = 'on the second day').\n\n#### **Articles and Demonstratives**\n- **konikbol** = this/these\n- **vus** = that/those\n- **xeadiren** = others\n- **tik** as a copular ending (is/are/was), also for statements, **yal kas** for not (negation).\n\n#### **Verbs/Tenses**\n- Present/future: verb **stem** plus direct object/subject; **tik** for 'is', **tikpo** for 'some say'\n- **-le** or **mol** for 'back', 'again' or return verbs.\n- **Verb + tik** = \"was\" (past)\n- **nus/nuz/ko/kas** are negation or question markers (yal kas).\n- **ril** = 'said', often placed after statements (e.g., \"___,\" ril.)\n\n#### **Pronouns**\n- **it** = she/he/it (contextual)\n- **vur** = \"I am\"/first person\n- **sor** = 'and'\n- **ris** = 'one/anyone'\n- **xeait** = 'they' (with plural verb/object)\n\n#### **Questions/Negations**\n- **Soos** = \"Is...?\" or \"Does...?\"\n- **yal kas** = 'not'\n- **rapo kas** = 'cannot'\n\n#### **Possession**\n- **Noun + -qo** attaches for 's: e.g., **Louiseqo** = Louise's, **atakqo** = (his/her) hand.\n\n#### **Adjectival Clauses**\n- **vus** = that/which, used for relative clauses: **Tasmi vus hitya tusban yos tik** (the song that the girl learned is good)\n- **rosbi** = \"like\"/which is as (comparatives)\n\n#### **Giving/By agent**\n- **bhumos** = 'to/for' marks dative indirect object: \"gave x to y\"\n- **-ph/-phi/-ph** with agents passes dative\n- **ren** = by/instrumental marker for passive (taken by...)\n\n#### **Common vocabulary**\n- tismo = river\n- wakmo = summer\n- hitya = girl\n- Louise = Louise\n- nowarla = woodsman\n- alol = her father\n- avono = mother\n- retmel = fish\n- xearen = farmer\n- xeanasmi = field\n- datmi = road\n- gemla = mine\n- fissamo = forest\n- taklu = tiger\n- yuwizh = chair\n- atul = face\n- akam = voice\n- rakga = child\n- iarareya = widow\n- bemenmi = old woman\n- yos = good\n- oalon = old\n- palan = teach\n- kislum = music/song\n- balhe = forget\n- oadek = small\n- oafes = high\n- oapilfor = deep\n- iamis = cold\n- vena = learn\n- zana = make\n- nuri = return/come home\n- tutzor = lie (as in 'lie down')\n- tesim = raise\n- yeski = fell\n- suta = cup\n- tea = tea\n- avotenmir = rice\n- mebeyo = honey\n\n---\n\nYou can ask for breakdowns of specific sentences or further explanations!\n",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3987,
+      "completion_tokens": 1926,
+      "total_tokens": 5913,
+      "cost": 0.017622,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 3840,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.017622,
+        "upstream_inference_prompt_cost": 0.002214,
+        "upstream_inference_completions_cost": 0.015408
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "openai/gpt-5.4",
+  "temperature": "default",
+  "seed": 3,
+  "thinking": "off",
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "openai/gpt-5.4",
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 1.5,
+        "completion": 9
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2171,
+    "completion_tokens": 720,
+    "total_tokens": 2891,
+    "cost": 0.00580975,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 2048,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00580975,
+      "upstream_inference_prompt_cost": 0.00040975,
+      "upstream_inference_completions_cost": 0.0054
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00580975,
+  "seconds": 11.1,
+  "date": "2026-11-29 20:03:14",
+  "reply": "1. In the summer, her father gave an old woman tea.\n\n2. He wrote him a letter.\n\n3. The woman knows that the box is open.\n\n4. Did the child see the tiger?\n\n5. Is the river cold?\n\n6. The wizard can make birds follow.\n\n7. A good man raised his hand.\n\n8. He burned the letter.\n\n9. Near the church, the woman found a small friend on the island.\n\n10. In the hills, the old woman gave fish to many people.\n\n11. This is my house.\n\n12. That place is not good.\n\n13. Some saw the mountain but could not see her.\n\n14. One can see the church on the fifth day.\n\n15. She went back along the river at the end of the second day.\n\n16. On the sixth day, they came to the inn.\n\n17. In the summer, there was a tall child.\n\n18. He is the wizard's chair.\n\n19. At the end, my wings were grey.\n\n20. On the fourth morning, he gave them tea.\n\n21. A unicorn lived on the island.\n\n22. The tiger and the unicorn were near the forest.\n\n23. Now it is healthy, I hope.\n\n24. The child has the key to the small house.\n\n25. Her voice was shy, but he spoke to the people.\n\n26. After the fire, the falconer became small and weak.\n\n27. Many farms burned, and the friend left and went home.\n\n28. The house of the key opens in the summer.\n\n29. Every year, the hills can fly.\n\n30. Olga looked at her summer.\n\nRules worked out:\n- Basic copula/past uses **tik** = \u201cis/was\u201d; negation is **yal kas** = \u201cnot.\u201d\n- **ril** means \u201csaid\u201d; **har** = \u201cspeak.\u201d\n- **sor** = \u201cand\u201d, **kal** = \u201cbut\u201d, **saku** = \u201cso\u201d, **gatal** = \u201cwhen\u201d, **vus** = \u201cthat/all.\u201d\n- **nis** = \u201cnear\u201d, **kut** = \u201calong/over\u201d, **ren** = \u201cin/inside/of the back of\u201d depending on construction, **vir** = \u201cto/back to/with\u201d by context.\n- Time markers: **hitya** summer, **rukmi** day/in the day, **dokmozh** fourth morning, **birmizh** day/date forms; **-mozh / -mizh / -mico** often mark temporal or locative forms like \u201con/in/at the \u2026\u201d.\n- Possession often uses **-qo**: **itqo** his/her, **alolqo** her father, **lalnaqo** letter, **atakqo** hand.\n- Verbs often change form by tense/aspect: **demmi** leave/reach, **mol** come, **rar** go, **kum** fly/can depending on context, **bhumos** give.\n- Nouns can take endings for location or relation: **ses** house, **sesmi** box, **lelri** falconer, **melismi** wizard, **lirot** forest/inn-near-forest context, etc.\n- Adjectives commonly follow the noun: **iadek** small, **iageslan** weak, **oagiyar** grey, **oabawa** well.\n- Questions are marked by **soos** at the start.",
+  "response": {
+    "id": "gen-1796007783-HZgRfzAuJ81mIcSXCfJR",
+    "object": "chat.completion",
+    "created": 1796007783,
+    "model": "openai/gpt-5.4",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. In the summer, her father gave an old woman tea.\n\n2. He wrote him a letter.\n\n3. The woman knows that the box is open.\n\n4. Did the child see the tiger?\n\n5. Is the river cold?\n\n6. The wizard can make birds follow.\n\n7. A good man raised his hand.\n\n8. He burned the letter.\n\n9. Near the church, the woman found a small friend on the island.\n\n10. In the hills, the old woman gave fish to many people.\n\n11. This is my house.\n\n12. That place is not good.\n\n13. Some saw the mountain but could not see her.\n\n14. One can see the church on the fifth day.\n\n15. She went back along the river at the end of the second day.\n\n16. On the sixth day, they came to the inn.\n\n17. In the summer, there was a tall child.\n\n18. He is the wizard's chair.\n\n19. At the end, my wings were grey.\n\n20. On the fourth morning, he gave them tea.\n\n21. A unicorn lived on the island.\n\n22. The tiger and the unicorn were near the forest.\n\n23. Now it is healthy, I hope.\n\n24. The child has the key to the small house.\n\n25. Her voice was shy, but he spoke to the people.\n\n26. After the fire, the falconer became small and weak.\n\n27. Many farms burned, and the friend left and went home.\n\n28. The house of the key opens in the summer.\n\n29. Every year, the hills can fly.\n\n30. Olga looked at her summer.\n\nRules worked out:\n- Basic copula/past uses **tik** = \u201cis/was\u201d; negation is **yal kas** = \u201cnot.\u201d\n- **ril** means \u201csaid\u201d; **har** = \u201cspeak.\u201d\n- **sor** = \u201cand\u201d, **kal** = \u201cbut\u201d, **saku** = \u201cso\u201d, **gatal** = \u201cwhen\u201d, **vus** = \u201cthat/all.\u201d\n- **nis** = \u201cnear\u201d, **kut** = \u201calong/over\u201d, **ren** = \u201cin/inside/of the back of\u201d depending on construction, **vir** = \u201cto/back to/with\u201d by context.\n- Time markers: **hitya** summer, **rukmi** day/in the day, **dokmozh** fourth morning, **birmizh** day/date forms; **-mozh / -mizh / -mico** often mark temporal or locative forms like \u201con/in/at the \u2026\u201d.\n- Possession often uses **-qo**: **itqo** his/her, **alolqo** her father, **lalnaqo** letter, **atakqo** hand.\n- Verbs often change form by tense/aspect: **demmi** leave/reach, **mol** come, **rar** go, **kum** fly/can depending on context, **bhumos** give.\n- Nouns can take endings for location or relation: **ses** house, **sesmi** box, **lelri** falconer, **melismi** wizard, **lirot** forest/inn-near-forest context, etc.\n- Adjectives commonly follow the noun: **iadek** small, **iageslan** weak, **oagiyar** grey, **oabawa** well.\n- Questions are marked by **soos** at the start.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2171,
+      "completion_tokens": 720,
+      "total_tokens": 2891,
+      "cost": 0.00580975,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 2048,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00580975,
+        "upstream_inference_prompt_cost": 0.00040975,
+        "upstream_inference_completions_cost": 0.0054
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

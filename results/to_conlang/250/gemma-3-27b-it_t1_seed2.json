@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 2,
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1207,
+    "completion_tokens": 739,
+    "total_tokens": 1946,
+    "cost": 0.0002148,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002148,
+      "upstream_inference_prompt_cost": 9.656e-05,
+      "upstream_inference_completions_cost": 0.00011824
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0002148,
+  "seconds": 34.0,
+  "date": "2026-11-27 14:00:43",
+  "reply": "## Translations:\n\n1.  Alol rikfamizh tik.\n2.  Soos tel datmiqo xeakelmi rapo?\n3.  It avonozh bul lalna nis itph.\n4.  Alol it kesar wiknamoph itph kosi.\n5.  Yosmo kesar lulqo.\n6.  Alol lukzh oadek tismo winhak rurdi.\n7.  Semmico demqo xeakelmico tik.\n8.  Bemen kesar ialon nis bul oalulos.\n9.  Xeakelmi iamis tik sor datmi iafel tik.\n10. Adosik alul ren, kal it lalna ren.\n11. Lalna iatakavola wiknamoph vir.\n12. It ril oamis tik ril.\n13. Fak oalulos yal, kal it kas ral.\n14. Laro datmiqo xeakelmico oageslan.\n15. Birmizh iatakalale xeakelmi tik, sor wiknamoph vir.\n\n## Rules of the Invented Language (Observations):\n\nHere's a breakdown of the rules I've inferenced from the parallel text.  This is likely incomplete, of course, but covers the core elements used in the translation task:\n\n*   **Word Order:**  Generally Subject-Object-Verb (SOV), but very flexible. Adjectives typically follow the nouns they modify. Prepositions (like \u201cin\u201d, \u201cby\u201d, \u201cnear\u201d) are implied by case endings or postpositions (following the noun).\n*   **Articles:** Articles (\"the\", \"a\") appear to be indicated by prefixes, most notably \"it\" and \"fak\" to denote \"the\".  For indefinite articles, the word is sometimes not present.\n*   **Pronouns:** Demonstrated by \u201cit\u201d (her/his/its, depending on context), \u201calol\u201d (her/his father), \u201cadosik\u201d (her/his brother), \"rik\" (they).\n*   **Verb Conjugation:**  Limited evidence. Appears to be no strong conjugation based on person, but suffixes may indicate tense or mood (e.g., \"ren\" appears to indicate past tense or completion).\n*   **Pluralization:**   Not clearly indicated in the provided text, but suffixes would likely be present.\n*   **Negation:**  \"kas\" denotes negation - 'not', generally placed at the end of the phrase.\n*   **Possession:** Indicated by adding a suffix \"-co\" (\"brother's\").\n*    **Question Formation:** \"Soos\" generally appears at the beginning of a question.\n*   **Emphasis/Topic Marking:** The particles \"tik\" and \"ril\" often appear for emphasis or to mark the topic of the sentence.\n*   **\"Of\" Construction:** Often simply juxtaposes the two nouns without a connecting word (e.g., \"names of the rivers\" -> \"xeatismoco sor xeakelmico\").\n* **Adverbs:** Adverbs such as \u201cvery\u201d (\u201crikim\u201d) and \u201cgood\u201d (\u201coalulos\u201d) are appended to the words they modify.\n\n\n\n**Important Note:** This is a preliminary analysis, and a larger corpus of text would be needed to confirm these observations and understand the nuances of this invented language.  There are likely irregularities and more complex grammatical rules that aren\u2019t apparent from this limited sample.",
+  "response": {
+    "id": "gen-1795813210-RTVWDtoZv5XsPexStyAQ",
+    "object": "chat.completion",
+    "created": 1795813210,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## Translations:\n\n1.  Alol rikfamizh tik.\n2.  Soos tel datmiqo xeakelmi rapo?\n3.  It avonozh bul lalna nis itph.\n4.  Alol it kesar wiknamoph itph kosi.\n5.  Yosmo kesar lulqo.\n6.  Alol lukzh oadek tismo winhak rurdi.\n7.  Semmico demqo xeakelmico tik.\n8.  Bemen kesar ialon nis bul oalulos.\n9.  Xeakelmi iamis tik sor datmi iafel tik.\n10. Adosik alul ren, kal it lalna ren.\n11. Lalna iatakavola wiknamoph vir.\n12. It ril oamis tik ril.\n13. Fak oalulos yal, kal it kas ral.\n14. Laro datmiqo xeakelmico oageslan.\n15. Birmizh iatakalale xeakelmi tik, sor wiknamoph vir.\n\n## Rules of the Invented Language (Observations):\n\nHere's a breakdown of the rules I've inferenced from the parallel text.  This is likely incomplete, of course, but covers the core elements used in the translation task:\n\n*   **Word Order:**  Generally Subject-Object-Verb (SOV), but very flexible. Adjectives typically follow the nouns they modify. Prepositions (like \u201cin\u201d, \u201cby\u201d, \u201cnear\u201d) are implied by case endings or postpositions (following the noun).\n*   **Articles:** Articles (\"the\", \"a\") appear to be indicated by prefixes, most notably \"it\" and \"fak\" to denote \"the\".  For indefinite articles, the word is sometimes not present.\n*   **Pronouns:** Demonstrated by \u201cit\u201d (her/his/its, depending on context), \u201calol\u201d (her/his father), \u201cadosik\u201d (her/his brother), \"rik\" (they).\n*   **Verb Conjugation:**  Limited evidence. Appears to be no strong conjugation based on person, but suffixes may indicate tense or mood (e.g., \"ren\" appears to indicate past tense or completion).\n*   **Pluralization:**   Not clearly indicated in the provided text, but suffixes would likely be present.\n*   **Negation:**  \"kas\" denotes negation - 'not', generally placed at the end of the phrase.\n*   **Possession:** Indicated by adding a suffix \"-co\" (\"brother's\").\n*    **Question Formation:** \"Soos\" generally appears at the beginning of a question.\n*   **Emphasis/Topic Marking:** The particles \"tik\" and \"ril\" often appear for emphasis or to mark the topic of the sentence.\n*   **\"Of\" Construction:** Often simply juxtaposes the two nouns without a connecting word (e.g., \"names of the rivers\" -> \"xeatismoco sor xeakelmico\").\n* **Adverbs:** Adverbs such as \u201cvery\u201d (\u201crikim\u201d) and \u201cgood\u201d (\u201coalulos\u201d) are appended to the words they modify.\n\n\n\n**Important Note:** This is a preliminary analysis, and a larger corpus of text would be needed to confirm these observations and understand the nuances of this invented language.  There are likely irregularities and more complex grammatical rules that aren\u2019t apparent from this limited sample.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1207,
+      "completion_tokens": 739,
+      "total_tokens": 1946,
+      "cost": 0.0002148,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002148,
+        "upstream_inference_prompt_cost": 9.656e-05,
+        "upstream_inference_completions_cost": 0.00011824
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

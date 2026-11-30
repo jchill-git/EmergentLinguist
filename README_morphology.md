@@ -54,13 +54,15 @@ build_token_records(nlp(sentence))
 → mark_causative_and_reorder                    # clause shuffle keeps each clause's order
 → mark_accusatives → mark_applicative           # markers
 → apply_morphology                              # morphology; spells the markers
-→ translate_words                               # English base words -> conlang words
+→ translate_words                               # English lemmas -> conlang words (lexicon.tsv)
 → render_sentence → remove dashes               # written form: "sky-mi-zh" -> "skymizh"
 ```
 
 The dashes between word and affixes are only removed at the very end, so every step before rendering (and `render_sentence(records)` itself) still shows the parts.
 
-`translate_words` (section `WORD TRANSLATION (Evan)`) swaps the base word inside each surface for a conlang word and keeps the affixes: `xea-star-mo-qo` → `xea-cdr-mo-qo`. Names, punctuation and the conlang's own words (`it`, `soos`, `who-do`) stay. It's a trigram cipher: each word is split into 3-letter chunks, each chunk is swapped for a 1-, 2- or 4-letter chunk fixed at setup (`WORD_SEED`), and the chunks are shuffled with a seed made from the word, so a word always gets the same translation. Words of 7 letters or more lose their last two letters first. `evan_cipher_playground.py prompt` writes an LLM test prompt from the passages.
+`translate_words` (section `WORD TRANSLATION (Evan)`) swaps the base word inside each surface for a conlang word and keeps the affixes: `xea-hill-mi-ph` → `xea-kel-mi-ph`. It looks up the word's lemma in `lexicon.tsv`, so every form of a word gets the same conlang word ("went" → "go" → `rar`). Ordinals translate their number (`taka-two`). Names, punctuation, the conlang's own words (`it`, `soos`, `who-do`) and any word not in the lexicon stay as they are.
+
+`lexicon.tsv` pairs every word in the 1000/500/250 story lemma lists with its own made-up word, and doubles as the answer key. `build_lexicon.py` makes it. The words are built from consonant + vowel syllables, and common words get shorter ones. A made-up word is thrown out if it's an English word, looks like the word it stands for, starts or ends like one of the conlang's affixes, or is one letter away from another word. The same seed (`LEXICON_SEED`) always gives the same words, so run `python build_lexicon.py` again only when the lemma lists change. `evan_cipher_playground.py prompt` writes an LLM test prompt from the passages.
 
 Morphology runs last because the other steps read English words. Word order needs "the", "of" and "in" to find phrases, and `passive_to_active` swaps he/him by spelling. 86A turns "X of Y" into a possessor with dep `poss`, which gets `-co`. Any new step that reads English words must go before `apply_morphology`.
 

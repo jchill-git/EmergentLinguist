@@ -1,0 +1,114 @@
+We are working on a Rosetta Stone style translation problem.
+
+Below is a story told sentence by sentence. Each sentence in the invented language is followed directly by the same sentence in English. The invented language has its own vocabulary, word order and grammar, so words do not line up one-to-one with English.
+
+Study the parallel text, then translate the sentences at the end from the invented language into English. Each sentence stands on its own. Keep the numbering. After your translation, briefly list the rules of the language you worked out.
+
+=== Story, sentence by sentence ===
+
+Invented: Bemen iabuginrer Anna buka fafomico iafel rigumizh iaseki, lukzh oadek tismo winhak rurdi.
+English: In the first year of the long winter, a young woman named Anna lived in a small village by the river.
+
+Invented: Alol rom tik, sor adosik wiknamozh semmiqo galotbi.
+English: Her father was a farmer, and her brother served the king in the town.
+
+Invented: Anna nidurimoqo laro zatafa vazik, kal datmi iafel tik sor xeakelmi iamis tik.
+English: Anna wanted to see the world, but the road was long and the hills were cold.
+
+Invented: Lalna ris dok, foyemo nis kesar tik.
+English: One morning, a letter was found near the church.
+
+Invented: Adosik itqo nanruk.
+English: It was written by her brother.
+
+Invented: Tikpo vus semmi ianen tik ril, sor xeadiren vus it rikim oageslan tik ril.
+English: Some said that the king was dead, and others said that he was very weak.
+
+Invented: Anna avonozh bul.
+English: Anna looked at her mother.
+
+Invented: Soos it fafozh datmiqo kesar rapo?
+English: Can she find the road in winter?
+
+Invented: Avono pake.
+English: her mother asked.
+
+Invented: Alol kirqo har yal kas.
+English: Her father did not speak a word.
+
+Invented: It kek zanaerg itph xeatismoco sor xeakelmico xeabukamiqo kosi.
+English: Then he made her learn the names of the rivers and the hills.
+
+Invented: Fak migis xeabirqo dil.
+English: This took three days.
+
+Invented: It birmizh iatakalale it nuna, tel datmiqo ver yos oadilos kesar.
+English: On the fourth day he found her a friend, a tall man who knew the mountain road.
+
+Invented: Xeait dokmoco pekfamizh iatakareme tata.
+English: They left at the second light of the morning.
+
+Invented: Yosmo lulqo yipok, sor it itph itqo bhumos.
+English: The man held a key, and he gave it to her.
+
+Invented: It vus lul semmico demqo fus, ril.
+English: That key opened the king's house, he said.
+
+Invented: Teve rililomizh, datmizh tutzor, sor yosmo it nis yirilatmiqo ialon puros.
+English: On the way, a snake lay in the road, and the man burned the old wood near it.
+
+Invented: Tevemi rire rar.
+English: The snake went away.
+
+Invented: Xeait birmico iatakavola nebamozh, wiknamoph vir.
+English: At the end of the sixth day, they came to the town.
+
+Invented: Ris xeawormi fas Annazh bul.
+English: One of the people looked at Anna.
+
+Invented: It fak bemenmi tik, ril.
+English: This is the woman, she said.
+
+Invented: Anna rikim oanalno tik, kal it anunaqo, alul, sor adosikco lalna ren.
+English: Anna was very shy, but she had her friend, her key, and her brother's letter.
+
+Invented: Semmi ianen tik kas.
+English: The king was not dead.
+
+Invented: It oamis ren, sor it oalulos itph tik.
+English: He had a cold, and he was good to her.
+
+Invented: It itqo demmizh lamamqo bhumos.
+English: He gave her a place in the house.
+
+=== Sentences to translate into English ===
+
+1. Rommo demmiqo kesar.
+
+2. Soos yosmo oalon telmiqo laro rapo?
+
+3. It avonoqo lalnaqo bhunanruk.
+
+4. Lolmo zanaerg itqo wiknamoph rar.
+
+5. Yosmo foyemoqo fus.
+
+6. Rommo tismo nis lukzh oadek rurdi.
+
+7. Semmico dem kelmizh tik.
+
+8. Foyemo nis rurdi bemenmi nuna ialulos tik.
+
+9. Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.
+
+10. Adosik lulqo ren, kal it lalnamoqo ren.
+
+11. Xeait birmizh iaseki, wiknamoph oatakareme vir.
+
+12. It vus it rikim oamis tik ril.
+
+13. Fak kir ialulos tik, kal vus bukami tik kas.
+
+14. Ris telmiko nidurimoqo laro rapo.
+
+15. Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.

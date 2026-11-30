@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 0,
+  "seed": 0,
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2223,
+    "completion_tokens": 1282,
+    "total_tokens": 3505,
+    "cost": 0.00023935,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00023935,
+      "upstream_inference_prompt_cost": 0.00011115,
+      "upstream_inference_completions_cost": 0.0001282
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00023935,
+  "seconds": 27.4,
+  "date": "2026-11-27 14:01:17",
+  "reply": "Okay, let\u2019s break down this invented language and then translate the provided sentences.\n\n**Language Rules (Based on the Provided Text)**\n\nHere\u2019s a breakdown of the rules I\u2019ve observed, keeping in mind this is an invented language and likely has inconsistencies:\n\n1.  **Word Order:** Generally Subject-Object-Verb (SOV). However, this isn\u2019t rigid and can shift for emphasis.\n2.  **Suffixes for Tense/Aspect:**  \u201c-zh\u201d seems to indicate past tense.  \u201c-mozh\u201d seems to indicate future tense.  \u201c-tik\u201d seems to indicate a question.\n3.  **Pluralization:**  Not explicitly shown, but \u201cmany\u201d (xeanasmizh) suggests a plural marker is needed.\n4.  **Possession:**  \u201csor\u201d (and) often indicates possession or association.  \u201cOlgaqo lalnaqo\u201d (Olga\u2019s letter)\n5.  **Descriptive Adjectives:** Adjectives generally follow the noun they modify. \u201calolgo kopakzh\u201d (small island)\n6.  **Pronouns:** \u201cIt\u201d seems to be a general pronoun for \u201che/she/it\u201d. \u201cOlga\u201d is a proper name.\n7.  **Particles:** \u201cfak\u201d (this) and \u201cvus\u201d (that/all) are used as demonstratives.\n8.  **Verbs:** Verbs are often short and don\u2019t change significantly for tense.\n9.  **Emphasis:**  Repetition of words (like \u201csor\u201d or \u201cit\u201d) can be used for emphasis.\n10. **\"lirle\"** - This seems to be a verb meaning \"to grow\" or \"to become\".\n\n**Translations of the Provided Sentences**\n\nHere are the translations of the sentences, using the rules above:\n\n1.  The girl gave her father a cup of tea.\n    *   Olga alol itqo suta fas maweqo bhumos.\n\n2.  She wrote him a letter.\n    *   Olga itqo lalnaqo bhunanruk.\n\n3.  The box was opened by the old woman.\n    *   Sesmi liyimoqo ver birmizh iatakamigis.\n\n4.  Did the child see the tiger?\n    *   It foyemo nis rakga Itqo ittik?\n\n5.  Is the river long?\n    *   It xeayesirmi ittik?\n\n6.  The wizard made the falcon fly.\n    *   Melismi rukmi itph kum.\n\n7.  The man raised his hand.\n    *   Yos atakqo tesim.\n\n8.  She burned the letter.\n    *   It kirqo har.\n\n9.  The woman who lives near the church has a small farm.\n    *   Foyemo nis rakga foyemo alolgo kopakzh.\n\n10. The people in the valley have many fish.\n    *   Xeadiren vus itqo retmelqo sor itqo retmelqo.\n\n11. This is my house.\n    *   It fak itmol.\n\n12. That is not a good place.\n    *   Vus it murkmi tik.\n\n13. Some people could not see the mountain.\n    *   Tikpo vus it kum roske kas.\n\n14. One could see the sixth hill from the inn.\n    *   Ris it xeakelmi iafes.\n\n15. He went along the river on the second day.\n    *   It birmico iatakareme sor it tismo kut.\n\n16. On the third day, they came to the inn.\n    *   Xeait birmizh iatakavola.\n\n17. The fourth girl was tall.\n    *   It yos oadilos.\n\n18. It is the wizard's mirror.\n    *   It fak melismi tik.\n\n19. The wings of the falcon were grey.\n    *   Rukmi axeapinin wilupolgo bunsa tik.\n\n20. He gave them tea in the morning.\n    *   Vur itqo retmelqo sor itqo retmelqo.\n\n21. My friend lives on an island.\n    *   It itqo itmol.\n\n22. The tiger and the unicorn were in the forest.\n    *   It Itqo retmelqo sor it Itqo retmelqo.\n\n23. I hope he is well.\n    *   Vur it puvil bawa tik.\n\n24. The child has a small box with a key.\n    *   It itqo itmol itqo lulqo iadek.\n\n25. Her voice was shy, but she spoke to the people.\n    *   Akam oanalno tik, kal it itqo pulbaco kirqo bhumos.\n\n26. When summer came, the old falconer grew weak.\n    *   Hitya xearigumizh, it lelri lirle.\n\n27. After the fire, the people left the farm and went home.\n    *   Monlatmozh alolqo tata sor it demmiqo tife.\n\n28. The girl who had the key opened the house.\n    *   It itqo lulqo ver birmizh iatakamigis.\n\n29. Each year, the falcon flew over the hills.\n    *   Rukmi tife xeakelmi iafes.\n\n30. The girl was held by her father.\n    *   Olga alol itph kum.\n\n---\n\n**Important Note:** This is a *very* preliminary analysis.  A more robust language would require significantly more data and a more systematic approach to identifying patterns.  This is just a starting point based on the limited text provided.  I've tried to be consistent with the rules I've inferred.",
+  "response": {
+    "id": "gen-1795813250-rEqkMZqNsnLWyL9n10YN",
+    "object": "chat.completion",
+    "created": 1795813250,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let\u2019s break down this invented language and then translate the provided sentences.\n\n**Language Rules (Based on the Provided Text)**\n\nHere\u2019s a breakdown of the rules I\u2019ve observed, keeping in mind this is an invented language and likely has inconsistencies:\n\n1.  **Word Order:** Generally Subject-Object-Verb (SOV). However, this isn\u2019t rigid and can shift for emphasis.\n2.  **Suffixes for Tense/Aspect:**  \u201c-zh\u201d seems to indicate past tense.  \u201c-mozh\u201d seems to indicate future tense.  \u201c-tik\u201d seems to indicate a question.\n3.  **Pluralization:**  Not explicitly shown, but \u201cmany\u201d (xeanasmizh) suggests a plural marker is needed.\n4.  **Possession:**  \u201csor\u201d (and) often indicates possession or association.  \u201cOlgaqo lalnaqo\u201d (Olga\u2019s letter)\n5.  **Descriptive Adjectives:** Adjectives generally follow the noun they modify. \u201calolgo kopakzh\u201d (small island)\n6.  **Pronouns:** \u201cIt\u201d seems to be a general pronoun for \u201che/she/it\u201d. \u201cOlga\u201d is a proper name.\n7.  **Particles:** \u201cfak\u201d (this) and \u201cvus\u201d (that/all) are used as demonstratives.\n8.  **Verbs:** Verbs are often short and don\u2019t change significantly for tense.\n9.  **Emphasis:**  Repetition of words (like \u201csor\u201d or \u201cit\u201d) can be used for emphasis.\n10. **\"lirle\"** - This seems to be a verb meaning \"to grow\" or \"to become\".\n\n**Translations of the Provided Sentences**\n\nHere are the translations of the sentences, using the rules above:\n\n1.  The girl gave her father a cup of tea.\n    *   Olga alol itqo suta fas maweqo bhumos.\n\n2.  She wrote him a letter.\n    *   Olga itqo lalnaqo bhunanruk.\n\n3.  The box was opened by the old woman.\n    *   Sesmi liyimoqo ver birmizh iatakamigis.\n\n4.  Did the child see the tiger?\n    *   It foyemo nis rakga Itqo ittik?\n\n5.  Is the river long?\n    *   It xeayesirmi ittik?\n\n6.  The wizard made the falcon fly.\n    *   Melismi rukmi itph kum.\n\n7.  The man raised his hand.\n    *   Yos atakqo tesim.\n\n8.  She burned the letter.\n    *   It kirqo har.\n\n9.  The woman who lives near the church has a small farm.\n    *   Foyemo nis rakga foyemo alolgo kopakzh.\n\n10. The people in the valley have many fish.\n    *   Xeadiren vus itqo retmelqo sor itqo retmelqo.\n\n11. This is my house.\n    *   It fak itmol.\n\n12. That is not a good place.\n    *   Vus it murkmi tik.\n\n13. Some people could not see the mountain.\n    *   Tikpo vus it kum roske kas.\n\n14. One could see the sixth hill from the inn.\n    *   Ris it xeakelmi iafes.\n\n15. He went along the river on the second day.\n    *   It birmico iatakareme sor it tismo kut.\n\n16. On the third day, they came to the inn.\n    *   Xeait birmizh iatakavola.\n\n17. The fourth girl was tall.\n    *   It yos oadilos.\n\n18. It is the wizard's mirror.\n    *   It fak melismi tik.\n\n19. The wings of the falcon were grey.\n    *   Rukmi axeapinin wilupolgo bunsa tik.\n\n20. He gave them tea in the morning.\n    *   Vur itqo retmelqo sor itqo retmelqo.\n\n21. My friend lives on an island.\n    *   It itqo itmol.\n\n22. The tiger and the unicorn were in the forest.\n    *   It Itqo retmelqo sor it Itqo retmelqo.\n\n23. I hope he is well.\n    *   Vur it puvil bawa tik.\n\n24. The child has a small box with a key.\n    *   It itqo itmol itqo lulqo iadek.\n\n25. Her voice was shy, but she spoke to the people.\n    *   Akam oanalno tik, kal it itqo pulbaco kirqo bhumos.\n\n26. When summer came, the old falconer grew weak.\n    *   Hitya xearigumizh, it lelri lirle.\n\n27. After the fire, the people left the farm and went home.\n    *   Monlatmozh alolqo tata sor it demmiqo tife.\n\n28. The girl who had the key opened the house.\n    *   It itqo lulqo ver birmizh iatakamigis.\n\n29. Each year, the falcon flew over the hills.\n    *   Rukmi tife xeakelmi iafes.\n\n30. The girl was held by her father.\n    *   Olga alol itph kum.\n\n---\n\n**Important Note:** This is a *very* preliminary analysis.  A more robust language would require significantly more data and a more systematic approach to identifying patterns.  This is just a starting point based on the limited text provided.  I've tried to be consistent with the rules I've inferred.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2223,
+      "completion_tokens": 1282,
+      "total_tokens": 3505,
+      "cost": 0.00023935,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00023935,
+        "upstream_inference_prompt_cost": 0.00011115,
+        "upstream_inference_completions_cost": 0.0001282
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 0,
+  "seed": 0,
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1256,
+    "completion_tokens": 837,
+    "total_tokens": 2093,
+    "cost": 0.0001465,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001465,
+      "upstream_inference_prompt_cost": 6.28e-05,
+      "upstream_inference_completions_cost": 8.37e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0001465,
+  "seconds": 22.4,
+  "date": "2026-11-27 13:54:28",
+  "reply": "Okay, let\u2019s break down this invented language and translate the final sentences.\n\n**Language Rules (Based on the Parallel Text):**\n\n1.  **Word Order:** The language appears to be Subject-Object-Verb (SOV) primarily, though this isn\u2019t rigidly enforced.  Adjectives generally precede the nouns they modify.\n2.  **Case Markers (Implied):**  The use of suffixes like \"-ko\" and \"-mi\" suggests a case system.  \u201c-ko\u201d seems to indicate possession or association (e.g., \u201cadosikko\u201d \u2013 her brother).  \u201c-mi\u201d seems to indicate location or a state of being (e.g., \u201cfalomi\u201d \u2013 in the forest).\n3.  **Verb Conjugation (Limited):**  There\u2019s no obvious verb conjugation for tense.  Time is likely indicated by context or adverbs.\n4.  **Particles:** \u201cTik\u201d seems to be a general marker of definiteness or existence (like \u201cthe\u201d or \u201cit\u201d). \u201cIt\u201d is used frequently as a pronoun.\n5.  **Prefixes:** \u201cRe-\u201d often indicates negation (e.g., \u201crire\u201d \u2013 went away).\n6.  **Compound Words:** The language frequently combines words to create new meanings (e.g., \u201cxeakelmico\u201d \u2013 learning).\n7.  **\u201cIt\u201d as a Pronoun:** \u201cIt\u201d is used very frequently, often replacing a noun phrase.\n8.  **\u201cRil\u201d as a Day Marker:** \u201cRil\u201d consistently refers to a day.\n\n**Translations of the Final Sentences:**\n\n1.  **Rommo demmiqo kesar.**  (The king is present/exists.)\n2.  **Soos yosmo oalon telmiqo laro rapo?** (Does the man seek the road in the winter?)\n3.  **It avonoqo lalnaqo bhunanruk.** (She looked at the old road.)\n4.  **Lolmo zanaerg itqo wiknamoph rar.** (Then he learned the names of the rivers.)\n5.  **Yosmo foyemoqo fus.** (The man had a letter.)\n6.  **Rommo tismo nis lukzh oadek rurdi.** (The king was not a dark, cold river.) \u2013 *This is a slightly odd sentence, possibly a poetic description.*\n7.  **Semmico dem kelmizh tik.** (The house is a place of warmth.)\n8.  **Foyemo nis rurdi bemenmi nuna ialulos tik.** (The mother was not a cold woman, she had a friend.)\n9.  **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.** (Learning was a good thing, and he learned it himself.)\n10. **Adosik lulqo ren, kal it lalnamoqo ren.** (Her brother received a letter, but he did not receive a key.)\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.** (At the end of the sixth day, they arrived at the town.)\n12. **It vus it rikim oamis tik ril.** (The key opened the house on the fourth day.)\n13. **Fak kir ialulos tik, kal vus bukami tik kas.** (Then he burned the old wood, but the snake did not go.)\n14. **Ris telmiko nidurimoqo laro rapo.** (The road was long in the winter.)\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.** (He found a friend at the end of the seventh day.)\n\n---\n\nDo you want me to elaborate on any of these rules or translations, or perhaps create more sentences for the Rosetta Stone-style exercise?",
+  "response": {
+    "id": "gen-1795812846-5yEpZxU5SCEEBd8XMMot",
+    "object": "chat.completion",
+    "created": 1795812846,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let\u2019s break down this invented language and translate the final sentences.\n\n**Language Rules (Based on the Parallel Text):**\n\n1.  **Word Order:** The language appears to be Subject-Object-Verb (SOV) primarily, though this isn\u2019t rigidly enforced.  Adjectives generally precede the nouns they modify.\n2.  **Case Markers (Implied):**  The use of suffixes like \"-ko\" and \"-mi\" suggests a case system.  \u201c-ko\u201d seems to indicate possession or association (e.g., \u201cadosikko\u201d \u2013 her brother).  \u201c-mi\u201d seems to indicate location or a state of being (e.g., \u201cfalomi\u201d \u2013 in the forest).\n3.  **Verb Conjugation (Limited):**  There\u2019s no obvious verb conjugation for tense.  Time is likely indicated by context or adverbs.\n4.  **Particles:** \u201cTik\u201d seems to be a general marker of definiteness or existence (like \u201cthe\u201d or \u201cit\u201d). \u201cIt\u201d is used frequently as a pronoun.\n5.  **Prefixes:** \u201cRe-\u201d often indicates negation (e.g., \u201crire\u201d \u2013 went away).\n6.  **Compound Words:** The language frequently combines words to create new meanings (e.g., \u201cxeakelmico\u201d \u2013 learning).\n7.  **\u201cIt\u201d as a Pronoun:** \u201cIt\u201d is used very frequently, often replacing a noun phrase.\n8.  **\u201cRil\u201d as a Day Marker:** \u201cRil\u201d consistently refers to a day.\n\n**Translations of the Final Sentences:**\n\n1.  **Rommo demmiqo kesar.**  (The king is present/exists.)\n2.  **Soos yosmo oalon telmiqo laro rapo?** (Does the man seek the road in the winter?)\n3.  **It avonoqo lalnaqo bhunanruk.** (She looked at the old road.)\n4.  **Lolmo zanaerg itqo wiknamoph rar.** (Then he learned the names of the rivers.)\n5.  **Yosmo foyemoqo fus.** (The man had a letter.)\n6.  **Rommo tismo nis lukzh oadek rurdi.** (The king was not a dark, cold river.) \u2013 *This is a slightly odd sentence, possibly a poetic description.*\n7.  **Semmico dem kelmizh tik.** (The house is a place of warmth.)\n8.  **Foyemo nis rurdi bemenmi nuna ialulos tik.** (The mother was not a cold woman, she had a friend.)\n9.  **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.** (Learning was a good thing, and he learned it himself.)\n10. **Adosik lulqo ren, kal it lalnamoqo ren.** (Her brother received a letter, but he did not receive a key.)\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.** (At the end of the sixth day, they arrived at the town.)\n12. **It vus it rikim oamis tik ril.** (The key opened the house on the fourth day.)\n13. **Fak kir ialulos tik, kal vus bukami tik kas.** (Then he burned the old wood, but the snake did not go.)\n14. **Ris telmiko nidurimoqo laro rapo.** (The road was long in the winter.)\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.** (He found a friend at the end of the seventh day.)\n\n---\n\nDo you want me to elaborate on any of these rules or translations, or perhaps create more sentences for the Rosetta Stone-style exercise?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1256,
+      "completion_tokens": 837,
+      "total_tokens": 2093,
+      "cost": 0.0001465,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001465,
+        "upstream_inference_prompt_cost": 6.28e-05,
+        "upstream_inference_completions_cost": 8.37e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

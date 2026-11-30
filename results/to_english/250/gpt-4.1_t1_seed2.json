@@ -1,0 +1,96 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "openai/gpt-4.1",
+  "temperature": 1,
+  "seed": 2,
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "openai/gpt-4.1",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "openai"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1154,
+    "completion_tokens": 1007,
+    "total_tokens": 2161,
+    "cost": 0.008828,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.008828,
+      "upstream_inference_prompt_cost": 0.000772,
+      "upstream_inference_completions_cost": 0.008056
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.008828,
+  "seconds": 5.7,
+  "date": "2026-11-27 13:54:58",
+  "reply": "Let's translate each sentence step by step, then write the rules deduced from the story.\n\n---\n\n### Translations\n\n1. **Rommo demmiqo kesar.**  \n   - **The house is cold.**\n\n2. **Soos yosmo oalon telmiqo laro rapo?**  \n   - **Can the man help her see the world?**\n\n3. **It avonoqo lalnaqo bhunanruk.**  \n   - **He asked her for the morning letter.**  \n   (Or: He asked her about the morning letter.)\n\n4. **Lolmo zanaerg itqo wiknamoph rar.**  \n   - **An old friend wrote to the town.**\n\n5. **Yosmo foyemoqo fus.**  \n   - **The man found the house.**\n\n6. **Rommo tismo nis lukzh oadek rurdi.**  \n   - **The house was small by the river.**\n\n7. **Semmico dem kelmizh tik.**  \n   - **The king opened the hill.**\n\n8. **Foyemo nis rurdi bemenmi nuna ialulos tik.**  \n   - **A friend was found by the river in the first year.**\n\n9. **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.**  \n   - **The hills were cold in winter, and the rivers were long.**\n\n10. **Adosik lulqo ren, kal it lalnamoqo ren.**  \n    - **Her brother held the letter, but he lost the letter.**\n\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.**  \n    - **They arrived on the seventh day, coming to the town.**\n\n12. **It vus it rikim oamis tik ril.**  \n    - **Then he was very cold, he said.**\n\n13. **Fak kir ialulos tik, kal vus bukami tik kas.**  \n    - **This is not her friend, but that is not her mother.**\n\n14. **Ris telmiko nidurimoqo laro rapo.**  \n    - **One helper wanted to see the world.**\n\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.**  \n    - **In the fourth year he had a cold, and they left in the morning.**\n\n---\n\n## Brief Language Rules Deduced\n\n**1. Noun phrases:**  \n- The basic word order is Subject-Verb-Object (SVO), but often verbs go before objects.\n- Nouns usually come before adjectives (e.g., \"vazik\" = world, \"zatafa vazik\" = see the world).\n\n**2. Possession:**  \n- \"Her brother\" = \"adosik\" (brother) with \"sor\" (\"and,\" but seems to mark relation or possession sometimes); \"Anna buka\" = Anna woman (possibly 'Anna, the woman').\n\n**3. Time/tense:**\n- Past tense is often implied; present is unmarked.\n- \"bemen iabuginrer Anna buka\": \"In the first year\" (temporal phrases come first).\n\n**4. Questions:**  \n- \"Soos\" at the beginning signals a question (e.g., \"Soos it fafozh...?\" = \"Can she...?\" ).\n\n**5. Pronouns:**  \n- \"It\" = he/she/it.\n- \"Itqo\" = by him/her (instrumental or agent marker).\n- \"tik\" often marks (the), or \"her\".\n\n**6. Conjunctions:**  \n- \"kal\" = but.\n- \"sor\" = and.\n\n**7. Word endings/suffixes:**  \n- \"-mi\" marks possessive (her) or \"-miqo\" (her's/their), but may also be a definitive.\n- \"-qo\" often marks a verb or participle; \"-zh\" may mark the past.\n- \"-mi\" and \"-co\" are possessive endings.\n\n**8. Place/Location:**  \n- \u201clukzh oadek tismo winhak rurdi\u201d = in a small village by the river.\n- \"rurdi\" = by the river.\n- \"wiknamoph\" = town.\n\n**9. Names:**  \n- Names are used directly.\n\n**10. Verbs:**  \n- Verbs like \"foyemo\" (found), \"nidur\" (wanted), \"lul\" (held), \"rikim\" (shy/weak/cold, depends on context).\n- To give = \"itqo bhumos\".\n- To see = \"zatafa\".\n\n---\n\nIf you would like a more in-depth word-by-word breakdown for each sentence, let me know!",
+  "response": {
+    "id": "gen-1795812892-0EuNuLPAaG2SbUHPrnFK",
+    "object": "chat.completion",
+    "created": 1795812892,
+    "model": "openai/gpt-4.1",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Let's translate each sentence step by step, then write the rules deduced from the story.\n\n---\n\n### Translations\n\n1. **Rommo demmiqo kesar.**  \n   - **The house is cold.**\n\n2. **Soos yosmo oalon telmiqo laro rapo?**  \n   - **Can the man help her see the world?**\n\n3. **It avonoqo lalnaqo bhunanruk.**  \n   - **He asked her for the morning letter.**  \n   (Or: He asked her about the morning letter.)\n\n4. **Lolmo zanaerg itqo wiknamoph rar.**  \n   - **An old friend wrote to the town.**\n\n5. **Yosmo foyemoqo fus.**  \n   - **The man found the house.**\n\n6. **Rommo tismo nis lukzh oadek rurdi.**  \n   - **The house was small by the river.**\n\n7. **Semmico dem kelmizh tik.**  \n   - **The king opened the hill.**\n\n8. **Foyemo nis rurdi bemenmi nuna ialulos tik.**  \n   - **A friend was found by the river in the first year.**\n\n9. **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.**  \n   - **The hills were cold in winter, and the rivers were long.**\n\n10. **Adosik lulqo ren, kal it lalnamoqo ren.**  \n    - **Her brother held the letter, but he lost the letter.**\n\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.**  \n    - **They arrived on the seventh day, coming to the town.**\n\n12. **It vus it rikim oamis tik ril.**  \n    - **Then he was very cold, he said.**\n\n13. **Fak kir ialulos tik, kal vus bukami tik kas.**  \n    - **This is not her friend, but that is not her mother.**\n\n14. **Ris telmiko nidurimoqo laro rapo.**  \n    - **One helper wanted to see the world.**\n\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.**  \n    - **In the fourth year he had a cold, and they left in the morning.**\n\n---\n\n## Brief Language Rules Deduced\n\n**1. Noun phrases:**  \n- The basic word order is Subject-Verb-Object (SVO), but often verbs go before objects.\n- Nouns usually come before adjectives (e.g., \"vazik\" = world, \"zatafa vazik\" = see the world).\n\n**2. Possession:**  \n- \"Her brother\" = \"adosik\" (brother) with \"sor\" (\"and,\" but seems to mark relation or possession sometimes); \"Anna buka\" = Anna woman (possibly 'Anna, the woman').\n\n**3. Time/tense:**\n- Past tense is often implied; present is unmarked.\n- \"bemen iabuginrer Anna buka\": \"In the first year\" (temporal phrases come first).\n\n**4. Questions:**  \n- \"Soos\" at the beginning signals a question (e.g., \"Soos it fafozh...?\" = \"Can she...?\" ).\n\n**5. Pronouns:**  \n- \"It\" = he/she/it.\n- \"Itqo\" = by him/her (instrumental or agent marker).\n- \"tik\" often marks (the), or \"her\".\n\n**6. Conjunctions:**  \n- \"kal\" = but.\n- \"sor\" = and.\n\n**7. Word endings/suffixes:**  \n- \"-mi\" marks possessive (her) or \"-miqo\" (her's/their), but may also be a definitive.\n- \"-qo\" often marks a verb or participle; \"-zh\" may mark the past.\n- \"-mi\" and \"-co\" are possessive endings.\n\n**8. Place/Location:**  \n- \u201clukzh oadek tismo winhak rurdi\u201d = in a small village by the river.\n- \"rurdi\" = by the river.\n- \"wiknamoph\" = town.\n\n**9. Names:**  \n- Names are used directly.\n\n**10. Verbs:**  \n- Verbs like \"foyemo\" (found), \"nidur\" (wanted), \"lul\" (held), \"rikim\" (shy/weak/cold, depends on context).\n- To give = \"itqo bhumos\".\n- To see = \"zatafa\".\n\n---\n\nIf you would like a more in-depth word-by-word breakdown for each sentence, let me know!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1154,
+      "completion_tokens": 1007,
+      "total_tokens": 2161,
+      "cost": 0.008828,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1024,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008828,
+        "upstream_inference_prompt_cost": 0.000772,
+        "upstream_inference_completions_cost": 0.008056
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

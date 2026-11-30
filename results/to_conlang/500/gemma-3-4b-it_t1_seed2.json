@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 1,
+  "seed": 2,
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2223,
+    "completion_tokens": 1826,
+    "total_tokens": 4049,
+    "cost": 0.00029375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00029375,
+      "upstream_inference_prompt_cost": 0.00011115,
+      "upstream_inference_completions_cost": 0.0001826
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00029375,
+  "seconds": 43.7,
+  "date": "2026-11-27 14:01:41",
+  "reply": "Okay, let\u2019s break down this invented language based on the provided parallel text.  It\u2019s a fascinating little system!\n\n**Rules of the Invented Language (Based on the Rosetta Stone Text)**\n\n1. **Word Order:** The dominant word order is Subject-Object-Verb (SOV). This is very evident in many sentences (e.g., \u201cRukmi kar dok xeayesirmi retu kum\u201d \u2013 \u201cFalcon farms flew each day\u201d). However, it\u2019s not rigidly enforced, and adverbs and modifiers can shift position somewhat.\n\n2. **Suffixes for Tense/Aspect:** The language relies heavily on suffixes to indicate tense, aspect, and sometimes mood.\n   * `-zh`:  Often indicates past tense, particularly for completed actions. (e.g., \u201cHitya Olga buka monlatmozh\u2026\u201d \u2013 \u201cOlga lived summer after fire.\u201d)\n   * `-mo`: Indicates a continuous action or state. (e.g., \u201cSesen wakmozh\u201d \u2013 \u201cSummer after fire.\u201d)\n   * `-ir`: Indicates habitual action or a state of being.  (e.g., \u201cHar yal kas\u201d \u2013 \u201cHe did not speak.\u201d)\n   * `-es`: Indicates a future action or intention. (e.g., \u201cIt demmiqo tata sor telmiph tismoqo tife\u201d \u2013 \u201cRoad long she followed mountain\u201d)\n   * `-tik`: Added to questions (e.g., \"It oanen tik?\" - \u201cIs it dead?\")\n\n3. **Particles for Questions & Negation:**\n    * `\" \"` (Double quote) often signals a direct quote or a statement being voiced. (e.g., \"Soos ' it oanen tik? ' \")\n    * `-kas`:  A general marker of negation. (\u201cYal kas\u201d \u2013 \u201cNot\u201d)\n\n4. **Possession:** Possession is indicated by placing the possessor *before* the possessed, followed by a suffix.  The exact suffix varies.\n    * Example:  \u201cOlga alolzh bul\u201d \u2013 \u201cOlga her looked.\u201d  (A more complex form would likely be used, but this demonstrates the pattern).  \u201c-zh\u201d would likely indicate her.\n\n5. **Descriptive Adjectives:** Adjectives typically precede the nouns they modify.\n    * \u201cAxeatak oamis tik\u201d \u2013 \u201cHands cold were.\u201d\n\n6. **Demonstrative Pronouns:**  These are used frequently and seem to be integrated into the verb forms in some instances. \u201cIt\u201d seems to be a general pronoun, covering \u201che,\u201d \u201cshe,\u201d and \u201cit.\u201d  \u201cItqo\u201d seems to be a possessive form.\n\n7. **Unique Vocabulary:**  The language has a significant amount of unique vocabulary.  Let\u2019s map some core words:\n   * *Olga*: Olga (stays the same)\n   * *Father*: kopakzh\n   * *Summer*: sesen\n   * *Fire*: wakmozh\n   * *Island*: alolgo\n   * *Falcon*: it lelri\n   * *Friend*: nunami\n   * *Hand*: atakph\n   * *Day*: rukmi\n   * *June*: Juneco\n   * *Dead*: oanen\n   * *Look*: bul\n   * *Speak*: har\n   * *Grey*: oagiyar\n   * *Child*: nis rakga\n   * *Church*: Itqo laro\n   * *All*: kusba\n   * *Stop*: nihi\n   * *River*: demmiqo\n   * *Mountain*: tismoqo\n   * *Road*: datmi\n   * *Hills*: xeakelmi\n   * *People*: kut\n   * *Wizard*: melismi\n   * *Tiger*: tilladokgo\n   * *Unicorn*: ren\n   * *Man*: yos\n   * *Tea*: fas maweqo\n   * *Key*: lulqo\n   * *House*: demph\n   * *Box*: sesmizh\n   * *Wings*: axeapinin\n   * *Look*: gatal\n   * *Voice*: dil\n   * *Well*: puvil\n   * *Gratitude*: pulbaco\n   * *Mirror*: atulph\n   * *Light*: pekfamiph\n\n\n**Translations of the Sentences**\n\n1.  The girl gave her father a cup of tea.\n    *   \u201cOlga kopakzhi fas maweqo itqo suta bul.\u201d\n\n2.  She wrote him a letter.\n    *   \u201cOlga itqo lalnaqo bul.\u201d\n\n3.  The box was opened by the old woman.\n    *   \u201cSesmi liyimoqo vus bul.\u201d\n\n4.  Did the child see the tiger?\n    *   \u201cNis rakga tilladokgo ito? \u201d\n\n5.  Is the river long?\n    *   \u201cDemmiqo iti? \u201d\n\n6.  The wizard made the falcon fly.\n    *   \u201cMelismi it lelri itph kum.\u201d\n\n7.  The man raised his hand.\n    *   \u201cYos it atakph tesim.\u201d\n\n8.  She burned the letter.\n     * \u201cIt ril lalnaqo puros.\u201d\n\n9.  The woman who lives near the church has a small farm.\n     * \u201cFoyemo nis rakga kopakzo har maweqo datmi.\u201d\n\n10. The people in the valley have many fish.\n     * \u201cFal qo alolqo kut retkel qo kem.\u201d\n\n11. This is my house.\n     * \u201cIt demph itqo.\u201d\n\n12. That is not a good place.\n      * \u201cVur it oatmalqo.\u201d\n\n13. Some people could not see the mountain.\n      * \u201cTikpo vus datmi oankis.\u201d\n\n14. One could see the sixth hill from the inn.\n      * \u201cIt datmi xeakelmi itqo iatado.\u201d\n\n15. He went along the river on the second day.\n     * \u201cYos demmiqo datmi es Rukmi birmico.\u201d\n\n16. On the third day, they came to the inn.\n     * \u201cRukmi Juneco birmico, datmi itatami.\u201d\n\n17. The fourth girl was tall.\n     * \u201cIt kuerolgia hasit.\u201d\n\n18. It is the wizard\u2019s mirror.\n     * \u201cIt melismi atulph.\u201d\n\n19. The wings of the falcon were grey.\n     * \u201cIt lelri axeapinin oagiyar.\u201d\n\n20. He gave them tea in the morning.\n     * \u201cYos fas maweqo aman Rukmi es.\u201d\n\n21. My friend lives on an island.\n    *  \u201cIt nunami itqo alolgo mor.\u201d\n\n22. The tiger and the unicorn were in the forest.\n     * \u201cTilladokgo ren fissa nis itfak.\u201d\n\n23. I hope he is well.\n     * \u201cFemleta vur it puvil.\u201d\n\n24. The child has a small box with a key.\n     * \u201cNis rakga sesmizh itqo lul maweqo.\u201d\n\n25. Her voice was shy, but she spoke to the people.\n     * \u201cAkam oanalno, kal it itqo bulit.\u201d\n\n26. When summer came, the old falconer grew weak.\n      * \u201cSesen walmozh, Itlelri oazim.\u201d\n\n27. After the fire, the people left the farm and went home.\n     * \u201cWakmozh Rukmi falqo, alolqo itdatami.\u201d\n\n28. The girl who had the key opened the house.\n      * \u201cOlga itqo lulni, demph bul.\"\n\n29. Each year, the falcon flew over the hills.\n       * \u201cRukmi retu, it lelri xeakelmi itph.\u201d\n\n30. The girl was held by her father.\n      * \u201cOlga kopakzh itbul.\u201d\n\n---\n\nThis provides a starting point.  Further analysis of the text would reveal more nuanced patterns, perhaps regarding verb conjugations, conjunctions, and more complex sentence structures. It's a beautiful, if somewhat cryptic, constructed language! Let me know if you'd like me to elaborate on any of these points or delve deeper into specific aspects of the language.",
+  "response": {
+    "id": "gen-1795813257-5cnD8p2pe1J4VwoY0ph9",
+    "object": "chat.completion",
+    "created": 1795813257,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let\u2019s break down this invented language based on the provided parallel text.  It\u2019s a fascinating little system!\n\n**Rules of the Invented Language (Based on the Rosetta Stone Text)**\n\n1. **Word Order:** The dominant word order is Subject-Object-Verb (SOV). This is very evident in many sentences (e.g., \u201cRukmi kar dok xeayesirmi retu kum\u201d \u2013 \u201cFalcon farms flew each day\u201d). However, it\u2019s not rigidly enforced, and adverbs and modifiers can shift position somewhat.\n\n2. **Suffixes for Tense/Aspect:** The language relies heavily on suffixes to indicate tense, aspect, and sometimes mood.\n   * `-zh`:  Often indicates past tense, particularly for completed actions. (e.g., \u201cHitya Olga buka monlatmozh\u2026\u201d \u2013 \u201cOlga lived summer after fire.\u201d)\n   * `-mo`: Indicates a continuous action or state. (e.g., \u201cSesen wakmozh\u201d \u2013 \u201cSummer after fire.\u201d)\n   * `-ir`: Indicates habitual action or a state of being.  (e.g., \u201cHar yal kas\u201d \u2013 \u201cHe did not speak.\u201d)\n   * `-es`: Indicates a future action or intention. (e.g., \u201cIt demmiqo tata sor telmiph tismoqo tife\u201d \u2013 \u201cRoad long she followed mountain\u201d)\n   * `-tik`: Added to questions (e.g., \"It oanen tik?\" - \u201cIs it dead?\")\n\n3. **Particles for Questions & Negation:**\n    * `\" \"` (Double quote) often signals a direct quote or a statement being voiced. (e.g., \"Soos ' it oanen tik? ' \")\n    * `-kas`:  A general marker of negation. (\u201cYal kas\u201d \u2013 \u201cNot\u201d)\n\n4. **Possession:** Possession is indicated by placing the possessor *before* the possessed, followed by a suffix.  The exact suffix varies.\n    * Example:  \u201cOlga alolzh bul\u201d \u2013 \u201cOlga her looked.\u201d  (A more complex form would likely be used, but this demonstrates the pattern).  \u201c-zh\u201d would likely indicate her.\n\n5. **Descriptive Adjectives:** Adjectives typically precede the nouns they modify.\n    * \u201cAxeatak oamis tik\u201d \u2013 \u201cHands cold were.\u201d\n\n6. **Demonstrative Pronouns:**  These are used frequently and seem to be integrated into the verb forms in some instances. \u201cIt\u201d seems to be a general pronoun, covering \u201che,\u201d \u201cshe,\u201d and \u201cit.\u201d  \u201cItqo\u201d seems to be a possessive form.\n\n7. **Unique Vocabulary:**  The language has a significant amount of unique vocabulary.  Let\u2019s map some core words:\n   * *Olga*: Olga (stays the same)\n   * *Father*: kopakzh\n   * *Summer*: sesen\n   * *Fire*: wakmozh\n   * *Island*: alolgo\n   * *Falcon*: it lelri\n   * *Friend*: nunami\n   * *Hand*: atakph\n   * *Day*: rukmi\n   * *June*: Juneco\n   * *Dead*: oanen\n   * *Look*: bul\n   * *Speak*: har\n   * *Grey*: oagiyar\n   * *Child*: nis rakga\n   * *Church*: Itqo laro\n   * *All*: kusba\n   * *Stop*: nihi\n   * *River*: demmiqo\n   * *Mountain*: tismoqo\n   * *Road*: datmi\n   * *Hills*: xeakelmi\n   * *People*: kut\n   * *Wizard*: melismi\n   * *Tiger*: tilladokgo\n   * *Unicorn*: ren\n   * *Man*: yos\n   * *Tea*: fas maweqo\n   * *Key*: lulqo\n   * *House*: demph\n   * *Box*: sesmizh\n   * *Wings*: axeapinin\n   * *Look*: gatal\n   * *Voice*: dil\n   * *Well*: puvil\n   * *Gratitude*: pulbaco\n   * *Mirror*: atulph\n   * *Light*: pekfamiph\n\n\n**Translations of the Sentences**\n\n1.  The girl gave her father a cup of tea.\n    *   \u201cOlga kopakzhi fas maweqo itqo suta bul.\u201d\n\n2.  She wrote him a letter.\n    *   \u201cOlga itqo lalnaqo bul.\u201d\n\n3.  The box was opened by the old woman.\n    *   \u201cSesmi liyimoqo vus bul.\u201d\n\n4.  Did the child see the tiger?\n    *   \u201cNis rakga tilladokgo ito? \u201d\n\n5.  Is the river long?\n    *   \u201cDemmiqo iti? \u201d\n\n6.  The wizard made the falcon fly.\n    *   \u201cMelismi it lelri itph kum.\u201d\n\n7.  The man raised his hand.\n    *   \u201cYos it atakph tesim.\u201d\n\n8.  She burned the letter.\n     * \u201cIt ril lalnaqo puros.\u201d\n\n9.  The woman who lives near the church has a small farm.\n     * \u201cFoyemo nis rakga kopakzo har maweqo datmi.\u201d\n\n10. The people in the valley have many fish.\n     * \u201cFal qo alolqo kut retkel qo kem.\u201d\n\n11. This is my house.\n     * \u201cIt demph itqo.\u201d\n\n12. That is not a good place.\n      * \u201cVur it oatmalqo.\u201d\n\n13. Some people could not see the mountain.\n      * \u201cTikpo vus datmi oankis.\u201d\n\n14. One could see the sixth hill from the inn.\n      * \u201cIt datmi xeakelmi itqo iatado.\u201d\n\n15. He went along the river on the second day.\n     * \u201cYos demmiqo datmi es Rukmi birmico.\u201d\n\n16. On the third day, they came to the inn.\n     * \u201cRukmi Juneco birmico, datmi itatami.\u201d\n\n17. The fourth girl was tall.\n     * \u201cIt kuerolgia hasit.\u201d\n\n18. It is the wizard\u2019s mirror.\n     * \u201cIt melismi atulph.\u201d\n\n19. The wings of the falcon were grey.\n     * \u201cIt lelri axeapinin oagiyar.\u201d\n\n20. He gave them tea in the morning.\n     * \u201cYos fas maweqo aman Rukmi es.\u201d\n\n21. My friend lives on an island.\n    *  \u201cIt nunami itqo alolgo mor.\u201d\n\n22. The tiger and the unicorn were in the forest.\n     * \u201cTilladokgo ren fissa nis itfak.\u201d\n\n23. I hope he is well.\n     * \u201cFemleta vur it puvil.\u201d\n\n24. The child has a small box with a key.\n     * \u201cNis rakga sesmizh itqo lul maweqo.\u201d\n\n25. Her voice was shy, but she spoke to the people.\n     * \u201cAkam oanalno, kal it itqo bulit.\u201d\n\n26. When summer came, the old falconer grew weak.\n      * \u201cSesen walmozh, Itlelri oazim.\u201d\n\n27. After the fire, the people left the farm and went home.\n     * \u201cWakmozh Rukmi falqo, alolqo itdatami.\u201d\n\n28. The girl who had the key opened the house.\n      * \u201cOlga itqo lulni, demph bul.\"\n\n29. Each year, the falcon flew over the hills.\n       * \u201cRukmi retu, it lelri xeakelmi itph.\u201d\n\n30. The girl was held by her father.\n      * \u201cOlga kopakzh itbul.\u201d\n\n---\n\nThis provides a starting point.  Further analysis of the text would reveal more nuanced patterns, perhaps regarding verb conjugations, conjunctions, and more complex sentence structures. It's a beautiful, if somewhat cryptic, constructed language! Let me know if you'd like me to elaborate on any of these points or delve deeper into specific aspects of the language.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2223,
+      "completion_tokens": 1826,
+      "total_tokens": 4049,
+      "cost": 0.00029375,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00029375,
+        "upstream_inference_prompt_cost": 0.00011115,
+        "upstream_inference_completions_cost": 0.0001826
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

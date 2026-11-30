@@ -1,0 +1,223 @@
+direction,size,model,thinking,temperature,seed,sentence,lists_in_reply,source,answer,part_of_reply
+to_english,1000,qwen3.5-122b-a10b,off,1,3,36,1,Soos nowarlami laltenmiqo lirot rapo?,Will the third summer reach the top?,"36. **Will the third year go to the top?**
+    `Nowarlami` = third year? `Laltenmi` = top. `Qo lirot` = go?
+    S36: `Soos nowarlami laltenmiqo lirot rapo?`
+    **Will the third year go to the top?** (Metaphorical? Or ""Will the third person go to the top?"").
+    Maybe `nowarlami` = third summer.
+    **Will the third summer reach the top?**
+    "
+to_english,1000,qwen3.5-35b-a3b,off,1,2,26,1,Avonoco kam oagaka tik.,The mother's voice was low.,"26. `Avonoco kam oagaka tik.` -> `Avonoco` = Mother's. `Kam` = Voice. `Oagaka` = Low.
+Translation: ""The mother's voice was low.""
+"
+to_conlang,1000,gemma-3-4b-it,none,1,4,32,1,The girl came home from the forest.,Louise fos lynuksir,"32. The girl came home from the forest. - “Louise fos lynuksir”. (Louise home forest from came.)
+"
+to_conlang,500,qwen3.5-122b-a10b,off,1,3,22,1,The tiger and the unicorn were in the forest.,Taklugo sor tilladokgo rutwiqo tik.,"22. **Tilladokgo sor tilladokgo rutwiqo tik.** (Tiger and unicorn forest in were) - *Wait, unicorn is ""vir""? ""tilladokgo"" is unicorn? No, ""tilladokgo"" is tiger? ""tilladokgo sor vir ren"" -> Tiger and unicorn.*
+    *   Text: ""with a tiger and a unicorn"" -> ""taklugo sor tilladokgo vir"".
+    *   ""taklugo"" = tiger? ""tilladokgo"" = unicorn?
+    *   ""Taklugo sor tilladokgo"".
+    *   So: **Taklugo sor tilladokgo rutwiqo tik.**"
+to_english,250,qwen3.5-35b-a3b,off,1,2,4,5,Lolmo zanaerg itqo wiknamoph rar.,He learned the names and went away.,4. **He learned the names and went away.**
+to_english,250,gemma-3-4b-it,none,1,0,6,1,Rommo tismo nis lukzh oadek rurdi.,"The house is not a dark, flowing river.","6.  **Rommo tismo nis lukzh oadek rurdi.** (The house is not a river of the dark water.) - *The house is not a dark, flowing river.*
+"
+to_english,1000,qwen3.5-35b-a3b,off,1,0,18,1,Ris deniklummoqo oalon lotse rapo.,No word was spoken by the widow.,"18. No word was spoken by the widow. (Ris deniklummoqo = By the widow. ""Oalon lotse rapo"". ""Rap"" = Word? ""Lotse"" = Spoken?
+    *Sentence 18*: ""Ris deniklummoqo oalon lotse rapo.""
+    ""Ris"" = One/No. ""Deniklummoqo"" = Widow's. ""Oalon"" = Word? ""Lotse"" = Spoken.
+    *Translation*: **No word was spoken by the widow.**
+"
+to_conlang,500,qwen3.5-397b-a17b,off,1,3,25,2,"Her voice was shy, but she spoke to the people.","Akam oanalno tik, kal it xeaworqo har.","25. **Akam oanalno tik, kal it xeaworqo har.**
+    (Voice shy was, but she people-to spoke.)"
+to_english,1000,qwen3.5-397b-a17b,off,1,4,5,1,Louise bekmoqo tasqo bhutusbon.,Louise played the dwarf's song by the river.,5. Louise played the dwarf's song by the river.
+to_english,1000,qwen3.5-122b-a10b,off,0,0,54,1,Louiseco lol nowarla tik.,Louise had three years.,54. **Louise had three years.**
+to_english,500,qwen3.5-35b-a3b,off,1,2,10,2,Liyimozh xeawormi retmelqo oazombos ren.,Old men saw fish people in the fields.,10. Old men saw fish people in the fields.
+to_conlang,250,qwen3.5-397b-a17b,off,1,4,5,2,The man opened the church.,Yosmo kesar fus.,5.  **Yosmo kesar fus.** (Man church opened.)
+to_english,250,qwen3.5-122b-a10b,off,1,4,10,3,"Adosik lulqo ren, kal it lalnamoqo ren.","Her brother was good, but she could not speak well.","10. **Her brother was good, but she could not speak well.**"
+to_conlang,1000,qwen3.5-397b-a17b,off,1,0,1,1,The river is cold in the morning.,Tismo iamis dokmoco tik.,1. Tismo iamis dokmoco tik.
+to_conlang,500,qwen3.5-35b-a3b,off,1,3,29,2,"Each year, the falcon flew over the hills.","Ialon kazo, Rukmi kar xeakelmi.","29. Ialon kazo, Rukmi kar xeakelmi."
+to_conlang,1000,qwen3.5-397b-a17b,off,1,0,5,1,Louise played the dwarf a song.,Louise bekmoqo tasmi tusbon.,5. Louise bekmoqo tasmi tusbon.
+to_conlang,1000,qwen3.5-35b-a3b,off,0,0,57,1,The witch turned the man into a tiger.,Toksig mo man taklu.,"57. The witch turned the man into a tiger.
+**Toksig mo man taklu.**
+"
+to_conlang,500,qwen3.5-122b-a10b,off,1,1,13,1,Some people could not see the mountain.,Xeadiren dok xeayesirmi tife yal kas.,"13. **Xeadiren dok xeayesirmi tife yal kas.**
+    (Some people could not see the mountain.)
+"
+to_english,500,gemma-3-4b-it,none,1,0,13,1,Tikpo xeawor telmiqo laro roske kas.,Some said that a wizard had come to the island.,"13. **Tikpo xeawor telmiqo laro roske kas.**
+    *   Translation:  Some said that a wizard had come to the island.
+    *   Breakdown: “Tikpo” (Some), “xeawor” (wizard), “telmiqo” (had come), “laro” (to the island), “roske kas.” (stated).
+"
+to_english,500,qwen3.5-397b-a17b,off,1,1,11,1,Fak udem tik.,This is the house.,"11. **This is my house.**
+    *(Context: ""Fak"" = This/Key? Sentence 21: ""Fak melismico demph lulmi tik"" = ""This is the key..."". So ""Fak"" = This. ""udem"" = house? ""demph"" = wizard's house. ""tik"" = is.
+    Translation: **This is the house.** (Or ""This is my house"" if ""udem"" implies possession, but likely just ""This is the house"").
+"
+to_conlang,1000,qwen3.5-397b-a17b,off,1,1,4,1,The woodsman made his mother a chair.,Nowarla atulqo yuwizh zana.,4. Nowarla atulqo yuwizh zana.
+to_english,1000,gemma-3-4b-it,none,0,0,21,1,Xeait innmoph rar.,I do not know.,"21. Vur ver yos tik.
+    *   English: I do not know.
+"
+to_conlang,1000,qwen3.5-35b-a3b,off,1,0,30,4,The people of the valley want music.,Xeawormi kislumi vazik.,30. Xeawormi kislumi vazik.
+to_conlang,1000,qwen3.5-122b-a10b,off,1,3,5,1,Louise played the dwarf a song.,Louise bekmomo tasmo tusbon.,"5.  **Louise played the dwarf a song.**
+    *   Louise bekmomo tasmo tusbon. (Play music to someone)."
+to_english,1000,gemma-3-4b-it,none,1,2,5,1,Louise bekmoqo tasqo bhutusbon.,Louise gave her answer.,5.  Louise bekmoqo tasqo bhutusbon. – “Louise gave her answer.”
+to_english,1000,qwen3.5-397b-a17b,off,1,3,28,1,Bekmoco yuwi pediti fas zana tik.,The dwarf sat on an iron chair for a day.,28. **The dwarf sat on an iron chair for a day.** (Or: *...for one day.*)
+to_english,500,qwen3.5-122b-a10b,off,1,1,26,2,"Gatal wak vir, lelrimi ialon iageslan kazo.","When it was well, Olga became an old falconer.","26. When it was well, Olga became an old falconer."
+to_conlang,1000,qwen3.5-35b-a3b,off,1,0,45,4,The dwarf did not speak again.,Bekmo har yal kas kek.,45. Bekmo har yal kas kek.
+to_english,1000,qwen3.5-122b-a10b,off,0,0,19,1,Ris nunaqo ialulos balhe yal kas.,No one knows the old man's name.,19. **No one knows the old man's name.**
+to_english,1000,qwen3.5-35b-a3b,off,1,4,17,1,Vus semmico tasmi tik.,The king sang the song.,17. The king sang the song.
+to_english,1000,gemma-3-4b-it,none,1,0,11,1,Bekmo telmizh rurdi.,The mountain holds the river.,11. **Bekmo telmizh rurdi.** Translation: “The mountain holds the river.” (Or: “The mountain keeps the river.”)
+to_english,500,qwen3.5-397b-a17b,off,1,3,25,1,"Akam oanalno tik, kal it xeawormiph har.","Her voice was shy, but she spoke to the people.","25. Her voice was shy, but she spoke to the people."
+to_conlang,250,qwen3.5-35b-a3b,off,1,2,11,3,"On the first day, they came to the second town.",Xeait birmizh xebirmizh wiknamozh vir.,11. Xeait birmizh xebirmizh wiknamozh vir.
+to_english,500,qwen3.5-122b-a10b,off,0,0,27,1,"Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar.","People lived after the fire, saw the child and did not take them home.","27. **Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar.**
+    People lived after the fire, saw the child and did not take them home.
+"
+to_english,1000,qwen3.5-397b-a17b,off,1,4,8,1,Lukmozh rurdi hityami ianalno tik.,A girl near the village was shy.,8. A girl near the village was shy.
+to_english,1000,qwen3.5-397b-a17b,off,0,0,27,1,Deniklummoco xeatak oalon tik.,The widow's hands were old.,27. The widow's hands were old.
+to_english,250,qwen3.5-397b-a17b,off,1,1,11,1,"Xeait birmizh iaseki, wiknamoph oatakareme vir.","They arrived at the village, having come from the second town.","11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.**
+    They arrived at the village, having come from the second town.
+"
+to_conlang,500,qwen3.5-122b-a10b,off,1,4,4,4,Did the child see the tiger?,Soos rakga ren laro tik?,4. Soos rakga ren laro tik?
+to_conlang,1000,qwen3.5-122b-a10b,off,1,1,31,1,The butterfly flew along the road.,Veritmo datmoph kut kum.,"31. Veritmo datmoph kut kum. (Butterfly road-along flew).
+    **Veritmo datmoph kut kum.**
+"
+to_english,500,gemma-3-4b-it,none,1,4,25,1,"Akam oanalno tik, kal it xeawormiph har.",,
+to_conlang,1000,gemma-3-4b-it,none,1,0,56,1,The cup was full of tea.,Tekso mofe mos.,56. The cup was full of tea. -> “Tekso mofe mos.” (Cup tea full.)
+to_conlang,1000,qwen3.5-35b-a3b,off,0,0,45,1,The dwarf did not speak again.,Bekmo har yal kas kek.,"45. The dwarf did not speak again.
+**Bekmo har yal kas kek.**
+"
+to_english,1000,qwen3.5-35b-a3b,off,0,0,28,1,Bekmoco yuwi pediti fas zana tik.,An iron chair was made in the middle of the dwarf.,"28. In the middle of the dwarf, a chair of iron was made. (Or: A chair of iron was in the middle of the dwarf). *Correction:* `yuwi` = chair. `pediti` = middle. `fas` = made/created? No, `fas` usually means ""cup"" or ""made""? Let's check `suta fas maweqo bhumos` -> gave a cup of tea. `fas` = cup. `zana` = make. `zana tik` = was made.
+    Sentence 28: `Bekmoco yuwi pediti fas zana tik`. `Bekmoco` = In the dwarf's / At the dwarf. `yuwi` = chair. `pediti` = middle. `fas` = made? No, `fas` is cup. Wait, `zana` is make. `fas` might be ""of iron""? No, `iyuwizh` = iron. `pediti` = middle.
+    Let's re-read sentence 28 carefully: `Bekmoco yuwi pediti fas zana tik`.
+    Source sentence 28 in story: `Bek gemlamoco zasosolmizh, peditico yuwizh tik.` -> In the middle of the mine, a dwarf was on a chair of iron.
+    My target sentence 28: `Bekmoco yuwi pediti fas zana tik`.
+    `Bekmoco` = In the dwarf's. `yuwi` = chair. `pediti` = middle. `fas` = ? `zana` = make. `tik` = was.
+    Maybe `fas` is ""iron""? No, `iyuwizh` is iron.
+    Let's look at `Mubirsomi iamis sor iafes tik` -> Wind was cold and high.
+    Let's look at `It oadek tik, sor atul dolamfik oalon rosbi tik` -> He was small, and his face was like old marble.
+    Maybe `fas` is ""made""? No, `zana` is make.
+    Let's assume `fas` is a typo in my thought process or a specific word.
+    Wait, `fas` in `suta fas maweqo bhumos` = cup.
+    Maybe `fas` here means ""made""? No.
+    Let's look at the structure: `Bekmoco` (In the dwarf's) `yuwi`"
+to_conlang,1000,gemma-3-4b-it,none,0,0,10,1,Louise is a good girl.,Louise itqo ver.,10. Louise is a good girl. - “Louise itqo ver.” (Louise good is.)
+to_english,500,qwen3.5-397b-a17b,off,1,4,3,1,Bemenmi ialon sesmiqo fus.,The old woman who knew opened the box.,3. The old woman who knew opened the box.
+to_english,250,gemma-3-4b-it,none,1,4,9,1,"Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.","Learning was in the village, and he learned there.","9.  **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.**
+    *   Translation: “Learning was in the village, and he learned there.” (Or “Learning came from the village, and he learned there.”)
+"
+to_english,1000,gemma-3-4b-it,none,1,2,30,1,Liyimoco xeawormi kisluqo vazik.,The river took the king’s song.,30. Liyimoco xeawormi kisluqo vazik. – “The river took the king’s song.”
+to_conlang,500,qwen3.5-122b-a10b,off,0,0,19,2,The wings of the falcon were grey.,Axeapinin rukmi oagiyar tik.,19. Axeapinin rukmi oagiyar tik.
+to_english,1000,gemma-3-4b-it,none,1,1,25,1,Mubirsomi iafes xeakelmi retu tik.,"I am Louise, from the village near the river,","25. “ It vur tismo nis lukmo ko [Aoke], tik, "" ril. – ""I am Louise, from the village near the river,"" she said.
+"
+to_conlang,1000,qwen3.5-122b-a10b,off,1,1,36,1,Can the woodsman reach the top?,Nowarloqo laltenmiph lirot tik ver?,"36. Nowarloqo laltenmiph lirot tik ver? (Woodsman top reach can?).
+    **Nowarloqo laltenmiph lirot tik ver?**
+"
+to_conlang,250,qwen3.5-122b-a10b,off,1,1,6,1,The farmer lives in a small village near the river.,Tik rurdi bemen fafomico iaseki rigumizh iafel.,"6. **Tik rurdi bemen fafomico iaseki rigumizh iafel.**
+   *(Farmer lives village small near river the.)*
+   *Note: Reconstructed word order based on sentence 1 structure: Subject + Verb + Location modifiers.*
+"
+to_english,500,qwen3.5-122b-a10b,off,1,3,30,1,Alol hityamiqo yipok.,Look at the summer's face.,"   30. **Alol hityamiqo yipok.**
+       *Context:* ""Alol"" = Look/Surface? (Story 5: ""looked"" -> ""alolzh"").
+       ""hityamiqo"" = Summer's. ""yipok"" = face/mirror? (Story 27: ""held the mirror to his face"" -> ""atult ph redamoqo yipok""? No, ""yekpok""? Story 27: ""held the mirror to his face"" -> ""It kek atulph redamoqo yipok"").
+       ""yipok"" = face.
+       Translation: **Look at the summer's face.** (Or ""Summer's face"").
+"
+to_conlang,500,gemma-3-4b-it,none,0,0,17,1,The fourth girl was tall.,It yos oadilos.,"17. The fourth girl was tall.
+    *   It yos oadilos.
+"
+to_conlang,500,gemma-3-4b-it,none,1,4,5,1,Is the river long?,It retmikya longit tik?,"5.  Is the river long?
+    *   *It retmikya longit tik?* (River long is question)
+"
+to_conlang,1000,qwen3.5-397b-a17b,off,1,0,28,1,The dwarf's chair was made of iron.,Bekmo yuwizh yuwizho zana tik.,"28. Bekmo yuwizh yuwizho zana tik. (Note: ""yuwizh"" implies iron/material in context, or strictly ""peditico yuwizh"" if repeating the specific phrase ""chair of iron""). Let's use the explicit construction from the text: Bekmo peditico yuwizh zana tik."
+to_english,500,gemma-3-4b-it,none,1,3,9,1,Foyemo nis rurdi bemenmi yesirqo iadek ren.,"Near the church, an old woman gave her a word of gratitude.","9.  Foyemo nis rurdi bemenmi yesirqo iadek ren. – Near the church, an old woman gave her a word of gratitude."
+to_english,1000,qwen3.5-397b-a17b,off,1,0,10,1,Vusnamle hitya ialulos tik.,No one went to the dead man.,10. No one went to the dead man.
+to_conlang,1000,qwen3.5-35b-a3b,off,0,0,28,1,The dwarf's chair was made of iron.,Bekmo yuwizh peditico zana tik.,"28. The dwarf's chair was made of iron.
+**Bekmo yuwizh peditico zana tik.**
+"
+to_conlang,1000,qwen3.5-122b-a10b,off,1,3,60,1,The wind made the rock fall.,Mubirsomi mut yeski zana.,"60. **The wind made the rock fall.**
+    *   Mubirsomi mut yeski zana.
+"
+to_english,1000,gemma-3-4b-it,none,1,0,42,1,Kar rom nasqo ren.,A stone can be broken.,42. **Kar rom nasqo ren.** Translation: “A stone can be broken.”
+to_english,250,qwen3.5-35b-a3b,off,1,0,7,2,Semmico dem kelmizh tik.,The king built those hills.,7.  **Semmico dem kelmizh tik.** -> *Semmi* (King) *dem* (build/make?) *kelmizh* (hills) *tik* (is). -> **The king built those hills.**
+to_english,250,gemma-3-4b-it,none,1,2,4,1,Lolmo zanaerg itqo wiknamoph rar.,The name of the key,4.  **Lolmo zanaerg itqo wiknamoph rar.** (The name of the key) – The name of the key (It refers to the key's identity)
+to_conlang,1000,qwen3.5-35b-a3b,off,1,1,54,1,Louise's father is a woodsman.,Louise alol nowarla tik.,"54. **Louise's father is a woodsman.**
+    Father = Alol. Woodsman = Nowarla.
+    Sentence: **Louise alol nowarla tik.**
+"
+to_conlang,500,qwen3.5-397b-a17b,off,1,3,10,2,The people in the valley have many fish.,Xeaworqo tismizh retmelgo iazombos tik.,"10. **Xeaworqo tismizh retmelgo iazombos tik.**
+    (People valley-in fish-many have are.)"
+to_english,500,qwen3.5-122b-a10b,off,0,0,16,1,"Xeait birmizh iatakamigis, innmoph vir.","On the third day, they arrived at the inn.","16. **Xeait birmizh iatakamigis, innmoph vir.**
+    On the third day, they arrived at the inn.
+"
+to_conlang,500,qwen3.5-397b-a17b,off,1,0,15,1,He went along the river on the second day.,It birmico tismo kut rar.,"15. **It birmico tismo kut rar.**
+    *(Literal: He second-day river along went. ""rar"" = went. ""kut"" = along.)*
+"
+to_english,250,gpt-5.4,on,default,2,12,1,It vus it rikim oamis tik ril.,He said that he was very cold.,"12. He said that he was very cold.
+"
+to_conlang,1000,gpt-5.4-nano,on,default,1,5,1,Louise played the dwarf a song.,Louise bekmoqo tasmiqo tusbon.,"5. **Louise bekmoqo tasmiqo tusbon.**
+"
+to_english,1000,gpt-5.4-nano,on,default,0,60,1,Mubirsomi mut yeskimiqo zana.,The wind made the great rock fall.,"60. **Mubirsomi mut yeskimiqo zana.**  
+   The wind made the great rock fall.
+"
+to_conlang,500,gpt-4.1,none,1,3,22,1,The tiger and the unicorn were in the forest.,Taklug sor tilladok rutwiqo tik.,"#### 22. The tiger and the unicorn were in the forest.
+
+- Tiger = taklug
+- unicorn = tilladok
+- and = sor
+- in the forest = rutwiqo
+- were = tik
+- Taklug sor tilladok rutwiqo tik.
+"
+to_english,500,qwen3.5-122b-a10b,on,0,0,25,1,"Akam oanalno tik, kal it xeawormiph har.","Her voice was shy, but she did not speak to the people.","25. Her voice was shy, but she did not speak to the people."
+to_english,1000,gpt-5.4-nano,off,default,4,3,1,Soos tismo oapilfor tik?,Does the river go deep?,"3. **Soos tismo oapilfor tik?**  
+   Does the river go deep?
+"
+to_conlang,1000,qwen3.5-35b-a3b,on,1,0,30,1,The people of the valley want music.,Liyimoco xeawormi kislumi vazik tik.,30. Liyimoco xeawormi kislumi vazik tik.
+to_english,500,gpt-5.4,off,default,2,18,1,It melismico reda tik.,He was in the wizard's chair.,"18. He was in the wizard's chair.
+"
+to_english,1000,qwen3.5-122b-a10b,on,1,0,13,1,Wakmo oaseki oafel tik.,The neighbor spoke in the morning.,13. The neighbor spoke in the morning.
+to_english,1000,gpt-5.4-nano,on,default,0,56,1,Mawemo oabisa suta fas tik.,"There was tea near it, in a cup.","56. **Mawemo oabisa suta fas tik.**  
+   There was tea near it, in a cup.
+"
+to_english,1000,gpt-5.4,on,default,1,58,1,Xeawormi semmico tasqo tusbon.,The people played the king’s song.,"58. The people played the king’s song.
+"
+to_conlang,250,qwen3.5-122b-a10b,on,1,1,3,1,She wrote her mother a letter.,It avono lalna nanruk.,3. It avono lalna nanruk.
+to_english,1000,gemma-3-27b-it,none,0,0,1,1,Tismo oamis dokmozh tik.,The river is cold.,1. The river is cold.
+to_conlang,1000,gpt-5.4-mini,on,default,2,2,1,The song was taught to the children by Maria.,Tasmi xearakgamoph Maria fak bhupalan.,"2. Tasmi xearakgamoph Maria fak bhupalan.
+"
+to_english,1000,gpt-5.4,on,default,4,20,1,It itqo votenmir fas maweqo bhumos.,She gave her a cup of rice.,"20. She gave her a cup of rice.
+"
+to_english,500,gpt-5.4,off,default,1,24,1,Rakgamo lulgo sesqo iadek ren.,The child has the key to the small house.,"24. The child has the key to the small house.
+"
+to_conlang,500,gpt-5.4,on,default,2,7,1,The man raised his hand.,Yos atakqo tesim.,"7. Yos atakqo tesim.
+"
+to_conlang,500,gemma-3-27b-it,none,1,1,5,1,Is the river long?,Soos tismo iafel tik?,"5. Is the river long?
+   **Soos tismo iafel tik?**
+"
+to_english,1000,gpt-5.4,off,default,3,42,1,Kar rom nasqo ren.,Every side took the line.,"42. Every side took the line.
+"
+to_conlang,250,gemma-3-12b-it,none,0,0,7,1,The king's house is on the hill.,Semmico demqo xeakelmi.,7.  The king's house is on the hill. - Semmico demqo xeakelmi.
+to_conlang,250,qwen3.5-122b-a10b,on,1,4,2,1,Can the old man see the mountain?,Soos yos puros zatafa ver?,2. Soos yos puros zatafa ver?
+to_conlang,1000,qwen3.5-122b-a10b,on,1,1,13,1,The first summer was long.,Iaseki wakmo iafel tik.,13. Iaseki wakmo iafel tik.
+to_conlang,1000,qwen3.5-122b-a10b,on,1,2,43,1,"The mine is deep, and the air in it is cold.","Gemla oapilfor, gorosmi iamu tik.","43. Gemla oapilfor, gorosmi iamu tik."
+to_english,500,qwen3.5-122b-a10b,on,1,3,19,1,Rukmico xeapininmo oagiyar tik.,The falcon's wings were grey.,19. The falcon's wings were grey.
+to_conlang,1000,qwen3.5-122b-a10b,on,1,1,60,1,The wind made the rock fall.,Mubirsomi mut yeski kosi tik.,"60. Mubirsomi mut yeski kosi tik.
+"
+to_conlang,1000,gemma-3-27b-it,none,1,2,1,1,The river is cold in the morning.,"Tismo oamis iaseki, sor it oagaka tik.","1.  Tismo oamis iaseki, sor it oagaka tik."
+to_english,1000,qwen3.5-122b-a10b,on,1,2,50,1,Yosmo oalon wakmozh rohon.,The old man after the summer.,50. The old man after the summer.
+to_english,1000,qwen3.5-397b-a17b,on,1,2,49,1,Xeawor iazombos liyimozh rurdi.,The people who spoke words lived in the valley.,49. The people who spoke words lived in the valley.
+to_conlang,250,gpt-5.4-mini,off,default,2,1,1,The house was found by the farmer.,"Bhumos rom tik, sor adosik wiknamozh semmiqo galotbi.","1. Bhumos rom tik, sor adosik wiknamozh semmiqo galotbi.  "
+to_english,1000,gpt-4.1,none,1,1,38,1,Tasmiqo palan bemenmi ialon tik.,The children’s song is the oldest one.,"**38. Tasmiqo palan bemenmi ialon tik.**  
+The children’s song is the oldest one.
+"
+to_conlang,1000,gpt-5.4-mini,off,default,0,52,1,"The people forgot the old music, but the dwarf did not.","Xeawormi kislumi ialon balhe ren, kal bekmo yal kas.","52. Xeawormi kislumi ialon balhe ren, kal bekmo yal kas.  "
+to_conlang,1000,gpt-5.4-mini,on,default,1,32,1,The girl came home from the forest.,Hitya fissafas nuri vir.,"32. Hitya fissafas nuri vir.
+"
+to_english,250,gpt-4.1,none,1,2,6,1,Rommo tismo nis lukzh oadek rurdi.,The house was small by the river.,"6. **Rommo tismo nis lukzh oadek rurdi.**  
+   - **The house was small by the river.**
+"
+to_english,500,gpt-4.1,none,1,4,23,1,Vur it oabawa tik femleta.,"Now it is well, I hope.","### 23. **Vur it oabawa tik femleta.**
+- **Analysis:**
+  - ""vur"" — now
+  - ""it oabawa tik"" — it is well
+  - ""femleta"" — I hope
+- **Translation:**  
+_Now it is well, I hope._
+
+---
+"

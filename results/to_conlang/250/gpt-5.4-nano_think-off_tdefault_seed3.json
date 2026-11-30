@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "openai/gpt-5.4-nano",
+  "temperature": "default",
+  "seed": 3,
+  "thinking": "off",
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "openai/gpt-5.4-nano",
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.12,
+        "completion": 0.75
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1113,
+    "completion_tokens": 819,
+    "total_tokens": 1932,
+    "cost": 0.000623175,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000623175,
+      "upstream_inference_prompt_cost": 0.0001113,
+      "upstream_inference_completions_cost": 0.000511875
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.000623175,
+  "seconds": 12.6,
+  "date": "2026-11-29 20:13:38",
+  "reply": "### 1. The house was found by the farmer.  \n**Invented:** Fak demmizh tikpo alol rom.\n\n### 2. Can the old man see the mountain?  \n**Invented:** Soos alolmi virimoqo ver dakan?\n\n### 3. She wrote her mother a letter.  \n**Invented:** Anna itqo nanruk avono pake.\n\n### 4. The father made her go to the town.  \n**Invented:** Alol semmi itqo wiknamozh kosi.\n\n### 5. The man opened the church.  \n**Invented:** Yosmo lul semmi kesar, foyemo demmizh.\n\n### 6. The farmer lives in a small village near the river.  \n**Invented:** Alol rom buka fafomico lukzh oadek tismo winhak.\n\n### 7. The king's house is on the hill.  \n**Invented:** Semmi demmizh tik sor xeakelmi.\n\n### 8. The woman who lives near the church is a good friend.  \n**Invented:** Bemenmi lukzh foyemo tismo winhak, yosmaqa ren.\n\n### 9. The hills are cold in the winter, and the roads are long.  \n**Invented:** Xeakelmi datmi iafel tik, sor datmi iafel tik xeatmi.\n\n### 10. Her brother has a key, but she has the letter.  \n**Invented:** Adosikco yosmo lulqo yipok, kal it anunaqo lalna ren.\n\n### 11. On the first day, they came to the second town.  \n**Invented:** Xeait dokmoco birmico iatakavola nebamozh, wiknamoph vir.\n\n### 12. He said that it was very cold.  \n**Invented:** Ril rikim oamis ren, kal datmi iafel tik.\n\n### 13. This is a good word, but that is not the name.  \n**Invented:** It fak oageslan tik, kal vil kas xeabukamiqo.\n\n### 14. One can see the world from the mountain.  \n**Invented:** Ris lao zatafa ver, itqo xeawormi fas.\n\n### 15. The fourth morning was cold, and they left the town.  \n**Invented:** Telna ris datmi tik, sor xeait birmico iatakareme tata.\n\n---\n\n## Rules inferred (brief)\n1. **Relational roles via word order/particles:** Subjects/objects are marked implicitly by position; \u201cby X\u201d (agent) appears with **tikpo** (from Sentence 1 pattern).\n2. **Question formation:** **Soos** introduces yes/no questions.\n3. **\u201cIn/at/on\u201d locations:** Uses prepositions like **sor** (on/at), and **lukzh** (near/by).\n4. **\u201cNear the river / near the church\u201d:** **lukzh + place**.\n5. **Possession:** Possessor often appears before the noun (e.g., king\u2019s house).\n6. **Relative clause \u201cwho \u2026\u201d:** pattern like **bemenmi \u2026** with a clause embedded before the main predicate.\n7. **Negation:** Often uses **kas**.\n8. **Time expressions:** \u201cfirst/fourth/eighth \u2026 day/morning\u201d are tied to initial time words like **Xeait / Lalna / Telna** plus modifiers.\n9. **Passive/existence:** \u201cwas found\u201d used **fak + noun + tikpo** structure in my outputs.\n\nNote: Some of these outputs are necessarily approximate because the training text is limited and the invented language mapping isn\u2019t fully determined from the samples alone. If you want, I can revise after you tell me which specific sentences (1\u201315) you want to match more closely to the internal patterns you expect.",
+  "response": {
+    "id": "gen-1796008406-7Wdu3GuG5CxGCycvG3Ap",
+    "object": "chat.completion",
+    "created": 1796008406,
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "### 1. The house was found by the farmer.  \n**Invented:** Fak demmizh tikpo alol rom.\n\n### 2. Can the old man see the mountain?  \n**Invented:** Soos alolmi virimoqo ver dakan?\n\n### 3. She wrote her mother a letter.  \n**Invented:** Anna itqo nanruk avono pake.\n\n### 4. The father made her go to the town.  \n**Invented:** Alol semmi itqo wiknamozh kosi.\n\n### 5. The man opened the church.  \n**Invented:** Yosmo lul semmi kesar, foyemo demmizh.\n\n### 6. The farmer lives in a small village near the river.  \n**Invented:** Alol rom buka fafomico lukzh oadek tismo winhak.\n\n### 7. The king's house is on the hill.  \n**Invented:** Semmi demmizh tik sor xeakelmi.\n\n### 8. The woman who lives near the church is a good friend.  \n**Invented:** Bemenmi lukzh foyemo tismo winhak, yosmaqa ren.\n\n### 9. The hills are cold in the winter, and the roads are long.  \n**Invented:** Xeakelmi datmi iafel tik, sor datmi iafel tik xeatmi.\n\n### 10. Her brother has a key, but she has the letter.  \n**Invented:** Adosikco yosmo lulqo yipok, kal it anunaqo lalna ren.\n\n### 11. On the first day, they came to the second town.  \n**Invented:** Xeait dokmoco birmico iatakavola nebamozh, wiknamoph vir.\n\n### 12. He said that it was very cold.  \n**Invented:** Ril rikim oamis ren, kal datmi iafel tik.\n\n### 13. This is a good word, but that is not the name.  \n**Invented:** It fak oageslan tik, kal vil kas xeabukamiqo.\n\n### 14. One can see the world from the mountain.  \n**Invented:** Ris lao zatafa ver, itqo xeawormi fas.\n\n### 15. The fourth morning was cold, and they left the town.  \n**Invented:** Telna ris datmi tik, sor xeait birmico iatakareme tata.\n\n---\n\n## Rules inferred (brief)\n1. **Relational roles via word order/particles:** Subjects/objects are marked implicitly by position; \u201cby X\u201d (agent) appears with **tikpo** (from Sentence 1 pattern).\n2. **Question formation:** **Soos** introduces yes/no questions.\n3. **\u201cIn/at/on\u201d locations:** Uses prepositions like **sor** (on/at), and **lukzh** (near/by).\n4. **\u201cNear the river / near the church\u201d:** **lukzh + place**.\n5. **Possession:** Possessor often appears before the noun (e.g., king\u2019s house).\n6. **Relative clause \u201cwho \u2026\u201d:** pattern like **bemenmi \u2026** with a clause embedded before the main predicate.\n7. **Negation:** Often uses **kas**.\n8. **Time expressions:** \u201cfirst/fourth/eighth \u2026 day/morning\u201d are tied to initial time words like **Xeait / Lalna / Telna** plus modifiers.\n9. **Passive/existence:** \u201cwas found\u201d used **fak + noun + tikpo** structure in my outputs.\n\nNote: Some of these outputs are necessarily approximate because the training text is limited and the invented language mapping isn\u2019t fully determined from the samples alone. If you want, I can revise after you tell me which specific sentences (1\u201315) you want to match more closely to the internal patterns you expect.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1113,
+      "completion_tokens": 819,
+      "total_tokens": 1932,
+      "cost": 0.000623175,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000623175,
+        "upstream_inference_prompt_cost": 0.0001113,
+        "upstream_inference_completions_cost": 0.000511875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

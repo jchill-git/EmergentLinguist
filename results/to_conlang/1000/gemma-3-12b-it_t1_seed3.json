@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 3,
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4311,
+    "completion_tokens": 2031,
+    "total_tokens": 6342,
+    "cost": 0.0005202,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0005202,
+      "upstream_inference_prompt_cost": 0.00021555,
+      "upstream_inference_completions_cost": 0.00030465
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0005202,
+  "seconds": 45.5,
+  "date": "2026-11-27 14:05:01",
+  "reply": "Okay, this is a fun challenge! Here's my attempt at translating the sentences, followed by the rules I derived from the parallel text.\n\n**Translations**\n\n1.  The river is cold in the morning. - Tismo oamis tife xearommo.\n2.  The song was taught to the children by Maria. - Maria xearakgamoph tasmiqo bhupalan rar.\n3.  Is the river deep? - Soos tismo iapilfor tik?\n4.  The woodsman made his mother a chair. - Alol nowarla tik, sor it peditico tik alol oamiph fal.\n5.  Louise played the dwarf a song. - Louise bekmogo tasmi vir.\n6.  The king made the people learn the language. - Semmi xeawormi aksolog tirsekmo kus.\n7.  The farmer burned the chair. - Xearommo peditico puros.\n8.  The girl who lives in the village is shy. - Lukmoco xeawormi fak hitya oanalno tik.\n9.  The man that I know is the king\u2019s friend. - Semmico nuna fak vur ver it.\n10. Louise is a good girl. - Louise yos hitya tik.\n11. The dwarf lives in the mountain. - Bekmo telmiko vir.\n12. She is the third child. - It lukmozh semmi hitya tik.\n13. The first summer was long. - Wakco birmizh oafel tik.\n14. The second day was cool. - Datmi birmizh oamis tik.\n15. The fourth morning was cold. - Datmi birmizh pekfamizo oamis tik.\n16. This is a golden butterfly. - Fak velnin oalupo tik.\n17. That is the song of the king. - Semmi tasmo rosbi tik.\n18. One can trust the old widow. - Ris iarareya oalon lotse rapo kas.\n19. One does not forget a good friend. - Vur nuna yos ver yal kas.\n20. He gave her a cup of rice. - It iatakamile kus it.\n21. They go to the inn. - Xeawormi bir innmoph vir.\n22. It is a small village near the river. - It oadek lukmoco tismo nis tik.\n23. The tiger lay behind the rock. - Taklu mutmi fibalu rar.\n24. The fish were taken from the river by the farmers. - Retmelmo tismo tife xearommoqo kas.\n25. The wind was high over the hills. - Mubirsomi iafes xeakelmiqo.\n26. Her mother's voice was low. - Alol nowarla akam oagaka tik.\n27. The widow\u2019s hands are old. - Iarareya axeatak oalon tik.\n28. The dwarf's chair was made of iron. - Bekmo yuwizhp peditico konikbol ras.\n29. The eyes of the tiger were golden. - Taklumo axeayisso oalupo tik.\n30. The people of the valley want music. - Lukmoco xeawormi xearigu kus.\n31. The butterfly flew along the road. - Veritmo rar tutzormoph.\n32. The girl came home from the forest. - Hitya fissaph fir rar nuri.\n33. These hills are large. - Xeakelmi oafel tik.\n34. The widow gave the child honey. - Iarareya hitya mebeyoqo kus.\n35. Does the tiger want the fish? - Soos taklu retmelqo kus?\n36. Can the woodsman reach the top? - Alol telmico laltenmiph fal rapo kas?\n37. The rice was burned by the child. - Iatakamile hitya puros.\n38. The woman who taught the song is old. - Tasmiqo bhupalan xearigi fak oalon tik.\n39. The song that the girl learned is good. - Tasmi hitya kus yos tik.\n40. A man followed the river until the morning. - Vur tismo kut ritsa xearommo.\n41. The farmers trust her. - Xearommo itqo lotse kas.\n42. Each farmer has a field. - Xearommo kar xeanasmi ras.\n43. The mine is deep, and the air in it is cold. - Gemla iapilfor tik, sor gemlamoph gorosmi oamis tik.\n44. The tiger\u2019s mouth was large. - Taklumozon oafel tik.\n45. The dwarf did not speak again. - Bekmo kirqo har yal kas.\n46. They took the rice home. - It iatakamile nuri kus.\n47. She will leave the village before the first light. - It fak lukmoko pekfamimo rar.\n48. The child raised her hand. - Hitya atakqo tesim.\n49. Many people live in the valley. - Liyimoco xeawormi oabisa tik.\n50. The old man died in the summer. - Semmi alol rohon wakmo.\n51. The voice of the river was high. - Tismo oafes akam.\n52. The people forgot the old music, but the dwarf did not. - Xeawormi kislumi rosbi balhe ren, sor bekmo nihi yal kas.\n53. The marble chair was in the middle of the forest. - Atul peditico fissamo zasosolmizh tik.\n54. Louise\u2019s father is a woodsman. - Louise alol nowarla tik.\n55. He is a man of the people. - Vur xeawormi fak it.\n56. The cup was full of tea. - Suta maweqo kus.\n57. The witch turned the man into a tiger. - Fak tok sik taklu kus.\n58. The king's song was played by the people. - Semmi tasmo kislumi xeawormi tusbon.\n59. Is this the road to the village? - Soos fak iatakmoph lukmoko?\n60. The wind made the rock fall. - Mubirsomi mutmi yeski kus.\n\n---\n\n**Rules of the Language (Based on the Provided Text)**\n\n1.  **Word Order:**  The basic word order seems to be Subject-Object-Verb (SOV), but it's flexible. Modifiers frequently precede the nouns they modify. Adjectives often appear *before* the noun.\n2.  **Possession:** Possession seems to be indicated by placing the possessor *before* the possessed. Example: `Alol nowarla tik` (father woodsman - father\u2019s woodsman/the woodsman\u2019s father).\n3.  **Verb Conjugation:**  There appears to be no clear verb conjugation for tense. Context and adverbs of time seem to indicate tense (e.g., \"sessen\" \u2013 in the summer \u2013 indicates past tense). Verbs frequently end in `-tik` which may function as a general verb marker.\n4.  **Plurality:** Plurality is not explicitly marked in the given text.\n5.  **Question Formation:**  Questions are introduced by \"Soos\" and often involve inverting or re-ordering of the subject/object.\n6.  **Negative:** \"Yal kas\" appears to mean \"cannot\" or \"does not.\"\n7.  **Particles/Function Words:** Several words seem to function as particles or function words with specific roles:\n    *   `Sor` appears to mean \u201cand.\u201d\n    *   `It` appears to be a placeholder or a demonstrative pronoun (\"it,\" \"this,\" \"that,\" or sometimes \"he/she/it\" depending on context).\n    *   `Ris`  seems to introduce a statement or observation \u2013 perhaps similar to \u201cone.\u201d\n    *   `Kas`  seems to denote ability or possibility.\n8.  **Common Suffixes/Prefixes:**\n    *  `-zh` sometimes appears to indicate a relationship to the noun that precedes it (Dwarfmo, Telmico). It likely is a possessive.\n    * `-moph` appears to function as a locative - a word that indicates location\n9. **Adjectives:** Adjectives often precede the noun they modify.\n10. **Repetition:**  The language appears to use repetition to emphasize concepts (e.g., \"sor it oageslan tik, sor it oageslan tik\" meaning \"and it is weak, and it is weak\").\n\n\n\n**Important Notes:**\n\n*   This analysis is based on a *very* limited dataset.  My interpretations are speculative.\n*   There are likely subtleties and exceptions to these rules that I haven't identified.\n*   The invented language could have complex grammatical structures that require more examples to decipher.\n* The translation might not be 100% accurate due to the limited information.",
+  "response": {
+    "id": "gen-1795813456-x8NuH4ocbfOvQPaFLM2q",
+    "object": "chat.completion",
+    "created": 1795813456,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fun challenge! Here's my attempt at translating the sentences, followed by the rules I derived from the parallel text.\n\n**Translations**\n\n1.  The river is cold in the morning. - Tismo oamis tife xearommo.\n2.  The song was taught to the children by Maria. - Maria xearakgamoph tasmiqo bhupalan rar.\n3.  Is the river deep? - Soos tismo iapilfor tik?\n4.  The woodsman made his mother a chair. - Alol nowarla tik, sor it peditico tik alol oamiph fal.\n5.  Louise played the dwarf a song. - Louise bekmogo tasmi vir.\n6.  The king made the people learn the language. - Semmi xeawormi aksolog tirsekmo kus.\n7.  The farmer burned the chair. - Xearommo peditico puros.\n8.  The girl who lives in the village is shy. - Lukmoco xeawormi fak hitya oanalno tik.\n9.  The man that I know is the king\u2019s friend. - Semmico nuna fak vur ver it.\n10. Louise is a good girl. - Louise yos hitya tik.\n11. The dwarf lives in the mountain. - Bekmo telmiko vir.\n12. She is the third child. - It lukmozh semmi hitya tik.\n13. The first summer was long. - Wakco birmizh oafel tik.\n14. The second day was cool. - Datmi birmizh oamis tik.\n15. The fourth morning was cold. - Datmi birmizh pekfamizo oamis tik.\n16. This is a golden butterfly. - Fak velnin oalupo tik.\n17. That is the song of the king. - Semmi tasmo rosbi tik.\n18. One can trust the old widow. - Ris iarareya oalon lotse rapo kas.\n19. One does not forget a good friend. - Vur nuna yos ver yal kas.\n20. He gave her a cup of rice. - It iatakamile kus it.\n21. They go to the inn. - Xeawormi bir innmoph vir.\n22. It is a small village near the river. - It oadek lukmoco tismo nis tik.\n23. The tiger lay behind the rock. - Taklu mutmi fibalu rar.\n24. The fish were taken from the river by the farmers. - Retmelmo tismo tife xearommoqo kas.\n25. The wind was high over the hills. - Mubirsomi iafes xeakelmiqo.\n26. Her mother's voice was low. - Alol nowarla akam oagaka tik.\n27. The widow\u2019s hands are old. - Iarareya axeatak oalon tik.\n28. The dwarf's chair was made of iron. - Bekmo yuwizhp peditico konikbol ras.\n29. The eyes of the tiger were golden. - Taklumo axeayisso oalupo tik.\n30. The people of the valley want music. - Lukmoco xeawormi xearigu kus.\n31. The butterfly flew along the road. - Veritmo rar tutzormoph.\n32. The girl came home from the forest. - Hitya fissaph fir rar nuri.\n33. These hills are large. - Xeakelmi oafel tik.\n34. The widow gave the child honey. - Iarareya hitya mebeyoqo kus.\n35. Does the tiger want the fish? - Soos taklu retmelqo kus?\n36. Can the woodsman reach the top? - Alol telmico laltenmiph fal rapo kas?\n37. The rice was burned by the child. - Iatakamile hitya puros.\n38. The woman who taught the song is old. - Tasmiqo bhupalan xearigi fak oalon tik.\n39. The song that the girl learned is good. - Tasmi hitya kus yos tik.\n40. A man followed the river until the morning. - Vur tismo kut ritsa xearommo.\n41. The farmers trust her. - Xearommo itqo lotse kas.\n42. Each farmer has a field. - Xearommo kar xeanasmi ras.\n43. The mine is deep, and the air in it is cold. - Gemla iapilfor tik, sor gemlamoph gorosmi oamis tik.\n44. The tiger\u2019s mouth was large. - Taklumozon oafel tik.\n45. The dwarf did not speak again. - Bekmo kirqo har yal kas.\n46. They took the rice home. - It iatakamile nuri kus.\n47. She will leave the village before the first light. - It fak lukmoko pekfamimo rar.\n48. The child raised her hand. - Hitya atakqo tesim.\n49. Many people live in the valley. - Liyimoco xeawormi oabisa tik.\n50. The old man died in the summer. - Semmi alol rohon wakmo.\n51. The voice of the river was high. - Tismo oafes akam.\n52. The people forgot the old music, but the dwarf did not. - Xeawormi kislumi rosbi balhe ren, sor bekmo nihi yal kas.\n53. The marble chair was in the middle of the forest. - Atul peditico fissamo zasosolmizh tik.\n54. Louise\u2019s father is a woodsman. - Louise alol nowarla tik.\n55. He is a man of the people. - Vur xeawormi fak it.\n56. The cup was full of tea. - Suta maweqo kus.\n57. The witch turned the man into a tiger. - Fak tok sik taklu kus.\n58. The king's song was played by the people. - Semmi tasmo kislumi xeawormi tusbon.\n59. Is this the road to the village? - Soos fak iatakmoph lukmoko?\n60. The wind made the rock fall. - Mubirsomi mutmi yeski kus.\n\n---\n\n**Rules of the Language (Based on the Provided Text)**\n\n1.  **Word Order:**  The basic word order seems to be Subject-Object-Verb (SOV), but it's flexible. Modifiers frequently precede the nouns they modify. Adjectives often appear *before* the noun.\n2.  **Possession:** Possession seems to be indicated by placing the possessor *before* the possessed. Example: `Alol nowarla tik` (father woodsman - father\u2019s woodsman/the woodsman\u2019s father).\n3.  **Verb Conjugation:**  There appears to be no clear verb conjugation for tense. Context and adverbs of time seem to indicate tense (e.g., \"sessen\" \u2013 in the summer \u2013 indicates past tense). Verbs frequently end in `-tik` which may function as a general verb marker.\n4.  **Plurality:** Plurality is not explicitly marked in the given text.\n5.  **Question Formation:**  Questions are introduced by \"Soos\" and often involve inverting or re-ordering of the subject/object.\n6.  **Negative:** \"Yal kas\" appears to mean \"cannot\" or \"does not.\"\n7.  **Particles/Function Words:** Several words seem to function as particles or function words with specific roles:\n    *   `Sor` appears to mean \u201cand.\u201d\n    *   `It` appears to be a placeholder or a demonstrative pronoun (\"it,\" \"this,\" \"that,\" or sometimes \"he/she/it\" depending on context).\n    *   `Ris`  seems to introduce a statement or observation \u2013 perhaps similar to \u201cone.\u201d\n    *   `Kas`  seems to denote ability or possibility.\n8.  **Common Suffixes/Prefixes:**\n    *  `-zh` sometimes appears to indicate a relationship to the noun that precedes it (Dwarfmo, Telmico). It likely is a possessive.\n    * `-moph` appears to function as a locative - a word that indicates location\n9. **Adjectives:** Adjectives often precede the noun they modify.\n10. **Repetition:**  The language appears to use repetition to emphasize concepts (e.g., \"sor it oageslan tik, sor it oageslan tik\" meaning \"and it is weak, and it is weak\").\n\n\n\n**Important Notes:**\n\n*   This analysis is based on a *very* limited dataset.  My interpretations are speculative.\n*   There are likely subtleties and exceptions to these rules that I haven't identified.\n*   The invented language could have complex grammatical structures that require more examples to decipher.\n* The translation might not be 100% accurate due to the limited information.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4311,
+      "completion_tokens": 2031,
+      "total_tokens": 6342,
+      "cost": 0.0005202,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005202,
+        "upstream_inference_prompt_cost": 0.00021555,
+        "upstream_inference_completions_cost": 0.00030465
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

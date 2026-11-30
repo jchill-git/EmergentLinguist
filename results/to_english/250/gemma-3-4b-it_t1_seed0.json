@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 1,
+  "seed": 0,
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1256,
+    "completion_tokens": 1072,
+    "total_tokens": 2328,
+    "cost": 0.00017,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00017,
+      "upstream_inference_prompt_cost": 6.28e-05,
+      "upstream_inference_completions_cost": 0.0001072
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00017,
+  "seconds": 27.0,
+  "date": "2026-11-27 13:54:32",
+  "reply": "Okay, let's break down this invented language and translate the final sentences.\n\n**Language Rules (Based on the Parallel Text)**\n\nHere\u2019s a breakdown of the rules we can deduce from the parallel text:\n\n*   **Word Order:** Primarily Subject-Object-Verb (SOV), but with flexibility, especially for emphasis. Adjectives generally precede the nouns they modify.\n*   **Case Markers:** The language uses suffixes to indicate grammatical cases. This is crucial for understanding relationships between words.  We can identify:\n    *   `-qo`:  Genitive case (possessive).  \u201cAnnaqo\u201d means \u201cof Anna\u201d or \u201cAnna\u2019s\u201d.\n    *   `-mi`:  Nominative case (subject). \u201cAnnazh\u201d is Anna.\n    *   `-tik`:  Accusative case (direct object).\n    *   `-o`: Dative case (indirect object).  \u201cTaralo\u201d is the dative form of \u201ctaral\u201d (a name or word).\n*   **Verb Conjugation:** We don\u2019t see explicit verb conjugation based on tense, but context and accompanying words (like \u201cril\u201d \u2013 day) provide clues about time. The ending \"-mi\" at the end of some verbs seems to indicate present or habitual action.\n*   **Particles:** Several particles play important roles:\n    *   \u201cIt\u201d \u2013 Used frequently as a general \u201cit\u201d or \u201cthis\u201d. Often acts as a demonstrative pronoun.\n    *   \u201cSor\u201d \u2013 Means \u201cand.\u201d  It\u2019s a very common connector.\n    *   \"Ris\" - Means \u201cone\u201d or \u201ca\u201d (specifically referring to a person or thing).\n*   **Nouns:** Nouns generally don\u2019t change form, but case markers are essential.  The word \"bemen\" appears to be a fundamental word related to woman/womanhood.\n*   **Vocabulary:** The vocabulary is relatively limited and seems based on common concepts (river, road, sun, king, etc.).\n\n**Translations of the Final Sentences**\n\nHere are the translations of the final sentences, based on our analysis of the language:\n\n1.  **Rommo demmiqo kesar.**  (King of the house) - *The king resides in the house.*\n\n2.  **Soos yosmo oalon telmiqo laro rapo?** (How does the man find the road?) - *How does the man find the road?*\n\n3.  **It avonoqo lalnaqo bhunanruk.** (Of her, the letter found) - *The letter was found by her.*\n\n4.  **Lolmo zanaerg itqo wiknamoph rar.** (The letter knew the one that spoke) \u2013 *The letter spoke to him.*\n\n5.  **Yosmo foyemoqo fus.** (Of the man, the letter) - *The man's letter.*\n\n6.  **Rommo tismo nis lukzh oadek rurdi.** (The house is not a river of the dark water.) - *The house is not a dark, flowing river.*\n\n7.  **Semmico dem kelmizh tik.** (The king\u2019s place is good.) \u2013 *The king\u2019s place is good.*\n\n8.  **Foyemo nis rurdi bemenmi nuna ialulos tik.** (A simple road, woman, she found) - *She found a simple road.*\n\n9.  **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.** (The learning of stories was in the family, and he learned.) - *The family\u2019s stories were taught, and he learned them.*\n\n10. **Adosik lulqo ren, kal it lalnamoqo ren.** (Written by her, she had her friend) - *She had her friend, written by her.*\n\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.** (At the end of the sixth day, he reached the town.) \u2013 *On the sixth day, he reached the town.*\n\n12. **It vus it rikim oamis tik ril.** (That key was used to find him) \u2013 *The key was used to find him.*\n\n13. **Fak kir ialulos tik, kal vus bukami tik kas.** (The old one was found, but the key was not given) \u2013 *The old one was found, but the key was not given.*\n\n14. **Ris telmiko nidurimoqo laro rapo.** (One meadow, she wanted) - *She wanted a meadow.*\n\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.** (The man traveled to find him, and he saw the path.) \u2013 *The man traveled to find him, and he saw the path.*\n\n\n\nDo you want me to elaborate on any of these rules or translations, or perhaps create more sentences for you to translate?",
+  "response": {
+    "id": "gen-1795812846-IrGHnPeJtRiuWR1qV5wK",
+    "object": "chat.completion",
+    "created": 1795812846,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let's break down this invented language and translate the final sentences.\n\n**Language Rules (Based on the Parallel Text)**\n\nHere\u2019s a breakdown of the rules we can deduce from the parallel text:\n\n*   **Word Order:** Primarily Subject-Object-Verb (SOV), but with flexibility, especially for emphasis. Adjectives generally precede the nouns they modify.\n*   **Case Markers:** The language uses suffixes to indicate grammatical cases. This is crucial for understanding relationships between words.  We can identify:\n    *   `-qo`:  Genitive case (possessive).  \u201cAnnaqo\u201d means \u201cof Anna\u201d or \u201cAnna\u2019s\u201d.\n    *   `-mi`:  Nominative case (subject). \u201cAnnazh\u201d is Anna.\n    *   `-tik`:  Accusative case (direct object).\n    *   `-o`: Dative case (indirect object).  \u201cTaralo\u201d is the dative form of \u201ctaral\u201d (a name or word).\n*   **Verb Conjugation:** We don\u2019t see explicit verb conjugation based on tense, but context and accompanying words (like \u201cril\u201d \u2013 day) provide clues about time. The ending \"-mi\" at the end of some verbs seems to indicate present or habitual action.\n*   **Particles:** Several particles play important roles:\n    *   \u201cIt\u201d \u2013 Used frequently as a general \u201cit\u201d or \u201cthis\u201d. Often acts as a demonstrative pronoun.\n    *   \u201cSor\u201d \u2013 Means \u201cand.\u201d  It\u2019s a very common connector.\n    *   \"Ris\" - Means \u201cone\u201d or \u201ca\u201d (specifically referring to a person or thing).\n*   **Nouns:** Nouns generally don\u2019t change form, but case markers are essential.  The word \"bemen\" appears to be a fundamental word related to woman/womanhood.\n*   **Vocabulary:** The vocabulary is relatively limited and seems based on common concepts (river, road, sun, king, etc.).\n\n**Translations of the Final Sentences**\n\nHere are the translations of the final sentences, based on our analysis of the language:\n\n1.  **Rommo demmiqo kesar.**  (King of the house) - *The king resides in the house.*\n\n2.  **Soos yosmo oalon telmiqo laro rapo?** (How does the man find the road?) - *How does the man find the road?*\n\n3.  **It avonoqo lalnaqo bhunanruk.** (Of her, the letter found) - *The letter was found by her.*\n\n4.  **Lolmo zanaerg itqo wiknamoph rar.** (The letter knew the one that spoke) \u2013 *The letter spoke to him.*\n\n5.  **Yosmo foyemoqo fus.** (Of the man, the letter) - *The man's letter.*\n\n6.  **Rommo tismo nis lukzh oadek rurdi.** (The house is not a river of the dark water.) - *The house is not a dark, flowing river.*\n\n7.  **Semmico dem kelmizh tik.** (The king\u2019s place is good.) \u2013 *The king\u2019s place is good.*\n\n8.  **Foyemo nis rurdi bemenmi nuna ialulos tik.** (A simple road, woman, she found) - *She found a simple road.*\n\n9.  **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.** (The learning of stories was in the family, and he learned.) - *The family\u2019s stories were taught, and he learned them.*\n\n10. **Adosik lulqo ren, kal it lalnamoqo ren.** (Written by her, she had her friend) - *She had her friend, written by her.*\n\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.** (At the end of the sixth day, he reached the town.) \u2013 *On the sixth day, he reached the town.*\n\n12. **It vus it rikim oamis tik ril.** (That key was used to find him) \u2013 *The key was used to find him.*\n\n13. **Fak kir ialulos tik, kal vus bukami tik kas.** (The old one was found, but the key was not given) \u2013 *The old one was found, but the key was not given.*\n\n14. **Ris telmiko nidurimoqo laro rapo.** (One meadow, she wanted) - *She wanted a meadow.*\n\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.** (The man traveled to find him, and he saw the path.) \u2013 *The man traveled to find him, and he saw the path.*\n\n\n\nDo you want me to elaborate on any of these rules or translations, or perhaps create more sentences for you to translate?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1256,
+      "completion_tokens": 1072,
+      "total_tokens": 2328,
+      "cost": 0.00017,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017,
+        "upstream_inference_prompt_cost": 6.28e-05,
+        "upstream_inference_completions_cost": 0.0001072
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

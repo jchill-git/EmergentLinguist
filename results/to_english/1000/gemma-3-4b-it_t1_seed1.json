@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 1,
+  "seed": 1,
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4497,
+    "completion_tokens": 2125,
+    "total_tokens": 6622,
+    "cost": 0.00043735,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00043735,
+      "upstream_inference_prompt_cost": 0.00022485,
+      "upstream_inference_completions_cost": 0.0002125
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00043735,
+  "seconds": 40.2,
+  "date": "2026-11-27 13:56:56",
+  "reply": "Okay, let's break down this fascinating invented language and then tackle the translations.\n\n**Language Rules (Based on the Text):**\n\n1.  **Word Order:** Generally Subject-Verb-Object (SVO), but with flexibility. There\u2019s a tendency to place modifiers (adjectives, adverbs) *before* the nouns they describe.\n\n2.  **Suffixes & Prefixes:**  The language uses suffixes heavily to indicate grammatical function (case, tense, plurality). Prefixes are less common but exist (e.g., \u201cxearommo\u201d \u2013 \u201ceach\u201d).\n\n3.  **Verbs:**  Verb conjugation seems minimal. The tense is likely indicated through context or adverbs.\n\n4.  **Noun Cases:**  The texts seem to imply some kind of case marking on nouns, probably indicated by suffixes. \u201cTelmico\u201d (of the mountain) clearly indicates possession or location. \u201cLouise\u201d (a girl) is likely the subject, and \u201ctik\u201d is used as a general indefinite marker.\n\n5.  **\"tik\" - A Universal Marker:** The word \u201ctik\u201d appears frequently and seems to function like \u201ca,\u201d \u201can,\u201d or \u201cthe\u201d \u2013 a definite article and also to mark indefinite nouns.\n\n6.  **Descriptive Adjectives:** Adjectives follow the nouns they modify (e.g., \u201csor avono ianen tik\u201d - \"her father was a woodsman\").\n\n7.  **\u201cSor\u201d - Connective:** \"Sor\" functions similarly to \u201cand\u201d or \u201cthen.\u201d\n\n8.  **\u201cRo\u201d - Question Marker:**  \u201cRo\u201d (e.g., \u201ctismo rohon ritsa?\u201d) indicates a question.\n\n9.  **\u201cRil\u201d - Said:** \u201cRil\u201d signifies the action of speaking.\n\n10. **Use of \u201cVus\u201d - One:** Often \u201cvus\u201d seems to be used to refer to a single person or entity (e.g., \"Louise\" is \u201cvus Louise\").\n\n\n**Translations of the Sentences:**\n\n1.  Tismo oamis dokmozh tik. \u2013 The river was old.\n\n2.  Maria xearakgamoph tasmiqo palan. \u2013 Maria taught the song of the village.\n\n3.  Soos tismo oapilfor tik? \u2013 Is the river deep?\n\n4.  Nowarlami zanaerg avonoqo yuwi. \u2013 Her father was a woodsman.\n\n5.  Louise bekmoqo tasqo bhutusbon. \u2013 Louise gave the song to the people.\n\n6.  Semmi zanaerg xeawormiph kidoryamoqo kosi. \u2013 The people played music by the river.\n\n7.  Rommo yuwimiqo puros. \u2013  Summer burned the hills.\n\n8.  Lukmozh rurdi hityami ianalno tik. \u2013 Some say that a witch lives on the mountain.\n\n9.  Vur ver yosmo semmico nuna tik. \u2013 I know that the king was a friend.\n\n10. Vusnamle hitya ialulos tik. \u2013 We are the oldest in the village.\n\n11. Bekmo telmizh rurdi. \u2013 The dwarf took the river.\n\n12. It rakgamo oatakamigis tik. \u2013 He was small.\n\n13. Wakmo oaseki oafel tik. \u2013 The field grew.\n\n14. Birmi iatakareme ialanhil tik. \u2013 The road went into the forest.\n\n15. Dokmo oatakalale oamis tik. \u2013 She gave the road to her father.\n\n16. Fak verit oalupo tik. \u2013 She looked at the butterfly.\n\n17. Vus semmico tasmi tik. \u2013 That is the song.\n\n18. Ris deniklummoqo oalon lotse rapo. \u2013 One cannot trust the words of the woodsman.\n\n19. Ris nunaqo ialulos balhe yal kas. \u2013 One will go to the top and speak with the dwarf.\n\n20. Soos tismo fak gemlazh yipok tik? \u2013 Is the river held in this mine?\n\n21. Bekmo tekto yal kas. \u2013 It is old.\n\n22. It oadek tik, sor atul dolamfik oalon rosbi tik. \u2013 He was small, and his face was like old marble.\n\n23. \" It fak hitya vesbelik tik? \" ril. \u2013 \"Who is this girl?\" he said.\n\n24. Soos tismo vur tismo nis lukmo ko [Aoke] tik. \u2013 Does she come for the river?\n\n25. \u201c It vur tismo nis lukmo ko [Aoke], tik, \" ril. \u2013 \"I am Louise, from the village near the river,\" she said.\n\n26. \u201c Xearommo oageslan tik, sor retmelmo oanen tik. \u201c \u2013 The farmers are weak, and the fish are dead.\n\n27. Soos tismo fak gemlazh yipok tik? \u2013 Is the river held in this mine?\n\n28. \u201c Bekmo It tik, \u201c ril. \u2013 \"It is,\" said the dwarf.\n\n29. \u201c Vur semmico nuna tik. \u201c \u2013 \u201cI was the king\u2019s friend.\n\n30. Liyimoco xeawormi xearigu iazombos vem, tismo winhak kisluqo tusbon, sor semmi tismoph vir. \u2013 For many years, the people of the valley played music by the river, and the king came to the river.\n\n31. Semmi kek rohon, sor kislumi nihi. \u2013 Then the king died, and the music stopped.\n\n32. Xeawormi puvil itqo balhe ren. \u2013 Now the people have forgotten him.\n\n33. Konikbol xeatak fak mutqo zana, sor it viwa tik ritsa konumsen tasmi mos tik. \u2013 This rock was made by these hands, and it will be there until the song is given.\n\n34. Louise kolipi kunki har yal kas. \u2013 Louise did not speak at once.\n\n35. Axeatak oamis tik, sor akam oadek tik. \u2013 Her hands were cold, and her voice was small.\n\n36. It kek bekmoco tulzh bul, sor it oanalno tik kas. \u2013 Then she looked at the dwarf\u2019s face, and she was not shy.\n\n37. It abonlaqo fus sor tasmiqo ialon akamqo bhumos. \u2013 She opened her mouth and gave the old song her voice.\n\n38. Xeakirmi gemlamoph pekfa rosbi rar. \u2013 The words went into the mine like a light.\n\n39. Bekmo tekto yal kas. \u2013 The rock did not move.\n\n40. Axeayisso oabisa tik, sor it atulph atakqo dil. \u2013 His eyes were full, and he took his hand to his face.\n\n41. Gatal tasmi barda tik, it vus tasmi tik ril, \". \u2013 When the song was finished, he said, \"That is the song.\n\n42. Vus semmico tasmi tik. \u2013 That is the one that the king liked.\n\n43. It tabo oafel vem har yal kas. \u2013 For a long time he did not speak.\n\n44. It kek girke sor atakqo tesim. \u2013 Then he rose and raised his hand.\n\n45. Mubirsomi iamis tik. \u2013 The rock fell.\n\n46. Gemlamo oapilfor tik, sor itzh gorosmi iamis tik. \u2013 An old mine was in the side of the mountain, and from it came the voice of the river, deep and high.\n\n47. Louise saku rar. \u2013 Louise went in.\n\n48. Bek gemlamoco zasosolmizh, peditico yuwizh tik. \u2013 In the middle of the mine, a dwarf was on a chair of iron.\n\n49. Mutmi yeski. \u2013 The great rock was before him.\n\n50. Xearommo itzh bul. \u2013 The dwarf looked at her.\n\n51. It oadek tik, sor atul dolamfik oalon rosbi tik. \u2013 He was small, and his face was like old marble.\n\n52. \" It fak hitya vesbelik tik? \" ril. \u2013 \"Who is this girl?\" he said.\n\n53. Soos tismo vur tismo nis lukmo ko [Aoke] tik. \u2013 Does she come for the river?\n\n54. \u201c It vur tismo nis lukmo ko [Aoke], tik, \" ril. \u2013 \"I am Louise, from the village near the river,\" she said.\n\n55. \u201c Xearommo oageslan tik, sor retmelmo oanen tik. \u201c \u2013 The farmers are weak, and the fish are dead.\n\n56.  It tismo zh bul. \u2013  The river spoke\n\n57.  Vusnamle oalupo verit lukmo nis. \u2013 We are the old ones who watch the river.\n\n58.  Soos fak lukmoph datmi tik? \u2013  Is it a guide?\n\n59.  It hak laltenmiqo muriks tik \u2013 The mountain is the old road.\n\n60.  Bekmo oalon tik, sor it yos oalulos tik, kal it oabawa tik kas \u2013 The dwarf was old, he was a good man, but he was not well.\n\n**Note:** I\u2019ve added bracketed [Aoke] to the words where the language was unclear.  The language is deliberately constructed, so some interpretation may be involved.  Let me know if you'd like me to elaborate on any of these points!",
+  "response": {
+    "id": "gen-1795812976-RWYikmJQwo6kQzUjIHAl",
+    "object": "chat.completion",
+    "created": 1795812976,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let's break down this fascinating invented language and then tackle the translations.\n\n**Language Rules (Based on the Text):**\n\n1.  **Word Order:** Generally Subject-Verb-Object (SVO), but with flexibility. There\u2019s a tendency to place modifiers (adjectives, adverbs) *before* the nouns they describe.\n\n2.  **Suffixes & Prefixes:**  The language uses suffixes heavily to indicate grammatical function (case, tense, plurality). Prefixes are less common but exist (e.g., \u201cxearommo\u201d \u2013 \u201ceach\u201d).\n\n3.  **Verbs:**  Verb conjugation seems minimal. The tense is likely indicated through context or adverbs.\n\n4.  **Noun Cases:**  The texts seem to imply some kind of case marking on nouns, probably indicated by suffixes. \u201cTelmico\u201d (of the mountain) clearly indicates possession or location. \u201cLouise\u201d (a girl) is likely the subject, and \u201ctik\u201d is used as a general indefinite marker.\n\n5.  **\"tik\" - A Universal Marker:** The word \u201ctik\u201d appears frequently and seems to function like \u201ca,\u201d \u201can,\u201d or \u201cthe\u201d \u2013 a definite article and also to mark indefinite nouns.\n\n6.  **Descriptive Adjectives:** Adjectives follow the nouns they modify (e.g., \u201csor avono ianen tik\u201d - \"her father was a woodsman\").\n\n7.  **\u201cSor\u201d - Connective:** \"Sor\" functions similarly to \u201cand\u201d or \u201cthen.\u201d\n\n8.  **\u201cRo\u201d - Question Marker:**  \u201cRo\u201d (e.g., \u201ctismo rohon ritsa?\u201d) indicates a question.\n\n9.  **\u201cRil\u201d - Said:** \u201cRil\u201d signifies the action of speaking.\n\n10. **Use of \u201cVus\u201d - One:** Often \u201cvus\u201d seems to be used to refer to a single person or entity (e.g., \"Louise\" is \u201cvus Louise\").\n\n\n**Translations of the Sentences:**\n\n1.  Tismo oamis dokmozh tik. \u2013 The river was old.\n\n2.  Maria xearakgamoph tasmiqo palan. \u2013 Maria taught the song of the village.\n\n3.  Soos tismo oapilfor tik? \u2013 Is the river deep?\n\n4.  Nowarlami zanaerg avonoqo yuwi. \u2013 Her father was a woodsman.\n\n5.  Louise bekmoqo tasqo bhutusbon. \u2013 Louise gave the song to the people.\n\n6.  Semmi zanaerg xeawormiph kidoryamoqo kosi. \u2013 The people played music by the river.\n\n7.  Rommo yuwimiqo puros. \u2013  Summer burned the hills.\n\n8.  Lukmozh rurdi hityami ianalno tik. \u2013 Some say that a witch lives on the mountain.\n\n9.  Vur ver yosmo semmico nuna tik. \u2013 I know that the king was a friend.\n\n10. Vusnamle hitya ialulos tik. \u2013 We are the oldest in the village.\n\n11. Bekmo telmizh rurdi. \u2013 The dwarf took the river.\n\n12. It rakgamo oatakamigis tik. \u2013 He was small.\n\n13. Wakmo oaseki oafel tik. \u2013 The field grew.\n\n14. Birmi iatakareme ialanhil tik. \u2013 The road went into the forest.\n\n15. Dokmo oatakalale oamis tik. \u2013 She gave the road to her father.\n\n16. Fak verit oalupo tik. \u2013 She looked at the butterfly.\n\n17. Vus semmico tasmi tik. \u2013 That is the song.\n\n18. Ris deniklummoqo oalon lotse rapo. \u2013 One cannot trust the words of the woodsman.\n\n19. Ris nunaqo ialulos balhe yal kas. \u2013 One will go to the top and speak with the dwarf.\n\n20. Soos tismo fak gemlazh yipok tik? \u2013 Is the river held in this mine?\n\n21. Bekmo tekto yal kas. \u2013 It is old.\n\n22. It oadek tik, sor atul dolamfik oalon rosbi tik. \u2013 He was small, and his face was like old marble.\n\n23. \" It fak hitya vesbelik tik? \" ril. \u2013 \"Who is this girl?\" he said.\n\n24. Soos tismo vur tismo nis lukmo ko [Aoke] tik. \u2013 Does she come for the river?\n\n25. \u201c It vur tismo nis lukmo ko [Aoke], tik, \" ril. \u2013 \"I am Louise, from the village near the river,\" she said.\n\n26. \u201c Xearommo oageslan tik, sor retmelmo oanen tik. \u201c \u2013 The farmers are weak, and the fish are dead.\n\n27. Soos tismo fak gemlazh yipok tik? \u2013 Is the river held in this mine?\n\n28. \u201c Bekmo It tik, \u201c ril. \u2013 \"It is,\" said the dwarf.\n\n29. \u201c Vur semmico nuna tik. \u201c \u2013 \u201cI was the king\u2019s friend.\n\n30. Liyimoco xeawormi xearigu iazombos vem, tismo winhak kisluqo tusbon, sor semmi tismoph vir. \u2013 For many years, the people of the valley played music by the river, and the king came to the river.\n\n31. Semmi kek rohon, sor kislumi nihi. \u2013 Then the king died, and the music stopped.\n\n32. Xeawormi puvil itqo balhe ren. \u2013 Now the people have forgotten him.\n\n33. Konikbol xeatak fak mutqo zana, sor it viwa tik ritsa konumsen tasmi mos tik. \u2013 This rock was made by these hands, and it will be there until the song is given.\n\n34. Louise kolipi kunki har yal kas. \u2013 Louise did not speak at once.\n\n35. Axeatak oamis tik, sor akam oadek tik. \u2013 Her hands were cold, and her voice was small.\n\n36. It kek bekmoco tulzh bul, sor it oanalno tik kas. \u2013 Then she looked at the dwarf\u2019s face, and she was not shy.\n\n37. It abonlaqo fus sor tasmiqo ialon akamqo bhumos. \u2013 She opened her mouth and gave the old song her voice.\n\n38. Xeakirmi gemlamoph pekfa rosbi rar. \u2013 The words went into the mine like a light.\n\n39. Bekmo tekto yal kas. \u2013 The rock did not move.\n\n40. Axeayisso oabisa tik, sor it atulph atakqo dil. \u2013 His eyes were full, and he took his hand to his face.\n\n41. Gatal tasmi barda tik, it vus tasmi tik ril, \". \u2013 When the song was finished, he said, \"That is the song.\n\n42. Vus semmico tasmi tik. \u2013 That is the one that the king liked.\n\n43. It tabo oafel vem har yal kas. \u2013 For a long time he did not speak.\n\n44. It kek girke sor atakqo tesim. \u2013 Then he rose and raised his hand.\n\n45. Mubirsomi iamis tik. \u2013 The rock fell.\n\n46. Gemlamo oapilfor tik, sor itzh gorosmi iamis tik. \u2013 An old mine was in the side of the mountain, and from it came the voice of the river, deep and high.\n\n47. Louise saku rar. \u2013 Louise went in.\n\n48. Bek gemlamoco zasosolmizh, peditico yuwizh tik. \u2013 In the middle of the mine, a dwarf was on a chair of iron.\n\n49. Mutmi yeski. \u2013 The great rock was before him.\n\n50. Xearommo itzh bul. \u2013 The dwarf looked at her.\n\n51. It oadek tik, sor atul dolamfik oalon rosbi tik. \u2013 He was small, and his face was like old marble.\n\n52. \" It fak hitya vesbelik tik? \" ril. \u2013 \"Who is this girl?\" he said.\n\n53. Soos tismo vur tismo nis lukmo ko [Aoke] tik. \u2013 Does she come for the river?\n\n54. \u201c It vur tismo nis lukmo ko [Aoke], tik, \" ril. \u2013 \"I am Louise, from the village near the river,\" she said.\n\n55. \u201c Xearommo oageslan tik, sor retmelmo oanen tik. \u201c \u2013 The farmers are weak, and the fish are dead.\n\n56.  It tismo zh bul. \u2013  The river spoke\n\n57.  Vusnamle oalupo verit lukmo nis. \u2013 We are the old ones who watch the river.\n\n58.  Soos fak lukmoph datmi tik? \u2013  Is it a guide?\n\n59.  It hak laltenmiqo muriks tik \u2013 The mountain is the old road.\n\n60.  Bekmo oalon tik, sor it yos oalulos tik, kal it oabawa tik kas \u2013 The dwarf was old, he was a good man, but he was not well.\n\n**Note:** I\u2019ve added bracketed [Aoke] to the words where the language was unclear.  The language is deliberately constructed, so some interpretation may be involved.  Let me know if you'd like me to elaborate on any of these points!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4497,
+      "completion_tokens": 2125,
+      "total_tokens": 6622,
+      "cost": 0.00043735,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00043735,
+        "upstream_inference_prompt_cost": 0.00022485,
+        "upstream_inference_completions_cost": 0.0002125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

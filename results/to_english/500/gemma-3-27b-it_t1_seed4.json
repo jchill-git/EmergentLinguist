@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 4,
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2326,
+    "completion_tokens": 720,
+    "total_tokens": 3046,
+    "cost": 0.00030128,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00030128,
+      "upstream_inference_prompt_cost": 0.00018608,
+      "upstream_inference_completions_cost": 0.0001152
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00030128,
+  "seconds": 23.7,
+  "date": "2026-11-27 13:56:13",
+  "reply": "## Translations of the Invented Sentences:\n\n1.  In the spring, her father gave her a cup of tea.\n2.  He wrote her a letter.\n3.  An old woman opened the box.\n4.  Is the church near the valley?\n5.  Is the river long?\n6.  The wizard could not fly.\n7.  A good man raised his hand.\n8.  He burned the letter.\n9.  The church was near the island of an old woman.\n10.  Many people flew over a place.\n11.  This is a good thing.\n12.  That place is known to be good.\n13.  Some hills are high near the valley.\n14.  One could not find an inn on the sixth day.\n15.  She left the house on the third day.\n16.  On the third day, they came to an inn.\n17.  In the spring, a man was near.\n18.  He was the wizard.\n19.  The falcon\u2019s wings were burned.\n20.  On the fourth morning, she gave the tea.\n21.  A small island.\n22.  People and unicorns were seen.\n23.  Now it is well, I hope.\n24.  The key to the box is in her hand.\n25.  Her voice was shy, but she spoke of the fields.\n26.  When he came, she knew the small bird.\n27.  After the fire in the summer, she left and followed.\n28.  The key to the house is in her hand.\n29.  Each morning, the falcon flew high.\n30.  Look at the spring.\n\n## Rules of the Language (Observations):\n\nHere's what I've gleaned about the invented language:\n\n*   **Word Order:** Relatively flexible, but leans towards Subject-Object-Verb (SOV). Adjectives tend to come *before* the nouns they modify. Postpositions appear to be common (e.g. cases like \u201cof\u201d at the end of a phrase).\n*   **Suffixes:** Heavy use of suffixes to modify words, indicating case, tense, or relationship.  Examples: `mo`, `qo`, `zh`, `mi`, `ko`, `so` appear frequently.\n*   **Pronouns:** Not always explicit.  Context often dictates who \"it\" (likely a gender-neutral pronoun) refers to.\n*   **Verbs:** Verb tense and aspect are often indicated by suffixes rather than separate auxiliary verbs.\n*   **Nouns:** Appear to be influenced by suffixes related to case or function.\n*   **Questions:**  Questions are signaled by a word like \u201cSoos\u201d at the beginning of the sentence.\n*   **Prepositions:** Replaced with Postpositions (after the noun)\n*   **Numbers:** \u201cRukmi\u201d and \u201cBirmico\u201d are likely used for numbering/calendar.\n*   **Compound Words:** Words are often combined; The nuances may be lost in translation.\n\n\n\nIt is likely more complex and nuance would be revealed upon studying a longer text. There's clearly a grammatical structure, but it's different enough from English to make precise translation challenging.",
+  "response": {
+    "id": "gen-1795812950-TGOiowsH07WwDbBCFFLC",
+    "object": "chat.completion",
+    "created": 1795812950,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## Translations of the Invented Sentences:\n\n1.  In the spring, her father gave her a cup of tea.\n2.  He wrote her a letter.\n3.  An old woman opened the box.\n4.  Is the church near the valley?\n5.  Is the river long?\n6.  The wizard could not fly.\n7.  A good man raised his hand.\n8.  He burned the letter.\n9.  The church was near the island of an old woman.\n10.  Many people flew over a place.\n11.  This is a good thing.\n12.  That place is known to be good.\n13.  Some hills are high near the valley.\n14.  One could not find an inn on the sixth day.\n15.  She left the house on the third day.\n16.  On the third day, they came to an inn.\n17.  In the spring, a man was near.\n18.  He was the wizard.\n19.  The falcon\u2019s wings were burned.\n20.  On the fourth morning, she gave the tea.\n21.  A small island.\n22.  People and unicorns were seen.\n23.  Now it is well, I hope.\n24.  The key to the box is in her hand.\n25.  Her voice was shy, but she spoke of the fields.\n26.  When he came, she knew the small bird.\n27.  After the fire in the summer, she left and followed.\n28.  The key to the house is in her hand.\n29.  Each morning, the falcon flew high.\n30.  Look at the spring.\n\n## Rules of the Language (Observations):\n\nHere's what I've gleaned about the invented language:\n\n*   **Word Order:** Relatively flexible, but leans towards Subject-Object-Verb (SOV). Adjectives tend to come *before* the nouns they modify. Postpositions appear to be common (e.g. cases like \u201cof\u201d at the end of a phrase).\n*   **Suffixes:** Heavy use of suffixes to modify words, indicating case, tense, or relationship.  Examples: `mo`, `qo`, `zh`, `mi`, `ko`, `so` appear frequently.\n*   **Pronouns:** Not always explicit.  Context often dictates who \"it\" (likely a gender-neutral pronoun) refers to.\n*   **Verbs:** Verb tense and aspect are often indicated by suffixes rather than separate auxiliary verbs.\n*   **Nouns:** Appear to be influenced by suffixes related to case or function.\n*   **Questions:**  Questions are signaled by a word like \u201cSoos\u201d at the beginning of the sentence.\n*   **Prepositions:** Replaced with Postpositions (after the noun)\n*   **Numbers:** \u201cRukmi\u201d and \u201cBirmico\u201d are likely used for numbering/calendar.\n*   **Compound Words:** Words are often combined; The nuances may be lost in translation.\n\n\n\nIt is likely more complex and nuance would be revealed upon studying a longer text. There's clearly a grammatical structure, but it's different enough from English to make precise translation challenging.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2326,
+      "completion_tokens": 720,
+      "total_tokens": 3046,
+      "cost": 0.00030128,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030128,
+        "upstream_inference_prompt_cost": 0.00018608,
+        "upstream_inference_completions_cost": 0.0001152
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

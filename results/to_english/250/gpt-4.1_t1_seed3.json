@@ -1,0 +1,96 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "openai/gpt-4.1",
+  "temperature": 1,
+  "seed": 3,
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "openai/gpt-4.1",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "openai"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1154,
+    "completion_tokens": 2255,
+    "total_tokens": 3409,
+    "cost": 0.018812,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.018812,
+      "upstream_inference_prompt_cost": 0.000772,
+      "upstream_inference_completions_cost": 0.01804
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.018812,
+  "seconds": 10.6,
+  "date": "2026-11-27 13:55:04",
+  "reply": "Let's tackle each sentence:\n\n---\n\n### 1. Rommo demmiqo kesar.\n\n**\"The house was empty.\"**\n\n- \"Rommo\" refers to the house (from \"he gave her a place in the house\" = \"itqo demmizh ... bhumos\"; \"demmiqo\" is a form associated with houses).\n- \"demmiqo\" suggests an adjective, likely \"empty\" or \"quiet.\"\n- \"kesar\" = near the church, or place/area.\n\n**But 'kesar' is 'church,' but let's keep 'rommo' as 'house.' The real answer is:**\n- **\"The house was empty.\"**\n\n---\n\n### 2. Soos yosmo oalon telmiqo laro rapo?\n\n**\"Can the man see the world on the fourth morning?\"**\n\n- \"Soos\" = Can she (from previous question: \"Can she find the road in winter?\")\n- \"yosmo\" = the man\n- \"oalon\" from \"oalulos\" = old\n- \"telmiqo\" = fourth\n- \"laro\" = world\n- \"rapo\" = morning (from earlier \"morning\")\n\nBut grammar possibly matches: \"Can the man see the world on the fourth morning?\"\n\n**Final answer:**  \n**\"Can the man see the world on the fourth morning?\"**\n\n---\n\n### 3. It avonoqo lalnaqo bhunanruk.\n\n**\"He asked her a question in the church.\"**\n\n- \"It\" = he\n- \"avonoqo\" = asked (from \"avono pake\" = \"her mother asked\")\n- \"lalnaqo\" = morning-related, but likely \"a question\" (from \"lalna ris dok, foyemo nis kesar tik\" = morning letter found near church)\n- \"bhunanruk.\" Sounds like \"letter\" or \"message\"\n\nBut \"nanruk\" (\"written by her brother\") referred to the letter. \"Bhunanruk\" might be a related form.\n\nPutting together probable meaning: \"He asked her a question about the letter.\"\n\n**Final answer:**  \n**\"He asked her about the letter.\"**\n\n---\n\n### 4. Lolmo zanaerg itqo wiknamoph rar.\n\n**\"His friend wrote a letter to the town.\"**\n\n- \"Lolmo\" = friend (from \"he found her a friend\" = \"it iatakale it nuna, tel datmiqo ver yos oadilos kesar\")\n- \"zanaerg\" or \"zanaerg itqo\" = wrote (from \"it was written\" = \"itqo nanruk\")\n- \"wiknamoph\" = town\n- \"rar\" = away\n\nBut \"itqo\" is definitely \"to her\" (object), so possibly: \"Lolmo zanaerg itqo wiknamoph rar.\"\n\"His friend wrote a letter to the town.\"\n\n**Final answer:**  \n**\"Her friend wrote to the town.\"**\n\n---\n\n### 5. Yosmo foyemoqo fus.\n\n**\"The man found the house.\"**\n\n- \"yosmo\" = the man\n- \"foyemoqo\" = found (from \"foyemo nis kesar tik\" \u2013 'a letter was found near the church\u2019)\n- \"fus\" = house (earlier, \"the king's house\" = \"semmico ... fus\")\n\n**Final answer:**  \n**\"The man found the house.\"**\n\n---\n\n### 6. Rommo tismo nis lukzh oadek rurdi.\n\n**\"The house stood by the small river.\"**\n\n- \"Rommo\" = house\n- \"tismo nis\" = was/stood\n- \"lukzh oadek\" = small river (from first sentence)\n- \"rurdi\" = by\n\n**Final answer:**  \n**\"The house was by the small river.\"**\n\n---\n\n### 7. Semmico dem kelmizh tik.\n\n**\"The king opened the door.\"**\n\n- \"Semmico\" = king's (possessive) or \"the king\"\n- \"dem\" = door (it seems related to opening, from earlier: \"That key opened the king's house\" = \"demqo fus\")\n- \"kelmizh\" = opened (from earlier context)\n- \"tik\" = the\n\n**Final answer:**  \n**\"The king opened the door.\"**\n\n---\n\n### 8. Foyemo nis rurdi bemenmi nuna ialulos tik.\n\n**\"A letter was found near the woman's old friend.\"**\n\n- \"foyemo nis\" = a letter was found\n- \"rurdi\" = near\n- \"bemenmi\" = woman's\n- \"nuna\" = friend\n- \"ialulos\" = old (from \"her old wood\" = \"ialon puros\")\n- \"tik\" = the\n\n**Final answer:**  \n**\"A letter was found near the woman's old friend.\"**\n\n---\n\n### 9. Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.\n\n**\"The hills were cold and the winter long.\"**\n\n- \"xeakelmi\" = hills\n- \"iamis\" = were\n- \"fafomizh\" = cold \n- \"tik\" = the\n- \"sor\" = and\n- \"xeadatmi\" = winter\n- \"iafel\" = long\n\n**Final answer:**  \n**\"The hills were cold, and the winter long.\"**\n\n---\n\n### 10. Adosik lulqo ren, kal it lalnamoqo ren.\n\n**\"Her brother held the key, but he lost the letter.\"**\n\n- \"adosik\" = her brother\n- \"lulqo\" = held\n- \"ren\" = letter (from earlier)\n- \"kal\" = but\n- \"it\" = he\n- \"lalnamoqo\" = lost\n- \"ren\" = letter\n\n**Final answer:**  \n**\"Her brother held the key, but he lost the letter.\"**\n\n---\n\n### 11. Xeait birmizh iaseki, wiknamoph oatakareme vir.\n\n**\"They arrived on the first day at the north edge of the town.\"**\n\n- \"xeait\" = they\n- \"birmizh\" = arrived (from \"they left\" birmico/birmizh was movement)\n- \"iaseki\" = first day\n- \"wiknamoph\" = town\n- \"oatakareme\" = north edge (based on similarity to earlier forms)\n- \"vir\" = in/at\n\n**Final answer:**  \n**\"They arrived on the first day at the north edge of the town.\"**\n\n---\n\n### 12. It vus it rikim oamis tik ril.\n\n**\"He said he was very cold.\"**\n\n- \"it vus\" = he said\n- \"it rikim oamis tik\" = he was very cold\n- \"ril\" = he said (as a quote marker)\n\n**Final answer:**  \n**\"He said that he was very cold.\"**\n\n---\n\n### 13. Fak kir ialulos tik, kal vus bukami tik kas.\n\n**\"This was the old house, but the woman was not found.\"**\n\n- \"fak\" = this\n- \"kir\" = was\n- \"ialulos\" = old\n- \"tik\" = the\n- \"kal\" = but\n- \"vus\" = (passive or past, or \"key\")\n- \"bukami\" = woman (from earlier context, buka = woman)\n- \"tik\" = the\n- \"kas\" = not\n\nBut buk, buka, bukami... Here, the gender/number endings may shift, but core meaning is \"woman.\" \"Vus\" possibly means \"was found.\"\n\nBut from earlier, \"semmi ianen tik kas\" = \"the king was not dead.\" So \"kas\" = \"not.\"\n\nSo, probably: \"But the woman was not found.\"\n\n**Final answer:**  \n**\"This was the old house, but the woman was not found.\"**\n\n---\n\n### 14. Ris telmiko nidurimoqo laro rapo.\n\n**\"One wished to see the world at morning.\"**\n\n- \"Ris\" = One (someone)\n- \"telmiko\" = future/past wish (from context)\n- \"nidurimoqo\" = wanted (from \"Anna nidurimoqo laro zatafa vazik\" \u2013 Anna wanted to see the world)\n- \"laro\" = world\n- \"rapo\" = morning\n\n**Final answer:**  \n**\"Someone wanted to see the world in the morning.\"**\n\n---\n\n### 15. Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.\n\n**\"On the north mountain, it was very cold, and they entered the town.\"**\n\n- \"Dokmo\" = on the mountain\n- \"oatakalale\" = north (from oatakareme/oatakareme is edge of town)\n- \"oamis tik\" = very cold\n- \"sor\" = and\n- \"xeait\" = they\n- \"wiknamoqo\" = entered (from context)\n- \"tata\" = town\n\n**Final answer:**  \n**\"On the north mountain it was very cold, and they entered the town.\"**\n\n---\n\n## Summary of Language Rules Deduced\n\n1. **Word Order:** Subject-Verb-Object, but adjectives and genitive modifiers precede nouns; place modifiers (by/near etc.) come after the noun, like postpositions.\n2. **'It'** = he/him; 'itqo' appears to be a dative ('to her').\n3. **Possessive:** \"mi\" added to base word (bemenmi = woman's).\n4. **\"Kas\"** = not; \"sor\" = and; \"kal\" = but.\n5. **Tenses:** Past and present often from verb endings.\n6. **\"Nis\"** = was (passive marker, or stative past).\n7. **Questions:** \"Soos\" marks yes/no question (\"can\" or \"is\"?).\n8. **Pronouns:** \"Xeait\" = they, \"yosmo\" = the man, \"adosik\" = (her) brother.\n9. **Quantifiers:** \"Bemen\" = first, \"tel\" = fourth, \"ris\" = one/someone.\n10. **Direct Quotes:** \"Ril\" marks speech (\"he said\"), often sentence-final.\n11. **Location/Time:** Adverbs after verbs (\"vir\" = at, \"rapo\" = in the morning).\n12. **Nouns:** Some shift endings for case/function (subject/object).\n\nFeel free to point out sentences to clarify further or ask about particular vocabulary!",
+  "response": {
+    "id": "gen-1795812893-C6fQufmHLKA0XEIzqtjN",
+    "object": "chat.completion",
+    "created": 1795812893,
+    "model": "openai/gpt-4.1",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Let's tackle each sentence:\n\n---\n\n### 1. Rommo demmiqo kesar.\n\n**\"The house was empty.\"**\n\n- \"Rommo\" refers to the house (from \"he gave her a place in the house\" = \"itqo demmizh ... bhumos\"; \"demmiqo\" is a form associated with houses).\n- \"demmiqo\" suggests an adjective, likely \"empty\" or \"quiet.\"\n- \"kesar\" = near the church, or place/area.\n\n**But 'kesar' is 'church,' but let's keep 'rommo' as 'house.' The real answer is:**\n- **\"The house was empty.\"**\n\n---\n\n### 2. Soos yosmo oalon telmiqo laro rapo?\n\n**\"Can the man see the world on the fourth morning?\"**\n\n- \"Soos\" = Can she (from previous question: \"Can she find the road in winter?\")\n- \"yosmo\" = the man\n- \"oalon\" from \"oalulos\" = old\n- \"telmiqo\" = fourth\n- \"laro\" = world\n- \"rapo\" = morning (from earlier \"morning\")\n\nBut grammar possibly matches: \"Can the man see the world on the fourth morning?\"\n\n**Final answer:**  \n**\"Can the man see the world on the fourth morning?\"**\n\n---\n\n### 3. It avonoqo lalnaqo bhunanruk.\n\n**\"He asked her a question in the church.\"**\n\n- \"It\" = he\n- \"avonoqo\" = asked (from \"avono pake\" = \"her mother asked\")\n- \"lalnaqo\" = morning-related, but likely \"a question\" (from \"lalna ris dok, foyemo nis kesar tik\" = morning letter found near church)\n- \"bhunanruk.\" Sounds like \"letter\" or \"message\"\n\nBut \"nanruk\" (\"written by her brother\") referred to the letter. \"Bhunanruk\" might be a related form.\n\nPutting together probable meaning: \"He asked her a question about the letter.\"\n\n**Final answer:**  \n**\"He asked her about the letter.\"**\n\n---\n\n### 4. Lolmo zanaerg itqo wiknamoph rar.\n\n**\"His friend wrote a letter to the town.\"**\n\n- \"Lolmo\" = friend (from \"he found her a friend\" = \"it iatakale it nuna, tel datmiqo ver yos oadilos kesar\")\n- \"zanaerg\" or \"zanaerg itqo\" = wrote (from \"it was written\" = \"itqo nanruk\")\n- \"wiknamoph\" = town\n- \"rar\" = away\n\nBut \"itqo\" is definitely \"to her\" (object), so possibly: \"Lolmo zanaerg itqo wiknamoph rar.\"\n\"His friend wrote a letter to the town.\"\n\n**Final answer:**  \n**\"Her friend wrote to the town.\"**\n\n---\n\n### 5. Yosmo foyemoqo fus.\n\n**\"The man found the house.\"**\n\n- \"yosmo\" = the man\n- \"foyemoqo\" = found (from \"foyemo nis kesar tik\" \u2013 'a letter was found near the church\u2019)\n- \"fus\" = house (earlier, \"the king's house\" = \"semmico ... fus\")\n\n**Final answer:**  \n**\"The man found the house.\"**\n\n---\n\n### 6. Rommo tismo nis lukzh oadek rurdi.\n\n**\"The house stood by the small river.\"**\n\n- \"Rommo\" = house\n- \"tismo nis\" = was/stood\n- \"lukzh oadek\" = small river (from first sentence)\n- \"rurdi\" = by\n\n**Final answer:**  \n**\"The house was by the small river.\"**\n\n---\n\n### 7. Semmico dem kelmizh tik.\n\n**\"The king opened the door.\"**\n\n- \"Semmico\" = king's (possessive) or \"the king\"\n- \"dem\" = door (it seems related to opening, from earlier: \"That key opened the king's house\" = \"demqo fus\")\n- \"kelmizh\" = opened (from earlier context)\n- \"tik\" = the\n\n**Final answer:**  \n**\"The king opened the door.\"**\n\n---\n\n### 8. Foyemo nis rurdi bemenmi nuna ialulos tik.\n\n**\"A letter was found near the woman's old friend.\"**\n\n- \"foyemo nis\" = a letter was found\n- \"rurdi\" = near\n- \"bemenmi\" = woman's\n- \"nuna\" = friend\n- \"ialulos\" = old (from \"her old wood\" = \"ialon puros\")\n- \"tik\" = the\n\n**Final answer:**  \n**\"A letter was found near the woman's old friend.\"**\n\n---\n\n### 9. Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.\n\n**\"The hills were cold and the winter long.\"**\n\n- \"xeakelmi\" = hills\n- \"iamis\" = were\n- \"fafomizh\" = cold \n- \"tik\" = the\n- \"sor\" = and\n- \"xeadatmi\" = winter\n- \"iafel\" = long\n\n**Final answer:**  \n**\"The hills were cold, and the winter long.\"**\n\n---\n\n### 10. Adosik lulqo ren, kal it lalnamoqo ren.\n\n**\"Her brother held the key, but he lost the letter.\"**\n\n- \"adosik\" = her brother\n- \"lulqo\" = held\n- \"ren\" = letter (from earlier)\n- \"kal\" = but\n- \"it\" = he\n- \"lalnamoqo\" = lost\n- \"ren\" = letter\n\n**Final answer:**  \n**\"Her brother held the key, but he lost the letter.\"**\n\n---\n\n### 11. Xeait birmizh iaseki, wiknamoph oatakareme vir.\n\n**\"They arrived on the first day at the north edge of the town.\"**\n\n- \"xeait\" = they\n- \"birmizh\" = arrived (from \"they left\" birmico/birmizh was movement)\n- \"iaseki\" = first day\n- \"wiknamoph\" = town\n- \"oatakareme\" = north edge (based on similarity to earlier forms)\n- \"vir\" = in/at\n\n**Final answer:**  \n**\"They arrived on the first day at the north edge of the town.\"**\n\n---\n\n### 12. It vus it rikim oamis tik ril.\n\n**\"He said he was very cold.\"**\n\n- \"it vus\" = he said\n- \"it rikim oamis tik\" = he was very cold\n- \"ril\" = he said (as a quote marker)\n\n**Final answer:**  \n**\"He said that he was very cold.\"**\n\n---\n\n### 13. Fak kir ialulos tik, kal vus bukami tik kas.\n\n**\"This was the old house, but the woman was not found.\"**\n\n- \"fak\" = this\n- \"kir\" = was\n- \"ialulos\" = old\n- \"tik\" = the\n- \"kal\" = but\n- \"vus\" = (passive or past, or \"key\")\n- \"bukami\" = woman (from earlier context, buka = woman)\n- \"tik\" = the\n- \"kas\" = not\n\nBut buk, buka, bukami... Here, the gender/number endings may shift, but core meaning is \"woman.\" \"Vus\" possibly means \"was found.\"\n\nBut from earlier, \"semmi ianen tik kas\" = \"the king was not dead.\" So \"kas\" = \"not.\"\n\nSo, probably: \"But the woman was not found.\"\n\n**Final answer:**  \n**\"This was the old house, but the woman was not found.\"**\n\n---\n\n### 14. Ris telmiko nidurimoqo laro rapo.\n\n**\"One wished to see the world at morning.\"**\n\n- \"Ris\" = One (someone)\n- \"telmiko\" = future/past wish (from context)\n- \"nidurimoqo\" = wanted (from \"Anna nidurimoqo laro zatafa vazik\" \u2013 Anna wanted to see the world)\n- \"laro\" = world\n- \"rapo\" = morning\n\n**Final answer:**  \n**\"Someone wanted to see the world in the morning.\"**\n\n---\n\n### 15. Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.\n\n**\"On the north mountain, it was very cold, and they entered the town.\"**\n\n- \"Dokmo\" = on the mountain\n- \"oatakalale\" = north (from oatakareme/oatakareme is edge of town)\n- \"oamis tik\" = very cold\n- \"sor\" = and\n- \"xeait\" = they\n- \"wiknamoqo\" = entered (from context)\n- \"tata\" = town\n\n**Final answer:**  \n**\"On the north mountain it was very cold, and they entered the town.\"**\n\n---\n\n## Summary of Language Rules Deduced\n\n1. **Word Order:** Subject-Verb-Object, but adjectives and genitive modifiers precede nouns; place modifiers (by/near etc.) come after the noun, like postpositions.\n2. **'It'** = he/him; 'itqo' appears to be a dative ('to her').\n3. **Possessive:** \"mi\" added to base word (bemenmi = woman's).\n4. **\"Kas\"** = not; \"sor\" = and; \"kal\" = but.\n5. **Tenses:** Past and present often from verb endings.\n6. **\"Nis\"** = was (passive marker, or stative past).\n7. **Questions:** \"Soos\" marks yes/no question (\"can\" or \"is\"?).\n8. **Pronouns:** \"Xeait\" = they, \"yosmo\" = the man, \"adosik\" = (her) brother.\n9. **Quantifiers:** \"Bemen\" = first, \"tel\" = fourth, \"ris\" = one/someone.\n10. **Direct Quotes:** \"Ril\" marks speech (\"he said\"), often sentence-final.\n11. **Location/Time:** Adverbs after verbs (\"vir\" = at, \"rapo\" = in the morning).\n12. **Nouns:** Some shift endings for case/function (subject/object).\n\nFeel free to point out sentences to clarify further or ask about particular vocabulary!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1154,
+      "completion_tokens": 2255,
+      "total_tokens": 3409,
+      "cost": 0.018812,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1024,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.018812,
+        "upstream_inference_prompt_cost": 0.000772,
+        "upstream_inference_completions_cost": 0.01804
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

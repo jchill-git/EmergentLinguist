@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "openai/gpt-5.4",
+  "temperature": "default",
+  "seed": 4,
+  "thinking": "off",
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "openai/gpt-5.4",
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 1.5,
+        "completion": 9
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3986,
+    "completion_tokens": 1090,
+    "total_tokens": 5076,
+    "cost": 0.0088375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 3840,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0088375,
+      "upstream_inference_prompt_cost": 0.0006625,
+      "upstream_inference_completions_cost": 0.008175
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0088375,
+  "seconds": 10.8,
+  "date": "2026-11-29 20:24:28",
+  "reply": "1. Tismo dokmizh iamis tik.\n\n2. Tasmiqo xearakgamoph Maria bhupalan.\n\n3. Soos tismo iapilfor tik?\n\n4. Nowarla avonoqo pediti zana.\n\n5. Louise bekmo vem tasmiqo tusbon.\n\n6. Semmi xeawormiph kidoryaqo kosi.\n\n7. Xearommo peditiqo puros.\n\n8. Hitya ves lukmo tel tik oanalno tik.\n\n9. Wormi vur ver ves semmico nuna tik.\n\n10. Louise yos hitya tik.\n\n11. Bekmo telmizh tik.\n\n12. It rakga semmi tik.\n\n13. Wakmo iaseki iafel tik.\n\n14. Birmi iatakareme ialanhil tik.\n\n15. Dokmo iatakalale iamis tik.\n\n16. Konik verit oalupo tik.\n\n17. Vus semmico tasmi tik.\n\n18. Ris deniklumqo ialon lotse rapo.\n\n19. Ris nunaqo oalulos balhe rapo kas.\n\n20. It itqo suta avotenmirqo bhumos.\n\n21. Xeait innmoph rar.\n\n22. It oadek lukmo tismo nis tik.\n\n23. Taklu mutmi dinva tutzor.\n\n24. Xearommo tismo fas retmelmo dil.\n\n25. Mubirsomi xeakelmi retu iafes tik.\n\n26. Avonoco akam oagaka tik.\n\n27. Deniklumo axeatak oalon tik.\n\n28. Bekmoco pediti yuwiko zana tik.\n\n29. Taklumoco xeayisso oalupo tik.\n\n30. Liyimoco xeawormi kislumi vazik.\n\n31. Veritmo datmi kut kum.\n\n32. Hitya fissamo fas nuri vir.\n\n33. Konumsen xeakelmi oadugara tik.\n\n34. Deniklum rakgaqo mebeyo bhumos.\n\n35. Soos taklu retmelmo vazik?\n\n36. Soos nowarla laltenmiph lirot rapo?\n\n37. Rakga avotenmirqo puros.\n\n38. Bemenmi ves tasmiqo bhupalan ialon tik.\n\n39. Tasmi ves hitya kosi yos tik.\n\n40. Wormi tismoqo tife konumsen dokmoph.\n\n41. Xearommo itqo lotse.\n\n42. Xearommo kar xeanasmiqo tik.\n\n43. Gemlami iapilfor tik, sor gorosmi itzh iamis tik.\n\n44. Taklumoco abonla oadugara tik.\n\n45. Bekmo har kum yal kas.\n\n46. Xeait avotenmirqo nuri dil.\n\n47. It lukmoqo pekfaco mirde tata ritsa.\n\n48. Rakga atakqo tesim.\n\n49. Xeawormi iazombos liyimizh tik.\n\n50. Wormi ialon wakmizh rohon.\n\n51. Tismoco kam oafes tik.\n\n52. Xeawormi kislumiqo ialon balhe ren, kal bekmo itqo balhe yal kas.\n\n53. Pediti dolamfik fissamoco zasosolmizh tik.\n\n54. Louiseco alol nowarla tik.\n\n55. It xeawormico wormi tik.\n\n56. Suta maweqo oabisa tik.\n\n57. Toksiges wormiqo takluph lesli zana.\n\n58. Semmico tasmi xeawormi tusbon.\n\n59. Soos konik datmi lukmo vem tik?\n\n60. Mubirsomi mutmiqo yeski zana.\n\nRules worked out:\n- Basic word order is usually Subject\u2013Object\u2013Verb/Predicate, with \u201ctik\u201d marking a statement and \u201cSoos\u201d a yes/no question.\n- Adjectives usually follow nouns: tismo iapilfor = deep river; lukmo oadek = small village.\n- Possession is often marked with -co: semmico tasmi = the king\u2019s song; avonoco akam = mother\u2019s voice.\n- Another genitive linker is -zh for \u201cof/in/on/at\u201d in some noun phrases: dokmizh = in the morning, tismozh = at the river.\n- Plurals often use xe(a)- forms: xeawormi people, xearommo farmers, xeakelmi hills.\n- Pronouns: it = she/he/it; vur = I.\n- Negation uses yal kas after the verb/predicate.\n- Future/ability commonly uses ritsa/rapo; e.g. rar ritsa = will go, lotse rapo = can trust.\n- Common verbs: vir = come, rar = go, bul = look, ril = say, bhumos = give, tusbon = play, bhupalan = teach, kosi = make/force learn, zana = make/build, puros = burn, rohon = die, lotse = trust, balhe ren = forget, tekto = move.\n- Relative clauses follow the noun with ves = who/that/which.\n- Demonstratives: konik = this, vus = that.\n",
+  "response": {
+    "id": "gen-1796009058-ygUjXmfOMqOohofhKfTH",
+    "object": "chat.completion",
+    "created": 1796009058,
+    "model": "openai/gpt-5.4",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Tismo dokmizh iamis tik.\n\n2. Tasmiqo xearakgamoph Maria bhupalan.\n\n3. Soos tismo iapilfor tik?\n\n4. Nowarla avonoqo pediti zana.\n\n5. Louise bekmo vem tasmiqo tusbon.\n\n6. Semmi xeawormiph kidoryaqo kosi.\n\n7. Xearommo peditiqo puros.\n\n8. Hitya ves lukmo tel tik oanalno tik.\n\n9. Wormi vur ver ves semmico nuna tik.\n\n10. Louise yos hitya tik.\n\n11. Bekmo telmizh tik.\n\n12. It rakga semmi tik.\n\n13. Wakmo iaseki iafel tik.\n\n14. Birmi iatakareme ialanhil tik.\n\n15. Dokmo iatakalale iamis tik.\n\n16. Konik verit oalupo tik.\n\n17. Vus semmico tasmi tik.\n\n18. Ris deniklumqo ialon lotse rapo.\n\n19. Ris nunaqo oalulos balhe rapo kas.\n\n20. It itqo suta avotenmirqo bhumos.\n\n21. Xeait innmoph rar.\n\n22. It oadek lukmo tismo nis tik.\n\n23. Taklu mutmi dinva tutzor.\n\n24. Xearommo tismo fas retmelmo dil.\n\n25. Mubirsomi xeakelmi retu iafes tik.\n\n26. Avonoco akam oagaka tik.\n\n27. Deniklumo axeatak oalon tik.\n\n28. Bekmoco pediti yuwiko zana tik.\n\n29. Taklumoco xeayisso oalupo tik.\n\n30. Liyimoco xeawormi kislumi vazik.\n\n31. Veritmo datmi kut kum.\n\n32. Hitya fissamo fas nuri vir.\n\n33. Konumsen xeakelmi oadugara tik.\n\n34. Deniklum rakgaqo mebeyo bhumos.\n\n35. Soos taklu retmelmo vazik?\n\n36. Soos nowarla laltenmiph lirot rapo?\n\n37. Rakga avotenmirqo puros.\n\n38. Bemenmi ves tasmiqo bhupalan ialon tik.\n\n39. Tasmi ves hitya kosi yos tik.\n\n40. Wormi tismoqo tife konumsen dokmoph.\n\n41. Xearommo itqo lotse.\n\n42. Xearommo kar xeanasmiqo tik.\n\n43. Gemlami iapilfor tik, sor gorosmi itzh iamis tik.\n\n44. Taklumoco abonla oadugara tik.\n\n45. Bekmo har kum yal kas.\n\n46. Xeait avotenmirqo nuri dil.\n\n47. It lukmoqo pekfaco mirde tata ritsa.\n\n48. Rakga atakqo tesim.\n\n49. Xeawormi iazombos liyimizh tik.\n\n50. Wormi ialon wakmizh rohon.\n\n51. Tismoco kam oafes tik.\n\n52. Xeawormi kislumiqo ialon balhe ren, kal bekmo itqo balhe yal kas.\n\n53. Pediti dolamfik fissamoco zasosolmizh tik.\n\n54. Louiseco alol nowarla tik.\n\n55. It xeawormico wormi tik.\n\n56. Suta maweqo oabisa tik.\n\n57. Toksiges wormiqo takluph lesli zana.\n\n58. Semmico tasmi xeawormi tusbon.\n\n59. Soos konik datmi lukmo vem tik?\n\n60. Mubirsomi mutmiqo yeski zana.\n\nRules worked out:\n- Basic word order is usually Subject\u2013Object\u2013Verb/Predicate, with \u201ctik\u201d marking a statement and \u201cSoos\u201d a yes/no question.\n- Adjectives usually follow nouns: tismo iapilfor = deep river; lukmo oadek = small village.\n- Possession is often marked with -co: semmico tasmi = the king\u2019s song; avonoco akam = mother\u2019s voice.\n- Another genitive linker is -zh for \u201cof/in/on/at\u201d in some noun phrases: dokmizh = in the morning, tismozh = at the river.\n- Plurals often use xe(a)- forms: xeawormi people, xearommo farmers, xeakelmi hills.\n- Pronouns: it = she/he/it; vur = I.\n- Negation uses yal kas after the verb/predicate.\n- Future/ability commonly uses ritsa/rapo; e.g. rar ritsa = will go, lotse rapo = can trust.\n- Common verbs: vir = come, rar = go, bul = look, ril = say, bhumos = give, tusbon = play, bhupalan = teach, kosi = make/force learn, zana = make/build, puros = burn, rohon = die, lotse = trust, balhe ren = forget, tekto = move.\n- Relative clauses follow the noun with ves = who/that/which.\n- Demonstratives: konik = this, vus = that.\n",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3986,
+      "completion_tokens": 1090,
+      "total_tokens": 5076,
+      "cost": 0.0088375,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 3840,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0088375,
+        "upstream_inference_prompt_cost": 0.0006625,
+        "upstream_inference_completions_cost": 0.008175
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "qwen/qwen3.5-35b-a3b",
+  "temperature": 1,
+  "seed": 4,
+  "thinking": "off",
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "qwen/qwen3.5-35b-a3b",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "alibaba"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "enabled": false
+    }
+  },
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4643,
+    "completion_tokens": 2107,
+    "total_tokens": 6750,
+    "cost": 0.0034935875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0034935875,
+      "upstream_inference_prompt_cost": 0.0007544875,
+      "upstream_inference_completions_cost": 0.0027391
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0034935875,
+  "seconds": 13.6,
+  "date": "2026-11-29 16:31:17",
+  "reply": "### Translations\n\n1. The river was small this morning.\n2. Maria taught the song to the people.\n3. Is the river deep?\n4. The woodsman made a chair of wood.\n5. Louise took the dwarf's hand.\n6. The song made the people learn words.\n7. It is a rock of gold.\n8. A girl in the village is shy.\n9. I know that the friend of the king was old.\n10. She left an old woman.\n11. That is on the mountain top.\n12. A child lived here long ago.\n13. The summer began early.\n14. On the second day, the air was fresh. (Or: cool/fresh)\n15. This morning the hands were cold.\n16. No butterfly came out.\n17. The king sang the song.\n18. No one else in the village knew any word.\n19. The friend did not have a warm coat.\n20. He gave the child a cup of milk.\n21. The inn was full of people.\n22. The river near the village was high.\n23. The tiger lay behind the great rock.\n24. In that moment the fish were gone.\n25. The wind blew over the hills.\n26. The woodsman's voice was low.\n27. At last someone else was sitting there.\n28. A dwarf made iron chairs.\n29. The tiger's eyes were golden.\n30. For many years, the people played music by the valley.\n31. The butterfly came back again.\n32. A girl went into the forest.\n33. This rock is large.\n34. A child gave honey for the song.\n35. Did the tiger make the fish disappear?\n36. Is the top of the mountain reached only by one?\n37. A child's feet are light.\n38. An old woman sang the song.\n39. The girl learned the song quickly.\n40. He will take the river to the end.\n41. They trusted her.\n42. Each year rain fell.\n43. The mine was deep, and it was a cool place.\n44. The tiger's face was golden.\n45. The dwarf spoke no words.\n46. They gave the children the song.\n47. From the first light they saw the river from afar.\n48. A child raised his hand.\n49. The people sang in the valley.\n50. He sat on a mountain throne.\n51. From the mine came a high sound.\n52. The people played the old music with joy, but the dwarf did not smile.\n53. A marble face was in the middle of the dark mine.\n54. Louise was happy this summer.\n55. The people heard him.\n56. They made a cup of tea full.\n57. The witch's eyes looked away from the tiger.\n58. The people had sung the king's song.\n59. Is there a road here today?\n60. The great rock fell down then.\n\n***\n\n### Rules of the Invented Language\n\nBased on the analysis of the parallel texts, here are the grammatical rules:\n\n**1. Word Order**\n*   **Standard Order:** Subject-Verb-Object (SVO), similar to English, but with significant morphological differences.\n    *   *Example:* \"Tismo oadek tik\" (The river [subject] grew small [verb+adj] [article]).\n*   **Questions:** Often use the particle **\"Soos\"** at the beginning (e.g., \"Will the river die?\", \"Is the river held...?\").\n\n**2. Articles and Demonstratives**\n*   **Definite Article (\"The\"):** The suffix **-o** or **-i** (depending on gender/case/number) is often added to nouns, or specific forms are used.\n    *   *Observation:* \"Telmi\" = Mountain. \"Telmico\" = Of the mountain / The mountain (possessive/adjectival). \"Tismo\" = The river.\n    *   *Pattern:* Nouns often take a suffix like **-o** or **-mi** when definite or modified.\n*   **Indefinite/Demonstrative:**\n    *   **\"Ris\"** means \"One\" (or \"No one\" with negation).\n    *   **\"Vus\"** can mean \"that,\" \"then,\" or a demonstrative pronoun contextually.\n    *   **\"Konikbol\"** = \"This rock\".\n\n**3. Verbs and Tense**\n*   **Suffixes:** Verbs change based on tense and person through suffixes.\n    *   **-tik**: Past tense indicator (e.g., \"died,\" \"lived,\" \"was dead\").\n    *   **-vir**: Future tense or habitual (e.g., \"will go,\" \"did come\" - *note: context suggests vir can indicate future or aspect*).\n    *   **-rilo/ril**: Past tense verb ending \"said\" (e.g., \"ril\" = he said/said).\n    *   **Negation:** The word **\"kas\"** follows the verb or phrase to negate (e.g., \"ver kas\" = does not know; \"yos kas\" = did not move).\n*   **Auxiliary Verbs:**\n    *   **\"Vur\"**: Used for \"I\" + knowledge/willingness (e.g., \"vur ver\" = I know; \"vur rar ritsa\" = I will go).\n    *   **\"It\"**: Acts as a copula (\"is/was\") or a subject marker (\"she/he/it\").\n        *   \"It ril\" = She said.\n        *   \"It oadek tik\" = He/It was small.\n\n**4. Adjectives and Descriptions**\n*   **Position:** Adjectives usually follow the noun or appear as part of a compound verbal structure.\n    *   *Example:* \"lukmo oadek tik\" (river small was -> the river was small).\n    *   *Example:* \"axeayisso oabisa tik\" (eyes full was -> his eyes were full).\n*   **Adverbs:** Often derived from adjectives or placed after the verb.\n    *   *Example:* \"xeawormiph har yal kas\" (people words [verb] not). Wait, \"hityami ianalno tik\" -> Girl village is shy.\n\n**5. Case Markers and Possession**\n*   **Possession:** Indicated by changing the noun form or adding suffixes like **-qo**.\n    *   \"Tismoco\" = Of the river / The river's.\n    *   \"Louiseqo\" = Louise's.\n    *   \"Mubirsomi iamis\" -> Wind was cold. \"Mubirsomi\" might be \"of the wind\" or \"the wind\" (instrumental or genitive?). Actually, \"Mubirsomi\" likely means \"Wind\" (noun) and \"iamis\" is the adjective \"cold\".\n    *   *-qo* seems to mark possession or association (e.g., \"semmico nuna\" = King's friend; \"nuna tik\" = was a friend).\n\n**6. Specific Vocabulary Patterns**\n*   **Time:**\n    *   **-birmizh/birmi**: \"Day\" or \"On the... day\" (First, second, third, fourth).\n    *   **-xearommo**: \"Each\" (morning, farmer, etc.).\n    *   **-semmi**: Summer.\n*   **Numbers/Numerals:**\n    *   \"Birmizh\" (day), \"Vem\" (three), \"Alol\" (four/fourth? No, \"Alol birmizh\" = Fourth day. \"Fissaph\" = Second? Let's re-evaluate).\n    *   Re-checking time phrases:\n        *   \"Xearommo\" = Every/Each.\n        *   \"Semmi\" = Summer.\n        *   \"Vem\" = Three.\n        *   \"Iatakalale\" = Fourth day? Or \"Fourth\"? \"Alol birmizh\" = Fourth day. \"Alol\" might mean four? Or \"Alol\" = The fourth?\n        *   \"Datmi\" = On. \"Datmi birmizh\" = On the day.\n        *   \"Axeta\" / \"Axetak\" = Hands?\n*   **Negation Particle:** **\"kas\"** is used at the end of a clause or after the verb to negate.\n*   **Relative Clauses:** Often start with \"sor\" (and) or implied structure. \"The song that the king liked\" -> \"semmi tismoph vir... semmi vem sor bekmo kislumiqo ialon tusbon\".\n\n**Summary of Key Morphemes:**\n*   **-tik**: Past tense (was/did).\n*   **-vir**: Future/Want/Intent.\n*   **-ril/-rilo**: Verb \"to say\" (past).\n*   **-kas**: Negation.\n*   **-qo**: Possessive genitive (his/her/its/of).\n*   **Sor**: And.\n*   **Ris**: One / Nobody.\n*   **Vus**: That / Then / Not (with kas).\n*   **It**: It / He / She / The (definite article usage varies).",
+  "response": {
+    "id": "gen-1795995064-FqI7UODpWhDBrDTeZykh",
+    "object": "chat.completion",
+    "created": 1795995064,
+    "model": "qwen/qwen3.5-35b-a3b",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "### Translations\n\n1. The river was small this morning.\n2. Maria taught the song to the people.\n3. Is the river deep?\n4. The woodsman made a chair of wood.\n5. Louise took the dwarf's hand.\n6. The song made the people learn words.\n7. It is a rock of gold.\n8. A girl in the village is shy.\n9. I know that the friend of the king was old.\n10. She left an old woman.\n11. That is on the mountain top.\n12. A child lived here long ago.\n13. The summer began early.\n14. On the second day, the air was fresh. (Or: cool/fresh)\n15. This morning the hands were cold.\n16. No butterfly came out.\n17. The king sang the song.\n18. No one else in the village knew any word.\n19. The friend did not have a warm coat.\n20. He gave the child a cup of milk.\n21. The inn was full of people.\n22. The river near the village was high.\n23. The tiger lay behind the great rock.\n24. In that moment the fish were gone.\n25. The wind blew over the hills.\n26. The woodsman's voice was low.\n27. At last someone else was sitting there.\n28. A dwarf made iron chairs.\n29. The tiger's eyes were golden.\n30. For many years, the people played music by the valley.\n31. The butterfly came back again.\n32. A girl went into the forest.\n33. This rock is large.\n34. A child gave honey for the song.\n35. Did the tiger make the fish disappear?\n36. Is the top of the mountain reached only by one?\n37. A child's feet are light.\n38. An old woman sang the song.\n39. The girl learned the song quickly.\n40. He will take the river to the end.\n41. They trusted her.\n42. Each year rain fell.\n43. The mine was deep, and it was a cool place.\n44. The tiger's face was golden.\n45. The dwarf spoke no words.\n46. They gave the children the song.\n47. From the first light they saw the river from afar.\n48. A child raised his hand.\n49. The people sang in the valley.\n50. He sat on a mountain throne.\n51. From the mine came a high sound.\n52. The people played the old music with joy, but the dwarf did not smile.\n53. A marble face was in the middle of the dark mine.\n54. Louise was happy this summer.\n55. The people heard him.\n56. They made a cup of tea full.\n57. The witch's eyes looked away from the tiger.\n58. The people had sung the king's song.\n59. Is there a road here today?\n60. The great rock fell down then.\n\n***\n\n### Rules of the Invented Language\n\nBased on the analysis of the parallel texts, here are the grammatical rules:\n\n**1. Word Order**\n*   **Standard Order:** Subject-Verb-Object (SVO), similar to English, but with significant morphological differences.\n    *   *Example:* \"Tismo oadek tik\" (The river [subject] grew small [verb+adj] [article]).\n*   **Questions:** Often use the particle **\"Soos\"** at the beginning (e.g., \"Will the river die?\", \"Is the river held...?\").\n\n**2. Articles and Demonstratives**\n*   **Definite Article (\"The\"):** The suffix **-o** or **-i** (depending on gender/case/number) is often added to nouns, or specific forms are used.\n    *   *Observation:* \"Telmi\" = Mountain. \"Telmico\" = Of the mountain / The mountain (possessive/adjectival). \"Tismo\" = The river.\n    *   *Pattern:* Nouns often take a suffix like **-o** or **-mi** when definite or modified.\n*   **Indefinite/Demonstrative:**\n    *   **\"Ris\"** means \"One\" (or \"No one\" with negation).\n    *   **\"Vus\"** can mean \"that,\" \"then,\" or a demonstrative pronoun contextually.\n    *   **\"Konikbol\"** = \"This rock\".\n\n**3. Verbs and Tense**\n*   **Suffixes:** Verbs change based on tense and person through suffixes.\n    *   **-tik**: Past tense indicator (e.g., \"died,\" \"lived,\" \"was dead\").\n    *   **-vir**: Future tense or habitual (e.g., \"will go,\" \"did come\" - *note: context suggests vir can indicate future or aspect*).\n    *   **-rilo/ril**: Past tense verb ending \"said\" (e.g., \"ril\" = he said/said).\n    *   **Negation:** The word **\"kas\"** follows the verb or phrase to negate (e.g., \"ver kas\" = does not know; \"yos kas\" = did not move).\n*   **Auxiliary Verbs:**\n    *   **\"Vur\"**: Used for \"I\" + knowledge/willingness (e.g., \"vur ver\" = I know; \"vur rar ritsa\" = I will go).\n    *   **\"It\"**: Acts as a copula (\"is/was\") or a subject marker (\"she/he/it\").\n        *   \"It ril\" = She said.\n        *   \"It oadek tik\" = He/It was small.\n\n**4. Adjectives and Descriptions**\n*   **Position:** Adjectives usually follow the noun or appear as part of a compound verbal structure.\n    *   *Example:* \"lukmo oadek tik\" (river small was -> the river was small).\n    *   *Example:* \"axeayisso oabisa tik\" (eyes full was -> his eyes were full).\n*   **Adverbs:** Often derived from adjectives or placed after the verb.\n    *   *Example:* \"xeawormiph har yal kas\" (people words [verb] not). Wait, \"hityami ianalno tik\" -> Girl village is shy.\n\n**5. Case Markers and Possession**\n*   **Possession:** Indicated by changing the noun form or adding suffixes like **-qo**.\n    *   \"Tismoco\" = Of the river / The river's.\n    *   \"Louiseqo\" = Louise's.\n    *   \"Mubirsomi iamis\" -> Wind was cold. \"Mubirsomi\" might be \"of the wind\" or \"the wind\" (instrumental or genitive?). Actually, \"Mubirsomi\" likely means \"Wind\" (noun) and \"iamis\" is the adjective \"cold\".\n    *   *-qo* seems to mark possession or association (e.g., \"semmico nuna\" = King's friend; \"nuna tik\" = was a friend).\n\n**6. Specific Vocabulary Patterns**\n*   **Time:**\n    *   **-birmizh/birmi**: \"Day\" or \"On the... day\" (First, second, third, fourth).\n    *   **-xearommo**: \"Each\" (morning, farmer, etc.).\n    *   **-semmi**: Summer.\n*   **Numbers/Numerals:**\n    *   \"Birmizh\" (day), \"Vem\" (three), \"Alol\" (four/fourth? No, \"Alol birmizh\" = Fourth day. \"Fissaph\" = Second? Let's re-evaluate).\n    *   Re-checking time phrases:\n        *   \"Xearommo\" = Every/Each.\n        *   \"Semmi\" = Summer.\n        *   \"Vem\" = Three.\n        *   \"Iatakalale\" = Fourth day? Or \"Fourth\"? \"Alol birmizh\" = Fourth day. \"Alol\" might mean four? Or \"Alol\" = The fourth?\n        *   \"Datmi\" = On. \"Datmi birmizh\" = On the day.\n        *   \"Axeta\" / \"Axetak\" = Hands?\n*   **Negation Particle:** **\"kas\"** is used at the end of a clause or after the verb to negate.\n*   **Relative Clauses:** Often start with \"sor\" (and) or implied structure. \"The song that the king liked\" -> \"semmi tismoph vir... semmi vem sor bekmo kislumiqo ialon tusbon\".\n\n**Summary of Key Morphemes:**\n*   **-tik**: Past tense (was/did).\n*   **-vir**: Future/Want/Intent.\n*   **-ril/-rilo**: Verb \"to say\" (past).\n*   **-kas**: Negation.\n*   **-qo**: Possessive genitive (his/her/its/of).\n*   **Sor**: And.\n*   **Ris**: One / Nobody.\n*   **Vus**: That / Then / Not (with kas).\n*   **It**: It / He / She / The (definite article usage varies).",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4643,
+      "completion_tokens": 2107,
+      "total_tokens": 6750,
+      "cost": 0.0034935875,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0034935875,
+        "upstream_inference_prompt_cost": 0.0007544875,
+        "upstream_inference_completions_cost": 0.0027391
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

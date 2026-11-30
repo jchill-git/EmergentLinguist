@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 2,
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4311,
+    "completion_tokens": 1299,
+    "total_tokens": 5610,
+    "cost": 0.00055272,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00055272,
+      "upstream_inference_prompt_cost": 0.00034488,
+      "upstream_inference_completions_cost": 0.00020784
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00055272,
+  "seconds": 65.5,
+  "date": "2026-11-27 14:06:06",
+  "reply": "## Translations\n\nHere are the translations of the sentences into the invented language, based on the patterns observed in the provided text:\n\n1.  Tismo oamis iaseki, sor it oagaka tik.\n2.  Tasmi xearakgamoph lukmoco Mariaqo bhupalan.\n3.  Soos tismo oapilfor ritsa?\n4.  Nowarla oadugara ianen yuwizh zana.\n5.  Louise bekmogo tasmi har.\n6.  Semmi xearomoco nuna yal kas.\n7.  Xearommo yuwizh fus har.\n8.  Hitya lukmoco nis oanalno tik.\n9.  Nuna vur ver, semmico nuna tik.\n10. Louise yos hitya tik.\n11. Bek telmico rar.\n12. It tirmo hitya tik.\n13. Wak asek, iafel tik.\n14. Birmizh diro ialanhil tik.\n15. Birmizh tatam oamis tik.\n16. It veritmo oalupo tik.\n17. It semmico tasmi tik.\n18. Ris deniklum lotse rapo kas.\n19. Ris yos nuna lotse yal kas.\n20. It otukmo Louiseqo mos.\n21. It bir innmoph vir.\n22. It lukmoco nis tismo nis tik.\n23. Taklu mutmi dinva tekto.\n24. Retmelmo xearomogo tomilmo har.\n25. Mubirsomi iafes xeakelmico gilwis tik.\n26. Akam avono oagaka tik.\n27. Deniklum axeatak oalon tik.\n28. Bek yuwizh peditico zana.\n29. Axeayisso beko oalupo tik.\n30. Xeawormi kislumi tirsekemo kas.\n31. Veritmo datmikgo kum.\n32. Hitya fissapho nuri vir.\n33. Xeakelmi iadugara tik.\n34. Deniklum hityaqo mebayoro mos.\n35. Soos taklu retmelmo kem ritsa?\n36. Soos nowarla laltenmiqo mol rar kas?\n37. Rakga avotenmirqo fus har.\n38. Nuna tasmi ver ianen oalon tik.\n39. Tasmi hitya ver, yos tik.\n40. Nuna tismo tali, iaseki rar.\n41. Xearommo itqo lotse.\n42. Xearommo xeanasmi ritsa.\n43. Gemla oapilfor tik, sor gorosmi oamis tik.\n44. Taklumo abonlaqo oadugara tik.\n45. Bekmo gilwis yal kas.\n46. It otukmo nuri har.\n47. It lukmoco nuri pekfamizh iaseki, yal. \n48. It atakqo tesim.\n49. Xearommo liyimico rar.\n50. Nuna oalon wakmol rar.\n51. Tismoco oafes kammo itko vir.\n52. Xeawormi kislumi balhe ren, kal bek yal.\n53. Dolamfik yuwizh fissamoco zasosolmizh tik.\n54. Alol nowarla tik.\n55. It xearomoco nuna tik.\n56. Suta fas oabisa tik.\n57. Toksiges ade ianen taklumo rar.\n58. Xemico tasmi kislumigo tusbon.\n59. Soos datmi lukmoph ritsa?\n60. Mubirsomi mutmi yeski.\n\n## Language Rules (Observed)\n\nHere's a breakdown of the rules of the language, as best as can be extrapolated from the text:\n\n*   **Word Order:**  Generally Subject-Object-Verb (SOV), but with frequent deviations. Modifiers often *follow* the word they modify. Adjectives often come after the noun. Particle-like words frequently appear, and seem to establish relation.\n*   **Nouns:** Nouns seem to have suffixes, for example -mo (Telmico Dwarf**mo**), -ph (Louise**ph**). This may indicate case or relation.\n*   **Verbs:** Verbs, like nouns, have potential suffixes. -mir (tismoph, laltenmiph).\n*   **Determiners/Articles:**  There don't seem to be explicit articles like \"the\" or \"a\". Context determines specificity.\n*   **Pronouns** Pronouns seem to be the same as nouns, simply used in a different way.\n*   **Prepositions:** Prepositions seem to be expressed by postpositions (words following the noun), such as \"telmiko vir\" (from the mountain).\n*   **Questions.** Questions are always indicated with \"soos\", and end with a question mark.\n*   **Negation:** \"kas\" often indicates negation, usually coming at the end of a phrase or sentence, but it can vary.\n*   **Emphasis/Particles:** Words like \"It\" appear frequently, functioning as particles or connectors of sorts (potentially a copula, or to introduce information). \n*   **Quotes:** Quotes are set off by \" \".\n*   **Compound words:** The language frequently \"compounds\" words, dramatically changing how a phrase is interpreted.\n\n\n\n**Important Note:** This is a *tentative* analysis. More text would be needed for a truly accurate understanding of the language\u2019s grammar and rules. The complexity of the language indicated by the short text makes a complete decipherment impossible with this limited sample.",
+  "response": {
+    "id": "gen-1795813500-knTSXLlSvYZYoqU4fNGa",
+    "object": "chat.completion",
+    "created": 1795813500,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## Translations\n\nHere are the translations of the sentences into the invented language, based on the patterns observed in the provided text:\n\n1.  Tismo oamis iaseki, sor it oagaka tik.\n2.  Tasmi xearakgamoph lukmoco Mariaqo bhupalan.\n3.  Soos tismo oapilfor ritsa?\n4.  Nowarla oadugara ianen yuwizh zana.\n5.  Louise bekmogo tasmi har.\n6.  Semmi xearomoco nuna yal kas.\n7.  Xearommo yuwizh fus har.\n8.  Hitya lukmoco nis oanalno tik.\n9.  Nuna vur ver, semmico nuna tik.\n10. Louise yos hitya tik.\n11. Bek telmico rar.\n12. It tirmo hitya tik.\n13. Wak asek, iafel tik.\n14. Birmizh diro ialanhil tik.\n15. Birmizh tatam oamis tik.\n16. It veritmo oalupo tik.\n17. It semmico tasmi tik.\n18. Ris deniklum lotse rapo kas.\n19. Ris yos nuna lotse yal kas.\n20. It otukmo Louiseqo mos.\n21. It bir innmoph vir.\n22. It lukmoco nis tismo nis tik.\n23. Taklu mutmi dinva tekto.\n24. Retmelmo xearomogo tomilmo har.\n25. Mubirsomi iafes xeakelmico gilwis tik.\n26. Akam avono oagaka tik.\n27. Deniklum axeatak oalon tik.\n28. Bek yuwizh peditico zana.\n29. Axeayisso beko oalupo tik.\n30. Xeawormi kislumi tirsekemo kas.\n31. Veritmo datmikgo kum.\n32. Hitya fissapho nuri vir.\n33. Xeakelmi iadugara tik.\n34. Deniklum hityaqo mebayoro mos.\n35. Soos taklu retmelmo kem ritsa?\n36. Soos nowarla laltenmiqo mol rar kas?\n37. Rakga avotenmirqo fus har.\n38. Nuna tasmi ver ianen oalon tik.\n39. Tasmi hitya ver, yos tik.\n40. Nuna tismo tali, iaseki rar.\n41. Xearommo itqo lotse.\n42. Xearommo xeanasmi ritsa.\n43. Gemla oapilfor tik, sor gorosmi oamis tik.\n44. Taklumo abonlaqo oadugara tik.\n45. Bekmo gilwis yal kas.\n46. It otukmo nuri har.\n47. It lukmoco nuri pekfamizh iaseki, yal. \n48. It atakqo tesim.\n49. Xearommo liyimico rar.\n50. Nuna oalon wakmol rar.\n51. Tismoco oafes kammo itko vir.\n52. Xeawormi kislumi balhe ren, kal bek yal.\n53. Dolamfik yuwizh fissamoco zasosolmizh tik.\n54. Alol nowarla tik.\n55. It xearomoco nuna tik.\n56. Suta fas oabisa tik.\n57. Toksiges ade ianen taklumo rar.\n58. Xemico tasmi kislumigo tusbon.\n59. Soos datmi lukmoph ritsa?\n60. Mubirsomi mutmi yeski.\n\n## Language Rules (Observed)\n\nHere's a breakdown of the rules of the language, as best as can be extrapolated from the text:\n\n*   **Word Order:**  Generally Subject-Object-Verb (SOV), but with frequent deviations. Modifiers often *follow* the word they modify. Adjectives often come after the noun. Particle-like words frequently appear, and seem to establish relation.\n*   **Nouns:** Nouns seem to have suffixes, for example -mo (Telmico Dwarf**mo**), -ph (Louise**ph**). This may indicate case or relation.\n*   **Verbs:** Verbs, like nouns, have potential suffixes. -mir (tismoph, laltenmiph).\n*   **Determiners/Articles:**  There don't seem to be explicit articles like \"the\" or \"a\". Context determines specificity.\n*   **Pronouns** Pronouns seem to be the same as nouns, simply used in a different way.\n*   **Prepositions:** Prepositions seem to be expressed by postpositions (words following the noun), such as \"telmiko vir\" (from the mountain).\n*   **Questions.** Questions are always indicated with \"soos\", and end with a question mark.\n*   **Negation:** \"kas\" often indicates negation, usually coming at the end of a phrase or sentence, but it can vary.\n*   **Emphasis/Particles:** Words like \"It\" appear frequently, functioning as particles or connectors of sorts (potentially a copula, or to introduce information). \n*   **Quotes:** Quotes are set off by \" \".\n*   **Compound words:** The language frequently \"compounds\" words, dramatically changing how a phrase is interpreted.\n\n\n\n**Important Note:** This is a *tentative* analysis. More text would be needed for a truly accurate understanding of the language\u2019s grammar and rules. The complexity of the language indicated by the short text makes a complete decipherment impossible with this limited sample.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4311,
+      "completion_tokens": 1299,
+      "total_tokens": 5610,
+      "cost": 0.00055272,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00055272,
+        "upstream_inference_prompt_cost": 0.00034488,
+        "upstream_inference_completions_cost": 0.00020784
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

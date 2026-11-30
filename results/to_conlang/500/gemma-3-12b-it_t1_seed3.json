@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 3,
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2223,
+    "completion_tokens": 1294,
+    "total_tokens": 3517,
+    "cost": 0.00030525,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00030525,
+      "upstream_inference_prompt_cost": 0.00011115,
+      "upstream_inference_completions_cost": 0.0001941
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00030525,
+  "seconds": 25.7,
+  "date": "2026-11-27 14:02:22",
+  "reply": "Okay, this is a fascinating challenge! Here's my attempt at translating the provided sentences into the invented language, followed by my deduced rules.\n\n**Translations**\n\n1.  The girl gave her father a cup of tea.  **Ialon Olga alolgo suta fas bhumos.**\n2.  She wrote him a letter.  **It Olgaqo lalnaqo bhunanruk.**\n3.  The box was opened by the old woman.  **Liyimoqo ver sesmiqo fus.**\n4.  Did the child see the tiger?  **Taklugo ilom it melazmo tik?**\n5.  Is the river long? **Telmiph iafel tik?**\n6.  The wizard made the falcon fly.  **Melismi rukmi kum torwi.**\n7.  The man raised his hand. **Yos atakqo tesim.**\n8.  She burned the letter.  **It lalnaqo bunsa.**\n9.  The woman who lives near the church has a small farm.  **Foyemo nis liyimokgo ver iazombos melis kut.**\n10. The people in the valley have many fish.  **Liyimoqo xeaworqo iazombos retmelqo vir.**\n11. This is my house.  **It demph kus mog.**\n12. That is not a good place. **Vus atulmo kusmo vus oalulos kusmo tik.**\n13. Some people could not see the mountain. **Tikpo xeaworqo xeakelmi kuske kas.**\n14. One could see the sixth hill from the inn.  **Ris iatakareme kesmizh xeakelmi kusmo tik.**\n15. He went along the river on the second day. **It telmiph kutrar tife it kopakzh oadek birmizh.**\n16. On the third day, they came to the inn.  **Rukmi birmizh iatakareme vir.**\n17. The fourth girl was tall.  **Fart ruwiezo feso.**\n18. It is the wizard's mirror.  **It melismico redamoqo.**\n19. The wings of the falcon were grey.  **Axeapinin wilupolgo oagiyar tik.**\n20. He gave them tea in the morning. **It molmizh suta fas bunsa dok.**\n21. My friend lives on an island. **Rosmo kopakmoph ilon.**\n22. The tiger and the unicorn were in the forest. **Tilladokgo sor ren, fissa vir.**\n23. I hope he is well.  **Lizos vur puvil femleta.**\n24. The child has a small box with a key.  **Ilom sesmiqo lulqo kirqo kus.**\n25. Her voice was shy, but she spoke to the people.  **Akam oanalno tik, kal it itqo kirqo xeaworqo.**\n26. When summer came, the old falconer grew weak. **Monlatmo dok, Lelri wakmozh pekfam.**\n27. After the fire, the people left the farm and went home. **Monlatmigh dosqo, xeaworqo kopakzh demmiqo rar.**\n28. The girl who had the key opened the house. **Lulqo ilon, demmiqo fus.**\n29. Each year, the falcon flew over the hills. **Tife, rukmi wilupolgo xeakelmi vir.**\n30. The girl was held by her father.  **Alol alolzh ilon.**\n\n**Language Rules (Inferred)**\n\nThis is based on a limited sample, and likely incomplete. My deductions are as follows:\n\n1.  **Word Order:** Generally Subject-Object-Verb (SOV) or sometimes Object-Subject-Verb (OSV). Modifiers (like adjectives) *usually* follow the nouns they modify. But there is flexibility.\n2.  **Case System?** Potentially.  The endings on some words *might* indicate grammatical case, but more examples are needed. 'zh' endings appear to indicate possessiveness.\n3.  **Verb Conjugation:**  Very minimal. The verb seems to stay relatively constant, and tense/aspect is likely communicated through adverbs or particles. \"Tik\" may be a general auxiliary verb or marker for statements of fact.\n4.  **Prepositions/Postpositions:** It\u2019s difficult to be sure, but words like \"nis\" (near) appear to function as postpositions (coming *after* the noun).\n5.  **Noun Classes:** There *might* be noun classes, but it is difficult to detect with the limited data.\n6.  **Definiteness:** There doesn\u2019t appear to be a definite/indefinite article (like \"the\" and \"a\"). Context is used.\n7.  **Adjectives:** Adjectives usually appear after the noun. For example, \u201cgrey face\u201d is \"oagiyar tik\".\n8.  **Pronouns**: Pronouns are often embedded into the nouns they modify. (e.g. \"Olgaqo\" \u2013 Olga's/to Olga)\n9. **Particles**: \"Sor\" seems to function as a separator or connector, introducing new clauses or describing simultaneous events. \u201cIt\u201d introduces a quote or a new thought, and could be a pronoun.\n\n**Important Notes:**\n\n*   **Ambiguity:** The limited data makes it very difficult to resolve ambiguities. A word could have multiple functions.\n*   **Hypotheses:**  Many of my deductions are hypotheses. More sentences would be needed to confirm or reject them.\n*   **Idioms:** The invented language may have idiomatic expressions that I\u2019m not detecting.\n\n\n\nLet me know if you'd like me to refine these translations or rules as more data becomes available! This was a fun exercise!",
+  "response": {
+    "id": "gen-1795813317-zkfVilkOVj9vj5gM7lbQ",
+    "object": "chat.completion",
+    "created": 1795813317,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fascinating challenge! Here's my attempt at translating the provided sentences into the invented language, followed by my deduced rules.\n\n**Translations**\n\n1.  The girl gave her father a cup of tea.  **Ialon Olga alolgo suta fas bhumos.**\n2.  She wrote him a letter.  **It Olgaqo lalnaqo bhunanruk.**\n3.  The box was opened by the old woman.  **Liyimoqo ver sesmiqo fus.**\n4.  Did the child see the tiger?  **Taklugo ilom it melazmo tik?**\n5.  Is the river long? **Telmiph iafel tik?**\n6.  The wizard made the falcon fly.  **Melismi rukmi kum torwi.**\n7.  The man raised his hand. **Yos atakqo tesim.**\n8.  She burned the letter.  **It lalnaqo bunsa.**\n9.  The woman who lives near the church has a small farm.  **Foyemo nis liyimokgo ver iazombos melis kut.**\n10. The people in the valley have many fish.  **Liyimoqo xeaworqo iazombos retmelqo vir.**\n11. This is my house.  **It demph kus mog.**\n12. That is not a good place. **Vus atulmo kusmo vus oalulos kusmo tik.**\n13. Some people could not see the mountain. **Tikpo xeaworqo xeakelmi kuske kas.**\n14. One could see the sixth hill from the inn.  **Ris iatakareme kesmizh xeakelmi kusmo tik.**\n15. He went along the river on the second day. **It telmiph kutrar tife it kopakzh oadek birmizh.**\n16. On the third day, they came to the inn.  **Rukmi birmizh iatakareme vir.**\n17. The fourth girl was tall.  **Fart ruwiezo feso.**\n18. It is the wizard's mirror.  **It melismico redamoqo.**\n19. The wings of the falcon were grey.  **Axeapinin wilupolgo oagiyar tik.**\n20. He gave them tea in the morning. **It molmizh suta fas bunsa dok.**\n21. My friend lives on an island. **Rosmo kopakmoph ilon.**\n22. The tiger and the unicorn were in the forest. **Tilladokgo sor ren, fissa vir.**\n23. I hope he is well.  **Lizos vur puvil femleta.**\n24. The child has a small box with a key.  **Ilom sesmiqo lulqo kirqo kus.**\n25. Her voice was shy, but she spoke to the people.  **Akam oanalno tik, kal it itqo kirqo xeaworqo.**\n26. When summer came, the old falconer grew weak. **Monlatmo dok, Lelri wakmozh pekfam.**\n27. After the fire, the people left the farm and went home. **Monlatmigh dosqo, xeaworqo kopakzh demmiqo rar.**\n28. The girl who had the key opened the house. **Lulqo ilon, demmiqo fus.**\n29. Each year, the falcon flew over the hills. **Tife, rukmi wilupolgo xeakelmi vir.**\n30. The girl was held by her father.  **Alol alolzh ilon.**\n\n**Language Rules (Inferred)**\n\nThis is based on a limited sample, and likely incomplete. My deductions are as follows:\n\n1.  **Word Order:** Generally Subject-Object-Verb (SOV) or sometimes Object-Subject-Verb (OSV). Modifiers (like adjectives) *usually* follow the nouns they modify. But there is flexibility.\n2.  **Case System?** Potentially.  The endings on some words *might* indicate grammatical case, but more examples are needed. 'zh' endings appear to indicate possessiveness.\n3.  **Verb Conjugation:**  Very minimal. The verb seems to stay relatively constant, and tense/aspect is likely communicated through adverbs or particles. \"Tik\" may be a general auxiliary verb or marker for statements of fact.\n4.  **Prepositions/Postpositions:** It\u2019s difficult to be sure, but words like \"nis\" (near) appear to function as postpositions (coming *after* the noun).\n5.  **Noun Classes:** There *might* be noun classes, but it is difficult to detect with the limited data.\n6.  **Definiteness:** There doesn\u2019t appear to be a definite/indefinite article (like \"the\" and \"a\"). Context is used.\n7.  **Adjectives:** Adjectives usually appear after the noun. For example, \u201cgrey face\u201d is \"oagiyar tik\".\n8.  **Pronouns**: Pronouns are often embedded into the nouns they modify. (e.g. \"Olgaqo\" \u2013 Olga's/to Olga)\n9. **Particles**: \"Sor\" seems to function as a separator or connector, introducing new clauses or describing simultaneous events. \u201cIt\u201d introduces a quote or a new thought, and could be a pronoun.\n\n**Important Notes:**\n\n*   **Ambiguity:** The limited data makes it very difficult to resolve ambiguities. A word could have multiple functions.\n*   **Hypotheses:**  Many of my deductions are hypotheses. More sentences would be needed to confirm or reject them.\n*   **Idioms:** The invented language may have idiomatic expressions that I\u2019m not detecting.\n\n\n\nLet me know if you'd like me to refine these translations or rules as more data becomes available! This was a fun exercise!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2223,
+      "completion_tokens": 1294,
+      "total_tokens": 3517,
+      "cost": 0.00030525,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030525,
+        "upstream_inference_prompt_cost": 0.00011115,
+        "upstream_inference_completions_cost": 0.0001941
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

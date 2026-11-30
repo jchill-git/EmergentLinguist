@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 4,
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1256,
+    "completion_tokens": 635,
+    "total_tokens": 1891,
+    "cost": 0.00020208,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00020208,
+      "upstream_inference_prompt_cost": 0.00010048,
+      "upstream_inference_completions_cost": 0.0001016
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00020208,
+  "seconds": 20.1,
+  "date": "2026-11-27 13:55:07",
+  "reply": "## Translations:\n\n1. Her father has a cold.\n2. Can the man find a key for her?\n3. It was written near her mother.\n4. The farmer made the king go away.\n5. The man has a house.\n6. Her father lived in the first year by the river.\n7. Some gave her something.\n8. The letter was found in the small village by the river.\n9. The hills are cold and long, and the road is cold.\n10. Her brother has a key, but he does not have a letter.\n11. At the end of the day, they came to the town.\n12. That he said he had a cold, he said.\n13. This is good for her, but it is not for him.\n14. One knows to want a key.\n15. They found a friend on the morning, and they left together.\n\n## Rules of the Language (as deduced from the text):\n\n*   **Word Order:** Generally Subject-Object-Verb, but with a lot of flexibility and use of suffixes/prefixes to indicate grammatical roles. Modifiers (adjectives) often *follow* the noun they modify. Adverbs seem very flexible in placement.\n*   **Possession:** Indicated by suffixes (e.g., *alol* - her, *adosik* - her father)\n*   **Tense/Aspect:** Likely indicated by prefixes or particles (e.g., *it* seems to function as a definite article or 'it is'). Past tense is not explicitly marked, often implied by context.\n*   **Plurality:** Not explicitly demonstrated. The language likely doesn\u2019t have explicit plural markers.\n*   **Prepositions:** Often incorporated into noun suffixes (e.g., *bemenmi* - in/of the first year) or are separate words.\n*   **Negation:** *kas* (not) seems to be used for negation.\n*   **\"To Be\":**  Implied rather than explicitly stated. (e.g. \u201cHer father was a farmer\u201d translates directly to \u201cHer father farmer\u201d).\n*   **Pronouns:** Pronouns are often embedded within suffixes (e.g., *Annazh* - to/for Anna).\n*   **Questions:** Questions begin with *Soos* (\"Can/Is it possible\").\n*   **Emphasis:**  Repetition is used for emphasis (*It vus it rikim oamis tik ril* - \"That he said he had a cold, he said.\")\n*    **Word roots:** Many words have similar roots, with added suffixes altering the meaning (i.e. *lalna* (letter), *lalnamoqo* (near the letter))\n\n\n\n\nIt's important to note: this analysis is based on a *very* limited sample text. There are likely complexities and nuances to the grammar and vocabulary that aren't apparent from this short corpus.",
+  "response": {
+    "id": "gen-1795812887-rv4yZwNSmPTRt274rs1K",
+    "object": "chat.completion",
+    "created": 1795812887,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## Translations:\n\n1. Her father has a cold.\n2. Can the man find a key for her?\n3. It was written near her mother.\n4. The farmer made the king go away.\n5. The man has a house.\n6. Her father lived in the first year by the river.\n7. Some gave her something.\n8. The letter was found in the small village by the river.\n9. The hills are cold and long, and the road is cold.\n10. Her brother has a key, but he does not have a letter.\n11. At the end of the day, they came to the town.\n12. That he said he had a cold, he said.\n13. This is good for her, but it is not for him.\n14. One knows to want a key.\n15. They found a friend on the morning, and they left together.\n\n## Rules of the Language (as deduced from the text):\n\n*   **Word Order:** Generally Subject-Object-Verb, but with a lot of flexibility and use of suffixes/prefixes to indicate grammatical roles. Modifiers (adjectives) often *follow* the noun they modify. Adverbs seem very flexible in placement.\n*   **Possession:** Indicated by suffixes (e.g., *alol* - her, *adosik* - her father)\n*   **Tense/Aspect:** Likely indicated by prefixes or particles (e.g., *it* seems to function as a definite article or 'it is'). Past tense is not explicitly marked, often implied by context.\n*   **Plurality:** Not explicitly demonstrated. The language likely doesn\u2019t have explicit plural markers.\n*   **Prepositions:** Often incorporated into noun suffixes (e.g., *bemenmi* - in/of the first year) or are separate words.\n*   **Negation:** *kas* (not) seems to be used for negation.\n*   **\"To Be\":**  Implied rather than explicitly stated. (e.g. \u201cHer father was a farmer\u201d translates directly to \u201cHer father farmer\u201d).\n*   **Pronouns:** Pronouns are often embedded within suffixes (e.g., *Annazh* - to/for Anna).\n*   **Questions:** Questions begin with *Soos* (\"Can/Is it possible\").\n*   **Emphasis:**  Repetition is used for emphasis (*It vus it rikim oamis tik ril* - \"That he said he had a cold, he said.\")\n*    **Word roots:** Many words have similar roots, with added suffixes altering the meaning (i.e. *lalna* (letter), *lalnamoqo* (near the letter))\n\n\n\n\nIt's important to note: this analysis is based on a *very* limited sample text. There are likely complexities and nuances to the grammar and vocabulary that aren't apparent from this short corpus.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1256,
+      "completion_tokens": 635,
+      "total_tokens": 1891,
+      "cost": 0.00020208,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020208,
+        "upstream_inference_prompt_cost": 0.00010048,
+        "upstream_inference_completions_cost": 0.0001016
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "openai/gpt-5.4",
+  "temperature": "default",
+  "seed": 3,
+  "thinking": "off",
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "openai/gpt-5.4",
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 1.5,
+        "completion": 9
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1153,
+    "completion_tokens": 487,
+    "total_tokens": 1640,
+    "cost": 0.00394175,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00394175,
+      "upstream_inference_prompt_cost": 0.00028925,
+      "upstream_inference_completions_cost": 0.0036525
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00394175,
+  "seconds": 6.9,
+  "date": "2026-11-29 19:57:54",
+  "reply": "1. The father found the church.\n\n2. Can the man know the old world?\n\n3. She asked for a written letter.\n\n4. The child made the town go away.\n\n5. The man found the house.\n\n6. The father lived near the small river.\n\n7. The king\u2019s house was cold.\n\n8. The brother near the river was the first friend of the woman.\n\n9. The cold hills were long, and the small road was in the winter.\n\n10. Her brother held a letter, but he did not hold the morning.\n\n11. At the end of the fourth year, they came at the second light to the town.\n\n12. He said that he was very cold.\n\n13. This word was good, but some names were not.\n\n14. One old snake wanted to see the world.\n\n15. The second morning was cold, and they went to the town.\n\nRules worked out:\n- **tik** marks \u201cwas/is\u201d at the end of a clause.\n- **ril** means \u201csaid.\u201d\n- **sor** = \u201cand\u201d; **kal** = \u201cbut.\u201d\n- **rom** = father, **foye** = brother, **avono** = mother, **yosmo** = man, **soos** marks a yes/no question.\n- **semmi** = king, **wiknamo** = town, **rurdi** = village, **kesar** = church, **dem** = house, **datmi** = road, **laro** = world.\n- **bemen** = woman, **lalna** = letter, **lul** = key, **tel** = snake.\n- **o-** often marks \u201cthe/a certain one\u201d or a possessed/inflected noun; **-zh / -mo / -mi / -ph** are case/grammatical endings.\n- **nis** = near/by, **vir/rar/tata** are motion verbs like come/go/leave depending on form.\n- **rikim** = very, **oamis** = cold, **ialulos** = good.\n- Numbers/ordinals appear in compounds: **fak** this, **ris** one, **birmizh** fourth, **birmico** sixth, **dokmo/oatakalale** second, **iaseki** year.",
+  "response": {
+    "id": "gen-1796007467-YCLqLv5sQRAMamaAbvWf",
+    "object": "chat.completion",
+    "created": 1796007467,
+    "model": "openai/gpt-5.4",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. The father found the church.\n\n2. Can the man know the old world?\n\n3. She asked for a written letter.\n\n4. The child made the town go away.\n\n5. The man found the house.\n\n6. The father lived near the small river.\n\n7. The king\u2019s house was cold.\n\n8. The brother near the river was the first friend of the woman.\n\n9. The cold hills were long, and the small road was in the winter.\n\n10. Her brother held a letter, but he did not hold the morning.\n\n11. At the end of the fourth year, they came at the second light to the town.\n\n12. He said that he was very cold.\n\n13. This word was good, but some names were not.\n\n14. One old snake wanted to see the world.\n\n15. The second morning was cold, and they went to the town.\n\nRules worked out:\n- **tik** marks \u201cwas/is\u201d at the end of a clause.\n- **ril** means \u201csaid.\u201d\n- **sor** = \u201cand\u201d; **kal** = \u201cbut.\u201d\n- **rom** = father, **foye** = brother, **avono** = mother, **yosmo** = man, **soos** marks a yes/no question.\n- **semmi** = king, **wiknamo** = town, **rurdi** = village, **kesar** = church, **dem** = house, **datmi** = road, **laro** = world.\n- **bemen** = woman, **lalna** = letter, **lul** = key, **tel** = snake.\n- **o-** often marks \u201cthe/a certain one\u201d or a possessed/inflected noun; **-zh / -mo / -mi / -ph** are case/grammatical endings.\n- **nis** = near/by, **vir/rar/tata** are motion verbs like come/go/leave depending on form.\n- **rikim** = very, **oamis** = cold, **ialulos** = good.\n- Numbers/ordinals appear in compounds: **fak** this, **ris** one, **birmizh** fourth, **birmico** sixth, **dokmo/oatakalale** second, **iaseki** year.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1153,
+      "completion_tokens": 487,
+      "total_tokens": 1640,
+      "cost": 0.00394175,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1024,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00394175,
+        "upstream_inference_prompt_cost": 0.00028925,
+        "upstream_inference_completions_cost": 0.0036525
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

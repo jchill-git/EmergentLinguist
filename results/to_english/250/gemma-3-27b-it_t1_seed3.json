@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 3,
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1256,
+    "completion_tokens": 663,
+    "total_tokens": 1919,
+    "cost": 0.00020656,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00020656,
+      "upstream_inference_prompt_cost": 0.00010048,
+      "upstream_inference_completions_cost": 0.00010608
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00020656,
+  "seconds": 21.2,
+  "date": "2026-11-27 13:55:07",
+  "reply": "## Translations:\n\n1.  Her father had a place.\n2.  Can the man find a key?\n3.  It looked like a letter from her.\n4.  The town made her brother go away.\n5.  The man had a house.\n6.  Her father had a young woman by the river.\n7.  Some had a long road.\n8.  A letter from her mother was found on the first day.\n9.  The hills were cold and the river was long.\n10. Her brother had a key, but she did not have one.\n11. At the end of the day, they came to the town.\n12. That he was sick, he said.\n13. This is her key, but it isn't his.\n14. One who wants to find a place.\n15. At the second day he found a place, and they both went.\n\n## Rules of the Language (based on the provided text):\n\n*   **Word Order:** The language doesn\u2019t seem to have a rigid word order like English (SVO). It appears to be more flexible, but often places descriptive words *after* the noun they modify (e.g., \"Anna buka fafomico\" \u2013 Anna woman young). Prepositions seem to occur *before* the noun.\n*   **Possession:** Possession is shown through suffixes, often \"-zh\" (e.g. \"Anna**zh** bul\" - her mother)\n*   **Verb Conjugation/Tense:** The language seems to use suffixes to indicate tense or aspect, but without more data it's hard to define.  \"It\" seems to be a common word for \"is/was\" or general existence.\n*   **Articles:** Appears to lack definite (the) or indefinite (a/an) articles.  Context defines whether something is specific or general.\n*   **Adjectives:** Appear to follow the nouns they modify. (e.g. xeakelmi iamis - long hills)\n*   **Repetition:** Repetition of words seems to add emphasis or indicate continuation (e.g. \"dokmo oatakalale oamis tik, sor xeait wiknamoqo tata\" - At the second day he found a place, and they both went).\n*   **Negation:** \"Kas\" seems to be the negative marker (e.g., \"Rommo demmiqo kesar\" - Her father did not have a place)\n*   **Pronouns:** Pronouns are heavily reliant on context and suffixes. \n*   **\"It\" as a versatile particle:** The word \u201cIt\u201d serves many grammatical roles and is very common. It seems to be a general purpose marker for existence, definition, or tense.\n*   **Suffixes carry grammatical weight:** The language relies heavily on suffixes to convey grammatical relationships, and these suffixes seem to be consistent within the provided text.\n\n\n\n\nIt's important to note that these are educated guesses based on a small sample of text. A larger corpus would be needed to establish more definitive grammatical rules.",
+  "response": {
+    "id": "gen-1795812886-h2OGFyvUvq8zSpDo2esT",
+    "object": "chat.completion",
+    "created": 1795812886,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## Translations:\n\n1.  Her father had a place.\n2.  Can the man find a key?\n3.  It looked like a letter from her.\n4.  The town made her brother go away.\n5.  The man had a house.\n6.  Her father had a young woman by the river.\n7.  Some had a long road.\n8.  A letter from her mother was found on the first day.\n9.  The hills were cold and the river was long.\n10. Her brother had a key, but she did not have one.\n11. At the end of the day, they came to the town.\n12. That he was sick, he said.\n13. This is her key, but it isn't his.\n14. One who wants to find a place.\n15. At the second day he found a place, and they both went.\n\n## Rules of the Language (based on the provided text):\n\n*   **Word Order:** The language doesn\u2019t seem to have a rigid word order like English (SVO). It appears to be more flexible, but often places descriptive words *after* the noun they modify (e.g., \"Anna buka fafomico\" \u2013 Anna woman young). Prepositions seem to occur *before* the noun.\n*   **Possession:** Possession is shown through suffixes, often \"-zh\" (e.g. \"Anna**zh** bul\" - her mother)\n*   **Verb Conjugation/Tense:** The language seems to use suffixes to indicate tense or aspect, but without more data it's hard to define.  \"It\" seems to be a common word for \"is/was\" or general existence.\n*   **Articles:** Appears to lack definite (the) or indefinite (a/an) articles.  Context defines whether something is specific or general.\n*   **Adjectives:** Appear to follow the nouns they modify. (e.g. xeakelmi iamis - long hills)\n*   **Repetition:** Repetition of words seems to add emphasis or indicate continuation (e.g. \"dokmo oatakalale oamis tik, sor xeait wiknamoqo tata\" - At the second day he found a place, and they both went).\n*   **Negation:** \"Kas\" seems to be the negative marker (e.g., \"Rommo demmiqo kesar\" - Her father did not have a place)\n*   **Pronouns:** Pronouns are heavily reliant on context and suffixes. \n*   **\"It\" as a versatile particle:** The word \u201cIt\u201d serves many grammatical roles and is very common. It seems to be a general purpose marker for existence, definition, or tense.\n*   **Suffixes carry grammatical weight:** The language relies heavily on suffixes to convey grammatical relationships, and these suffixes seem to be consistent within the provided text.\n\n\n\n\nIt's important to note that these are educated guesses based on a small sample of text. A larger corpus would be needed to establish more definitive grammatical rules.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1256,
+      "completion_tokens": 663,
+      "total_tokens": 1919,
+      "cost": 0.00020656,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020656,
+        "upstream_inference_prompt_cost": 0.00010048,
+        "upstream_inference_completions_cost": 0.00010608
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

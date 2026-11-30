@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 1,
+  "thinking": "off",
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2075,
+    "completion_tokens": 727,
+    "total_tokens": 2802,
+    "cost": 0.001765875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.001765875,
+      "upstream_inference_prompt_cost": 0.000130125,
+      "upstream_inference_completions_cost": 0.00163575
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.001765875,
+  "seconds": 3.3,
+  "date": "2026-11-29 20:04:08",
+  "reply": "1. Olga bhumos itqo ril.  \n2. Itqo lalnaqo bhumos.  \n3. Liyimoqo sesmi fus.  \n4. Rukmixo itqo bul?  \n5. Tismo iafel tik?  \n6. Melismi rukmi kum.  \n7. Yos atakqo tesim.  \n8. Itqo lalnaqo waloq.  \n9. Yosqo ver bemen iazombos, alolqo kopakzh oadek tik.  \n10. Xeanasmizh xeaworqo iazombos, sor rukmi xeadek tik.  \n11. Vur kopakzh tik.  \n12. Fak oadek tik kas.  \n13. Tikpo xeait xoalasmizh bul iyot.  \n14. It birmico iatakavola, ialasmizh bul foyemoqo lirot.  \n15. It birmizh iatakareme, tismoqo rar.  \n16. Rukmi birmizh iatakamigis, lirotqo vir.  \n17. Xeakolmi lyus tik.  \n18. Vus melismico reda tik.  \n19. Rukmi axeayir tik.  \n20. It birmi bhumosqo ril.  \n21. Vurqo rukmi kopakmizh tik.  \n22. Tilladokgo sor ren rukmi rutwiqo girke.  \n23. Vur puvil bawa it ril.  \n24. Itqo rukmi bhumasmizh lulqo.  \n25. Akam oanalno tik, kal it xeanasmizhqo ril.  \n26. Hitya monlatmozh, lelri iazoaslan kazo.  \n27. Hitya monlatmozh, xeait xealkopakzh tata sor qopmo rar.  \n28. It lulqo melis itqo demmiqo fus.  \n29. Rukmi xearigumizh, xeait xeakelmi kut kum.  \n30. Olga alolqo tesim, sor itqo atulph bhumos.  \n\nRules I worked out:\n- **Word order is flexible but often verb-final-ish** in simple clauses.\n- **Object markers:** `-qo` marks \u201cto/for\u201d or direct object-like role in many cases.\n- **Possession:** possessor often comes before possessed, and `-mico` / related forms can mean \u201cof X\u201d in contexts like \u201cwizard\u2019s house.\u201d\n- **Past/tense markers** appear as changes on the verb or auxiliary-like particles; I inferred many common verb stems from context.\n- **Articles/determiners** like \u201cthe/this/that\u201d are usually not translated separately, but demonstratives like `fak` = \u201cthis\u201d and `vus` = \u201cthat\u201d appear.\n- **Questions** keep normal word order, often ending with a question mark, and may use the same verb form as statements.\n- **Negation** uses `yal kas` or `roske kas` depending on the verb/meaning.\n- **\u201cEach/every\u201d** often appears as `birmi-` or a related repetitive/time marker in temporal phrases.\n- **Prepositions/postpositions** are often expressed with special particles, e.g. `nis` = near, `kut` = along, `hitya` = after, `hitya monlatmozh` = after the fire.",
+  "response": {
+    "id": "gen-1796007845-GIDLM7odhXtF1xgZSRdQ",
+    "object": "chat.completion",
+    "created": 1796007845,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Olga bhumos itqo ril.  \n2. Itqo lalnaqo bhumos.  \n3. Liyimoqo sesmi fus.  \n4. Rukmixo itqo bul?  \n5. Tismo iafel tik?  \n6. Melismi rukmi kum.  \n7. Yos atakqo tesim.  \n8. Itqo lalnaqo waloq.  \n9. Yosqo ver bemen iazombos, alolqo kopakzh oadek tik.  \n10. Xeanasmizh xeaworqo iazombos, sor rukmi xeadek tik.  \n11. Vur kopakzh tik.  \n12. Fak oadek tik kas.  \n13. Tikpo xeait xoalasmizh bul iyot.  \n14. It birmico iatakavola, ialasmizh bul foyemoqo lirot.  \n15. It birmizh iatakareme, tismoqo rar.  \n16. Rukmi birmizh iatakamigis, lirotqo vir.  \n17. Xeakolmi lyus tik.  \n18. Vus melismico reda tik.  \n19. Rukmi axeayir tik.  \n20. It birmi bhumosqo ril.  \n21. Vurqo rukmi kopakmizh tik.  \n22. Tilladokgo sor ren rukmi rutwiqo girke.  \n23. Vur puvil bawa it ril.  \n24. Itqo rukmi bhumasmizh lulqo.  \n25. Akam oanalno tik, kal it xeanasmizhqo ril.  \n26. Hitya monlatmozh, lelri iazoaslan kazo.  \n27. Hitya monlatmozh, xeait xealkopakzh tata sor qopmo rar.  \n28. It lulqo melis itqo demmiqo fus.  \n29. Rukmi xearigumizh, xeait xeakelmi kut kum.  \n30. Olga alolqo tesim, sor itqo atulph bhumos.  \n\nRules I worked out:\n- **Word order is flexible but often verb-final-ish** in simple clauses.\n- **Object markers:** `-qo` marks \u201cto/for\u201d or direct object-like role in many cases.\n- **Possession:** possessor often comes before possessed, and `-mico` / related forms can mean \u201cof X\u201d in contexts like \u201cwizard\u2019s house.\u201d\n- **Past/tense markers** appear as changes on the verb or auxiliary-like particles; I inferred many common verb stems from context.\n- **Articles/determiners** like \u201cthe/this/that\u201d are usually not translated separately, but demonstratives like `fak` = \u201cthis\u201d and `vus` = \u201cthat\u201d appear.\n- **Questions** keep normal word order, often ending with a question mark, and may use the same verb form as statements.\n- **Negation** uses `yal kas` or `roske kas` depending on the verb/meaning.\n- **\u201cEach/every\u201d** often appears as `birmi-` or a related repetitive/time marker in temporal phrases.\n- **Prepositions/postpositions** are often expressed with special particles, e.g. `nis` = near, `kut` = along, `hitya` = after, `hitya monlatmozh` = after the fire.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2075,
+      "completion_tokens": 727,
+      "total_tokens": 2802,
+      "cost": 0.001765875,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001765875,
+        "upstream_inference_prompt_cost": 0.000130125,
+        "upstream_inference_completions_cost": 0.00163575
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

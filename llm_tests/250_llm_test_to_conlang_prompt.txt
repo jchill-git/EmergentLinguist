@@ -1,0 +1,114 @@
+We are working on a Rosetta Stone style translation problem.
+
+Below is a story told sentence by sentence. Each sentence in English is followed directly by the same sentence in the invented language. The invented language has its own vocabulary, word order and grammar, so words do not line up one-to-one with English.
+
+Study the parallel text, then translate the sentences at the end from English into the invented language. Each sentence stands on its own. Keep the numbering. After your translation, briefly list the rules of the language you worked out.
+
+=== Story, sentence by sentence ===
+
+English: In the first year of the long winter, a young woman named Anna lived in a small village by the river.
+Invented: Bemen iabuginrer Anna buka fafomico iafel rigumizh iaseki, lukzh oadek tismo winhak rurdi.
+
+English: Her father was a farmer, and her brother served the king in the town.
+Invented: Alol rom tik, sor adosik wiknamozh semmiqo galotbi.
+
+English: Anna wanted to see the world, but the road was long and the hills were cold.
+Invented: Anna nidurimoqo laro zatafa vazik, kal datmi iafel tik sor xeakelmi iamis tik.
+
+English: One morning, a letter was found near the church.
+Invented: Lalna ris dok, foyemo nis kesar tik.
+
+English: It was written by her brother.
+Invented: Adosik itqo nanruk.
+
+English: Some said that the king was dead, and others said that he was very weak.
+Invented: Tikpo vus semmi ianen tik ril, sor xeadiren vus it rikim oageslan tik ril.
+
+English: Anna looked at her mother.
+Invented: Anna avonozh bul.
+
+English: Can she find the road in winter?
+Invented: Soos it fafozh datmiqo kesar rapo?
+
+English: her mother asked.
+Invented: Avono pake.
+
+English: Her father did not speak a word.
+Invented: Alol kirqo har yal kas.
+
+English: Then he made her learn the names of the rivers and the hills.
+Invented: It kek zanaerg itph xeatismoco sor xeakelmico xeabukamiqo kosi.
+
+English: This took three days.
+Invented: Fak migis xeabirqo dil.
+
+English: On the fourth day he found her a friend, a tall man who knew the mountain road.
+Invented: It birmizh iatakalale it nuna, tel datmiqo ver yos oadilos kesar.
+
+English: They left at the second light of the morning.
+Invented: Xeait dokmoco pekfamizh iatakareme tata.
+
+English: The man held a key, and he gave it to her.
+Invented: Yosmo lulqo yipok, sor it itph itqo bhumos.
+
+English: That key opened the king's house, he said.
+Invented: It vus lul semmico demqo fus, ril.
+
+English: On the way, a snake lay in the road, and the man burned the old wood near it.
+Invented: Teve rililomizh, datmizh tutzor, sor yosmo it nis yirilatmiqo ialon puros.
+
+English: The snake went away.
+Invented: Tevemi rire rar.
+
+English: At the end of the sixth day, they came to the town.
+Invented: Xeait birmico iatakavola nebamozh, wiknamoph vir.
+
+English: One of the people looked at Anna.
+Invented: Ris xeawormi fas Annazh bul.
+
+English: This is the woman, she said.
+Invented: It fak bemenmi tik, ril.
+
+English: Anna was very shy, but she had her friend, her key, and her brother's letter.
+Invented: Anna rikim oanalno tik, kal it anunaqo, alul, sor adosikco lalna ren.
+
+English: The king was not dead.
+Invented: Semmi ianen tik kas.
+
+English: He had a cold, and he was good to her.
+Invented: It oamis ren, sor it oalulos itph tik.
+
+English: He gave her a place in the house.
+Invented: It itqo demmizh lamamqo bhumos.
+
+=== Sentences to translate into the invented language ===
+
+1. The house was found by the farmer.
+
+2. Can the old man see the mountain?
+
+3. She wrote her mother a letter.
+
+4. The father made her go to the town.
+
+5. The man opened the church.
+
+6. The farmer lives in a small village near the river.
+
+7. The king's house is on the hill.
+
+8. The woman who lives near the church is a good friend.
+
+9. The hills are cold in the winter, and the roads are long.
+
+10. Her brother has a key, but she has the letter.
+
+11. On the first day, they came to the second town.
+
+12. He said that it was very cold.
+
+13. This is a good word, but that is not the name.
+
+14. One can see the world from the mountain.
+
+15. The fourth morning was cold, and they left the town.

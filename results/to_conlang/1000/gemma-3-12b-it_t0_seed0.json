@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 0,
+  "seed": 0,
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4311,
+    "completion_tokens": 2091,
+    "total_tokens": 6402,
+    "cost": 0.0005292,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0005292,
+      "upstream_inference_prompt_cost": 0.00021555,
+      "upstream_inference_completions_cost": 0.00031365
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0005292,
+  "seconds": 40.0,
+  "date": "2026-11-27 14:04:26",
+  "reply": "Okay, this is a fun challenge! Here's my attempt at translating the sentences, followed by the rules I've inferred about the invented language.  I'll do my best to be consistent with the patterns I've observed.  **Please read the \"Important Notes\" at the very end after the translations \u2013 this is crucial for understanding the limitations and assumptions I've made.**\n\n**Translations:**\n\n1.  The river is cold in the morning. - Tismo oamis dokmoco.\n2.  The song was taught to the children by Maria. - Maria xearakgamoph tasmiqo bhupalan.\n3.  Is the river deep? - Soos tismo iapilfor?\n4.  The woodsman made his mother a chair. - Alol nowarla tik, alolzh moti peditico zana.\n5.  Louise played the dwarf a song. - Louise bekmogo tasmi tusbon.\n6.  The king made the people learn the language. - Semmi xeawormi kidoryako palan rahele.\n7.  The farmer burned the chair. - Xearommo peditico puros.\n8.  The girl who lives in the village is shy. - Lukmoco xeawormi hitya oanalno.\n9.  The man that I know is the king\u2019s friend. - Vur it semmico nuna ver.\n10. Louise is a good girl. - Louise oalulos hitya.\n11. The dwarf lives in the mountain. - Bekmo telmizh vir.\n12. She is the third child. - It semmi hitya.\n13. The first summer was long. - Wakmo pekfamizh tabo.\n14. The second day was cool. - Datmi birmizh ialanhil.\n15. The fourth morning was cold. - Datmi dokmoco oamis.\n16. This is a golden butterfly. - It velnin oalupo.\n17. That is the song of the king. - It semmi tasmo lirle.\n18. One can trust the old widow. - Ris itqo lotse deniklum ver.\n19. One does not forget a good friend. - Ris vur oalulos nuna puvil yal kas.\n20. He gave her a cup of rice. - It iatakalale suta mos.\n21. They go to the inn. - Xeawormi bir innmoph vir.\n22. It is a small village near the river. - It lukmo tismo nis oadek lukmoco.\n23. The tiger lay behind the rock. - Taklu mutmi fibalu rar.\n24. The fish were taken from the river by the farmers. - Retmelmo xearommo tismoqo oanen.\n25. The wind was high over the hills. - Mubirsomi iafes xeakelmi.\n26. Her mother's voice was low. - Alolzh moti akam oagaka tik.\n27. The widow\u2019s hands are old. - Deniklum axeatak oalon tik.\n28. The dwarf\u2019s chair was made of iron. - Bekmo peditico yuwizh.\n29. The eyes of the tiger were golden. - Taklumo axeayisso oalupo tik.\n30. The people of the valley want music. - Lukmoco xeawormi kislumi vazik.\n31. The butterfly flew along the road. - Veritmo datmizh tutzor vir.\n32. The girl came home from the forest. - Hitya fissaph rar nuri vir.\n33. These hills are large. - Xeakelmi oadek.\n34. The widow gave the child honey. - Deniklum hitya mebeyoqo mos.\n35. Does the tiger want the fish? - Soos taklu retmelmo vazik?\n36. Can the woodsman reach the top? - Alol laltenmiph rar vir yal kas?\n37. The rice was burned by the child. - Iatakalale hitya puros.\n38. The woman who taught the song is old. - Tasmiqo bhupalan hitya oalon.\n39. The song that the girl learned is good. - Hitya tasmiqo palan lirle.\n40. A man followed the river until the morning. - Vur tismo kut vir dokmoco.\n41. The farmers trust her. - Xearommo itqo lotse.\n42. Each farmer has a field. - Xearommo xeanasmi vazik.\n43. The mine is deep, and the air in it is cold. - Gemla iapilfor, sor gorosmi itqo oamis.\n44. The tiger\u2019s mouth was large. - Taklu abonlaqo oadek.\n45. The dwarf did not speak again. - Bekmo har yal kas.\n46. They took the rice home. - Iatakalale nuri vir.\n47. She will leave the village before the first light. - It pekfamizh lukmoco rar vir.\n48. The child raised her hand. - Hitya atakqo tesim.\n49. Many people live in the valley. - Liyimoco xeawormi vir.\n50. The old man died in the summer. - Semmi alol wakmo rohon.\n51. The voice of the river was high. - Tismo oafes akam.\n52. The people forgot the old music, but the dwarf did not. - Xeawormi kislumi balhe ren, sor bekmo yal kas.\n53. The marble chair was in the middle of the forest. - Atulph peditico fissaph zasosolmizh.\n54. Louise\u2019s father is a woodsman. - Louisezh alol nowarla tik.\n55. He is a man of the people. - Vur xeawormi nuna.\n56. The cup was full of tea. - Suta fas maweqo oabisa.\n57. The witch turned the man into a tiger. - Toksigem vur takluqo fibalu.\n58. The king\u2019s song was played by the people. - Semmi tasmo xearigu tusbon.\n59. Is this the road to the village? - Soos datmi lukmoph rar?\n60. The wind made the rock fall. - Mubirsomi mutmi yeski.\n\n**Rules of the Language (Inferred):**\n\n1.  **Word Order:**  Generally Subject-Object-Verb (SOV), but with flexibility. Adjectives often follow the noun they modify.\n2.  **Possession:** Indicated by placing the possessor *before* the possessed, connected by \"zh\" (e.g., Louisezh alol - Louise's father).\n3.  **Tense:**  Tense seems to be indicated by particles like \"tik\" (past) and potentially \"vir\" (present/ongoing).  Future tense is less clear.\n4.  **Plurality:** Not explicitly marked. Context likely determines plurality.\n5.  **Prepositions/Relationships:**  Prepositions are often single words like \"nis\" (near), \"tel\" (in/on), \"kut\" (along), \"rar\" (behind/from).\n6.  **Questions:**  Questions are often introduced by \"Soos\" at the beginning.\n7.  **Negation:** \"Yal kas\" seems to indicate \"did not\" or \"cannot.\"\n8.  **Emphasis/Focus:**  Words like \"it\" (it/this) can be used for emphasis.\n9.  **\"Of\" Construction:**  The word \"qo\" seems to indicate \"of\" (e.g., tismoqo - of the river).\n10. **Verbs:** Verbs are often at the end of the sentence.\n11. **Particles:** Particles like \"har\" (said) are used to indicate speech.\n12. **Adjectives:** Adjectives generally follow the noun they modify.\n\n**Important Notes & Caveats:**\n\n*   **Limited Data:** This is based on a relatively small dataset (60 sentences).  The rules are *inferred* and may be incomplete or inaccurate.\n*   **Ambiguity:** Many sentences could be interpreted in multiple ways. I've chosen the most likely interpretation based on the context.\n*   **Assumptions:** I've made assumptions about the meaning of certain words based on their usage in the parallel text. These assumptions may be incorrect.\n*   **Idiomatic Expressions:** The language may contain idiomatic expressions that are difficult to decipher without more context.\n*   **Grammatical Nuances:** I've likely missed subtle grammatical nuances that would require a larger dataset to identify.\n*   **Word Order Flexibility:** While SOV seems common, there's evidence of flexibility, suggesting a more nuanced grammatical system.\n*   **No Definite/Indefinite Articles:** The language doesn't seem to have definite (\"the\") or indefinite (\"a\") articles.\n*   **\"It\" Usage:** The word \"it\" is used frequently and its exact meaning is not always clear. It could be a pronoun, a demonstrative adjective, or a particle with a more complex function.\n\n\n\nThis was a fascinating exercise! I'm open to feedback and corrections if you have any insights based on the original text.",
+  "response": {
+    "id": "gen-1795813426-jHkP9qvzyOl2KpgZx1rQ",
+    "object": "chat.completion",
+    "created": 1795813426,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fun challenge! Here's my attempt at translating the sentences, followed by the rules I've inferred about the invented language.  I'll do my best to be consistent with the patterns I've observed.  **Please read the \"Important Notes\" at the very end after the translations \u2013 this is crucial for understanding the limitations and assumptions I've made.**\n\n**Translations:**\n\n1.  The river is cold in the morning. - Tismo oamis dokmoco.\n2.  The song was taught to the children by Maria. - Maria xearakgamoph tasmiqo bhupalan.\n3.  Is the river deep? - Soos tismo iapilfor?\n4.  The woodsman made his mother a chair. - Alol nowarla tik, alolzh moti peditico zana.\n5.  Louise played the dwarf a song. - Louise bekmogo tasmi tusbon.\n6.  The king made the people learn the language. - Semmi xeawormi kidoryako palan rahele.\n7.  The farmer burned the chair. - Xearommo peditico puros.\n8.  The girl who lives in the village is shy. - Lukmoco xeawormi hitya oanalno.\n9.  The man that I know is the king\u2019s friend. - Vur it semmico nuna ver.\n10. Louise is a good girl. - Louise oalulos hitya.\n11. The dwarf lives in the mountain. - Bekmo telmizh vir.\n12. She is the third child. - It semmi hitya.\n13. The first summer was long. - Wakmo pekfamizh tabo.\n14. The second day was cool. - Datmi birmizh ialanhil.\n15. The fourth morning was cold. - Datmi dokmoco oamis.\n16. This is a golden butterfly. - It velnin oalupo.\n17. That is the song of the king. - It semmi tasmo lirle.\n18. One can trust the old widow. - Ris itqo lotse deniklum ver.\n19. One does not forget a good friend. - Ris vur oalulos nuna puvil yal kas.\n20. He gave her a cup of rice. - It iatakalale suta mos.\n21. They go to the inn. - Xeawormi bir innmoph vir.\n22. It is a small village near the river. - It lukmo tismo nis oadek lukmoco.\n23. The tiger lay behind the rock. - Taklu mutmi fibalu rar.\n24. The fish were taken from the river by the farmers. - Retmelmo xearommo tismoqo oanen.\n25. The wind was high over the hills. - Mubirsomi iafes xeakelmi.\n26. Her mother's voice was low. - Alolzh moti akam oagaka tik.\n27. The widow\u2019s hands are old. - Deniklum axeatak oalon tik.\n28. The dwarf\u2019s chair was made of iron. - Bekmo peditico yuwizh.\n29. The eyes of the tiger were golden. - Taklumo axeayisso oalupo tik.\n30. The people of the valley want music. - Lukmoco xeawormi kislumi vazik.\n31. The butterfly flew along the road. - Veritmo datmizh tutzor vir.\n32. The girl came home from the forest. - Hitya fissaph rar nuri vir.\n33. These hills are large. - Xeakelmi oadek.\n34. The widow gave the child honey. - Deniklum hitya mebeyoqo mos.\n35. Does the tiger want the fish? - Soos taklu retmelmo vazik?\n36. Can the woodsman reach the top? - Alol laltenmiph rar vir yal kas?\n37. The rice was burned by the child. - Iatakalale hitya puros.\n38. The woman who taught the song is old. - Tasmiqo bhupalan hitya oalon.\n39. The song that the girl learned is good. - Hitya tasmiqo palan lirle.\n40. A man followed the river until the morning. - Vur tismo kut vir dokmoco.\n41. The farmers trust her. - Xearommo itqo lotse.\n42. Each farmer has a field. - Xearommo xeanasmi vazik.\n43. The mine is deep, and the air in it is cold. - Gemla iapilfor, sor gorosmi itqo oamis.\n44. The tiger\u2019s mouth was large. - Taklu abonlaqo oadek.\n45. The dwarf did not speak again. - Bekmo har yal kas.\n46. They took the rice home. - Iatakalale nuri vir.\n47. She will leave the village before the first light. - It pekfamizh lukmoco rar vir.\n48. The child raised her hand. - Hitya atakqo tesim.\n49. Many people live in the valley. - Liyimoco xeawormi vir.\n50. The old man died in the summer. - Semmi alol wakmo rohon.\n51. The voice of the river was high. - Tismo oafes akam.\n52. The people forgot the old music, but the dwarf did not. - Xeawormi kislumi balhe ren, sor bekmo yal kas.\n53. The marble chair was in the middle of the forest. - Atulph peditico fissaph zasosolmizh.\n54. Louise\u2019s father is a woodsman. - Louisezh alol nowarla tik.\n55. He is a man of the people. - Vur xeawormi nuna.\n56. The cup was full of tea. - Suta fas maweqo oabisa.\n57. The witch turned the man into a tiger. - Toksigem vur takluqo fibalu.\n58. The king\u2019s song was played by the people. - Semmi tasmo xearigu tusbon.\n59. Is this the road to the village? - Soos datmi lukmoph rar?\n60. The wind made the rock fall. - Mubirsomi mutmi yeski.\n\n**Rules of the Language (Inferred):**\n\n1.  **Word Order:**  Generally Subject-Object-Verb (SOV), but with flexibility. Adjectives often follow the noun they modify.\n2.  **Possession:** Indicated by placing the possessor *before* the possessed, connected by \"zh\" (e.g., Louisezh alol - Louise's father).\n3.  **Tense:**  Tense seems to be indicated by particles like \"tik\" (past) and potentially \"vir\" (present/ongoing).  Future tense is less clear.\n4.  **Plurality:** Not explicitly marked. Context likely determines plurality.\n5.  **Prepositions/Relationships:**  Prepositions are often single words like \"nis\" (near), \"tel\" (in/on), \"kut\" (along), \"rar\" (behind/from).\n6.  **Questions:**  Questions are often introduced by \"Soos\" at the beginning.\n7.  **Negation:** \"Yal kas\" seems to indicate \"did not\" or \"cannot.\"\n8.  **Emphasis/Focus:**  Words like \"it\" (it/this) can be used for emphasis.\n9.  **\"Of\" Construction:**  The word \"qo\" seems to indicate \"of\" (e.g., tismoqo - of the river).\n10. **Verbs:** Verbs are often at the end of the sentence.\n11. **Particles:** Particles like \"har\" (said) are used to indicate speech.\n12. **Adjectives:** Adjectives generally follow the noun they modify.\n\n**Important Notes & Caveats:**\n\n*   **Limited Data:** This is based on a relatively small dataset (60 sentences).  The rules are *inferred* and may be incomplete or inaccurate.\n*   **Ambiguity:** Many sentences could be interpreted in multiple ways. I've chosen the most likely interpretation based on the context.\n*   **Assumptions:** I've made assumptions about the meaning of certain words based on their usage in the parallel text. These assumptions may be incorrect.\n*   **Idiomatic Expressions:** The language may contain idiomatic expressions that are difficult to decipher without more context.\n*   **Grammatical Nuances:** I've likely missed subtle grammatical nuances that would require a larger dataset to identify.\n*   **Word Order Flexibility:** While SOV seems common, there's evidence of flexibility, suggesting a more nuanced grammatical system.\n*   **No Definite/Indefinite Articles:** The language doesn't seem to have definite (\"the\") or indefinite (\"a\") articles.\n*   **\"It\" Usage:** The word \"it\" is used frequently and its exact meaning is not always clear. It could be a pronoun, a demonstrative adjective, or a particle with a more complex function.\n\n\n\nThis was a fascinating exercise! I'm open to feedback and corrections if you have any insights based on the original text.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4311,
+      "completion_tokens": 2091,
+      "total_tokens": 6402,
+      "cost": 0.0005292,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005292,
+        "upstream_inference_prompt_cost": 0.00021555,
+        "upstream_inference_completions_cost": 0.00031365
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

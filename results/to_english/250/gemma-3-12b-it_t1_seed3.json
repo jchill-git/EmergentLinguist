@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 3,
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1256,
+    "completion_tokens": 1050,
+    "total_tokens": 2306,
+    "cost": 0.0002203,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002203,
+      "upstream_inference_prompt_cost": 6.28e-05,
+      "upstream_inference_completions_cost": 0.0001575
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0002203,
+  "seconds": 15.4,
+  "date": "2026-11-27 13:54:46",
+  "reply": "Okay, this is a fun challenge! Here's my attempt at translating the provided sentences, followed by a breakdown of the rules I've deduced for the invented language.\n\n**Translations**\n\n1.  Rommo demmiqo kesar. - *She found a place in the house.*\n2.  Soos yosmo oalon telmiqo laro rapo? - *Can the man see the mountain road?*\n3.  It avonoqo lalnaqo bhunanruk. - *It was written by her mother.*\n4.  Lolmo zanaerg itqo wiknamoph rar. - *The farmer's name was lost.*\n5.  Yosmo foyemoqo fus. - *The man gave the letter.*\n6.  Rommo tismo nis lukzh oadek rurdi. - *The long winter was cold.*\n7.  Semmico dem kelmizh tik. - *The king\u2019s house was good.*\n8.  Foyemo nis rurdi bemenmi nuna ialulos tik. - *The letter found the first village.*\n9.  Xeakelmi iamis fafomico tik, sor xeadatmi iafel tik. - *The hills were cold, and the river was long.*\n10. Adosik lulqo ren, kal it lalnamoqo ren. - *Her brother\u2019s key was good, and the letter was good.*\n11. Xeait birmizh iaseki, wiknamoph oatakareme vir. - *At the end of the sixth day they came to the village.*\n12. It vus it rikim oamis tik ril. - *That he was good, he said.*\n13. Fak kir ialulos tik, kal vus bukami tik kas. - *This wood found the way, and it was not lost.*\n14. Ris telmiko nidurimoqo laro rapo. - *Could one see the long road?*\n15. Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata. - *At the second light of the morning, they knew the name.*\n\n**Language Rules (Inferred)**\n\nThis is an educated guess based on the provided text. The rules aren't exhaustive, and some ambiguities remain.\n\n*   **Word Order:** Primarily Subject-Object-Verb (SOV), but flexible. Adjectives often precede nouns.\n*   **Case Marking (Likely):**  Suffixes or particles appear to indicate grammatical role (subject, object, etc.).  This is crucial for understanding word relationships.  I've noticed a pattern of \"-qo\" sometimes appearing after words describing the possessor/source.\n*   **Verb Forms:** Verbs seem to have suffixes to indicate tense (past, present, future) and aspect (completed action, ongoing action). \"Tik\" often seems to indicate a statement of fact, a present state or a simple past tense.\n*   **Vocabulary:**  Many words seem to have a core meaning and then be modified by suffixes. Examples:\n    *   `xeakelm` = cold, river\n    *   `iad` = village, place\n    *   `lalo` = farmer\n    *   `fos` = letter\n    *   `avos` = mother\n    *   `kos` = good, place, possession\n    *   `lum` = key\n*   **Connectors:** Particles like `sor` (and), `kal` (but), `teve` (on the way) link clauses.\n*   **Question Formation:** Questions seem to be indicated by `rafo` at the end.\n*   **Possession:** Possessive relationships are marked with \"qo\" or a similar suffix, placed after the possessor. e.g., *avosqo lalna* (mother\u2019s letter).\n*   **Emphasis/Specificity:** Prefixes such as `it` and `birmiz` may provide emphasis or specificity. `It` probably refers to something previously established.\n*   **\"Tismo\"** seems to denote a characteristic quality, like \"long\" or \"cold.\" It can describe a duration of time or physical attribute.\n*   **Repetition:** Repeating a word or part of a word intensifies the meaning. (e.g. \"xeakelm xeakelmico\" - very cold).\n\n**Challenges & Limitations**\n\n*   **Lack of Context:** More text would allow for more confident rule identification.\n*   **Ambiguity:** The same particle/suffix may have multiple functions depending on context.\n*   **Idioms:** The language may contain idioms or fixed expressions that defy simple word-by-word translation.\n*   **Pronoun System:** The pronoun system isn't clear.\n\nI am ready for more text if you'd like to test and refine these rules!\n",
+  "response": {
+    "id": "gen-1795812871-Ag1InwA7YLBZjK7eG3YG",
+    "object": "chat.completion",
+    "created": 1795812871,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fun challenge! Here's my attempt at translating the provided sentences, followed by a breakdown of the rules I've deduced for the invented language.\n\n**Translations**\n\n1.  Rommo demmiqo kesar. - *She found a place in the house.*\n2.  Soos yosmo oalon telmiqo laro rapo? - *Can the man see the mountain road?*\n3.  It avonoqo lalnaqo bhunanruk. - *It was written by her mother.*\n4.  Lolmo zanaerg itqo wiknamoph rar. - *The farmer's name was lost.*\n5.  Yosmo foyemoqo fus. - *The man gave the letter.*\n6.  Rommo tismo nis lukzh oadek rurdi. - *The long winter was cold.*\n7.  Semmico dem kelmizh tik. - *The king\u2019s house was good.*\n8.  Foyemo nis rurdi bemenmi nuna ialulos tik. - *The letter found the first village.*\n9.  Xeakelmi iamis fafomico tik, sor xeadatmi iafel tik. - *The hills were cold, and the river was long.*\n10. Adosik lulqo ren, kal it lalnamoqo ren. - *Her brother\u2019s key was good, and the letter was good.*\n11. Xeait birmizh iaseki, wiknamoph oatakareme vir. - *At the end of the sixth day they came to the village.*\n12. It vus it rikim oamis tik ril. - *That he was good, he said.*\n13. Fak kir ialulos tik, kal vus bukami tik kas. - *This wood found the way, and it was not lost.*\n14. Ris telmiko nidurimoqo laro rapo. - *Could one see the long road?*\n15. Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata. - *At the second light of the morning, they knew the name.*\n\n**Language Rules (Inferred)**\n\nThis is an educated guess based on the provided text. The rules aren't exhaustive, and some ambiguities remain.\n\n*   **Word Order:** Primarily Subject-Object-Verb (SOV), but flexible. Adjectives often precede nouns.\n*   **Case Marking (Likely):**  Suffixes or particles appear to indicate grammatical role (subject, object, etc.).  This is crucial for understanding word relationships.  I've noticed a pattern of \"-qo\" sometimes appearing after words describing the possessor/source.\n*   **Verb Forms:** Verbs seem to have suffixes to indicate tense (past, present, future) and aspect (completed action, ongoing action). \"Tik\" often seems to indicate a statement of fact, a present state or a simple past tense.\n*   **Vocabulary:**  Many words seem to have a core meaning and then be modified by suffixes. Examples:\n    *   `xeakelm` = cold, river\n    *   `iad` = village, place\n    *   `lalo` = farmer\n    *   `fos` = letter\n    *   `avos` = mother\n    *   `kos` = good, place, possession\n    *   `lum` = key\n*   **Connectors:** Particles like `sor` (and), `kal` (but), `teve` (on the way) link clauses.\n*   **Question Formation:** Questions seem to be indicated by `rafo` at the end.\n*   **Possession:** Possessive relationships are marked with \"qo\" or a similar suffix, placed after the possessor. e.g., *avosqo lalna* (mother\u2019s letter).\n*   **Emphasis/Specificity:** Prefixes such as `it` and `birmiz` may provide emphasis or specificity. `It` probably refers to something previously established.\n*   **\"Tismo\"** seems to denote a characteristic quality, like \"long\" or \"cold.\" It can describe a duration of time or physical attribute.\n*   **Repetition:** Repeating a word or part of a word intensifies the meaning. (e.g. \"xeakelm xeakelmico\" - very cold).\n\n**Challenges & Limitations**\n\n*   **Lack of Context:** More text would allow for more confident rule identification.\n*   **Ambiguity:** The same particle/suffix may have multiple functions depending on context.\n*   **Idioms:** The language may contain idioms or fixed expressions that defy simple word-by-word translation.\n*   **Pronoun System:** The pronoun system isn't clear.\n\nI am ready for more text if you'd like to test and refine these rules!\n",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1256,
+      "completion_tokens": 1050,
+      "total_tokens": 2306,
+      "cost": 0.0002203,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002203,
+        "upstream_inference_prompt_cost": 6.28e-05,
+        "upstream_inference_completions_cost": 0.0001575
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 3,
+  "thinking": "off",
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1153,
+    "completion_tokens": 308,
+    "total_tokens": 1461,
+    "cost": 0.000779775,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000779775,
+      "upstream_inference_prompt_cost": 8.6775e-05,
+      "upstream_inference_completions_cost": 0.000693
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.000779775,
+  "seconds": 1.9,
+  "date": "2026-11-29 19:55:49",
+  "reply": "1. The road is long.\n\n2. Can the man find the town?\n\n3. She looked at morning.\n\n4. He made the town learn the river.\n\n5. The house is open.\n\n6. The farmer lived by the river.\n\n7. The key opened the king\u2019s house.\n\n8. A farmer\u2019s friend lived in the small village.\n\n9. The hills are cold, and the road is long.\n\n10. Her brother found the letter, but it was not her brother\u2019s letter.\n\n11. At the first light of the morning, the town came.\n\n12. He had a very weak cold, she said.\n\n13. Three days passed, but the key was not found.\n\n14. One of the people asked a question.\n\n15. On the fourth day, she was not shy, and the man came.\n\nRules worked out:\n- Word order is generally Subject\u2013Object\u2013Verb in clauses.\n- Possession is marked by placing the possessor before the possessed noun, often with a form like **-qo** on the possessor phrase in context.\n- **it** often functions as \u201che/she/it\u201d or \u201cthis/that,\u201d depending on context.\n- **kal** means \u201cbut,\u201d and **sor** means \u201cand.\u201d\n- **kas** marks negation (\u201cnot\u201d).\n- Time expressions can appear sentence-initially.\n- Some nouns/adjectives/verbs inflect or take endings to show case or grammatical role, but exact forms depend on context.",
+  "response": {
+    "id": "gen-1796007347-kvMrxgoX9Yu8IcJVsDSo",
+    "object": "chat.completion",
+    "created": 1796007347,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. The road is long.\n\n2. Can the man find the town?\n\n3. She looked at morning.\n\n4. He made the town learn the river.\n\n5. The house is open.\n\n6. The farmer lived by the river.\n\n7. The key opened the king\u2019s house.\n\n8. A farmer\u2019s friend lived in the small village.\n\n9. The hills are cold, and the road is long.\n\n10. Her brother found the letter, but it was not her brother\u2019s letter.\n\n11. At the first light of the morning, the town came.\n\n12. He had a very weak cold, she said.\n\n13. Three days passed, but the key was not found.\n\n14. One of the people asked a question.\n\n15. On the fourth day, she was not shy, and the man came.\n\nRules worked out:\n- Word order is generally Subject\u2013Object\u2013Verb in clauses.\n- Possession is marked by placing the possessor before the possessed noun, often with a form like **-qo** on the possessor phrase in context.\n- **it** often functions as \u201che/she/it\u201d or \u201cthis/that,\u201d depending on context.\n- **kal** means \u201cbut,\u201d and **sor** means \u201cand.\u201d\n- **kas** marks negation (\u201cnot\u201d).\n- Time expressions can appear sentence-initially.\n- Some nouns/adjectives/verbs inflect or take endings to show case or grammatical role, but exact forms depend on context.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1153,
+      "completion_tokens": 308,
+      "total_tokens": 1461,
+      "cost": 0.000779775,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1024,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000779775,
+        "upstream_inference_prompt_cost": 8.6775e-05,
+        "upstream_inference_completions_cost": 0.000693
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

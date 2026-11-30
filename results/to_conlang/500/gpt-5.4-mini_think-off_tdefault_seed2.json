@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 2,
+  "thinking": "off",
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2075,
+    "completion_tokens": 660,
+    "total_tokens": 2735,
+    "cost": 0.001615125,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.001615125,
+      "upstream_inference_prompt_cost": 0.000130125,
+      "upstream_inference_completions_cost": 0.001485
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.001615125,
+  "seconds": 3.5,
+  "date": "2026-11-29 20:04:09",
+  "reply": "1. Alolgo itqo bhumos fas maweqo rakmozh.\n2. Itqo lalnaqo bhumos.\n3. Sesmi liyimoqo ver bemenialon itqo fus.\n4. Rukmi itqo laro taklugo?\n5. Tismo iafel tik?\n6. Melismi rukmi kum.\n7. Yos atakqo tesim.\n8. Olga lalnaqo ses.\n9. Liyimoqo ver foyemo nis vir tik, sor iadek rudi tik.\n10. Xeanasmizh xeadokqo ren tik.\n11. Fak monlatmo tik.\n12. Vus iazombos yosqo lotse kas.\n13. Tikpo yos lisirmizh xeakelmi laroske kas.\n14. Ris birmico iatakavola xeakelmi laro nis.\n15. It tismo kut rar.\n16. Rukmi birmizh iatakareme, xeait vir.\n17. Liyimoqo xeadiren oadilos tik.\n18. Vus melismi reda tik.\n19. Rukmi axeapinin oagiyar tik.\n20. Xeait rukmozh maweqo bhumos.\n21. Vur rukmi kopakmizh vir.\n22. Tilladokgo sor ren ril, sor rutwiqo liyimoph.\n23. Vur it puvil bawa tik.\n24. Rukmi sesmi iadek lulmigo tik.\n25. Akam oanalno tik, kal it xeanasmizh kirqo ril.\n26. Hitya iatakum, yal lelri iageslan kazo.\n27. Monlatmozh xeait lizos rar sor demmiqo tata.\n28. Liyimoqo ver lulmigo bhumos it monlatmo demmoqo fus.\n29. Rukmi tife xeakelmizh kar.\n30. Olga alolgo atakqo bhumos itph vir.\n\nRules I worked out:\n- Basic word order is often Subject-Object-Verb, but possession and some modifiers follow their heads.\n- \u201cthe/a\u201d is often unmarked; \u201csome\u201d is **tikpo**; \u201cone\u201d is **ris**; \u201cthat\u201d can be **vus**.\n- Possession uses **-qo** on the possessor: \u201cmy\u201d = **vur**, \u201chis/her\u201d appears as **itqo** in many contexts.\n- Adjectives generally follow the noun: **iadek rudi** = small island, **iafel tik** = long river.\n- Relative clauses use **qo** on the noun and then a clause; e.g. \u201cwoman who lives\u2026\u201d patterns with **liyimoqo ...**\n- Past/perfect ideas are often expressed without a separate auxiliary; context and verb form do the work.\n- \u201cand\u201d is **sor**, \u201cbut\u201d is **kal**, \u201cwhen\u201d is **gatal**, \u201cafter\u201d is **hitya**, and \u201cin/on\u201d is often marked by placement or case-like endings.\n- Questions are formed by sentence order plus question intonation/marking, with no separate yes/no particle in these examples.",
+  "response": {
+    "id": "gen-1796007846-R0vS0Ru9VumPc5o9QeIb",
+    "object": "chat.completion",
+    "created": 1796007846,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Alolgo itqo bhumos fas maweqo rakmozh.\n2. Itqo lalnaqo bhumos.\n3. Sesmi liyimoqo ver bemenialon itqo fus.\n4. Rukmi itqo laro taklugo?\n5. Tismo iafel tik?\n6. Melismi rukmi kum.\n7. Yos atakqo tesim.\n8. Olga lalnaqo ses.\n9. Liyimoqo ver foyemo nis vir tik, sor iadek rudi tik.\n10. Xeanasmizh xeadokqo ren tik.\n11. Fak monlatmo tik.\n12. Vus iazombos yosqo lotse kas.\n13. Tikpo yos lisirmizh xeakelmi laroske kas.\n14. Ris birmico iatakavola xeakelmi laro nis.\n15. It tismo kut rar.\n16. Rukmi birmizh iatakareme, xeait vir.\n17. Liyimoqo xeadiren oadilos tik.\n18. Vus melismi reda tik.\n19. Rukmi axeapinin oagiyar tik.\n20. Xeait rukmozh maweqo bhumos.\n21. Vur rukmi kopakmizh vir.\n22. Tilladokgo sor ren ril, sor rutwiqo liyimoph.\n23. Vur it puvil bawa tik.\n24. Rukmi sesmi iadek lulmigo tik.\n25. Akam oanalno tik, kal it xeanasmizh kirqo ril.\n26. Hitya iatakum, yal lelri iageslan kazo.\n27. Monlatmozh xeait lizos rar sor demmiqo tata.\n28. Liyimoqo ver lulmigo bhumos it monlatmo demmoqo fus.\n29. Rukmi tife xeakelmizh kar.\n30. Olga alolgo atakqo bhumos itph vir.\n\nRules I worked out:\n- Basic word order is often Subject-Object-Verb, but possession and some modifiers follow their heads.\n- \u201cthe/a\u201d is often unmarked; \u201csome\u201d is **tikpo**; \u201cone\u201d is **ris**; \u201cthat\u201d can be **vus**.\n- Possession uses **-qo** on the possessor: \u201cmy\u201d = **vur**, \u201chis/her\u201d appears as **itqo** in many contexts.\n- Adjectives generally follow the noun: **iadek rudi** = small island, **iafel tik** = long river.\n- Relative clauses use **qo** on the noun and then a clause; e.g. \u201cwoman who lives\u2026\u201d patterns with **liyimoqo ...**\n- Past/perfect ideas are often expressed without a separate auxiliary; context and verb form do the work.\n- \u201cand\u201d is **sor**, \u201cbut\u201d is **kal**, \u201cwhen\u201d is **gatal**, \u201cafter\u201d is **hitya**, and \u201cin/on\u201d is often marked by placement or case-like endings.\n- Questions are formed by sentence order plus question intonation/marking, with no separate yes/no particle in these examples.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2075,
+      "completion_tokens": 660,
+      "total_tokens": 2735,
+      "cost": 0.001615125,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001615125,
+        "upstream_inference_prompt_cost": 0.000130125,
+        "upstream_inference_completions_cost": 0.001485
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "openai/gpt-5.4-nano",
+  "temperature": "default",
+  "seed": 3,
+  "thinking": "off",
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "openai/gpt-5.4-nano",
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.12,
+        "completion": 0.75
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1153,
+    "completion_tokens": 911,
+    "total_tokens": 2064,
+    "cost": 0.000684675,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000684675,
+      "upstream_inference_prompt_cost": 0.0001153,
+      "upstream_inference_completions_cost": 0.000569375
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.000684675,
+  "seconds": 10.2,
+  "date": "2026-11-29 19:58:48",
+  "reply": "### Translations\n\n1. **Rommo demmiqo kesar.**  \n   **The farmer of the king was very big.**  \n\n2. **Soos yosmo oalon telmiqo laro rapo?**  \n   **Can the man find the long road on the fourth day?**  \n\n3. **It avonoqo lalnaqo bhunanruk.**  \n   **Her mother asked the village.**  \n\n4. **Lolmo zanaerg itqo wiknamoph rar.**  \n   **In the morning the king learned the name.**  \n\n5. **Yosmo foyemoqo fus.**  \n   **The man held a morning key.**  \n\n6. **Rommo tismo nis lukzh oadek rurdi.**  \n   **The winter was not short, and the long river was by the village.**  \n\n7. **Semmico dem kelmizh tik.**  \n   **The king had a cold, and he was strong.**  \n\n8. **Foyemo nis rurdi bemenmi nuna ialulos tik.**  \n   **Near the church in a first winter, she found a place in the village.**  \n\n9. **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.**  \n   **Then the hills were cold for her, and she remembered the road.**  \n\n10. **Adosik lulqo ren, kal it lalnamoqo ren.**  \n   **Her brother went with her, but he did not speak to her mother.**  \n\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.**  \n   **At the end of the sixth day, they left the town\u2019s light.**  \n\n12. **It vus it rikim oamis tik ril.**  \n   **That key said he had opened her cold.**  \n\n13. **Fak kir ialulos tik, kal vus bukami tik kas.**  \n   **This time she lived in the house, but the king was her friend.**  \n\n14. **Ris telmiko nidurimoqo laro rapo.**  \n   **Can one see the road on the third day?**  \n\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.**  \n   **After that day they knew the mountain road, and at the end they walked away.**  \n\n---\n\n## Rules / patterns inferred (brief)\n\n- **Word order is not English-like**: subjects/objects are moved; time markers (e.g., \u201cfirst year,\u201d \u201cmorning,\u201d \u201csixth day\u201d) appear in consistent positions relative to verbs.\n- **Case particles / endings** likely mark roles such as:\n  - **agent vs patient** (who does the action),\n  - **time** (day/month/year),\n  - **location** (road/town/village \u201cby\u201d).\n- **\u201ctik / tik\u201d repeatedly marks a discourse referent** (often the targeted person, frequently \u201cher/Anna\u201d), acting like a pronoun/argument marker.\n- **Numerals appear with \u201cday/year/light\u201d nouns** (e.g., *bemen-\u2026* \u201cfirst\u201d, *xeait birmizh* \u201csixth day\u201d), and *telmiqo* functions like \u201cfourth\u201d.\n- **Negation** uses a consistent form like **not** (seen in \u201cHer father did not speak a word.\u201d vs variants with \u201ckas/rar/...\u201d).\n- **Rhetorical question pattern**: \u201cSoos \u2026 rapo?\u201d corresponds to \u201cCan \u2026 ?\u201d.\n- **Passive/causative construction**: forms like **\u201coatakareme / oatakalale\u201d** correspond to \u201cthey left / on the way / found/led\u201d type actions.\n- **Reported speech markers** like **\u201cril\u201d** appear where English uses \u201che said / she said\u201d.\n- **Possession** is expressed by an \u201cof\u201d-like relation in the invented grammar (English \u201chis/her friend\u201d, \u201cher brother\u2019s letter\u201d) without direct word-for-word mapping.\n\nIf you want, I can also list the specific inferred correspondences for the key particles (e.g., what *-qo*, *-mi*, *ril*, *rapo* likely do) based strictly on the story pairs.",
+  "response": {
+    "id": "gen-1796007518-0x8pC2Ujxdg7H7lrmpYa",
+    "object": "chat.completion",
+    "created": 1796007518,
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "### Translations\n\n1. **Rommo demmiqo kesar.**  \n   **The farmer of the king was very big.**  \n\n2. **Soos yosmo oalon telmiqo laro rapo?**  \n   **Can the man find the long road on the fourth day?**  \n\n3. **It avonoqo lalnaqo bhunanruk.**  \n   **Her mother asked the village.**  \n\n4. **Lolmo zanaerg itqo wiknamoph rar.**  \n   **In the morning the king learned the name.**  \n\n5. **Yosmo foyemoqo fus.**  \n   **The man held a morning key.**  \n\n6. **Rommo tismo nis lukzh oadek rurdi.**  \n   **The winter was not short, and the long river was by the village.**  \n\n7. **Semmico dem kelmizh tik.**  \n   **The king had a cold, and he was strong.**  \n\n8. **Foyemo nis rurdi bemenmi nuna ialulos tik.**  \n   **Near the church in a first winter, she found a place in the village.**  \n\n9. **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.**  \n   **Then the hills were cold for her, and she remembered the road.**  \n\n10. **Adosik lulqo ren, kal it lalnamoqo ren.**  \n   **Her brother went with her, but he did not speak to her mother.**  \n\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.**  \n   **At the end of the sixth day, they left the town\u2019s light.**  \n\n12. **It vus it rikim oamis tik ril.**  \n   **That key said he had opened her cold.**  \n\n13. **Fak kir ialulos tik, kal vus bukami tik kas.**  \n   **This time she lived in the house, but the king was her friend.**  \n\n14. **Ris telmiko nidurimoqo laro rapo.**  \n   **Can one see the road on the third day?**  \n\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.**  \n   **After that day they knew the mountain road, and at the end they walked away.**  \n\n---\n\n## Rules / patterns inferred (brief)\n\n- **Word order is not English-like**: subjects/objects are moved; time markers (e.g., \u201cfirst year,\u201d \u201cmorning,\u201d \u201csixth day\u201d) appear in consistent positions relative to verbs.\n- **Case particles / endings** likely mark roles such as:\n  - **agent vs patient** (who does the action),\n  - **time** (day/month/year),\n  - **location** (road/town/village \u201cby\u201d).\n- **\u201ctik / tik\u201d repeatedly marks a discourse referent** (often the targeted person, frequently \u201cher/Anna\u201d), acting like a pronoun/argument marker.\n- **Numerals appear with \u201cday/year/light\u201d nouns** (e.g., *bemen-\u2026* \u201cfirst\u201d, *xeait birmizh* \u201csixth day\u201d), and *telmiqo* functions like \u201cfourth\u201d.\n- **Negation** uses a consistent form like **not** (seen in \u201cHer father did not speak a word.\u201d vs variants with \u201ckas/rar/...\u201d).\n- **Rhetorical question pattern**: \u201cSoos \u2026 rapo?\u201d corresponds to \u201cCan \u2026 ?\u201d.\n- **Passive/causative construction**: forms like **\u201coatakareme / oatakalale\u201d** correspond to \u201cthey left / on the way / found/led\u201d type actions.\n- **Reported speech markers** like **\u201cril\u201d** appear where English uses \u201che said / she said\u201d.\n- **Possession** is expressed by an \u201cof\u201d-like relation in the invented grammar (English \u201chis/her friend\u201d, \u201cher brother\u2019s letter\u201d) without direct word-for-word mapping.\n\nIf you want, I can also list the specific inferred correspondences for the key particles (e.g., what *-qo*, *-mi*, *ril*, *rapo* likely do) based strictly on the story pairs.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1153,
+      "completion_tokens": 911,
+      "total_tokens": 2064,
+      "cost": 0.000684675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000684675,
+        "upstream_inference_prompt_cost": 0.0001153,
+        "upstream_inference_completions_cost": 0.000569375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "openai/gpt-5.4",
+  "temperature": "default",
+  "seed": 2,
+  "thinking": "off",
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "openai/gpt-5.4",
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 1.5,
+        "completion": 9
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1113,
+    "completion_tokens": 473,
+    "total_tokens": 1586,
+    "cost": 0.00493875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00493875,
+      "upstream_inference_prompt_cost": 0.00139125,
+      "upstream_inference_completions_cost": 0.0035475
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00493875,
+  "seconds": 9.7,
+  "date": "2026-11-29 20:15:09",
+  "reply": "1. Fus rom nis tik.\n\n2. Soos yos ialon vazikqo kesar rapo?\n\n3. It lalnaqo avonoph nanruk.\n\n4. Alol it kek wiknamoph rarbhumos.\n\n5. Yosmo kesar demqo.\n\n6. Rom buka fafomico rurdi nis rigumizh tismo.\n\n7. Fus semmico xeakelmizh tik.\n\n8. Bemenmi kesar nis rigumizh tismo, anuna oalulos tik.\n\n9. Xeakelmi iamis tik kesar ril, sor datmi iafel tik.\n\n10. Adosik alul ren, kal it lalna ren.\n\n11. Xeait birmico iabuginrer ril, wiknamozh iatakareme vir.\n\n12. It vus oamis rikim tik, ril.\n\n13. It fak kas oalulos tik, kal it vus buka kas.\n\n14. Vazik zatafa ialonmizh kesar rapo.\n\n15. Dok iatakalale tik oamis, sor xeait wiknamo rarfamizh.\n\nRules worked out:\n- Basic word order is generally subject\u2013object\u2013verb or subject\u2013complement\u2013tik for \u201cto be.\u201d\n- tik marks \u201cis/was/are\u201d; kas negates it or the verb phrase.\n- sor = \u201cand\u201d, kal = \u201cbut\u201d, ril introduces or follows reported speech, often \u201csaid/that.\u201d\n- kesar means \u201cnear/in/at/on\u201d depending on context; bhumos marks motion \u201cto/toward.\u201d\n- Possession is shown by prefixing a- to the noun: adosik \u201cbrother\u201d, adosikco \u201cbrother\u2019s\u201d; alul \u201cher key.\u201d\n- Relative/descriptive forms often use -mi: bemenmi \u201cwoman,\u201d xeakelmi \u201chills.\u201d\n- Questions begin with soos.\n- Numbers/ordinals are built into forms like iabuginrer \u201cfirst,\u201d iatakareme \u201csecond,\u201d iatakalale \u201cfourth.\u201d\n- ren expresses possession \u201chave/has/had.\u201d\n- Common verbs seen: nis \u201cfind/found,\u201d vazik \u201csee,\u201d nanruk \u201cwrite,\u201d dem \u201copen,\u201d rar \u201cgo away/go,\u201d vir \u201ccome,\u201d tismo \u201clive.\u201d",
+  "response": {
+    "id": "gen-1796008499-LEf33Tacp8YuakEnPlRL",
+    "object": "chat.completion",
+    "created": 1796008499,
+    "model": "openai/gpt-5.4",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Fus rom nis tik.\n\n2. Soos yos ialon vazikqo kesar rapo?\n\n3. It lalnaqo avonoph nanruk.\n\n4. Alol it kek wiknamoph rarbhumos.\n\n5. Yosmo kesar demqo.\n\n6. Rom buka fafomico rurdi nis rigumizh tismo.\n\n7. Fus semmico xeakelmizh tik.\n\n8. Bemenmi kesar nis rigumizh tismo, anuna oalulos tik.\n\n9. Xeakelmi iamis tik kesar ril, sor datmi iafel tik.\n\n10. Adosik alul ren, kal it lalna ren.\n\n11. Xeait birmico iabuginrer ril, wiknamozh iatakareme vir.\n\n12. It vus oamis rikim tik, ril.\n\n13. It fak kas oalulos tik, kal it vus buka kas.\n\n14. Vazik zatafa ialonmizh kesar rapo.\n\n15. Dok iatakalale tik oamis, sor xeait wiknamo rarfamizh.\n\nRules worked out:\n- Basic word order is generally subject\u2013object\u2013verb or subject\u2013complement\u2013tik for \u201cto be.\u201d\n- tik marks \u201cis/was/are\u201d; kas negates it or the verb phrase.\n- sor = \u201cand\u201d, kal = \u201cbut\u201d, ril introduces or follows reported speech, often \u201csaid/that.\u201d\n- kesar means \u201cnear/in/at/on\u201d depending on context; bhumos marks motion \u201cto/toward.\u201d\n- Possession is shown by prefixing a- to the noun: adosik \u201cbrother\u201d, adosikco \u201cbrother\u2019s\u201d; alul \u201cher key.\u201d\n- Relative/descriptive forms often use -mi: bemenmi \u201cwoman,\u201d xeakelmi \u201chills.\u201d\n- Questions begin with soos.\n- Numbers/ordinals are built into forms like iabuginrer \u201cfirst,\u201d iatakareme \u201csecond,\u201d iatakalale \u201cfourth.\u201d\n- ren expresses possession \u201chave/has/had.\u201d\n- Common verbs seen: nis \u201cfind/found,\u201d vazik \u201csee,\u201d nanruk \u201cwrite,\u201d dem \u201copen,\u201d rar \u201cgo away/go,\u201d vir \u201ccome,\u201d tismo \u201clive.\u201d",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1113,
+      "completion_tokens": 473,
+      "total_tokens": 1586,
+      "cost": 0.00493875,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00493875,
+        "upstream_inference_prompt_cost": 0.00139125,
+        "upstream_inference_completions_cost": 0.0035475
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

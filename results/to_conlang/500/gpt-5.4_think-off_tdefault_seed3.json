@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "openai/gpt-5.4",
+  "temperature": "default",
+  "seed": 3,
+  "thinking": "off",
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "openai/gpt-5.4",
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 1.5,
+        "completion": 9
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2075,
+    "completion_tokens": 927,
+    "total_tokens": 3002,
+    "cost": 0.00738625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00738625,
+      "upstream_inference_prompt_cost": 0.00043375,
+      "upstream_inference_completions_cost": 0.0069525
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00738625,
+  "seconds": 13.0,
+  "date": "2026-11-29 20:20:44",
+  "reply": "1. Hitya alolqo maweqo bhumos.  \n2. It itqo lalnaqo bhunanruk.  \n3. Sesmi ialon bhumossi.  \n4. Rakga tilladokqo laro tik?  \n5. Tismo iafel tik?  \n6. Melismi rukmiqo kum zanaerg.  \n7. Yos atakqo tesim.  \n8. It lalnaqo puros.  \n9. Ialon foyemo nis lirle, rurdi iadek mol.  \n10. Xeaworqo liyimoph retmelmizh xeawor mol.  \n11. It vur demmi tik.  \n12. Vus yal yos oalulos lamam tik.  \n13. Tikpo xeawor tifeqo laro roske kas.  \n14. Ris lirotko xeakelmo iatakavolaqo laro roske tik.  \n15. It birmico iatakareme, tismo kut rar.  \n16. Xeait birmizh iatakamigis, lirotph vir.  \n17. Hitya iatakalale oadilos tik.  \n18. It melismico redamo tik.  \n19. Rukmi axeapinin oagiyar tik.  \n20. It dokmozh xeaitqo bhumos.  \n21. Nunami vur kopakzh lirle.  \n22. Tilladok sor taklugo rutwizh tik.  \n23. Femleta it puvil tik.  \n24. Rakga lulgo ses iadek mol.  \n25. Akam oanalno tik, kal it xeaworph har.  \n26. Gatal monlatmo vir, lelri ialon iageslan kazo.  \n27. Monlatmo sesen, xeawor rurdi tata sor nuri rar.  \n28. Hitya lulmi mol demmiqo fus.  \n29. Xearigumi kar, rukmi xeakelmi retu kum.  \n30. Hitya alolgo yipoksi.  \n\nRules worked out:\n- Basic statement order is often Subject Object Verb, with **tik** marking \u201cis/was.\u201d\n- **sor** = and, **kal** = but, **saku** = so, **gatal** = when, **sesen** = after.\n- Negation uses **yal kas** after the verb phrase.\n- Yes/no questions keep statement order and add **tik?**\n- Possession often uses an adjective/genitive form: **melismico demph** = wizard\u2019s house, **alolgo** = with her father / her father\u2019s.\n- **-qo** often marks an object, goal, or thing affected: hand = **atak**, hand-object = **atakqo**.\n- **-ph** often means \u201cto/toward,\u201d e.g. **demph** to the house.\n- **-zh** often means \u201cin/on/at,\u201d e.g. **kopakzh** on the island, **sesmizh** in the box.\n- Agent/passive-like form can use **-ssi**, from \u201copened by the old woman\u201d based on **fus** = open.\n- Numbers are built into ordinals/dates: **iatakareme** second, **iatakamigis** third, **iatakalale** fourth, **iatakavola** sixth.\n- Some key vocabulary:\n  - **hitya** girl\n  - **alol** father\n  - **mawe** tea\n  - **lalna** letter\n  - **sesmi / ses** box\n  - **rakga** child\n  - **tismo** river\n  - **melismi** wizard\n  - **rukmi / ruk** falcon\n  - **yos** man\n  - **ialon** old woman / old\n  - **xeawor** people\n  - **demmi** house\n  - **lamam** place\n  - **lirot** inn\n  - **xeakelmi** hills\n  - **retmel** fish\n  - **redamo** mirror\n  - **kum** fly\n  - **bhumos** gave\n  - **bhunanruk** wrote\n  - **tesim** raised\n  - **puros** burned\n  - **kazo** grew/became\n  - **lirle** lived/is living\n",
+  "response": {
+    "id": "gen-1796008831-K9Q3qASNwMwWdZl5FZBI",
+    "object": "chat.completion",
+    "created": 1796008831,
+    "model": "openai/gpt-5.4",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Hitya alolqo maweqo bhumos.  \n2. It itqo lalnaqo bhunanruk.  \n3. Sesmi ialon bhumossi.  \n4. Rakga tilladokqo laro tik?  \n5. Tismo iafel tik?  \n6. Melismi rukmiqo kum zanaerg.  \n7. Yos atakqo tesim.  \n8. It lalnaqo puros.  \n9. Ialon foyemo nis lirle, rurdi iadek mol.  \n10. Xeaworqo liyimoph retmelmizh xeawor mol.  \n11. It vur demmi tik.  \n12. Vus yal yos oalulos lamam tik.  \n13. Tikpo xeawor tifeqo laro roske kas.  \n14. Ris lirotko xeakelmo iatakavolaqo laro roske tik.  \n15. It birmico iatakareme, tismo kut rar.  \n16. Xeait birmizh iatakamigis, lirotph vir.  \n17. Hitya iatakalale oadilos tik.  \n18. It melismico redamo tik.  \n19. Rukmi axeapinin oagiyar tik.  \n20. It dokmozh xeaitqo bhumos.  \n21. Nunami vur kopakzh lirle.  \n22. Tilladok sor taklugo rutwizh tik.  \n23. Femleta it puvil tik.  \n24. Rakga lulgo ses iadek mol.  \n25. Akam oanalno tik, kal it xeaworph har.  \n26. Gatal monlatmo vir, lelri ialon iageslan kazo.  \n27. Monlatmo sesen, xeawor rurdi tata sor nuri rar.  \n28. Hitya lulmi mol demmiqo fus.  \n29. Xearigumi kar, rukmi xeakelmi retu kum.  \n30. Hitya alolgo yipoksi.  \n\nRules worked out:\n- Basic statement order is often Subject Object Verb, with **tik** marking \u201cis/was.\u201d\n- **sor** = and, **kal** = but, **saku** = so, **gatal** = when, **sesen** = after.\n- Negation uses **yal kas** after the verb phrase.\n- Yes/no questions keep statement order and add **tik?**\n- Possession often uses an adjective/genitive form: **melismico demph** = wizard\u2019s house, **alolgo** = with her father / her father\u2019s.\n- **-qo** often marks an object, goal, or thing affected: hand = **atak**, hand-object = **atakqo**.\n- **-ph** often means \u201cto/toward,\u201d e.g. **demph** to the house.\n- **-zh** often means \u201cin/on/at,\u201d e.g. **kopakzh** on the island, **sesmizh** in the box.\n- Agent/passive-like form can use **-ssi**, from \u201copened by the old woman\u201d based on **fus** = open.\n- Numbers are built into ordinals/dates: **iatakareme** second, **iatakamigis** third, **iatakalale** fourth, **iatakavola** sixth.\n- Some key vocabulary:\n  - **hitya** girl\n  - **alol** father\n  - **mawe** tea\n  - **lalna** letter\n  - **sesmi / ses** box\n  - **rakga** child\n  - **tismo** river\n  - **melismi** wizard\n  - **rukmi / ruk** falcon\n  - **yos** man\n  - **ialon** old woman / old\n  - **xeawor** people\n  - **demmi** house\n  - **lamam** place\n  - **lirot** inn\n  - **xeakelmi** hills\n  - **retmel** fish\n  - **redamo** mirror\n  - **kum** fly\n  - **bhumos** gave\n  - **bhunanruk** wrote\n  - **tesim** raised\n  - **puros** burned\n  - **kazo** grew/became\n  - **lirle** lived/is living\n",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2075,
+      "completion_tokens": 927,
+      "total_tokens": 3002,
+      "cost": 0.00738625,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00738625,
+        "upstream_inference_prompt_cost": 0.00043375,
+        "upstream_inference_completions_cost": 0.0069525
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

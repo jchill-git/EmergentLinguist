@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "openai/gpt-5.4-nano",
+  "temperature": "default",
+  "seed": 2,
+  "thinking": "off",
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "openai/gpt-5.4-nano",
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.12,
+        "completion": 0.75
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1153,
+    "completion_tokens": 791,
+    "total_tokens": 1944,
+    "cost": 0.000609675,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000609675,
+      "upstream_inference_prompt_cost": 0.0001153,
+      "upstream_inference_completions_cost": 0.000494375
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.000609675,
+  "seconds": 9.2,
+  "date": "2026-11-29 19:58:46",
+  "reply": "### Translations\n\n1. **Rommo demmiqo kesar.**  \n   The cold king.\n\n2. **Soos yosmo oalon telmiqo laro rapo?**  \n   Does the man burn the old road on the fourth day?\n\n3. **It avonoqo lalnaqo bhunanruk.**  \n   She asked her father for a letter.\n\n4. **Lolmo zanaerg itqo wiknamoph rar.**  \n   One river\u2019s name was not in his town.\n\n5. **Yosmo foyemoqo fus.**  \n   The man held the morning key.\n\n6. **Rommo tismo nis lukzh oadek rurdi.**  \n   The long winter was cold near the river.\n\n7. **Semmico dem kelmizh tik.**  \n   The king gave the man a place.\n\n8. **Foyemo nis rurdi bemenmi nuna ialulos tik.**  \n   In the morning, a woman found a friend near the road.\n\n9. **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.**  \n   She learned the hills and she was cold because of the road.\n\n10. **Adosik lulqo ren, kal it lalnamoqo ren.**  \n   Her brother went with her, but her father did not.\n\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.**  \n   At the end of the sixth day, they returned to the town.\n\n12. **It vus it rikim oamis tik ril.**  \n   The key opened the cold house, he said.\n\n13. **Fak kir ialulos tik, kal vus bukami tik kas.**  \n   This is the river-place where she lived, but the man was the one who knew it.\n\n14. **Ris telmiko nidurimoqo laro rapo.**  \n   Will one of the people want to see the road on the fourth day?\n\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.**  \n   They left the cold town at the end, and returned to the morning town.\n\n---\n\n### Rules inferred (brief)\n\n1. **Basic clause pattern**: usually **subject \u2013 verb \u2013 object**, with time phrases often near the verb.  \n2. **Particles for questions**: **`Soos ... rapo?`** marks a question about an action/state involving the marked object/time.  \n3. **Definiteness**: the language often uses **specific markers via specific word forms** rather than English articles; many \u201ca/the\u201d effects come from consistent word choices (e.g., fixed nouns like *kesar* \u201cking\u201d, *oa(i)-* forms \u201croad/near/around\u201d patterns).  \n4. **Genitives / possession**: **`Xqo`** forms act like possessive (\u201cX\u2019s \u2026\u201d / \u201cfrom X\u201d).  \n5. **Case-like endings**: endings like **`-mizh`, `-qo`, `-mi`, `-mo`** correlate with roles (who/what is acted on; recipients; locations).  \n6. **\u201cRil / tata / vir / kas\u201d** act like discourse/quotation markers (e.g., **`ril`** in \u201che said\u201d; **`tata`** in \u201cthey\u201d contexts).  \n7. **Negation**: **`kal`** behaves like \u201cbut / not \u2026\u201d depending on the clause\u2019s structure.  \n\nIf you want, I can also show how each key morpheme (like `-mizh`, `-qo`, `-mo`, `oat-`, `ruk-`, `ril`) was deduced from the story pairs.",
+  "response": {
+    "id": "gen-1796007517-lU9CgSLLR2uAKU8ZCgbh",
+    "object": "chat.completion",
+    "created": 1796007517,
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "### Translations\n\n1. **Rommo demmiqo kesar.**  \n   The cold king.\n\n2. **Soos yosmo oalon telmiqo laro rapo?**  \n   Does the man burn the old road on the fourth day?\n\n3. **It avonoqo lalnaqo bhunanruk.**  \n   She asked her father for a letter.\n\n4. **Lolmo zanaerg itqo wiknamoph rar.**  \n   One river\u2019s name was not in his town.\n\n5. **Yosmo foyemoqo fus.**  \n   The man held the morning key.\n\n6. **Rommo tismo nis lukzh oadek rurdi.**  \n   The long winter was cold near the river.\n\n7. **Semmico dem kelmizh tik.**  \n   The king gave the man a place.\n\n8. **Foyemo nis rurdi bemenmi nuna ialulos tik.**  \n   In the morning, a woman found a friend near the road.\n\n9. **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.**  \n   She learned the hills and she was cold because of the road.\n\n10. **Adosik lulqo ren, kal it lalnamoqo ren.**  \n   Her brother went with her, but her father did not.\n\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.**  \n   At the end of the sixth day, they returned to the town.\n\n12. **It vus it rikim oamis tik ril.**  \n   The key opened the cold house, he said.\n\n13. **Fak kir ialulos tik, kal vus bukami tik kas.**  \n   This is the river-place where she lived, but the man was the one who knew it.\n\n14. **Ris telmiko nidurimoqo laro rapo.**  \n   Will one of the people want to see the road on the fourth day?\n\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.**  \n   They left the cold town at the end, and returned to the morning town.\n\n---\n\n### Rules inferred (brief)\n\n1. **Basic clause pattern**: usually **subject \u2013 verb \u2013 object**, with time phrases often near the verb.  \n2. **Particles for questions**: **`Soos ... rapo?`** marks a question about an action/state involving the marked object/time.  \n3. **Definiteness**: the language often uses **specific markers via specific word forms** rather than English articles; many \u201ca/the\u201d effects come from consistent word choices (e.g., fixed nouns like *kesar* \u201cking\u201d, *oa(i)-* forms \u201croad/near/around\u201d patterns).  \n4. **Genitives / possession**: **`Xqo`** forms act like possessive (\u201cX\u2019s \u2026\u201d / \u201cfrom X\u201d).  \n5. **Case-like endings**: endings like **`-mizh`, `-qo`, `-mi`, `-mo`** correlate with roles (who/what is acted on; recipients; locations).  \n6. **\u201cRil / tata / vir / kas\u201d** act like discourse/quotation markers (e.g., **`ril`** in \u201che said\u201d; **`tata`** in \u201cthey\u201d contexts).  \n7. **Negation**: **`kal`** behaves like \u201cbut / not \u2026\u201d depending on the clause\u2019s structure.  \n\nIf you want, I can also show how each key morpheme (like `-mizh`, `-qo`, `-mo`, `oat-`, `ruk-`, `ril`) was deduced from the story pairs.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1153,
+      "completion_tokens": 791,
+      "total_tokens": 1944,
+      "cost": 0.000609675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000609675,
+        "upstream_inference_prompt_cost": 0.0001153,
+        "upstream_inference_completions_cost": 0.000494375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

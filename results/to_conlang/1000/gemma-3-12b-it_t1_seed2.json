@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 2,
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4311,
+    "completion_tokens": 2294,
+    "total_tokens": 6605,
+    "cost": 0.00055965,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00055965,
+      "upstream_inference_prompt_cost": 0.00021555,
+      "upstream_inference_completions_cost": 0.0003441
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00055965,
+  "seconds": 45.9,
+  "date": "2026-11-27 14:05:00",
+  "reply": "Okay, this is a fascinating challenge! I've analyzed the provided text to deduce the grammar and vocabulary of \"Telmico.\" I'll then provide translations for your sentences and a summary of the rules I've worked out.  It\u2019s worth noting that without a significantly larger corpus, some interpretations are educated guesses.\n\n**Rules of the Language (Telmico)**\n\nHere\u2019s what I've gleaned so far. This is a working hypothesis, and could change with more data:\n\n*   **Word Order:**  Generally, Subject-Object-Verb (SOV), but there is flexibility, especially when emphasis is needed. Adjectives typically precede nouns. Demonstratives (\u201cthis\u201d, \u201cthat\u201d) seem to come earlier in the sentence.\n*   **Case/Agreement:** Some form of case marking exists.  Suffixes like \"-zh\", \"-qo\", \"-mo\" seem to indicate possession or a relationship with the noun.  These might be dative/genitive/locative. There's a possibility of verb agreement with subject/object (though not entirely clear yet).\n*   **Particles:** \"It\" is a common particle likely functioning as \"it,\" \"that,\" or a placeholder for a subject. Particles like \"sor\" (and, but) link clauses. \"Soos\" introduces a question. \"Ritsa\" often functions as \"to be.\"\n*   **Verbs:**  Verb endings \"-tik\" (present/habitual), \"-rahe\" (future/conditional), \"-yal\" (past/completed), and various other suffixes appear to indicate tense, aspect, and modality. The base verb form seems to be the stem.\n*   **Nouns:** Nouns have possessive endings \"-qo\" or \"-zh\".  \"-mo\" seems to mark plurality, although this may be context dependent.\n*   **Pronouns:**  \"Vur\" (I/me), \"It\" (he/she/it), \"Louiseph\" (Louise's).\n*   **Adjectives:** Adjectives precede nouns.  \"Oalon\" indicates old.\n*   **Numbers:** \"Semmi\" (third).\n*   **Negation:** Seems to use \"yal kas\" (not).\n*   **Location/Direction:** Prefixes or suffixes seem to indicate direction. \"Vir\" seems to denote \u201cto.\u201d\n\n**Translations of the Sentences**\n\nHere are my best attempts at translating your sentences into Telmico, based on the above rules.  Please read the notes after the list - this is where I'm most unsure.\n\n1.  The river is cold in the morning. - *Tismo oamis vir dokmoco*\n2.  The song was taught to the children by Maria. - *Tasmiqo xearakgamoph Mariazh bhupalan yal.*\n3.  Is the river deep? - *Soos tismo iafel tik?*\n4.  The woodsman made his mother a chair. - *Alolzh xakam moza alolzh atul dhirim*\n5.  Louise played the dwarf a song. - *Louise bekmo tasmi vir*\n6.  The king made the people learn the language. - *Semmi xearigumiph tasmiqo blaskom tasik yal.*\n7.  The farmer burned the chair. - *Xearommo zhirim puros tik*\n8.  The girl who lives in the village is shy. - *Lukmoco oabemizh hitya oanalno tik.*\n9.  The man that I know is the king's friend. - *Vur bilsemmi nuna vir it.*\n10. Louise is a good girl. - *Louise yos hitya*\n11. The dwarf lives in the mountain. - *Bekmo telmico vir*\n12. She is the third child. - *It semmi hitya yal.*\n13. The first summer was long. - *Wakmo semmi oafel tik.*\n14. The second day was cool. - *Datmi semmi ialanhil tik.*\n15. The fourth morning was cold. - *Dokmi semmi oamis tik.*\n16. This is a golden butterfly. - *Velnin oalupo tik*\n17. That is the song of the king. - *Semmi tasmi it*\n18. One can trust the old widow. - *Ris itqo oalon deniklum lotse rapo kas.*\n19. One does not forget a good friend. - *Ris yos nuna yal kas.*\n20. He gave her a cup of rice. - *It mebeyoqo atakqo bhumos.*\n21. They go to the inn. - *Xeawormi bir vir.*\n22. It is a small village near the river. - *It lukmo tismo nis*\n23. The tiger lay behind the rock. - *Taklu mutmi fibalu vir*\n24. The fish were taken from the river by the farmers. - *Retmelmo xearommi tismoqo zis pi*\n25. The wind was high over the hills. - *Mubirsomi iafes xeakelmiqo vir.*\n26. Her mother's voice was low. - *Alolzh akam oagaka tik.*\n27. The widow's hands are old. - *Deniklum axeatakqo oalon tik.*\n28. The dwarf's chair was made of iron. - *Bekmo yuwizh dhirim peditico zana.*\n29. The eyes of the tiger were golden. - *Taklumo axeayisso oalupo tik.*\n30. The people of the valley want music. - *Liyimoco xeawormi kislumi rapo.*\n31. The butterfly flew along the road. - *Velnin datmizh kut vir.*\n32. The girl came home from the forest. - *Hitya fissaph vir nuri*\n33. These hills are large. - *Xeakelmi mut lirle.*\n34. The widow gave the child honey. - *Deniklum hitya mebeyoqo bhumos.*\n35. Does the tiger want the fish? - *Soos Taklu retmelmo rapo?*\n36. Can the woodsman reach the top? - *Alol laltenmiph rar rapo kas?*\n37. The rice was burned by the child. - *Mebeyoqo xearakgamoph puros tik.*\n38. The woman who taught the song is old. - *Tasmiqo bhupalan hitya oalon tik.*\n39. The song that the girl learned is good. - *Tasmiqo hitya tasik yos tik*\n40. A man followed the river until the morning. - *Bil tismo vir dokmiyo tas.*\n41. The farmers trust her. - *Xearommo itqo lotse.*\n42. Each farmer has a field. - *Xearommi xeanasmi tepo.*\n43. The mine is deep, and the air in it is cold. - *Gemla iafel tik, sor gorosmi itqo iamis tik.*\n44. The tiger\u2019s mouth was large. - *Taklu abir mut.*\n45. The dwarf did not speak again. - *Bekmo gilwis yal kas.*\n46. They took the rice home. - *It mebeyoqo nuri vir.*\n47. She will leave the village before the first light. - *It lukmoph pekfamizh vir itqo zanaerapo.*\n48. The child raised her hand. - *Hitya atakqo tesim.*\n49. Many people live in the valley. - *Liyimoco xeawormi lukmo vir.*\n50. The old man died in the summer. - *Alol semmi rohon wakmo.*\n51. The voice of the river was high. - *Tismo oafes akam tik.*\n52. The people forgot the old music, but the dwarf did not. - *Xeawormi tasmiqo oalon balhe ren, sor bekmo yal kas.*\n53. The marble chair was in the middle of the forest. - *Atul dhirim fissaph zasosolmizh vir.*\n54. Louise's father is a woodsman. - *Louisezh alol alolzh tik.*\n55. He is a man of the people. - *It xeawormi nuna vir.*\n56. The cup was full of tea. - *Maweqo oabisa tik.*\n57. The witch turned the man into a tiger. - *Toksigesh bil Taklu zite fas.*\n58. The king's song was played by the people. - *Semmi tasmi xearigumiph kislumi tuso.*\n59. Is this the road to the village? - *Soos datmi lukmoph vir?*\n60. The wind made the rock fall. - *Mubirsomi mutmi yeski zana*\n\n**Notes & Uncertainties**\n\n*   **Case Marking is Tentative:** The use of \"-zh,\" \"-qo,\" and \"-mo\" is speculative. They *appear* to relate to possession/location.\n*   **Verb Endings:** The ending of verbs is difficult to completely decipher from the dataset.\n*   **Word Choice:** Some of my word choices for things like \"learn\" or \"trust\" are based on contextual clues and might not be completely accurate. I've prioritized maintaining the grammatical structure I believe is present.\n*   **Particle Usage:** The precise functions of particles like \"it\" (subject pronoun, demonstrative), and \"sor\" are not always clear.\n*   **Ambiguity:** The limited text creates ambiguity. There are likely multiple valid interpretations.\n\n**Next Steps & How to Improve**\n\n*   **More Data:** The most important thing would be to have a larger corpus of parallel text.\n*   **Identifying Patterns:**  Look for recurring patterns in sentence structure and the use of suffixes/prefixes.\n*   **Testing Hypotheses:** As you discover more patterns, test them with new sentences.\n*   **Word Frequency:** Analyzing the frequency of certain words could provide clues about their grammatical function.\n\n\n\nI hope this translation and analysis are helpful. It\u2019s a challenging but rewarding exercise! Please let me know if you have any questions or further insights as you continue your Rosetta Stone project.",
+  "response": {
+    "id": "gen-1795813454-f3pISJXixP2FHpLXMTwS",
+    "object": "chat.completion",
+    "created": 1795813454,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fascinating challenge! I've analyzed the provided text to deduce the grammar and vocabulary of \"Telmico.\" I'll then provide translations for your sentences and a summary of the rules I've worked out.  It\u2019s worth noting that without a significantly larger corpus, some interpretations are educated guesses.\n\n**Rules of the Language (Telmico)**\n\nHere\u2019s what I've gleaned so far. This is a working hypothesis, and could change with more data:\n\n*   **Word Order:**  Generally, Subject-Object-Verb (SOV), but there is flexibility, especially when emphasis is needed. Adjectives typically precede nouns. Demonstratives (\u201cthis\u201d, \u201cthat\u201d) seem to come earlier in the sentence.\n*   **Case/Agreement:** Some form of case marking exists.  Suffixes like \"-zh\", \"-qo\", \"-mo\" seem to indicate possession or a relationship with the noun.  These might be dative/genitive/locative. There's a possibility of verb agreement with subject/object (though not entirely clear yet).\n*   **Particles:** \"It\" is a common particle likely functioning as \"it,\" \"that,\" or a placeholder for a subject. Particles like \"sor\" (and, but) link clauses. \"Soos\" introduces a question. \"Ritsa\" often functions as \"to be.\"\n*   **Verbs:**  Verb endings \"-tik\" (present/habitual), \"-rahe\" (future/conditional), \"-yal\" (past/completed), and various other suffixes appear to indicate tense, aspect, and modality. The base verb form seems to be the stem.\n*   **Nouns:** Nouns have possessive endings \"-qo\" or \"-zh\".  \"-mo\" seems to mark plurality, although this may be context dependent.\n*   **Pronouns:**  \"Vur\" (I/me), \"It\" (he/she/it), \"Louiseph\" (Louise's).\n*   **Adjectives:** Adjectives precede nouns.  \"Oalon\" indicates old.\n*   **Numbers:** \"Semmi\" (third).\n*   **Negation:** Seems to use \"yal kas\" (not).\n*   **Location/Direction:** Prefixes or suffixes seem to indicate direction. \"Vir\" seems to denote \u201cto.\u201d\n\n**Translations of the Sentences**\n\nHere are my best attempts at translating your sentences into Telmico, based on the above rules.  Please read the notes after the list - this is where I'm most unsure.\n\n1.  The river is cold in the morning. - *Tismo oamis vir dokmoco*\n2.  The song was taught to the children by Maria. - *Tasmiqo xearakgamoph Mariazh bhupalan yal.*\n3.  Is the river deep? - *Soos tismo iafel tik?*\n4.  The woodsman made his mother a chair. - *Alolzh xakam moza alolzh atul dhirim*\n5.  Louise played the dwarf a song. - *Louise bekmo tasmi vir*\n6.  The king made the people learn the language. - *Semmi xearigumiph tasmiqo blaskom tasik yal.*\n7.  The farmer burned the chair. - *Xearommo zhirim puros tik*\n8.  The girl who lives in the village is shy. - *Lukmoco oabemizh hitya oanalno tik.*\n9.  The man that I know is the king's friend. - *Vur bilsemmi nuna vir it.*\n10. Louise is a good girl. - *Louise yos hitya*\n11. The dwarf lives in the mountain. - *Bekmo telmico vir*\n12. She is the third child. - *It semmi hitya yal.*\n13. The first summer was long. - *Wakmo semmi oafel tik.*\n14. The second day was cool. - *Datmi semmi ialanhil tik.*\n15. The fourth morning was cold. - *Dokmi semmi oamis tik.*\n16. This is a golden butterfly. - *Velnin oalupo tik*\n17. That is the song of the king. - *Semmi tasmi it*\n18. One can trust the old widow. - *Ris itqo oalon deniklum lotse rapo kas.*\n19. One does not forget a good friend. - *Ris yos nuna yal kas.*\n20. He gave her a cup of rice. - *It mebeyoqo atakqo bhumos.*\n21. They go to the inn. - *Xeawormi bir vir.*\n22. It is a small village near the river. - *It lukmo tismo nis*\n23. The tiger lay behind the rock. - *Taklu mutmi fibalu vir*\n24. The fish were taken from the river by the farmers. - *Retmelmo xearommi tismoqo zis pi*\n25. The wind was high over the hills. - *Mubirsomi iafes xeakelmiqo vir.*\n26. Her mother's voice was low. - *Alolzh akam oagaka tik.*\n27. The widow's hands are old. - *Deniklum axeatakqo oalon tik.*\n28. The dwarf's chair was made of iron. - *Bekmo yuwizh dhirim peditico zana.*\n29. The eyes of the tiger were golden. - *Taklumo axeayisso oalupo tik.*\n30. The people of the valley want music. - *Liyimoco xeawormi kislumi rapo.*\n31. The butterfly flew along the road. - *Velnin datmizh kut vir.*\n32. The girl came home from the forest. - *Hitya fissaph vir nuri*\n33. These hills are large. - *Xeakelmi mut lirle.*\n34. The widow gave the child honey. - *Deniklum hitya mebeyoqo bhumos.*\n35. Does the tiger want the fish? - *Soos Taklu retmelmo rapo?*\n36. Can the woodsman reach the top? - *Alol laltenmiph rar rapo kas?*\n37. The rice was burned by the child. - *Mebeyoqo xearakgamoph puros tik.*\n38. The woman who taught the song is old. - *Tasmiqo bhupalan hitya oalon tik.*\n39. The song that the girl learned is good. - *Tasmiqo hitya tasik yos tik*\n40. A man followed the river until the morning. - *Bil tismo vir dokmiyo tas.*\n41. The farmers trust her. - *Xearommo itqo lotse.*\n42. Each farmer has a field. - *Xearommi xeanasmi tepo.*\n43. The mine is deep, and the air in it is cold. - *Gemla iafel tik, sor gorosmi itqo iamis tik.*\n44. The tiger\u2019s mouth was large. - *Taklu abir mut.*\n45. The dwarf did not speak again. - *Bekmo gilwis yal kas.*\n46. They took the rice home. - *It mebeyoqo nuri vir.*\n47. She will leave the village before the first light. - *It lukmoph pekfamizh vir itqo zanaerapo.*\n48. The child raised her hand. - *Hitya atakqo tesim.*\n49. Many people live in the valley. - *Liyimoco xeawormi lukmo vir.*\n50. The old man died in the summer. - *Alol semmi rohon wakmo.*\n51. The voice of the river was high. - *Tismo oafes akam tik.*\n52. The people forgot the old music, but the dwarf did not. - *Xeawormi tasmiqo oalon balhe ren, sor bekmo yal kas.*\n53. The marble chair was in the middle of the forest. - *Atul dhirim fissaph zasosolmizh vir.*\n54. Louise's father is a woodsman. - *Louisezh alol alolzh tik.*\n55. He is a man of the people. - *It xeawormi nuna vir.*\n56. The cup was full of tea. - *Maweqo oabisa tik.*\n57. The witch turned the man into a tiger. - *Toksigesh bil Taklu zite fas.*\n58. The king's song was played by the people. - *Semmi tasmi xearigumiph kislumi tuso.*\n59. Is this the road to the village? - *Soos datmi lukmoph vir?*\n60. The wind made the rock fall. - *Mubirsomi mutmi yeski zana*\n\n**Notes & Uncertainties**\n\n*   **Case Marking is Tentative:** The use of \"-zh,\" \"-qo,\" and \"-mo\" is speculative. They *appear* to relate to possession/location.\n*   **Verb Endings:** The ending of verbs is difficult to completely decipher from the dataset.\n*   **Word Choice:** Some of my word choices for things like \"learn\" or \"trust\" are based on contextual clues and might not be completely accurate. I've prioritized maintaining the grammatical structure I believe is present.\n*   **Particle Usage:** The precise functions of particles like \"it\" (subject pronoun, demonstrative), and \"sor\" are not always clear.\n*   **Ambiguity:** The limited text creates ambiguity. There are likely multiple valid interpretations.\n\n**Next Steps & How to Improve**\n\n*   **More Data:** The most important thing would be to have a larger corpus of parallel text.\n*   **Identifying Patterns:**  Look for recurring patterns in sentence structure and the use of suffixes/prefixes.\n*   **Testing Hypotheses:** As you discover more patterns, test them with new sentences.\n*   **Word Frequency:** Analyzing the frequency of certain words could provide clues about their grammatical function.\n\n\n\nI hope this translation and analysis are helpful. It\u2019s a challenging but rewarding exercise! Please let me know if you have any questions or further insights as you continue your Rosetta Stone project.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4311,
+      "completion_tokens": 2294,
+      "total_tokens": 6605,
+      "cost": 0.00055965,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00055965,
+        "upstream_inference_prompt_cost": 0.00021555,
+        "upstream_inference_completions_cost": 0.0003441
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

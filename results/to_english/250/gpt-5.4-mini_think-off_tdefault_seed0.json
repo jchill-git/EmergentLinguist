@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 0,
+  "thinking": "off",
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1153,
+    "completion_tokens": 338,
+    "total_tokens": 1491,
+    "cost": 0.001192875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.001192875,
+      "upstream_inference_prompt_cost": 0.000432375,
+      "upstream_inference_completions_cost": 0.0007605
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.001192875,
+  "seconds": 2.0,
+  "date": "2026-11-29 19:55:43",
+  "reply": "1. The road was long.\n\n2. Can the man with the key find the road?\n\n3. She looked at the morning.\n\n4. The old woman made him learn the town.\n\n5. The man opened the house.\n\n6. The farmer lived in a small village by the river.\n\n7. The king gave the letter to the woman.\n\n8. The old woman knew the first year of the long winter.\n\n9. The hills were cold, and the river was long.\n\n10. Her brother held the letter, but it was not her brother's letter.\n\n11. In the first year, the town came to the village.\n\n12. He said that that key was very weak.\n\n13. This letter was not found by her father, but the key was found by her brother.\n\n14. One morning, she wanted to see the world.\n\n15. The second day, her father had a cold, and the morning came to the man.\n\nRules I worked out:\n- Word order is generally subject-object-verb, with particles/clitics attached to indicate tense/aspect or possession.\n- `it` can function like \u201che/she/it,\u201d depending on context.\n- `-qo` often marks a noun as the object/possessed form, and `-mi` often marks \u201cof/from\u201d or adjectival modification in compounds.\n- `vus` means \u201ckey,\u201d `ren` means \u201cletter,\u201d `tik` means \u201cwoman,\u201d `yos` means \u201cman,\u201d `bemen` means \u201cfirst,\u201d `fafozh` means \u201cfind,\u201d and `oalon` relates to \u201cgood/weak\u201d depending on context.",
+  "response": {
+    "id": "gen-1796007341-N873OX5P72RmQbo7yTNC",
+    "object": "chat.completion",
+    "created": 1796007341,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. The road was long.\n\n2. Can the man with the key find the road?\n\n3. She looked at the morning.\n\n4. The old woman made him learn the town.\n\n5. The man opened the house.\n\n6. The farmer lived in a small village by the river.\n\n7. The king gave the letter to the woman.\n\n8. The old woman knew the first year of the long winter.\n\n9. The hills were cold, and the river was long.\n\n10. Her brother held the letter, but it was not her brother's letter.\n\n11. In the first year, the town came to the village.\n\n12. He said that that key was very weak.\n\n13. This letter was not found by her father, but the key was found by her brother.\n\n14. One morning, she wanted to see the world.\n\n15. The second day, her father had a cold, and the morning came to the man.\n\nRules I worked out:\n- Word order is generally subject-object-verb, with particles/clitics attached to indicate tense/aspect or possession.\n- `it` can function like \u201che/she/it,\u201d depending on context.\n- `-qo` often marks a noun as the object/possessed form, and `-mi` often marks \u201cof/from\u201d or adjectival modification in compounds.\n- `vus` means \u201ckey,\u201d `ren` means \u201cletter,\u201d `tik` means \u201cwoman,\u201d `yos` means \u201cman,\u201d `bemen` means \u201cfirst,\u201d `fafozh` means \u201cfind,\u201d and `oalon` relates to \u201cgood/weak\u201d depending on context.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1153,
+      "completion_tokens": 338,
+      "total_tokens": 1491,
+      "cost": 0.001192875,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001192875,
+        "upstream_inference_prompt_cost": 0.000432375,
+        "upstream_inference_completions_cost": 0.0007605
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

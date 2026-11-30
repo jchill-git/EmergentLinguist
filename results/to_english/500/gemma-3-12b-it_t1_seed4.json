@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 4,
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2326,
+    "completion_tokens": 1412,
+    "total_tokens": 3738,
+    "cost": 0.0003281,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0003281,
+      "upstream_inference_prompt_cost": 0.0001163,
+      "upstream_inference_completions_cost": 0.0002118
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0003281,
+  "seconds": 23.7,
+  "date": "2026-11-27 13:55:55",
+  "reply": "Okay, this is a fun challenge! Here are my translations and then the rules I've tentatively deduced.\n\n**Translations:**\n\n1.  Hityami alolqo suta fas maweqo bhumos. \u2013 **In summer, her father gave her a cup of tea.**\n2.  It itqo lalnaqo bhunanruk. \u2013 **The letter had a small seal.**\n3.  Bemenmi ialon sesmiqo fus. \u2013 **The old woman opened the box.**\n4.  Soos rakgamo taklumoqo laro? \u2013 **Did you see a wizard with a tiger?**\n5.  Soos tismo oafel tik? \u2013 **Did she leave the house?**\n6.  Melismi kummoqo ruk zana. \u2013 **The wizard was very wise.**\n7.  Yosmo atakqo tesim. \u2013 **A good man lifts his hand.**\n8.  It lalnamoqo puros. \u2013 **The seal was burned.**\n9.  Foyemo nis rurdi bemenmi yesirqo iadek ren. \u2013 **The church was near a forest she hadn't seen.**\n10. Liyimozh xeawormi retmelqo oazombos ren. \u2013 **The road to the mountain was full of people.**\n11. Fak udem tik. \u2013 **This is hidden.**\n12. Vus lamam oalulos tik kas. \u2013 **That\u2019s the person I see.**\n13. Tikpo xeawor telmiqo laro roske kas. \u2013 **Some of the fields could not be trusted.**\n14. Ris innmoko kelmiqo iatakavola laro roske. \u2013 **One could not trust the innkeeper's journey.**\n15. It tismo kut birmizh iatakareme rar. \u2013 **She went back along the river to the second day.**\n16. Xeait birmizh iatakamigis, innmoph vir. \u2013 **On the sixth day, she came to the inn.**\n17. Hityami iatakalale iadilos tik. \u2013 **In the summer, she found the house.**\n18. It melismico reda tik. \u2013 **He was a wizard.**\n19. Rukmico xeapininmo oagiyar tik. \u2013 **Her father\u2019s hands were grey.**\n20. It dokmozh xeaitqo sutaqo bhumos. \u2013 **On the fourth morning, he gave tea.**\n21. Ununa kopakzh rurdi. \u2013 **Always trust the fire.**\n22. Taklumo sor tilladokmi fissamozh tik. \u2013 **Some said the valley was covered with tigers.**\n23. Vur it oabawa tik femleta. \u2013 **Now it is well, I hope.**\n24. Rakgamo lulgo sesqo iadek ren. \u2013 **The wizard\u2019s key opened the box.**\n25. Akam oanalno tik, kal it xeawormiph har. \u2013 **Her voice was shy, but she did not speak of the road.**\n26. Gatal wak vir, lelrimi ialon iageslan kazo. \u2013 **When it saw her, the falcon grew old.**\n27. Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar. \u2013 **The road to summer was cold, and the river was dark.**\n28. Lulmiqo ren hityami demmiqo fus. \u2013 **The key was in the house.**\n29. Rukmi kar rigu, xeakelmi retu kum. \u2013 **Each morning the falcon flew, and each day the river returned.**\n30. Alol hityamiqo yipok. \u2013 **Her father's summer.**\n\n\n\n**Rules of the Language (Tentative):**\n\n1.  **Subject-Object-Verb (SOV) Order:** This is very consistent. Subjects come first, then objects, and finally the verb.\n2.  **Adjectives Follow Nouns:**  \"Olga alolzh\" \u2013 Olga (subject) father (noun), fatherly (adjective). \"Xeaworqo iazombos laro\" - fields (noun), many (adjective).\n3.  **Possession with \"alolzh\" (and similar):** *Olga alolzh* means \"Olga's father.\"  It seems like suffixes like *zh* denote possession.\n4.  **Location with \"nis\" and \"laro\":** \"Nis\" seems to mean \"near\" or \"at\" and \"laro\" might mean \"to\" or \"at\" a place. \"Fissa nis rutwiqo lirot\" - Forest near the inn.\n5.  **\"Sor\" as \"And\" or Connector:** \u201cSor\u201d appears to connect clauses.\n6.  **\"It\" as a Demonstrative Pronoun:**  \"It\" seems to function like \u201cthis\u201d or \u201cthat.\u201d\n7.  **\"Tik\" as a Present Tense Verb Indicator:** The presence of \"tik\" at the end of a sentence appears to mean the action happens now or is a general truth.\n8.  **\"Kas\" as Past Tense Verb Indicator:** \"Kas\" indicates something happened in the past.\n9.  **\"Har\" indicates a state of not speaking**: Often paired with a mention of action that wasn't taken.\n10. **Suffixes to Denote Specific Tenses or States:** The language appears to heavily rely on suffixes to denote verb tense, aspect, and perhaps even mood.  *mozh* and *qo* seem to be common suffixes.\n11. **Compound words seem likely**: it is possible that phrases like \"xeaworqo\" are actually related words that describe fields.\n12. **Yal is \"did not\".**\n\n\n\n**Important Notes & Caveats:**\n\n*   **Limited Data:**  I'm basing these rules on a relatively small sample size. More sentences would drastically improve the accuracy.\n*   **Ambiguity:** Some words could have multiple meanings based on context.\n*   **Complex Morphology:** The language seems to have a rich system of prefixes and suffixes, which I've only begun to scratch the surface of.\n*   **Figurative Language:** It\u2019s possible some phrases aren\u2019t meant to be taken literally.\n\nI'm excited to hear your feedback! Do you agree with these rules, or do you see anything I missed?",
+  "response": {
+    "id": "gen-1795812931-yFfEV0ed8kjcPWuFfblH",
+    "object": "chat.completion",
+    "created": 1795812931,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fun challenge! Here are my translations and then the rules I've tentatively deduced.\n\n**Translations:**\n\n1.  Hityami alolqo suta fas maweqo bhumos. \u2013 **In summer, her father gave her a cup of tea.**\n2.  It itqo lalnaqo bhunanruk. \u2013 **The letter had a small seal.**\n3.  Bemenmi ialon sesmiqo fus. \u2013 **The old woman opened the box.**\n4.  Soos rakgamo taklumoqo laro? \u2013 **Did you see a wizard with a tiger?**\n5.  Soos tismo oafel tik? \u2013 **Did she leave the house?**\n6.  Melismi kummoqo ruk zana. \u2013 **The wizard was very wise.**\n7.  Yosmo atakqo tesim. \u2013 **A good man lifts his hand.**\n8.  It lalnamoqo puros. \u2013 **The seal was burned.**\n9.  Foyemo nis rurdi bemenmi yesirqo iadek ren. \u2013 **The church was near a forest she hadn't seen.**\n10. Liyimozh xeawormi retmelqo oazombos ren. \u2013 **The road to the mountain was full of people.**\n11. Fak udem tik. \u2013 **This is hidden.**\n12. Vus lamam oalulos tik kas. \u2013 **That\u2019s the person I see.**\n13. Tikpo xeawor telmiqo laro roske kas. \u2013 **Some of the fields could not be trusted.**\n14. Ris innmoko kelmiqo iatakavola laro roske. \u2013 **One could not trust the innkeeper's journey.**\n15. It tismo kut birmizh iatakareme rar. \u2013 **She went back along the river to the second day.**\n16. Xeait birmizh iatakamigis, innmoph vir. \u2013 **On the sixth day, she came to the inn.**\n17. Hityami iatakalale iadilos tik. \u2013 **In the summer, she found the house.**\n18. It melismico reda tik. \u2013 **He was a wizard.**\n19. Rukmico xeapininmo oagiyar tik. \u2013 **Her father\u2019s hands were grey.**\n20. It dokmozh xeaitqo sutaqo bhumos. \u2013 **On the fourth morning, he gave tea.**\n21. Ununa kopakzh rurdi. \u2013 **Always trust the fire.**\n22. Taklumo sor tilladokmi fissamozh tik. \u2013 **Some said the valley was covered with tigers.**\n23. Vur it oabawa tik femleta. \u2013 **Now it is well, I hope.**\n24. Rakgamo lulgo sesqo iadek ren. \u2013 **The wizard\u2019s key opened the box.**\n25. Akam oanalno tik, kal it xeawormiph har. \u2013 **Her voice was shy, but she did not speak of the road.**\n26. Gatal wak vir, lelrimi ialon iageslan kazo. \u2013 **When it saw her, the falcon grew old.**\n27. Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar. \u2013 **The road to summer was cold, and the river was dark.**\n28. Lulmiqo ren hityami demmiqo fus. \u2013 **The key was in the house.**\n29. Rukmi kar rigu, xeakelmi retu kum. \u2013 **Each morning the falcon flew, and each day the river returned.**\n30. Alol hityamiqo yipok. \u2013 **Her father's summer.**\n\n\n\n**Rules of the Language (Tentative):**\n\n1.  **Subject-Object-Verb (SOV) Order:** This is very consistent. Subjects come first, then objects, and finally the verb.\n2.  **Adjectives Follow Nouns:**  \"Olga alolzh\" \u2013 Olga (subject) father (noun), fatherly (adjective). \"Xeaworqo iazombos laro\" - fields (noun), many (adjective).\n3.  **Possession with \"alolzh\" (and similar):** *Olga alolzh* means \"Olga's father.\"  It seems like suffixes like *zh* denote possession.\n4.  **Location with \"nis\" and \"laro\":** \"Nis\" seems to mean \"near\" or \"at\" and \"laro\" might mean \"to\" or \"at\" a place. \"Fissa nis rutwiqo lirot\" - Forest near the inn.\n5.  **\"Sor\" as \"And\" or Connector:** \u201cSor\u201d appears to connect clauses.\n6.  **\"It\" as a Demonstrative Pronoun:**  \"It\" seems to function like \u201cthis\u201d or \u201cthat.\u201d\n7.  **\"Tik\" as a Present Tense Verb Indicator:** The presence of \"tik\" at the end of a sentence appears to mean the action happens now or is a general truth.\n8.  **\"Kas\" as Past Tense Verb Indicator:** \"Kas\" indicates something happened in the past.\n9.  **\"Har\" indicates a state of not speaking**: Often paired with a mention of action that wasn't taken.\n10. **Suffixes to Denote Specific Tenses or States:** The language appears to heavily rely on suffixes to denote verb tense, aspect, and perhaps even mood.  *mozh* and *qo* seem to be common suffixes.\n11. **Compound words seem likely**: it is possible that phrases like \"xeaworqo\" are actually related words that describe fields.\n12. **Yal is \"did not\".**\n\n\n\n**Important Notes & Caveats:**\n\n*   **Limited Data:**  I'm basing these rules on a relatively small sample size. More sentences would drastically improve the accuracy.\n*   **Ambiguity:** Some words could have multiple meanings based on context.\n*   **Complex Morphology:** The language seems to have a rich system of prefixes and suffixes, which I've only begun to scratch the surface of.\n*   **Figurative Language:** It\u2019s possible some phrases aren\u2019t meant to be taken literally.\n\nI'm excited to hear your feedback! Do you agree with these rules, or do you see anything I missed?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2326,
+      "completion_tokens": 1412,
+      "total_tokens": 3738,
+      "cost": 0.0003281,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003281,
+        "upstream_inference_prompt_cost": 0.0001163,
+        "upstream_inference_completions_cost": 0.0002118
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

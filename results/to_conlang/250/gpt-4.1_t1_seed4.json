@@ -1,0 +1,96 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "openai/gpt-4.1",
+  "temperature": 1,
+  "seed": 4,
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "openai/gpt-4.1",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "openai"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1114,
+    "completion_tokens": 1037,
+    "total_tokens": 2151,
+    "cost": 0.010524,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.010524,
+      "upstream_inference_prompt_cost": 0.002228,
+      "upstream_inference_completions_cost": 0.008296
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.010524,
+  "seconds": 7.5,
+  "date": "2026-11-27 14:00:55",
+  "reply": "**Translations**\n\nBelow are the translations for each sentence, followed by my reasoning and a brief outline of the rules I deduced.\n\n---\n\n**1. The house was found by the farmer.**  \nSemmico foyemo tik alol.\n\n**2. Can the old man see the mountain?**  \nSoos yos ialon avon laro rapo?\n\n**3. She wrote her mother a letter.**  \nIt lalnaqo avonozh nanruk.\n\n**4. The father made her go to the town.**  \nAlol kek zanaerg itph wiknamozh kosi.\n\n**5. The man opened the church.**  \nYosmo lulqo kesar.\n\n**6. The farmer lives in a small village near the river.**  \nAlol rigumizh tismo iafel lukzh oadek winhak.\n\n**7. The king's house is on the hill.**  \nSemmico demqo semmi iafel.\n\n**8. The woman who lives near the church is a good friend.**  \nBemen iafel rigumizh kesar lukzh oadek fak anuna.\n\n**9. The hills are cold in the winter, and the roads are long.**  \nXeakelmi iamis datmi tik, sor zatafa vazik kal.\n\n**10. Her brother has a key, but she has the letter.**  \nAdosik yipokho ren, kal it lalna ren.\n\n**11. On the first day, they came to the second town.**  \nXeait beme iatakareme wiknamozh nebamozh.\n\n**12. He said that it was very cold.**  \nIt vus iamis rikim oageslan tik ril.\n\n**13. This is a good word, but that is not the name.**  \nIt fak oal yal kas, kal it kas xeabuka.\n\n**14. One can see the world from the mountain.**  \nSoos laro vazik ialon te.\n\n**15. The fourth morning was cold, and they left the town.**  \nLalna birmizh iamis tik, sor xeait wiknamoph rar.\n\n---\n\n## Rules Deduced\n\n**Word order:**\n- Subject-Object-Verb (SOV) is common for statements.\n- Time and adverbials often come first: (\"On the first day\u2026\" \u2192 \"Xeait beme\u2026\")\n\n**Pronouns and references:**\n- \"it\" = she/he/it (used for references).\n- \"tik\" seems to act as a copula or to complete predicates.\n- \"soos\" frequently introduces questions (\"Can\u2026?\")\n- \"kal\" = but\n\n**Possession:**\n- Possession formed as \"brother letter\" (adosikco lalna) or \"king's house\" (semmico dem)\n- -co seems to indicate possessive (\"her brother's letter\" = \"adosikco lalna\")\n\n**Articles:**\n- No explicit articles (\"a\", \"the\", etc.)\n\n**Adjectives:**\n- Adjectives follow noun: \"house king\" = king's house; \"woman young\" (from \"bemen iabuginrer\")\n- \"Oal\" = good, \"ren\" = has, \"rikim\" = very, \"kal\" = but\n\n**Gender:**\n- No evidence of gendered nouns.\n\n**Syntax:**\n- \"Vus\" is the \"say/said/that\" marker in reported speech.\n- \"Kek zanaerg\" = made (literally make someone VERB). Follows: subject + \"kek zanaerg\" + OBJ-VERB + object/action.\n- \"-zh\" suffix (e.g., \"Annazh\") indicates direct object or is a grammatical marker.\n\n**Numbers and time:**\n- \"beme\" = first; \"birmizh\" = fourth; \"iatakareme\" = second; numbers precede nouns.\n\n**Places:**\n- \"wiknamozh\" = town; \"semmico\" = house; \"kesar\" = church; \"ialon\" = mountain; \"xeakelmi\" = hills; \"iafel\" = village; \"lukzh oadek\" = near (literally 'nearby'); \"tismo\" = small\n- \"dok\" = morning; \"xeait\" = on the X day\n\n**Question formation:**\n- \"Soos\" + subject + verb + object + \"rapo?\" (Seems to end Yes/No questions)\n\n**Other:**\n- \"Yosmo\" = man; \"alol\" = father/farmer\n- \"Laro\" = see; \"vazik\" = world; \"nim\" = write (inferred as in \"nanruk\" = wrote); \"bhumos\" = gave/give; \"fafozh\" = find; \"tut\" = snake\n\n---\n\nFeel free to ask for further clarifications or examples!",
+  "response": {
+    "id": "gen-1795813247-cDbHPPBeeJAR4NT0z7Sa",
+    "object": "chat.completion",
+    "created": 1795813247,
+    "model": "openai/gpt-4.1",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "**Translations**\n\nBelow are the translations for each sentence, followed by my reasoning and a brief outline of the rules I deduced.\n\n---\n\n**1. The house was found by the farmer.**  \nSemmico foyemo tik alol.\n\n**2. Can the old man see the mountain?**  \nSoos yos ialon avon laro rapo?\n\n**3. She wrote her mother a letter.**  \nIt lalnaqo avonozh nanruk.\n\n**4. The father made her go to the town.**  \nAlol kek zanaerg itph wiknamozh kosi.\n\n**5. The man opened the church.**  \nYosmo lulqo kesar.\n\n**6. The farmer lives in a small village near the river.**  \nAlol rigumizh tismo iafel lukzh oadek winhak.\n\n**7. The king's house is on the hill.**  \nSemmico demqo semmi iafel.\n\n**8. The woman who lives near the church is a good friend.**  \nBemen iafel rigumizh kesar lukzh oadek fak anuna.\n\n**9. The hills are cold in the winter, and the roads are long.**  \nXeakelmi iamis datmi tik, sor zatafa vazik kal.\n\n**10. Her brother has a key, but she has the letter.**  \nAdosik yipokho ren, kal it lalna ren.\n\n**11. On the first day, they came to the second town.**  \nXeait beme iatakareme wiknamozh nebamozh.\n\n**12. He said that it was very cold.**  \nIt vus iamis rikim oageslan tik ril.\n\n**13. This is a good word, but that is not the name.**  \nIt fak oal yal kas, kal it kas xeabuka.\n\n**14. One can see the world from the mountain.**  \nSoos laro vazik ialon te.\n\n**15. The fourth morning was cold, and they left the town.**  \nLalna birmizh iamis tik, sor xeait wiknamoph rar.\n\n---\n\n## Rules Deduced\n\n**Word order:**\n- Subject-Object-Verb (SOV) is common for statements.\n- Time and adverbials often come first: (\"On the first day\u2026\" \u2192 \"Xeait beme\u2026\")\n\n**Pronouns and references:**\n- \"it\" = she/he/it (used for references).\n- \"tik\" seems to act as a copula or to complete predicates.\n- \"soos\" frequently introduces questions (\"Can\u2026?\")\n- \"kal\" = but\n\n**Possession:**\n- Possession formed as \"brother letter\" (adosikco lalna) or \"king's house\" (semmico dem)\n- -co seems to indicate possessive (\"her brother's letter\" = \"adosikco lalna\")\n\n**Articles:**\n- No explicit articles (\"a\", \"the\", etc.)\n\n**Adjectives:**\n- Adjectives follow noun: \"house king\" = king's house; \"woman young\" (from \"bemen iabuginrer\")\n- \"Oal\" = good, \"ren\" = has, \"rikim\" = very, \"kal\" = but\n\n**Gender:**\n- No evidence of gendered nouns.\n\n**Syntax:**\n- \"Vus\" is the \"say/said/that\" marker in reported speech.\n- \"Kek zanaerg\" = made (literally make someone VERB). Follows: subject + \"kek zanaerg\" + OBJ-VERB + object/action.\n- \"-zh\" suffix (e.g., \"Annazh\") indicates direct object or is a grammatical marker.\n\n**Numbers and time:**\n- \"beme\" = first; \"birmizh\" = fourth; \"iatakareme\" = second; numbers precede nouns.\n\n**Places:**\n- \"wiknamozh\" = town; \"semmico\" = house; \"kesar\" = church; \"ialon\" = mountain; \"xeakelmi\" = hills; \"iafel\" = village; \"lukzh oadek\" = near (literally 'nearby'); \"tismo\" = small\n- \"dok\" = morning; \"xeait\" = on the X day\n\n**Question formation:**\n- \"Soos\" + subject + verb + object + \"rapo?\" (Seems to end Yes/No questions)\n\n**Other:**\n- \"Yosmo\" = man; \"alol\" = father/farmer\n- \"Laro\" = see; \"vazik\" = world; \"nim\" = write (inferred as in \"nanruk\" = wrote); \"bhumos\" = gave/give; \"fafozh\" = find; \"tut\" = snake\n\n---\n\nFeel free to ask for further clarifications or examples!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1114,
+      "completion_tokens": 1037,
+      "total_tokens": 2151,
+      "cost": 0.010524,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.010524,
+        "upstream_inference_prompt_cost": 0.002228,
+        "upstream_inference_completions_cost": 0.008296
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

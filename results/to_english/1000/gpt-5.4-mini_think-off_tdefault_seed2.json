@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 2,
+  "thinking": "off",
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4170,
+    "completion_tokens": 797,
+    "total_tokens": 4967,
+    "cost": 0.002061,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 3840,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.002061,
+      "upstream_inference_prompt_cost": 0.00026775,
+      "upstream_inference_completions_cost": 0.00179325
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.002061,
+  "seconds": 3.2,
+  "date": "2026-11-29 20:00:05",
+  "reply": "1. The river was cold.  \n2. Maria taught the song to the people.  \n3. Does the river run deep?  \n4. The mother made the child happy.  \n5. Louise liked the dwarf\u2019s song.  \n6. The king\u2019s song was forgotten by the people.  \n7. The day was hot.  \n8. The village near the mountain was shy.  \n9. Do you know the king\u2019s good man?  \n10. The girl was old.  \n11. The dwarf lives on the mountain.  \n12. It cannot reach the third summer.  \n13. The summer was long.  \n14. The second day was cool.  \n15. The road was cold.  \n16. Who is the butterfly?  \n17. I know the king\u2019s song.  \n18. One cannot trust a widow\u2019s word.  \n19. One does not trust the old man.  \n20. She gave her friend a cup of tea.  \n21. They went to the inn.  \n22. He lives near the small river.  \n23. The tiger lay behind the rock.  \n24. The farmers held the river.  \n25. The wind was cold in the forest.  \n26. The mother was happy.  \n27. The widow had old hands.  \n28. The dwarf sat on a chair of iron.  \n29. The tiger had golden eyes.  \n30. For many years the people played music.  \n31. The butterfly flew ahead.  \n32. The girl came from the forest.  \n33. This rock is large.  \n34. The widow cannot give food.  \n35. Does the tiger like the fish?  \n36. Does the woodsman go to the top?  \n37. The child burned the hill.  \n38. The song was long.  \n39. The girl is learning the song.  \n40. The good man stopped the river.  \n41. The farmers trusted her.  \n42. The king died.  \n43. The mine was deep, and it was cool.  \n44. The tiger was afraid of the old man.  \n45. The dwarf went ahead.  \n46. They take the river away.  \n47. It is at the road\u2019s end / it stands at the end of the road.  \n48. The children raised their hands.  \n49. The people of the village are happy.  \n50. The good man was old.  \n51. The river was high.  \n52. The people of the valley were forgotten, but the dwarf did not forget.  \n53. The face of the iron chair was like marble.  \n54. Louise went with her father.  \n55. She was a good person to the people.  \n56. The tea was full of honey.  \n57. The life of the village is in the river.  \n58. The people of the king take the song.  \n59. Who goes to the village?  \n60. The wind made the rock fall.\n\nRules worked out:\n- Basic word order is mostly subject\u2013object\u2013verb, but some modifiers and locatives come first.\n- Possession is marked by suffix-like forms: e.g. `-qo` often means \u201cof,\u201d and phrases like \u201cdwarf\u2019s song\u201d / \u201cthe people of the village.\u201d\n- Negation is often with `yal kas` or `vur ver`-type constructions depending on clause type.\n- Questions use `Soos` at the start.\n- `It` is a very common pronoun, often \u201che/she/it,\u201d with context deciding.\n- Many time expressions use noun forms like \u201con the third day,\u201d \u201cin the summer,\u201d etc.\n- `rir`/`ril` appears as \u201csaid.\u201d\n- Verbs can be inflected/derived for tense/aspect, while adjectives often follow nouns in translation even if their order in the invented language varies.",
+  "response": {
+    "id": "gen-1796007602-u3CVhn0RT97HCHHu96Oe",
+    "object": "chat.completion",
+    "created": 1796007602,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. The river was cold.  \n2. Maria taught the song to the people.  \n3. Does the river run deep?  \n4. The mother made the child happy.  \n5. Louise liked the dwarf\u2019s song.  \n6. The king\u2019s song was forgotten by the people.  \n7. The day was hot.  \n8. The village near the mountain was shy.  \n9. Do you know the king\u2019s good man?  \n10. The girl was old.  \n11. The dwarf lives on the mountain.  \n12. It cannot reach the third summer.  \n13. The summer was long.  \n14. The second day was cool.  \n15. The road was cold.  \n16. Who is the butterfly?  \n17. I know the king\u2019s song.  \n18. One cannot trust a widow\u2019s word.  \n19. One does not trust the old man.  \n20. She gave her friend a cup of tea.  \n21. They went to the inn.  \n22. He lives near the small river.  \n23. The tiger lay behind the rock.  \n24. The farmers held the river.  \n25. The wind was cold in the forest.  \n26. The mother was happy.  \n27. The widow had old hands.  \n28. The dwarf sat on a chair of iron.  \n29. The tiger had golden eyes.  \n30. For many years the people played music.  \n31. The butterfly flew ahead.  \n32. The girl came from the forest.  \n33. This rock is large.  \n34. The widow cannot give food.  \n35. Does the tiger like the fish?  \n36. Does the woodsman go to the top?  \n37. The child burned the hill.  \n38. The song was long.  \n39. The girl is learning the song.  \n40. The good man stopped the river.  \n41. The farmers trusted her.  \n42. The king died.  \n43. The mine was deep, and it was cool.  \n44. The tiger was afraid of the old man.  \n45. The dwarf went ahead.  \n46. They take the river away.  \n47. It is at the road\u2019s end / it stands at the end of the road.  \n48. The children raised their hands.  \n49. The people of the village are happy.  \n50. The good man was old.  \n51. The river was high.  \n52. The people of the valley were forgotten, but the dwarf did not forget.  \n53. The face of the iron chair was like marble.  \n54. Louise went with her father.  \n55. She was a good person to the people.  \n56. The tea was full of honey.  \n57. The life of the village is in the river.  \n58. The people of the king take the song.  \n59. Who goes to the village?  \n60. The wind made the rock fall.\n\nRules worked out:\n- Basic word order is mostly subject\u2013object\u2013verb, but some modifiers and locatives come first.\n- Possession is marked by suffix-like forms: e.g. `-qo` often means \u201cof,\u201d and phrases like \u201cdwarf\u2019s song\u201d / \u201cthe people of the village.\u201d\n- Negation is often with `yal kas` or `vur ver`-type constructions depending on clause type.\n- Questions use `Soos` at the start.\n- `It` is a very common pronoun, often \u201che/she/it,\u201d with context deciding.\n- Many time expressions use noun forms like \u201con the third day,\u201d \u201cin the summer,\u201d etc.\n- `rir`/`ril` appears as \u201csaid.\u201d\n- Verbs can be inflected/derived for tense/aspect, while adjectives often follow nouns in translation even if their order in the invented language varies.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4170,
+      "completion_tokens": 797,
+      "total_tokens": 4967,
+      "cost": 0.002061,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 3840,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002061,
+        "upstream_inference_prompt_cost": 0.00026775,
+        "upstream_inference_completions_cost": 0.00179325
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

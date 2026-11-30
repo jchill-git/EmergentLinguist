@@ -1,0 +1,100 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "qwen/qwen3.5-397b-a17b",
+  "temperature": 1,
+  "seed": 3,
+  "thinking": "off",
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "qwen/qwen3.5-397b-a17b",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "alibaba"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "enabled": false
+    }
+  },
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4403,
+    "completion_tokens": 2468,
+    "total_tokens": 6871,
+    "cost": 0.00749229,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00749229,
+      "upstream_inference_prompt_cost": 0.00171717,
+      "upstream_inference_completions_cost": 0.00577512
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00749229,
+  "seconds": 46.2,
+  "date": "2026-11-29 19:11:51",
+  "reply": "Based on the parallel text provided, here is the translation of the sentences into the invented language, followed by the deduced grammatical rules.\n\n### Translations\n\n1. Tismo dokmoco iamis tik.\n2. Tasmiqo xearakgamoph Mariaph bhupalan tik.\n3. Soos tismo oapilfor tik?\n4. Nowarla atulqo yuwizh zana.\n5. Louise bekmoqo tasmi tusbon.\n6. Semmi xeawormiqo kidoryako kosi.\n7. Xearommo yuwizh puro.\n8. Hitya lukmizh vir oanalno tik.\n9. Vur ver nuna semmico vosbelik tik.\n10. Louise hitya yos tik.\n11. Bekmo telmizh vir.\n12. It birmizh rakga tik.\n13. Wakmo iaseki iafel tik.\n14. Datmi birmizh ialanhil tik.\n15. Dokmo birmizh iamis tik.\n16. Konik verit oalupo tik.\n17. Vus semmico tasmi tik.\n18. Ris iarareya oalon lotse rapo.\n19. Ris nuna yos balhe yal kas.\n20. It avotenmirqo suta bhumos.\n21. Xeait innmoph rar.\n22. It lukmo oadek tismo nis tik.\n23. Taklumo mutmi dinva tutzor.\n24. Retmelmo tismoph xearommoph dil ren tik.\n25. Mubirsomo xeakelmiph retu iafes tik.\n26. Avonoco akam oagaka tik.\n27. Iarareyaco axeatak oalon tik.\n28. Bekmico yuwizh peditico zana tik.\n29. Taklmoco axeayisso oalupo tik.\n30. Liyimoco xeawormi kislu vazik.\n31. Veritmo datmi kut kum.\n32. Hitya fissamo nuri vir.\n33. Konik xeakelmi oadugara tik.\n34. Iarareya rakgamoqo mebeyo bhumos.\n35. Soos taklumo retmelmo vazik?\n36. Soos nowarla laltenmiqo lirot rapo?\n37. Avotenmir rakgaph puro tik.\n38. Hitya tasmiqo palan rahele oalon tik.\n39. Tasmi hitya kosi yos tik.\n40. Vosbelik tismo kut dokmoco tabo.\n41. Xearommo itqo lotse.\n42. Kar xearommo xeanasmo har.\n43. Gemla oapilfor tik, sor gorosmi itko iamis tik.\n44. Taklmoco abono oadugara tik.\n45. Bekmo har kum yal kas.\n46. Xeait avotenmirqo nuri dil.\n47. It lukmoph pekfa iaseki vusnamle ritsa.\n48. Rakgamo atakqo tesim.\n49. Liyimizh xeawormi vur.\n50. Oalulos wakmizh rohon.\n51. Tismoco kammo oafes tik.\n52. Xeawormi kislumiqo ialon balhe ren, kal bekmo yal kas.\n53. Dolamfiko yuwizh fissamoco zasosolmizh tik.\n54. Louiseco alol nowarla tik.\n55. It xeawormico vosbelik tik.\n56. Yuwizh fasqo oabisa tik.\n57. Telmizh vosbeliko taklumiph lesli.\n58. Semmico tasmi xeawommoph tusbon tik.\n59. Soos konik datmi lukmoph tik?\n60. Mubirsomo mutmi yeski.\n\n***\n\n### Deduced Rules of the Invented Language\n\n**1. Word Order**\n*   **Basic Sentence Structure:** Subject - Object - Verb (SOV).\n    *   *Example:* \"Louise looked at her father\" \u2192 *Louise alolzh bul* (Louise [S] father-acc [O] looked [V]).\n    *   *Example:* \"The river gave the village its fish\" \u2192 *Tismo lukmoqo aretmelqo... bhumos* (River [S] village-dat [IO] fish-acc [DO] gave [V]).\n*   **Adjectives:** Adjectives follow the noun they modify.\n    *   *Example:* \"old king\" \u2192 *semmi ialon*; \"high mountain\" \u2192 *tel iafes*.\n*   **Prepositions/Postpositions:** The language uses postpositions (words come after the noun) rather than prepositions.\n    *   *Example:* \"in the village\" \u2192 *lukmizh*; \"near a mountain\" \u2192 *tel nis*.\n\n**2. Noun Cases and Suffixes**\nThe language is agglutinative, using suffixes to indicate grammatical function:\n*   **-zh / -ph:** Marks the Accusative case (direct object) or direction/movement towards.\n    *   *alol* (father) \u2192 *alolzh* (father [object]); *inn* (inn) \u2192 *innmoph* (to the inn).\n*   **-qo:** Marks the Genitive (possession) or Dative (indirect object/to/for). Context determines if it means \"of\" or \"to\".\n    *   *tismoqo* (of the river / to the river); *Louiseph* (to Louise).\n*   **-mi / -mo:** Plural marker. *-mi* seems used for subjects/nominative plurals, *-mo* often appears in compounds or specific contexts, but generally indicates plurality.\n    *   *xearommo* (farmers); *retmelmo* (fish).\n*   **-co:** Possessive suffix specifically for \"of the\" when linking two nouns closely (often interchangeable with *-qo* depending on flow, but seen in *Liyimoco* \"of the valley\", *Tismoco* \"of the river\").\n\n**3. Verbs and Tense**\n*   **Verb Stems:** Verbs appear at the end of the sentence.\n*   **Tense Markers:**\n    *   **Present/Habitual:** Base form or implies current state. \"is\" = *tik*.\n    *   **Past:** Often indicated by context or specific endings like *-le* (became/went) or distinct root changes, but frequently relies on the narrative flow. However, \"was\" is consistently translated as *tik* in descriptive sentences (e.g., *The river was low* \u2192 *tismo... oadek tik*), suggesting *tik* functions as the copula \"is/was\" depending on context, while action verbs might change form slightly or rely on time markers (e.g., *vir* came, *rar* went).\n    *   **Future:** Indicated by *ritsa* (will) placed before the verb or implied by context.\n*   **Negation:** *yal kas* (not / did not) follows the verb or adjective.\n    *   *har yal kas* (did not speak).\n*   **Questions:** Formed by placing *Soos* at the beginning of the sentence. Yes/No questions do not seem to change word order otherwise.\n\n**4. Articles and Determiners**\n*   There are no direct equivalents for \"a\" or \"the\". Definiteness is inferred from context or specific demonstratives.\n*   **Demonstratives:**\n    *   *Konik* = This / These.\n    *   *Vus* = That / Those.\n\n**5. Pronouns**\n*   *It* = He/She/It (Gender neutral third person singular).\n*   *Xeait* = They (People/Them).\n*   *Ris* = One / Someone (Indefinite pronoun).\n*   Possessive pronouns are often formed by the noun + *-qo* or *-zh* context, or simply using the noun itself if clear (e.g., *Her father* \u2192 *Alol* where context implies possession, or *Alolqo*). Actually, looking closer: \"Her father\" is just *Alol* in subject position, but \"looked at her father\" is *alolzh*. Possession is often marked by juxtaposition or the *-co/-qo* suffix on the possessor.\n    *   *Louise's father* \u2192 *Louiseco alol*.\n    *   *Her hands* \u2192 *Axeatak* (contextual) or *Atakqo* (his/her hands).\n\n**6. Specific Vocabulary Observations**\n*   *tik* = is/was (copula).\n*   *bul* = looked at.\n*   *vir* = came.\n*   *rar* = went.\n*   *bhumos* = gave.\n*   *zana* = made.\n*   *tusbon* = played (music).\n*   *kosi* = learn / made to learn.\n*   *palan rahele* = teach.\n*   *lotse* = trust.\n*   *balhe ren* = forget.\n*   *rohon* = died.\n*   *pekfa* = light / first light.\n*   *kut* = along.\n*   *dinva* = behind.\n*   *mirde* = before/in front of.\n*   *zasosolmizh* = in the middle of.\n\n**7. Relative Clauses**\n*   Relative clauses seem to be formed by placing the descriptive phrase before the noun or using a structure where the verb of the relative clause precedes the head noun, often without a relative pronoun like \"who/which\".\n    *   \"The girl who lives...\" \u2192 *Hitya lukmizh vir...* (Girl village-in lives...).\n    *   \"The man that I know...\" \u2192 *Vur ver nuna...* (I him know man...). Wait, the translation used *Vur ver nuna semmico vosbelik tik* literally \"I him know friend-of-king man-is\". It seems the relative clause precedes the noun it modifies.\n\n**8. Numbers/Ordering**\n*   Ordinals are expressed as Noun + Number.\n    *   *birmizh* = second day (*datmi birmizh*).\n    *   *iakalale* = fourth (*birmizh iatakalale*).\n    *   *iakamigis* = third (*migis*).\n    *   *iaseki* = first.",
+  "response": {
+    "id": "gen-1796004665-KKmeU5hwpbJUdL0JRT83",
+    "object": "chat.completion",
+    "created": 1796004665,
+    "model": "qwen/qwen3.5-397b-a17b",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Based on the parallel text provided, here is the translation of the sentences into the invented language, followed by the deduced grammatical rules.\n\n### Translations\n\n1. Tismo dokmoco iamis tik.\n2. Tasmiqo xearakgamoph Mariaph bhupalan tik.\n3. Soos tismo oapilfor tik?\n4. Nowarla atulqo yuwizh zana.\n5. Louise bekmoqo tasmi tusbon.\n6. Semmi xeawormiqo kidoryako kosi.\n7. Xearommo yuwizh puro.\n8. Hitya lukmizh vir oanalno tik.\n9. Vur ver nuna semmico vosbelik tik.\n10. Louise hitya yos tik.\n11. Bekmo telmizh vir.\n12. It birmizh rakga tik.\n13. Wakmo iaseki iafel tik.\n14. Datmi birmizh ialanhil tik.\n15. Dokmo birmizh iamis tik.\n16. Konik verit oalupo tik.\n17. Vus semmico tasmi tik.\n18. Ris iarareya oalon lotse rapo.\n19. Ris nuna yos balhe yal kas.\n20. It avotenmirqo suta bhumos.\n21. Xeait innmoph rar.\n22. It lukmo oadek tismo nis tik.\n23. Taklumo mutmi dinva tutzor.\n24. Retmelmo tismoph xearommoph dil ren tik.\n25. Mubirsomo xeakelmiph retu iafes tik.\n26. Avonoco akam oagaka tik.\n27. Iarareyaco axeatak oalon tik.\n28. Bekmico yuwizh peditico zana tik.\n29. Taklmoco axeayisso oalupo tik.\n30. Liyimoco xeawormi kislu vazik.\n31. Veritmo datmi kut kum.\n32. Hitya fissamo nuri vir.\n33. Konik xeakelmi oadugara tik.\n34. Iarareya rakgamoqo mebeyo bhumos.\n35. Soos taklumo retmelmo vazik?\n36. Soos nowarla laltenmiqo lirot rapo?\n37. Avotenmir rakgaph puro tik.\n38. Hitya tasmiqo palan rahele oalon tik.\n39. Tasmi hitya kosi yos tik.\n40. Vosbelik tismo kut dokmoco tabo.\n41. Xearommo itqo lotse.\n42. Kar xearommo xeanasmo har.\n43. Gemla oapilfor tik, sor gorosmi itko iamis tik.\n44. Taklmoco abono oadugara tik.\n45. Bekmo har kum yal kas.\n46. Xeait avotenmirqo nuri dil.\n47. It lukmoph pekfa iaseki vusnamle ritsa.\n48. Rakgamo atakqo tesim.\n49. Liyimizh xeawormi vur.\n50. Oalulos wakmizh rohon.\n51. Tismoco kammo oafes tik.\n52. Xeawormi kislumiqo ialon balhe ren, kal bekmo yal kas.\n53. Dolamfiko yuwizh fissamoco zasosolmizh tik.\n54. Louiseco alol nowarla tik.\n55. It xeawormico vosbelik tik.\n56. Yuwizh fasqo oabisa tik.\n57. Telmizh vosbeliko taklumiph lesli.\n58. Semmico tasmi xeawommoph tusbon tik.\n59. Soos konik datmi lukmoph tik?\n60. Mubirsomo mutmi yeski.\n\n***\n\n### Deduced Rules of the Invented Language\n\n**1. Word Order**\n*   **Basic Sentence Structure:** Subject - Object - Verb (SOV).\n    *   *Example:* \"Louise looked at her father\" \u2192 *Louise alolzh bul* (Louise [S] father-acc [O] looked [V]).\n    *   *Example:* \"The river gave the village its fish\" \u2192 *Tismo lukmoqo aretmelqo... bhumos* (River [S] village-dat [IO] fish-acc [DO] gave [V]).\n*   **Adjectives:** Adjectives follow the noun they modify.\n    *   *Example:* \"old king\" \u2192 *semmi ialon*; \"high mountain\" \u2192 *tel iafes*.\n*   **Prepositions/Postpositions:** The language uses postpositions (words come after the noun) rather than prepositions.\n    *   *Example:* \"in the village\" \u2192 *lukmizh*; \"near a mountain\" \u2192 *tel nis*.\n\n**2. Noun Cases and Suffixes**\nThe language is agglutinative, using suffixes to indicate grammatical function:\n*   **-zh / -ph:** Marks the Accusative case (direct object) or direction/movement towards.\n    *   *alol* (father) \u2192 *alolzh* (father [object]); *inn* (inn) \u2192 *innmoph* (to the inn).\n*   **-qo:** Marks the Genitive (possession) or Dative (indirect object/to/for). Context determines if it means \"of\" or \"to\".\n    *   *tismoqo* (of the river / to the river); *Louiseph* (to Louise).\n*   **-mi / -mo:** Plural marker. *-mi* seems used for subjects/nominative plurals, *-mo* often appears in compounds or specific contexts, but generally indicates plurality.\n    *   *xearommo* (farmers); *retmelmo* (fish).\n*   **-co:** Possessive suffix specifically for \"of the\" when linking two nouns closely (often interchangeable with *-qo* depending on flow, but seen in *Liyimoco* \"of the valley\", *Tismoco* \"of the river\").\n\n**3. Verbs and Tense**\n*   **Verb Stems:** Verbs appear at the end of the sentence.\n*   **Tense Markers:**\n    *   **Present/Habitual:** Base form or implies current state. \"is\" = *tik*.\n    *   **Past:** Often indicated by context or specific endings like *-le* (became/went) or distinct root changes, but frequently relies on the narrative flow. However, \"was\" is consistently translated as *tik* in descriptive sentences (e.g., *The river was low* \u2192 *tismo... oadek tik*), suggesting *tik* functions as the copula \"is/was\" depending on context, while action verbs might change form slightly or rely on time markers (e.g., *vir* came, *rar* went).\n    *   **Future:** Indicated by *ritsa* (will) placed before the verb or implied by context.\n*   **Negation:** *yal kas* (not / did not) follows the verb or adjective.\n    *   *har yal kas* (did not speak).\n*   **Questions:** Formed by placing *Soos* at the beginning of the sentence. Yes/No questions do not seem to change word order otherwise.\n\n**4. Articles and Determiners**\n*   There are no direct equivalents for \"a\" or \"the\". Definiteness is inferred from context or specific demonstratives.\n*   **Demonstratives:**\n    *   *Konik* = This / These.\n    *   *Vus* = That / Those.\n\n**5. Pronouns**\n*   *It* = He/She/It (Gender neutral third person singular).\n*   *Xeait* = They (People/Them).\n*   *Ris* = One / Someone (Indefinite pronoun).\n*   Possessive pronouns are often formed by the noun + *-qo* or *-zh* context, or simply using the noun itself if clear (e.g., *Her father* \u2192 *Alol* where context implies possession, or *Alolqo*). Actually, looking closer: \"Her father\" is just *Alol* in subject position, but \"looked at her father\" is *alolzh*. Possession is often marked by juxtaposition or the *-co/-qo* suffix on the possessor.\n    *   *Louise's father* \u2192 *Louiseco alol*.\n    *   *Her hands* \u2192 *Axeatak* (contextual) or *Atakqo* (his/her hands).\n\n**6. Specific Vocabulary Observations**\n*   *tik* = is/was (copula).\n*   *bul* = looked at.\n*   *vir* = came.\n*   *rar* = went.\n*   *bhumos* = gave.\n*   *zana* = made.\n*   *tusbon* = played (music).\n*   *kosi* = learn / made to learn.\n*   *palan rahele* = teach.\n*   *lotse* = trust.\n*   *balhe ren* = forget.\n*   *rohon* = died.\n*   *pekfa* = light / first light.\n*   *kut* = along.\n*   *dinva* = behind.\n*   *mirde* = before/in front of.\n*   *zasosolmizh* = in the middle of.\n\n**7. Relative Clauses**\n*   Relative clauses seem to be formed by placing the descriptive phrase before the noun or using a structure where the verb of the relative clause precedes the head noun, often without a relative pronoun like \"who/which\".\n    *   \"The girl who lives...\" \u2192 *Hitya lukmizh vir...* (Girl village-in lives...).\n    *   \"The man that I know...\" \u2192 *Vur ver nuna...* (I him know man...). Wait, the translation used *Vur ver nuna semmico vosbelik tik* literally \"I him know friend-of-king man-is\". It seems the relative clause precedes the noun it modifies.\n\n**8. Numbers/Ordering**\n*   Ordinals are expressed as Noun + Number.\n    *   *birmizh* = second day (*datmi birmizh*).\n    *   *iakalale* = fourth (*birmizh iatakalale*).\n    *   *iakamigis* = third (*migis*).\n    *   *iaseki* = first.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4403,
+      "completion_tokens": 2468,
+      "total_tokens": 6871,
+      "cost": 0.00749229,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00749229,
+        "upstream_inference_prompt_cost": 0.00171717,
+        "upstream_inference_completions_cost": 0.00577512
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

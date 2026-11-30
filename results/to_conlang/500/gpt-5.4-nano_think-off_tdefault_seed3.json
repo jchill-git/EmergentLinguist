@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "openai/gpt-5.4-nano",
+  "temperature": "default",
+  "seed": 3,
+  "thinking": "off",
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "openai/gpt-5.4-nano",
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.12,
+        "completion": 0.75
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2075,
+    "completion_tokens": 901,
+    "total_tokens": 2976,
+    "cost": 0.000609345,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000609345,
+      "upstream_inference_prompt_cost": 4.622e-05,
+      "upstream_inference_completions_cost": 0.000563125
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.000609345,
+  "seconds": 9.4,
+  "date": "2026-11-29 20:20:37",
+  "reply": "1. **Hityaqo alolqo ver suta fas maweqo bhumos.**  \n2. **It kek alolqo lalnaqo bhunanruk.**  \n3. **Liyimoqo fus lulmi.**  \n4. **Tikpo itqo laro denph vir?**  \n5. **Tismoqo iafel tik?**  \n6. **Melismi rukmi udemph monlatmozh vir.**  \n7. **Oadilos atakqo tesim.**  \n8. **Akam lalnaqo puros tik.**  \n9. **Liyimoqo foyemo nis tik sor iazombos iazombos iazombos.**  \n10. **Xeanasmizh xeaworqo iazombos ren, sor tilladokgo vir ren.**  \n11. **Vus vur demph tik.**  \n12. **Vus vur roske kas tik.**  \n13. **Tikpo vus roske kas xeaworqo tismoqo?**  \n14. **Maqe nis birmico lirotqo xeaworqo iafes tik.**  \n15. **It kirqo har yal kas, kal it atakqo fus, sor rukmi itph kum.**  \n16. **Rukmi Juneco birmizh iatakareme nebamozh, fissa nis rutwiqo lirot.**  \n17. **Hitya lelri oadilos yuwimi tik.**  \n18. **It melismi atulph redamoqo yipok.**  \n19. **Axeapinin wilupolgo oagiyar tik.**  \n20. **Vur itqo retmelqo sor rukmiqinmi maweqo bhumos.**  \n21. **Nuni lotse kopakzh oadek rurdi.**  \n22. **Tilladokgo sor melis liyimoph ren tismoqo kopakmoph vir.**  \n23. **Femleta, vus vur puvil bawa tik.**  \n24. **Tikpoqo fus sesmiqo uremph lulqo iadek bhumos.**  \n25. **Akam oanalno tik, kal it itqo pulbaco kirqo bhumos, sor xeaworqo ren.**  \n26. **Hitya birmico? Rukmi tife xearigumizh, sor melismi lelri lirle.**  \n27. **Sor tilladokgo vir ren, xeait mol tismo kut rar.**  \n28. **Hityaqo lulmi lesli, sor fus.**  \n29. **Rukmi tife xearigumizh, ialon kazo.**  \n30. **Alolko atakqo fus, sor hitya itqo tesim.**  \n\n---\n\n## Rules I inferred (brief)\n1. **Relational particles like \u201ctik / kas\u201d** mark state/equivalence/negation and also appear in yes/no questions (\u201c\u2026tik?\u201d).  \n2. **Default order is usually Subject \u2013 Predicate \u2013 (Goal/Location) \u2013 adjuncts**, but the invented sentences often use **fixed \u201ctemplate\u201d chunks** (e.g., \u201cIt kek \u2026 , sor \u2026\u201d).  \n3. **Questions** are formed by placing a **question particle at the end** (often with **\u201ctik\u201d** or **\u201ckas\u201d**).  \n4. **Possession** is expressed with a dedicated construct (seen with \u201chis hand\u201d, \u201cwizard\u2019s house\u201d, etc.), not simple word adjacency.  \n5. **Voice/agent marking**: \u201cA is opened by B\u201d is expressed by flipping to an **A-state verb** with **B as topic/preceding phrase** (e.g., old woman constructions).  \n6. **Negation** uses a **\u201cyal kas\u201d**-type marker positioned near the verb.  \n7. **Time/date phrases** (\u201con the third day\u2026\u201d, \u201cin the morning\u2026\u201d, \u201cafter\u2026\u201d) typically come **early**, before the main event clause.  \n\nIf you want, I can redo the 30 translations more carefully (some of the above are clearly \u201ctemplate guesses\u201d and likely incorrect because the invented language is underdetermined from the story excerpt).",
+  "response": {
+    "id": "gen-1796008827-qodJLsvNCVhlubrc489X",
+    "object": "chat.completion",
+    "created": 1796008827,
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. **Hityaqo alolqo ver suta fas maweqo bhumos.**  \n2. **It kek alolqo lalnaqo bhunanruk.**  \n3. **Liyimoqo fus lulmi.**  \n4. **Tikpo itqo laro denph vir?**  \n5. **Tismoqo iafel tik?**  \n6. **Melismi rukmi udemph monlatmozh vir.**  \n7. **Oadilos atakqo tesim.**  \n8. **Akam lalnaqo puros tik.**  \n9. **Liyimoqo foyemo nis tik sor iazombos iazombos iazombos.**  \n10. **Xeanasmizh xeaworqo iazombos ren, sor tilladokgo vir ren.**  \n11. **Vus vur demph tik.**  \n12. **Vus vur roske kas tik.**  \n13. **Tikpo vus roske kas xeaworqo tismoqo?**  \n14. **Maqe nis birmico lirotqo xeaworqo iafes tik.**  \n15. **It kirqo har yal kas, kal it atakqo fus, sor rukmi itph kum.**  \n16. **Rukmi Juneco birmizh iatakareme nebamozh, fissa nis rutwiqo lirot.**  \n17. **Hitya lelri oadilos yuwimi tik.**  \n18. **It melismi atulph redamoqo yipok.**  \n19. **Axeapinin wilupolgo oagiyar tik.**  \n20. **Vur itqo retmelqo sor rukmiqinmi maweqo bhumos.**  \n21. **Nuni lotse kopakzh oadek rurdi.**  \n22. **Tilladokgo sor melis liyimoph ren tismoqo kopakmoph vir.**  \n23. **Femleta, vus vur puvil bawa tik.**  \n24. **Tikpoqo fus sesmiqo uremph lulqo iadek bhumos.**  \n25. **Akam oanalno tik, kal it itqo pulbaco kirqo bhumos, sor xeaworqo ren.**  \n26. **Hitya birmico? Rukmi tife xearigumizh, sor melismi lelri lirle.**  \n27. **Sor tilladokgo vir ren, xeait mol tismo kut rar.**  \n28. **Hityaqo lulmi lesli, sor fus.**  \n29. **Rukmi tife xearigumizh, ialon kazo.**  \n30. **Alolko atakqo fus, sor hitya itqo tesim.**  \n\n---\n\n## Rules I inferred (brief)\n1. **Relational particles like \u201ctik / kas\u201d** mark state/equivalence/negation and also appear in yes/no questions (\u201c\u2026tik?\u201d).  \n2. **Default order is usually Subject \u2013 Predicate \u2013 (Goal/Location) \u2013 adjuncts**, but the invented sentences often use **fixed \u201ctemplate\u201d chunks** (e.g., \u201cIt kek \u2026 , sor \u2026\u201d).  \n3. **Questions** are formed by placing a **question particle at the end** (often with **\u201ctik\u201d** or **\u201ckas\u201d**).  \n4. **Possession** is expressed with a dedicated construct (seen with \u201chis hand\u201d, \u201cwizard\u2019s house\u201d, etc.), not simple word adjacency.  \n5. **Voice/agent marking**: \u201cA is opened by B\u201d is expressed by flipping to an **A-state verb** with **B as topic/preceding phrase** (e.g., old woman constructions).  \n6. **Negation** uses a **\u201cyal kas\u201d**-type marker positioned near the verb.  \n7. **Time/date phrases** (\u201con the third day\u2026\u201d, \u201cin the morning\u2026\u201d, \u201cafter\u2026\u201d) typically come **early**, before the main event clause.  \n\nIf you want, I can redo the 30 translations more carefully (some of the above are clearly \u201ctemplate guesses\u201d and likely incorrect because the invented language is underdetermined from the story excerpt).",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2075,
+      "completion_tokens": 901,
+      "total_tokens": 2976,
+      "cost": 0.000609345,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1792,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000609345,
+        "upstream_inference_prompt_cost": 4.622e-05,
+        "upstream_inference_completions_cost": 0.000563125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

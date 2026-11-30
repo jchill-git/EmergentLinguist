@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 1,
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1207,
+    "completion_tokens": 743,
+    "total_tokens": 1950,
+    "cost": 0.00021544,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00021544,
+      "upstream_inference_prompt_cost": 9.656e-05,
+      "upstream_inference_completions_cost": 0.00011888
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00021544,
+  "seconds": 27.8,
+  "date": "2026-11-27 14:00:35",
+  "reply": "## Translations:\n\n1.  Alol tikmo fobemqo kas.\n2.  Soos tel datmiqo kesar oadilos rapo?\n3.  It nanruk avonoqo lalna ren.\n4.  Alol it wiknamoph imis kosi.\n5.  Yosmo foyemo lulqo.\n6.  Alol lukzh oadek tismo winhak rurdi.\n7.  Semmico demqo xeakelmico ril.\n8.  Bemenmi foyemozh rikas oalulos anunaqo.\n9.  Xeakelmi iamis tik ril, kal datmi iafel tik sor xeakelmi iamis tik.\n10. Adosik lulqo ril, kal it lalna ren.\n11. Lalna ris, it birmico wiknamoph iatakalale vir.\n12. It oageslan tik ril.\n13. It fak oalulos tik, kal it ril demqo kas.\n14. Xeadiren datmiqo oadilos kesar.\n15. It birmizh iatakalale oamis tik, sor it wiknamoph vir.\n\n## Rules of the Invented Language (as deduced from the text):\n\n*   **Word Order:** Appears to be relatively flexible but leans towards Subject-Object-Verb.  Modifiers generally precede the words they modify. Possession is shown through a suffix, like \"adosikco\" (brother's).\n*   **Nouns:** Nouns seem to take suffixes to indicate case or relationship (e.g., \"-zh\" often marking a topic or subject).\n*   **Verbs:** Verbs often have prefixes or suffixes indicating tense or mood (e.g., \"itph\" seems related to causing an action).  \"Ril\" seems to indicate affirming/stating something.\n*   **Adjectives:** Adjectives generally precede the nouns they modify. Emphasis can be shown with \"tik\" (very).\n*   **Pronouns:**  Pronouns are often positioned before verbs, or even alone as answers (e.g., \"Avono pake\" - Mother asked).  \"It\" is a frequently used pronoun, potentially a general \"it\" or \"this/that\". \"Itqo\" can mean \"by her\".\n*   **Prepositions:** Prepositions seem to be incorporated into noun phrases (e.g., \"by the river\" is \"iaseki\").  \"Near\" is \"lal\" or \"iatkalale\".\n*   **\"Is\" / Copula:**  Does not seem to have a direct equivalent of \"is.\"  Juxtaposition often implies being.\n*   **Questions:** Questions begin with \"Soos\" sometimes.\n*   **Negation:** \"Kas\" or \"Kaslen\" often signifies negation.\n*   **Suffixes are important:** Many words seem to change meaning based on what suffixes are added. Understanding these suffixes is critical. \n* **Number relation:** \"Bemen\" seems to mean the first or a specific item.\n* **Relationship to english:** Often the invented language uses words with similar sounds but different meanings than english, e.g. 'it' meaning 'this' or 'that'.\n\n**Disclaimer:** This is a preliminary analysis based on a limited dataset. More text would be required to definitively establish the complete grammatical rules and vocabulary. The translations are my best guesses based on the patterns identified.",
+  "response": {
+    "id": "gen-1795813207-sjzRNZIIBmRTfR5wWXUB",
+    "object": "chat.completion",
+    "created": 1795813207,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## Translations:\n\n1.  Alol tikmo fobemqo kas.\n2.  Soos tel datmiqo kesar oadilos rapo?\n3.  It nanruk avonoqo lalna ren.\n4.  Alol it wiknamoph imis kosi.\n5.  Yosmo foyemo lulqo.\n6.  Alol lukzh oadek tismo winhak rurdi.\n7.  Semmico demqo xeakelmico ril.\n8.  Bemenmi foyemozh rikas oalulos anunaqo.\n9.  Xeakelmi iamis tik ril, kal datmi iafel tik sor xeakelmi iamis tik.\n10. Adosik lulqo ril, kal it lalna ren.\n11. Lalna ris, it birmico wiknamoph iatakalale vir.\n12. It oageslan tik ril.\n13. It fak oalulos tik, kal it ril demqo kas.\n14. Xeadiren datmiqo oadilos kesar.\n15. It birmizh iatakalale oamis tik, sor it wiknamoph vir.\n\n## Rules of the Invented Language (as deduced from the text):\n\n*   **Word Order:** Appears to be relatively flexible but leans towards Subject-Object-Verb.  Modifiers generally precede the words they modify. Possession is shown through a suffix, like \"adosikco\" (brother's).\n*   **Nouns:** Nouns seem to take suffixes to indicate case or relationship (e.g., \"-zh\" often marking a topic or subject).\n*   **Verbs:** Verbs often have prefixes or suffixes indicating tense or mood (e.g., \"itph\" seems related to causing an action).  \"Ril\" seems to indicate affirming/stating something.\n*   **Adjectives:** Adjectives generally precede the nouns they modify. Emphasis can be shown with \"tik\" (very).\n*   **Pronouns:**  Pronouns are often positioned before verbs, or even alone as answers (e.g., \"Avono pake\" - Mother asked).  \"It\" is a frequently used pronoun, potentially a general \"it\" or \"this/that\". \"Itqo\" can mean \"by her\".\n*   **Prepositions:** Prepositions seem to be incorporated into noun phrases (e.g., \"by the river\" is \"iaseki\").  \"Near\" is \"lal\" or \"iatkalale\".\n*   **\"Is\" / Copula:**  Does not seem to have a direct equivalent of \"is.\"  Juxtaposition often implies being.\n*   **Questions:** Questions begin with \"Soos\" sometimes.\n*   **Negation:** \"Kas\" or \"Kaslen\" often signifies negation.\n*   **Suffixes are important:** Many words seem to change meaning based on what suffixes are added. Understanding these suffixes is critical. \n* **Number relation:** \"Bemen\" seems to mean the first or a specific item.\n* **Relationship to english:** Often the invented language uses words with similar sounds but different meanings than english, e.g. 'it' meaning 'this' or 'that'.\n\n**Disclaimer:** This is a preliminary analysis based on a limited dataset. More text would be required to definitively establish the complete grammatical rules and vocabulary. The translations are my best guesses based on the patterns identified.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1207,
+      "completion_tokens": 743,
+      "total_tokens": 1950,
+      "cost": 0.00021544,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021544,
+        "upstream_inference_prompt_cost": 9.656e-05,
+        "upstream_inference_completions_cost": 0.00011888
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

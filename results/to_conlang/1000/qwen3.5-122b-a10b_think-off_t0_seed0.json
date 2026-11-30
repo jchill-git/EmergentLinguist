@@ -1,0 +1,101 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "qwen/qwen3.5-122b-a10b",
+  "temperature": 0,
+  "seed": 0,
+  "thinking": "off",
+  "pilot": true,
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "qwen/qwen3.5-122b-a10b",
+    "temperature": 0,
+    "max_tokens": 64000,
+    "seed": 0,
+    "reasoning": {
+      "enabled": false
+    },
+    "provider": {
+      "order": [
+        "alibaba"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4403,
+    "completion_tokens": 2496,
+    "total_tokens": 6899,
+    "cost": 0.00633646,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00633646,
+      "upstream_inference_prompt_cost": 0.00114478,
+      "upstream_inference_completions_cost": 0.00519168
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00633646,
+  "seconds": 24.0,
+  "date": "2026-11-29 16:01:46",
+  "reply": "Here are the translations into the invented language, followed by the grammatical rules derived from the text.\n\n### Translations\n\n1. Tismo iamis dokmoco pekfamizh.\n2. Tasmiqo Maria xearakgamoph bhupalan tik.\n3. Soos tismo oapilfor tik?\n4. Alol yuwizh avonoqo zana.\n5. Louise bekmoqo tasmi tusbon.\n6. Semmi xeawormi liyimoco kosi ver.\n7. Xearommo yuwizh xeakelmiqo fas.\n8. Hitya telmizh rurdi vus ianalno tik.\n9. It vur itqo nuna semmico rosbi tik.\n10. Louise hitya yos oalulos tik.\n11. Bekmo telmizh rurdi.\n12. It birmizh iaseki xearakga.\n13. Birmizh iaseki wak oafel tik.\n14. Birmizh iatakalale ialanhil tik.\n15. Dokmoco birmizh iatakalale iamis tik.\n16. Verit oalupo tik.\n17. Vus semmiqo tasmi tik.\n18. Ris deniklum oalon lotse.\n19. Ris yos oalulos nuna balhe yal kas.\n20. It suta fas iatakalale mos.\n21. Xeait bir innmoph vir.\n22. Lukmo oadek nis tismozh tik.\n23. Taklu mutmi dinva tekto.\n24. Retmelmo tismozh xearommo dil ren.\n25. Mubirsomi iafes xeakelmiph rar.\n26. Avono akam oagaka tik.\n27. Deniklum axeatak oalon tik.\n28. Bekmo yuwizh peditico zana tik.\n29. Taklumo axeayisso oalupo tik.\n30. Liyimoco xeawormi kislumi vazik.\n31. Veritmo datmizh kut kum.\n32. Hitya fissaph mol nuri vir.\n33. Xeakelmi oadugara tik.\n34. Deniklum xearakgamo mebeyoqo mos.\n35. Soos taklu retmelmo vazik tik?\n36. Ris alol laltenmiqo lirot rapo?\n37. Iatakalale xearakgamo xeakelmiqo fas tik.\n38. Hitya tasmiqo palan oalon tik.\n39. Tasmi hitya kosi yos oalulos tik.\n40. Man tismo kut dokmoco pekfamizh ritsa.\n41. Xearommo xeait itqo lotse.\n42. Kar xearommo xeanasmi tik.\n43. Gemla oapilfor tik, sor gorosmi itko iamis tik.\n44. Taklumo abonlaqo fus oadugara tik.\n45. Bekmo har yal kas kum.\n46. Xeait iatakalale nuri vir.\n47. It lukmoph mol dokmoco pekfamizh iaseki tata.\n48. Xearakgomo atakqo tesim.\n49. Xeawormi liyimoco vus rurdi.\n50. Oalon man rohon wakmo tik.\n51. Tismoco akam oafes tik.\n52. Xeawormi kislumi oalon balhe, kal bekmo yal kas.\n53. Dolamfik yuwizh gemlamoco zasosolmizh tik.\n54. Louiseqo alol nowarla tik.\n55. It xeawormi man tik.\n56. Suta oabisa fas mawezh tik.\n57. Toksiges man taklomo fas zana.\n58. Semmiqo tasmi xeawormi tusbon tik.\n59. Soos datmi lukmoph tik?\n60. Mubirsomi mut yeski zana.\n\n---\n\n### Rules of the Invented Language\n\n**1. Word Order (SVO)**\nThe basic sentence structure is **Subject - Verb - Object**.\n*   *Example:* \"Louise looked at her father\" -> `Louise` (S) `alolzh` (V) `bul` (O).\n*   *Exception:* Questions often start with `Soos` (Is/Does) or use question intonation markers, but the core SVO remains.\n\n**2. Noun Phrases and Adjectives**\n*   **Adjective Position:** Adjectives generally follow the noun they modify.\n    *   *Example:* \"old king\" -> `semmico` (king) `ialon` (old).\n    *   *Example:* \"high mountain\" -> `tel` (mountain) `iafes` (high).\n*   **Possession:** Possession is indicated by adding the suffix **-qo** to the possessor (the owner), which then precedes the possessed item.\n    *   *Example:* \"the river's fish\" -> `tismoqo` (river-POSS) `retmelmo` (fish).\n    *   *Example:* \"Louise's father\" -> `Louiseqo` (Louise-POSS) `alol` (father).\n*   **Plurals:** Plurals are often marked by the suffix **-mo** on the noun, though context sometimes implies plurality without it.\n    *   *Example:* \"Dwarf\" -> `Bekmo`; \"Fish\" -> `Retmelmo`.\n\n**3. Verbs and Tense**\n*   **Tense Markers:** The language uses specific particles or verb forms to indicate time, rather than conjugating the verb itself heavily.\n    *   **Past:** Often indicated by context or specific past-tense verbs like `rohon` (died), `vir` (came/went), `tik` (was/is in a state).\n    *   **Future:** Indicated by `rar` (will go/do) or `vazik` (want/will).\n    *   **Present:** Often unmarked or uses `tik` for states of being.\n*   **Verb Forms:**\n    *   `ril`: said/speak.\n    *   `vir`: came/go (motion towards).\n    *   `rar`: go (motion away/to).\n    *   `mos`: gave/give.\n    *   `zani/zana`: made/make.\n    *   `tusbon`: played music.\n    *   `kosi`: learn.\n    *   `palan`: teach.\n    *   `dil`: take.\n    *   `yipok`: hold/vote.\n    *   `nihi`: stop.\n    *   `balhe`: forget.\n    *   `lotse`: trust.\n    *   `fas`: give (specifically liquid/cup) or \"cup of\".\n    *   `bhumos`: near/close to.\n    *   `tekto`: move.\n    *   `yeski`: fall.\n    *   `tesim`: raise.\n    *   `fus`: open mouth.\n    *   `bul`: look.\n    *   `tife`: follow.\n    *   `rimsi`: fly.\n    *   `mol`: return/back.\n    *   `lesli`: turn away.\n    *   `girke`: rise.\n    *   `saku`: enter.\n    *   `lirot`: reach top.\n    *   `dinva`: behind.\n    *   `mirde`: before/in front.\n    *   `retu`: over.\n    *   `kum`: along.\n    *   `kolpa`: run.\n    *   `vazik`: want.\n    *   `ver`: know.\n    *   `kas`: not (negation particle usually follows the verb or phrase).\n    *   `yal`: no/not (used in negative statements).\n\n**4. Negation**\nNegation is typically formed by placing **`yal`** or **`kas`** after the verb or the phrase being negated. Sometimes both appear (`yal kas`).\n*   *Example:* \"I do not know\" -> `It vur ver yal kas`.\n*   *Example:* \"did not speak\" -> `har yal kas`.\n\n**5. Prepositions and Locatives**\nPrepositions are often separate words placed before the noun phrase, or suffixes attached to the location.\n*   `nis`: near.\n*   `tel`: of/from (sometimes used as a connector).\n*   `vir`: to/towards.\n*   `rar`: to (direction).\n*   `kut`: along.\n*   `dinva`: behind.\n*   `mirde`: before.\n*   `retu`: over.\n*   `gemlazh`: in the mine (locative suffix `-zh` seems to indicate \"in/at/on\" for specific locations).\n*   `ph`: plural locative marker or \"at the place of\" (e.g., `innmoph` = at the inn).\n\n**6. Specific Vocabulary Notes**\n*   **People:** `Xearommo` (farmers), `xeawormi` (people), `xearakgamoph` (children), `deniklum` (widow), `nowarla` (woodsman), `hitya` (girl), `man` (man).\n*   **Nature:** `tismo` (river), `telmi` (mountain), `wakmo` (summer), `dokmo` (morning), `fissaph` (forest), `xeakelmi` (hills), `mut` (rock), `taklu` (tiger), `verit` (butterfly), `mubirsomi` (wind).\n*   **Objects:** `tasmi` (song), `yuwizh` (chair), `peditico` (iron), `dolamfik` (marble), `suta` (cup), `mawe` (tea), `iatakalale` (rice), `mebeyo` (honey), `axetako` (hands), `axeayisso` (eyes), `tul` (face), `abonlaqo` (mouth), `akam` (voice).\n*   **Time:** `birmizh` (day), `bimen` (year), `ialon` (old/ancient), `oafel` (long).\n\n**7. Sentence Connectors**\n*   `sor`: and.\n*   `kal`: but.\n*   `ris`: one/someone (indefinite pronoun).\n*   `it`: she/he/it (pronoun).\n*   `xeait`: they.",
+  "response": {
+    "id": "gen-1795993283-ueXUU7Th26qRTPrs3Nny",
+    "object": "chat.completion",
+    "created": 1795993283,
+    "model": "qwen/qwen3.5-122b-a10b",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Here are the translations into the invented language, followed by the grammatical rules derived from the text.\n\n### Translations\n\n1. Tismo iamis dokmoco pekfamizh.\n2. Tasmiqo Maria xearakgamoph bhupalan tik.\n3. Soos tismo oapilfor tik?\n4. Alol yuwizh avonoqo zana.\n5. Louise bekmoqo tasmi tusbon.\n6. Semmi xeawormi liyimoco kosi ver.\n7. Xearommo yuwizh xeakelmiqo fas.\n8. Hitya telmizh rurdi vus ianalno tik.\n9. It vur itqo nuna semmico rosbi tik.\n10. Louise hitya yos oalulos tik.\n11. Bekmo telmizh rurdi.\n12. It birmizh iaseki xearakga.\n13. Birmizh iaseki wak oafel tik.\n14. Birmizh iatakalale ialanhil tik.\n15. Dokmoco birmizh iatakalale iamis tik.\n16. Verit oalupo tik.\n17. Vus semmiqo tasmi tik.\n18. Ris deniklum oalon lotse.\n19. Ris yos oalulos nuna balhe yal kas.\n20. It suta fas iatakalale mos.\n21. Xeait bir innmoph vir.\n22. Lukmo oadek nis tismozh tik.\n23. Taklu mutmi dinva tekto.\n24. Retmelmo tismozh xearommo dil ren.\n25. Mubirsomi iafes xeakelmiph rar.\n26. Avono akam oagaka tik.\n27. Deniklum axeatak oalon tik.\n28. Bekmo yuwizh peditico zana tik.\n29. Taklumo axeayisso oalupo tik.\n30. Liyimoco xeawormi kislumi vazik.\n31. Veritmo datmizh kut kum.\n32. Hitya fissaph mol nuri vir.\n33. Xeakelmi oadugara tik.\n34. Deniklum xearakgamo mebeyoqo mos.\n35. Soos taklu retmelmo vazik tik?\n36. Ris alol laltenmiqo lirot rapo?\n37. Iatakalale xearakgamo xeakelmiqo fas tik.\n38. Hitya tasmiqo palan oalon tik.\n39. Tasmi hitya kosi yos oalulos tik.\n40. Man tismo kut dokmoco pekfamizh ritsa.\n41. Xearommo xeait itqo lotse.\n42. Kar xearommo xeanasmi tik.\n43. Gemla oapilfor tik, sor gorosmi itko iamis tik.\n44. Taklumo abonlaqo fus oadugara tik.\n45. Bekmo har yal kas kum.\n46. Xeait iatakalale nuri vir.\n47. It lukmoph mol dokmoco pekfamizh iaseki tata.\n48. Xearakgomo atakqo tesim.\n49. Xeawormi liyimoco vus rurdi.\n50. Oalon man rohon wakmo tik.\n51. Tismoco akam oafes tik.\n52. Xeawormi kislumi oalon balhe, kal bekmo yal kas.\n53. Dolamfik yuwizh gemlamoco zasosolmizh tik.\n54. Louiseqo alol nowarla tik.\n55. It xeawormi man tik.\n56. Suta oabisa fas mawezh tik.\n57. Toksiges man taklomo fas zana.\n58. Semmiqo tasmi xeawormi tusbon tik.\n59. Soos datmi lukmoph tik?\n60. Mubirsomi mut yeski zana.\n\n---\n\n### Rules of the Invented Language\n\n**1. Word Order (SVO)**\nThe basic sentence structure is **Subject - Verb - Object**.\n*   *Example:* \"Louise looked at her father\" -> `Louise` (S) `alolzh` (V) `bul` (O).\n*   *Exception:* Questions often start with `Soos` (Is/Does) or use question intonation markers, but the core SVO remains.\n\n**2. Noun Phrases and Adjectives**\n*   **Adjective Position:** Adjectives generally follow the noun they modify.\n    *   *Example:* \"old king\" -> `semmico` (king) `ialon` (old).\n    *   *Example:* \"high mountain\" -> `tel` (mountain) `iafes` (high).\n*   **Possession:** Possession is indicated by adding the suffix **-qo** to the possessor (the owner), which then precedes the possessed item.\n    *   *Example:* \"the river's fish\" -> `tismoqo` (river-POSS) `retmelmo` (fish).\n    *   *Example:* \"Louise's father\" -> `Louiseqo` (Louise-POSS) `alol` (father).\n*   **Plurals:** Plurals are often marked by the suffix **-mo** on the noun, though context sometimes implies plurality without it.\n    *   *Example:* \"Dwarf\" -> `Bekmo`; \"Fish\" -> `Retmelmo`.\n\n**3. Verbs and Tense**\n*   **Tense Markers:** The language uses specific particles or verb forms to indicate time, rather than conjugating the verb itself heavily.\n    *   **Past:** Often indicated by context or specific past-tense verbs like `rohon` (died), `vir` (came/went), `tik` (was/is in a state).\n    *   **Future:** Indicated by `rar` (will go/do) or `vazik` (want/will).\n    *   **Present:** Often unmarked or uses `tik` for states of being.\n*   **Verb Forms:**\n    *   `ril`: said/speak.\n    *   `vir`: came/go (motion towards).\n    *   `rar`: go (motion away/to).\n    *   `mos`: gave/give.\n    *   `zani/zana`: made/make.\n    *   `tusbon`: played music.\n    *   `kosi`: learn.\n    *   `palan`: teach.\n    *   `dil`: take.\n    *   `yipok`: hold/vote.\n    *   `nihi`: stop.\n    *   `balhe`: forget.\n    *   `lotse`: trust.\n    *   `fas`: give (specifically liquid/cup) or \"cup of\".\n    *   `bhumos`: near/close to.\n    *   `tekto`: move.\n    *   `yeski`: fall.\n    *   `tesim`: raise.\n    *   `fus`: open mouth.\n    *   `bul`: look.\n    *   `tife`: follow.\n    *   `rimsi`: fly.\n    *   `mol`: return/back.\n    *   `lesli`: turn away.\n    *   `girke`: rise.\n    *   `saku`: enter.\n    *   `lirot`: reach top.\n    *   `dinva`: behind.\n    *   `mirde`: before/in front.\n    *   `retu`: over.\n    *   `kum`: along.\n    *   `kolpa`: run.\n    *   `vazik`: want.\n    *   `ver`: know.\n    *   `kas`: not (negation particle usually follows the verb or phrase).\n    *   `yal`: no/not (used in negative statements).\n\n**4. Negation**\nNegation is typically formed by placing **`yal`** or **`kas`** after the verb or the phrase being negated. Sometimes both appear (`yal kas`).\n*   *Example:* \"I do not know\" -> `It vur ver yal kas`.\n*   *Example:* \"did not speak\" -> `har yal kas`.\n\n**5. Prepositions and Locatives**\nPrepositions are often separate words placed before the noun phrase, or suffixes attached to the location.\n*   `nis`: near.\n*   `tel`: of/from (sometimes used as a connector).\n*   `vir`: to/towards.\n*   `rar`: to (direction).\n*   `kut`: along.\n*   `dinva`: behind.\n*   `mirde`: before.\n*   `retu`: over.\n*   `gemlazh`: in the mine (locative suffix `-zh` seems to indicate \"in/at/on\" for specific locations).\n*   `ph`: plural locative marker or \"at the place of\" (e.g., `innmoph` = at the inn).\n\n**6. Specific Vocabulary Notes**\n*   **People:** `Xearommo` (farmers), `xeawormi` (people), `xearakgamoph` (children), `deniklum` (widow), `nowarla` (woodsman), `hitya` (girl), `man` (man).\n*   **Nature:** `tismo` (river), `telmi` (mountain), `wakmo` (summer), `dokmo` (morning), `fissaph` (forest), `xeakelmi` (hills), `mut` (rock), `taklu` (tiger), `verit` (butterfly), `mubirsomi` (wind).\n*   **Objects:** `tasmi` (song), `yuwizh` (chair), `peditico` (iron), `dolamfik` (marble), `suta` (cup), `mawe` (tea), `iatakalale` (rice), `mebeyo` (honey), `axetako` (hands), `axeayisso` (eyes), `tul` (face), `abonlaqo` (mouth), `akam` (voice).\n*   **Time:** `birmizh` (day), `bimen` (year), `ialon` (old/ancient), `oafel` (long).\n\n**7. Sentence Connectors**\n*   `sor`: and.\n*   `kal`: but.\n*   `ris`: one/someone (indefinite pronoun).\n*   `it`: she/he/it (pronoun).\n*   `xeait`: they.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4403,
+      "completion_tokens": 2496,
+      "total_tokens": 6899,
+      "cost": 0.00633646,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00633646,
+        "upstream_inference_prompt_cost": 0.00114478,
+        "upstream_inference_completions_cost": 0.00519168
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

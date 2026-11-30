@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 1,
+  "thinking": "off",
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1153,
+    "completion_tokens": 292,
+    "total_tokens": 1445,
+    "cost": 0.000743775,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000743775,
+      "upstream_inference_prompt_cost": 8.6775e-05,
+      "upstream_inference_completions_cost": 0.000657
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.000743775,
+  "seconds": 2.0,
+  "date": "2026-11-29 19:55:45",
+  "reply": "1. The road was long.\n\n2. Can the man know the river in winter?\n\n3. She saw the morning.\n\n4. The king made her learn the town and the village.\n\n5. The man opened the house.\n\n6. The long winter came to the village.\n\n7. The king opened the key.\n\n8. In the village the morning found a woman who knew the road.\n\n9. The hills were cold, and the road was long.\n\n10. Her brother wrote a letter, but her mother did not.\n\n11. At the end of the first year, the town was seen.\n\n12. He had very little strength, but he had her house.\n\n13. This was her word, but the key was not hers.\n\n14. One day she wanted to see the world.\n\n15. The second morning she wanted to walk, and they were in the town.\n\nRules worked out:\n- Word order is generally subject\u2013verb\u2013object, but modifiers often follow the noun they describe.\n- Possession is expressed by placing the possessor after the possessed noun, often with a linking ending on the noun.\n- Questions use the question word/order at the beginning.\n- Negation is marked with a separate word like **kas** after the verb or predicate.\n- Past/perfect ideas are shown by context and auxiliary-like forms; several verb endings distinguish tense/aspect.\n- Adjectives and descriptive phrases usually follow nouns.",
+  "response": {
+    "id": "gen-1796007343-EQV1eM0rdnfOYvKAPRbP",
+    "object": "chat.completion",
+    "created": 1796007343,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. The road was long.\n\n2. Can the man know the river in winter?\n\n3. She saw the morning.\n\n4. The king made her learn the town and the village.\n\n5. The man opened the house.\n\n6. The long winter came to the village.\n\n7. The king opened the key.\n\n8. In the village the morning found a woman who knew the road.\n\n9. The hills were cold, and the road was long.\n\n10. Her brother wrote a letter, but her mother did not.\n\n11. At the end of the first year, the town was seen.\n\n12. He had very little strength, but he had her house.\n\n13. This was her word, but the key was not hers.\n\n14. One day she wanted to see the world.\n\n15. The second morning she wanted to walk, and they were in the town.\n\nRules worked out:\n- Word order is generally subject\u2013verb\u2013object, but modifiers often follow the noun they describe.\n- Possession is expressed by placing the possessor after the possessed noun, often with a linking ending on the noun.\n- Questions use the question word/order at the beginning.\n- Negation is marked with a separate word like **kas** after the verb or predicate.\n- Past/perfect ideas are shown by context and auxiliary-like forms; several verb endings distinguish tense/aspect.\n- Adjectives and descriptive phrases usually follow nouns.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1153,
+      "completion_tokens": 292,
+      "total_tokens": 1445,
+      "cost": 0.000743775,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1024,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000743775,
+        "upstream_inference_prompt_cost": 8.6775e-05,
+        "upstream_inference_completions_cost": 0.000657
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

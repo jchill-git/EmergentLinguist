@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 4,
+  "thinking": "off",
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2075,
+    "completion_tokens": 584,
+    "total_tokens": 2659,
+    "cost": 0.001444125,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.001444125,
+      "upstream_inference_prompt_cost": 0.000130125,
+      "upstream_inference_completions_cost": 0.001314
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.001444125,
+  "seconds": 3.1,
+  "date": "2026-11-29 20:04:12",
+  "reply": "1. Olga alolzh bhumos atakqo fas.\n2. It lalnaqo bhumos.\n3. Sesmi liyimoqo bemen ril.\n4. Soos \" It qoaril tik xal? \"\n5. Soos \" Datmi iafel tik? \"\n6. Melismi rukmi kum.\n7. Yos atakqo tesim.\n8. It lalnaqo buros.\n9. Liyimoqo ver foyemo nis tik, sesen wakmoph tik.\n10. Xeanasmizh tife iasombos tik, sor xeaworqo xealri tik.\n11. Vur kopakmoph demph tik.\n12. Vus demlio ral.\n13. Tikpo vus xeaalolqo laroske kas.\n14. Ris vus iatakarixe xeakelqo laro nis rutwiqo vir.\n15. It tismoqo rar birmizh iatakamigis.\n16. Rukmi birmizh iatakamigis, xeait rutwiqo vir.\n17. Xealol birmizh oadilos tik.\n18. Vus melismi redamo tik.\n19. Rukmi axeapinin oagiyar tik.\n20. It xearuko bhumos rit.\n21. Vur lor kopakmoph demmiqo lirle.\n22. Rukmi sor tilladokgo xekurmi nis tik.\n23. Vur puvil tik, femleta.\n24. Itqo sesen wakmoph sesmi vir lulgo tik.\n25. Akam oanalno tik, kal it xeanasmizh ril.\n26. Hitya monlatmozh, lelri tik iageslan kazo.\n27. Hitya monlatmozh, xeait xeanasmizh tata sor demmiqo rar.\n28. Liyimoqo ver lulgo itqo bhumos, demmiqo lirot.\n29. Ialon birmizh, rukmi xeakelmizh kar.\n30. It atulqo vir, sor alol itqo yipok.\n\nRules I worked out:\n- Word order is mostly Subject-Object-Verb.\n- \u201cand/but\u201d is often **sor** / **kal**.\n- Possession uses **-qo** on the possessor or possessee phrase contextually.\n- \u201cnear\u201d is **nis**, \u201cin/inside\u201d is **sesmizh / -mizh** in many phrases.\n- Relative clauses use **qo**-linked constructions, like \u201cwoman who lives\u2026\u201d.\n- Negation uses **yal kas** after the verb.\n- Questions often begin with **Soos**.\n- Past/perfective-looking verbs often appear with **-mi / -mo / -zh** forms, depending on the phrase.",
+  "response": {
+    "id": "gen-1796007849-EsARD1GrYeOezv94DJ8B",
+    "object": "chat.completion",
+    "created": 1796007849,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Olga alolzh bhumos atakqo fas.\n2. It lalnaqo bhumos.\n3. Sesmi liyimoqo bemen ril.\n4. Soos \" It qoaril tik xal? \"\n5. Soos \" Datmi iafel tik? \"\n6. Melismi rukmi kum.\n7. Yos atakqo tesim.\n8. It lalnaqo buros.\n9. Liyimoqo ver foyemo nis tik, sesen wakmoph tik.\n10. Xeanasmizh tife iasombos tik, sor xeaworqo xealri tik.\n11. Vur kopakmoph demph tik.\n12. Vus demlio ral.\n13. Tikpo vus xeaalolqo laroske kas.\n14. Ris vus iatakarixe xeakelqo laro nis rutwiqo vir.\n15. It tismoqo rar birmizh iatakamigis.\n16. Rukmi birmizh iatakamigis, xeait rutwiqo vir.\n17. Xealol birmizh oadilos tik.\n18. Vus melismi redamo tik.\n19. Rukmi axeapinin oagiyar tik.\n20. It xearuko bhumos rit.\n21. Vur lor kopakmoph demmiqo lirle.\n22. Rukmi sor tilladokgo xekurmi nis tik.\n23. Vur puvil tik, femleta.\n24. Itqo sesen wakmoph sesmi vir lulgo tik.\n25. Akam oanalno tik, kal it xeanasmizh ril.\n26. Hitya monlatmozh, lelri tik iageslan kazo.\n27. Hitya monlatmozh, xeait xeanasmizh tata sor demmiqo rar.\n28. Liyimoqo ver lulgo itqo bhumos, demmiqo lirot.\n29. Ialon birmizh, rukmi xeakelmizh kar.\n30. It atulqo vir, sor alol itqo yipok.\n\nRules I worked out:\n- Word order is mostly Subject-Object-Verb.\n- \u201cand/but\u201d is often **sor** / **kal**.\n- Possession uses **-qo** on the possessor or possessee phrase contextually.\n- \u201cnear\u201d is **nis**, \u201cin/inside\u201d is **sesmizh / -mizh** in many phrases.\n- Relative clauses use **qo**-linked constructions, like \u201cwoman who lives\u2026\u201d.\n- Negation uses **yal kas** after the verb.\n- Questions often begin with **Soos**.\n- Past/perfective-looking verbs often appear with **-mi / -mo / -zh** forms, depending on the phrase.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2075,
+      "completion_tokens": 584,
+      "total_tokens": 2659,
+      "cost": 0.001444125,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001444125,
+        "upstream_inference_prompt_cost": 0.000130125,
+        "upstream_inference_completions_cost": 0.001314
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

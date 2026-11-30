@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 2,
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1256,
+    "completion_tokens": 1464,
+    "total_tokens": 2720,
+    "cost": 0.0002824,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002824,
+      "upstream_inference_prompt_cost": 6.28e-05,
+      "upstream_inference_completions_cost": 0.0002196
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0002824,
+  "seconds": 22.7,
+  "date": "2026-11-27 13:54:50",
+  "reply": "Okay, this is a fascinating challenge! Here's my translation of the sentences, followed by the language rules I deduced. **Please read the notes at the very end \u2013 this is a *very* tentative analysis.**\n\n**Translations:**\n\n1.  Rommo demmiqo kesar. - A farmer lived.\n2.  Soos yosmo oalon telmiqo laro rapo? - Can the man find the road?\n3.  It avonoqo lalnaqo bhunanruk. - It was her mother's letter.\n4.  Lolmo zanaerg itqo wiknamoph rar. - The river's name was forgotten.\n5.  Yosmo foyemoqo fus. - The man opened it.\n6.  Rommo tismo nis lukzh oadek rurdi. - The farmer saw the long winter.\n7.  Semmico dem kelmizh tik. - He held a place in the house.\n8.  Foyemo nis rurdi bemenmi nuna ialulos tik. - The letter near winter was by the village.\n9.  Xeakelmi iamis fafomico tik, sor xeadatmi iafel tik. - The cold hills were by the river.\n10. Adosik lulqo ren, kal it lalnamoqo ren. - His key was good, and his letter was good.\n11. Xeait birmizh iaseki, wiknamoph oatakareme vir. - At the end of the sixth day, they came to the village.\n12. It vus it rikim oamis tik ril. - He was good to her, he said.\n13. Fak kir ialulos tik, kal vus bukami tik kas. - Three days were passed, and they did not sleep.\n14. Ris telmiko nidurimoqo laro rapo. - Can they find a road?\n15. Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata. - The second light was good, and they knew the morning.\n\n**Language Rules (Tentative & Incomplete):**\n\nBased on the provided parallel text, here's what I've gleaned about the invented language's grammar and structure. *Note: This is highly speculative with so few data points.*\n\n1.  **Word Order:** It seems to generally follow a Subject-Object-Verb (SOV) order.  However, there's flexibility, and the order is often influenced by emphasis.  Modifying words often appear before the words they modify.\n2.  **Case/Grammatical Roles:**  It appears to heavily rely on suffixes and prefixes to mark grammatical roles (case, tense, etc.).  This is indicated by words like `qo` `mo`, `ril` which seem to attach to nouns/pronouns. I have identified the below suffixes and possible meanings:\n    *   `-qo`: Likely marks possession or a qualifier (e.g., \"her mother's\" - `avonoqo`).\n    *   `-mo`: Could indicate location or association (e.g., \"in the house\" - `demmo`).\n    *   `-ril`: Seems to mark speech or quoting (e.g., \"he said\" - `ril`).\n    *   `-ko`: Some relation or characteristic. \n3.  **Verbs:**\n    *   Verb endings seem to indicate tense and aspect. \n    *   `Tik` may be a marker for past tense or completed action.\n    *   The presence of verbs like `rapo` indicates a question.\n4.  **Nouns:** Nouns can be prefixed to indicate modifier/aspect.\n5.  **Adjectives:** Adjectives precede the nouns they modify.\n6.  **Definiteness:**  It's unclear whether the language has definite or indefinite articles (like \"the\" or \"a\"). Context seems to be important.\n7.  **Compound Words:** There\u2019s evidence of compound words \u2013 \"long winter\" (`oadek rurdi`).\n8.  **Vocabulary:** I\u2019ve tentatively identified the meanings of some words:\n    *   `Bemen`: In/First\n    *   `Iabuginrer`: Year\n    *   `Anna`: Anna\n    *   `Buka`: Woman\n    *   `Fafomico`: Small\n    *   `Iafel`: River\n    *   `Lukzh`: Long\n    *   `Rom`: Father\n    *   `Tik`: past tense marker\n    *   `Alol`: Her\n    *   `Semmi`: King\n    *   `Nidurimoqo`: Want/To see\n    *   `Laro`: World/Road\n    *   `Zatafa`: To\n    *   `Vazik`: See\n    *   `Lalna`: Letter\n    *   `Adosik`: Brother\n    *   `It`: It\n    *   `Kas`: Not\n    *   `Soos`: Can\n    *   `Avonozh`: Look\n    *   `Yos`: Man\n    *   `Dok`: Morning\n    *   `Xeakelmi`: Hills\n    *   `Xeatismoco`: Names\n    *   `Xeabir`: Three\n    *   `Tevo`: On the way\n    *   `Xeait`: At the end\n    *   `Xeawormi`: People\n    *   `Itph`: He/She\n    *   `Anuna`: Friend\n    *   `Alul`: Key\n    *   `Dem`: House\n    *   `Oalon`: Find\n    *   `Tel`: Road\n    *   `Rire`: Went\n    *   `Wiknamoph`: Knew\n    *   `Oatakareme`: Came\n    *   `Lamam`: Place\n    *   `Dokmo`: Second \n    *   `Oatakalale`: Passed\n\n\n**IMPORTANT NOTES & CAVEATS:**\n\n*   **Limited Data:**  This analysis is *extremely* tentative. 20 sentences are not enough to reliably deduce a language's grammar. There are likely patterns I\u2019ve missed.\n*   **Ambiguity:** Many words could have multiple meanings based on context.\n*   **False Assumptions:**  I may be making incorrect assumptions about the word order and grammatical structures.\n*   **Lack of Context:** Real language analysis benefits from a deeper understanding of the cultural context in which the language is used.  Without that, my interpretations are even more speculative.\n*   **My own biases:** My existing knowledge of grammatical structures likely impacts my analysis.\n\n\n\nI'm ready for feedback and further corrections if you have them. This was a fun exercise!",
+  "response": {
+    "id": "gen-1795812868-DsL3g3NLU1kZ2MAl2KXH",
+    "object": "chat.completion",
+    "created": 1795812868,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fascinating challenge! Here's my translation of the sentences, followed by the language rules I deduced. **Please read the notes at the very end \u2013 this is a *very* tentative analysis.**\n\n**Translations:**\n\n1.  Rommo demmiqo kesar. - A farmer lived.\n2.  Soos yosmo oalon telmiqo laro rapo? - Can the man find the road?\n3.  It avonoqo lalnaqo bhunanruk. - It was her mother's letter.\n4.  Lolmo zanaerg itqo wiknamoph rar. - The river's name was forgotten.\n5.  Yosmo foyemoqo fus. - The man opened it.\n6.  Rommo tismo nis lukzh oadek rurdi. - The farmer saw the long winter.\n7.  Semmico dem kelmizh tik. - He held a place in the house.\n8.  Foyemo nis rurdi bemenmi nuna ialulos tik. - The letter near winter was by the village.\n9.  Xeakelmi iamis fafomico tik, sor xeadatmi iafel tik. - The cold hills were by the river.\n10. Adosik lulqo ren, kal it lalnamoqo ren. - His key was good, and his letter was good.\n11. Xeait birmizh iaseki, wiknamoph oatakareme vir. - At the end of the sixth day, they came to the village.\n12. It vus it rikim oamis tik ril. - He was good to her, he said.\n13. Fak kir ialulos tik, kal vus bukami tik kas. - Three days were passed, and they did not sleep.\n14. Ris telmiko nidurimoqo laro rapo. - Can they find a road?\n15. Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata. - The second light was good, and they knew the morning.\n\n**Language Rules (Tentative & Incomplete):**\n\nBased on the provided parallel text, here's what I've gleaned about the invented language's grammar and structure. *Note: This is highly speculative with so few data points.*\n\n1.  **Word Order:** It seems to generally follow a Subject-Object-Verb (SOV) order.  However, there's flexibility, and the order is often influenced by emphasis.  Modifying words often appear before the words they modify.\n2.  **Case/Grammatical Roles:**  It appears to heavily rely on suffixes and prefixes to mark grammatical roles (case, tense, etc.).  This is indicated by words like `qo` `mo`, `ril` which seem to attach to nouns/pronouns. I have identified the below suffixes and possible meanings:\n    *   `-qo`: Likely marks possession or a qualifier (e.g., \"her mother's\" - `avonoqo`).\n    *   `-mo`: Could indicate location or association (e.g., \"in the house\" - `demmo`).\n    *   `-ril`: Seems to mark speech or quoting (e.g., \"he said\" - `ril`).\n    *   `-ko`: Some relation or characteristic. \n3.  **Verbs:**\n    *   Verb endings seem to indicate tense and aspect. \n    *   `Tik` may be a marker for past tense or completed action.\n    *   The presence of verbs like `rapo` indicates a question.\n4.  **Nouns:** Nouns can be prefixed to indicate modifier/aspect.\n5.  **Adjectives:** Adjectives precede the nouns they modify.\n6.  **Definiteness:**  It's unclear whether the language has definite or indefinite articles (like \"the\" or \"a\"). Context seems to be important.\n7.  **Compound Words:** There\u2019s evidence of compound words \u2013 \"long winter\" (`oadek rurdi`).\n8.  **Vocabulary:** I\u2019ve tentatively identified the meanings of some words:\n    *   `Bemen`: In/First\n    *   `Iabuginrer`: Year\n    *   `Anna`: Anna\n    *   `Buka`: Woman\n    *   `Fafomico`: Small\n    *   `Iafel`: River\n    *   `Lukzh`: Long\n    *   `Rom`: Father\n    *   `Tik`: past tense marker\n    *   `Alol`: Her\n    *   `Semmi`: King\n    *   `Nidurimoqo`: Want/To see\n    *   `Laro`: World/Road\n    *   `Zatafa`: To\n    *   `Vazik`: See\n    *   `Lalna`: Letter\n    *   `Adosik`: Brother\n    *   `It`: It\n    *   `Kas`: Not\n    *   `Soos`: Can\n    *   `Avonozh`: Look\n    *   `Yos`: Man\n    *   `Dok`: Morning\n    *   `Xeakelmi`: Hills\n    *   `Xeatismoco`: Names\n    *   `Xeabir`: Three\n    *   `Tevo`: On the way\n    *   `Xeait`: At the end\n    *   `Xeawormi`: People\n    *   `Itph`: He/She\n    *   `Anuna`: Friend\n    *   `Alul`: Key\n    *   `Dem`: House\n    *   `Oalon`: Find\n    *   `Tel`: Road\n    *   `Rire`: Went\n    *   `Wiknamoph`: Knew\n    *   `Oatakareme`: Came\n    *   `Lamam`: Place\n    *   `Dokmo`: Second \n    *   `Oatakalale`: Passed\n\n\n**IMPORTANT NOTES & CAVEATS:**\n\n*   **Limited Data:**  This analysis is *extremely* tentative. 20 sentences are not enough to reliably deduce a language's grammar. There are likely patterns I\u2019ve missed.\n*   **Ambiguity:** Many words could have multiple meanings based on context.\n*   **False Assumptions:**  I may be making incorrect assumptions about the word order and grammatical structures.\n*   **Lack of Context:** Real language analysis benefits from a deeper understanding of the cultural context in which the language is used.  Without that, my interpretations are even more speculative.\n*   **My own biases:** My existing knowledge of grammatical structures likely impacts my analysis.\n\n\n\nI'm ready for feedback and further corrections if you have them. This was a fun exercise!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1256,
+      "completion_tokens": 1464,
+      "total_tokens": 2720,
+      "cost": 0.0002824,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002824,
+        "upstream_inference_prompt_cost": 6.28e-05,
+        "upstream_inference_completions_cost": 0.0002196
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

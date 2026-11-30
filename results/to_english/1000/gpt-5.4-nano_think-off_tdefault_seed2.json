@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "openai/gpt-5.4-nano",
+  "temperature": "default",
+  "seed": 2,
+  "thinking": "off",
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "openai/gpt-5.4-nano",
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.12,
+        "completion": 0.75
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4170,
+    "completion_tokens": 1227,
+    "total_tokens": 5397,
+    "cost": 0.000838275,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 3840,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000838275,
+      "upstream_inference_prompt_cost": 7.14e-05,
+      "upstream_inference_completions_cost": 0.000766875
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.000838275,
+  "seconds": 17.4,
+  "date": "2026-11-29 20:09:53",
+  "reply": "Here are the English translations for the numbered sentences:\n\n1. **The river gave the dwarf\u2019s voice food.**  \n2. **Maria taught the children\u2019s song.**  \n3. **Does the river have a forest?**  \n4. **After a while, the wind became warm.**  \n5. **Louise was taken by the dwarf.**  \n6. **For many days, the people of the valley forgot the king\u2019s liking.**  \n7. **The chair of iron lay in the mine.**  \n8. **The mountain-side mine gave deep words back.**  \n9. **I know it: the king\u2019s friend is not the weak.**  \n10. **The old road reached the mountain.**  \n11. **The dwarf was on the mountain-road.**  \n12. **It cannot be trusted for the river.**  \n13. **The summer cooled the air.**  \n14. **On the second day the hills became rocks.**  \n15. **On the third day her hands became cold.**  \n16. **A child did not speak.**  \n17. **And the one who was old spoke the song.**  \n18. **One cannot go into the forest.**  \n19. **The king\u2019s friend\u2019s fields were red.**  \n20. **That river was the life of the people.**  \n21. **The people said a wordless no.**  \n22. **The river ran along the mountain.**  \n23. **The tiger became shy but opened its mouth.**  \n24. **Many people spoke to the rock.**  \n25. **The wind rose from the hills.**  \n26. **Because of the good face, the river moved.**  \n27. **The rock\u2019s hands reached the people.**  \n28. **At the middle of the mine, the iron chair was a chair.**  \n29. **The children played low by the river.**  \n30. **The valley became the king\u2019s song.**  \n31. **Come home into my hand.**  \n32. **The girl will guide the song.**  \n33. **These hands were golden and large.**  \n34. **The rock\u2019s voice was not well.**  \n35. **Does the dwarf trust the river\u2019s life?**  \n36. **Will the wind stop the children at the top?**  \n37. **The road went into the mine.**  \n38. **Teaching the children was an old song.**  \n39. **The girl did not know the song.**  \n40. **She followed the butterfly by the river.**  \n41. **Many people were in the village.**  \n42. **These words came from the valley.**  \n43. **The words went into the rocks, and the river moved low.**  \n44. **The dwarf\u2019s face turned away into the rocks.**  \n45. **The river did not stop with them.**  \n46. **The old one spoke without moving.**  \n47. **The butterfly raised its hand over the air.**  \n48. **She opened her hands and raised her voice.**  \n49. **The wind became cold and high for the people.**  \n50. **The old mine became near the river\u2019s road.**  \n51. **The river\u2019s words became the children\u2019s song.**  \n52. **The king liked the music, but the dwarf did not.**  \n53. **Her face did not turn back into the mountain.**  \n54. **Louise was near the old father.**  \n55. **The mountain\u2019s valley was high and cold.**  \n56. **The road gave rice and honey.**  \n57. **A witch lived on the mountain.**  \n58. **The people forgot the king\u2019s old song.**  \n59. **Does the river guide the forest?**  \n60. **The wind fell into the rock.**\n\n---\n\n## Rules of the language (worked out)\n\nFrom the aligned story, the main patterns that can be extracted are:\n\n1. **Rigid-ish suffixing / clear morphemes**\n   - Words like **-mi / -miph / -moqo / -qo** repeatedly mark *roles* (e.g., people/agents/objects) rather than matching English order.\n2. **Consistent verb-final clause structure**\n   - Most clauses end with a verb-like element: e.g., \u201c... **tik**\u201d, \u201c... **vir**\u201d, \u201c... **ril**\u201d often function as sentence-final markers (\u201cis/was/said/did\u201d).\n3. **Tense is carried by sentence-final particles**\n   - **tik / vir / ril** correlate with past-present and reported speech in the narration.\n4. **Questions often start with \u201cSoos \u2026?\u201d**\n   - **Soos** marks \u201cwhether/does/shall\u201d.\n5. **Word order differs from English, but relations are recoverable**\n   - Adverbials like \u201cnear\u201d, \u201cin the mine\u201d, \u201con the road\u201d, \u201cin the hills\u201d typically appear earlier in the invented sentence, while the main predicate comes late.\n6. **Common nouns appear as stable stems**\n   - e.g., **lukm-** (river/mountain-river concepts), **laltenmi-** (top), **bekm-** (dwarf), **tismo** (river/river-life references), **tasmi-** (song/ singing / song-related).\n\nIf you want, I can also provide a table of the most important morphemes (like **-qo**, **-mi**, **tismo/lukm-**, **vir/ril/tik**) and the inferred case/role they encode\u2014your output suggests there are still some ambiguities in a few of the 60 translations above, and a morpheme table would let us tighten them.",
+  "response": {
+    "id": "gen-1796008176-5Bh8LUOpfedqnuxno9tp",
+    "object": "chat.completion",
+    "created": 1796008176,
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Here are the English translations for the numbered sentences:\n\n1. **The river gave the dwarf\u2019s voice food.**  \n2. **Maria taught the children\u2019s song.**  \n3. **Does the river have a forest?**  \n4. **After a while, the wind became warm.**  \n5. **Louise was taken by the dwarf.**  \n6. **For many days, the people of the valley forgot the king\u2019s liking.**  \n7. **The chair of iron lay in the mine.**  \n8. **The mountain-side mine gave deep words back.**  \n9. **I know it: the king\u2019s friend is not the weak.**  \n10. **The old road reached the mountain.**  \n11. **The dwarf was on the mountain-road.**  \n12. **It cannot be trusted for the river.**  \n13. **The summer cooled the air.**  \n14. **On the second day the hills became rocks.**  \n15. **On the third day her hands became cold.**  \n16. **A child did not speak.**  \n17. **And the one who was old spoke the song.**  \n18. **One cannot go into the forest.**  \n19. **The king\u2019s friend\u2019s fields were red.**  \n20. **That river was the life of the people.**  \n21. **The people said a wordless no.**  \n22. **The river ran along the mountain.**  \n23. **The tiger became shy but opened its mouth.**  \n24. **Many people spoke to the rock.**  \n25. **The wind rose from the hills.**  \n26. **Because of the good face, the river moved.**  \n27. **The rock\u2019s hands reached the people.**  \n28. **At the middle of the mine, the iron chair was a chair.**  \n29. **The children played low by the river.**  \n30. **The valley became the king\u2019s song.**  \n31. **Come home into my hand.**  \n32. **The girl will guide the song.**  \n33. **These hands were golden and large.**  \n34. **The rock\u2019s voice was not well.**  \n35. **Does the dwarf trust the river\u2019s life?**  \n36. **Will the wind stop the children at the top?**  \n37. **The road went into the mine.**  \n38. **Teaching the children was an old song.**  \n39. **The girl did not know the song.**  \n40. **She followed the butterfly by the river.**  \n41. **Many people were in the village.**  \n42. **These words came from the valley.**  \n43. **The words went into the rocks, and the river moved low.**  \n44. **The dwarf\u2019s face turned away into the rocks.**  \n45. **The river did not stop with them.**  \n46. **The old one spoke without moving.**  \n47. **The butterfly raised its hand over the air.**  \n48. **She opened her hands and raised her voice.**  \n49. **The wind became cold and high for the people.**  \n50. **The old mine became near the river\u2019s road.**  \n51. **The river\u2019s words became the children\u2019s song.**  \n52. **The king liked the music, but the dwarf did not.**  \n53. **Her face did not turn back into the mountain.**  \n54. **Louise was near the old father.**  \n55. **The mountain\u2019s valley was high and cold.**  \n56. **The road gave rice and honey.**  \n57. **A witch lived on the mountain.**  \n58. **The people forgot the king\u2019s old song.**  \n59. **Does the river guide the forest?**  \n60. **The wind fell into the rock.**\n\n---\n\n## Rules of the language (worked out)\n\nFrom the aligned story, the main patterns that can be extracted are:\n\n1. **Rigid-ish suffixing / clear morphemes**\n   - Words like **-mi / -miph / -moqo / -qo** repeatedly mark *roles* (e.g., people/agents/objects) rather than matching English order.\n2. **Consistent verb-final clause structure**\n   - Most clauses end with a verb-like element: e.g., \u201c... **tik**\u201d, \u201c... **vir**\u201d, \u201c... **ril**\u201d often function as sentence-final markers (\u201cis/was/said/did\u201d).\n3. **Tense is carried by sentence-final particles**\n   - **tik / vir / ril** correlate with past-present and reported speech in the narration.\n4. **Questions often start with \u201cSoos \u2026?\u201d**\n   - **Soos** marks \u201cwhether/does/shall\u201d.\n5. **Word order differs from English, but relations are recoverable**\n   - Adverbials like \u201cnear\u201d, \u201cin the mine\u201d, \u201con the road\u201d, \u201cin the hills\u201d typically appear earlier in the invented sentence, while the main predicate comes late.\n6. **Common nouns appear as stable stems**\n   - e.g., **lukm-** (river/mountain-river concepts), **laltenmi-** (top), **bekm-** (dwarf), **tismo** (river/river-life references), **tasmi-** (song/ singing / song-related).\n\nIf you want, I can also provide a table of the most important morphemes (like **-qo**, **-mi**, **tismo/lukm-**, **vir/ril/tik**) and the inferred case/role they encode\u2014your output suggests there are still some ambiguities in a few of the 60 translations above, and a morpheme table would let us tighten them.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4170,
+      "completion_tokens": 1227,
+      "total_tokens": 5397,
+      "cost": 0.000838275,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 3840,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000838275,
+        "upstream_inference_prompt_cost": 7.14e-05,
+        "upstream_inference_completions_cost": 0.000766875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

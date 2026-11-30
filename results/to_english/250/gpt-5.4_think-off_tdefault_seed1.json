@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "openai/gpt-5.4",
+  "temperature": "default",
+  "seed": 1,
+  "thinking": "off",
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "openai/gpt-5.4",
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 1.5,
+        "completion": 9
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1153,
+    "completion_tokens": 390,
+    "total_tokens": 1543,
+    "cost": 0.00321425,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00321425,
+      "upstream_inference_prompt_cost": 0.00028925,
+      "upstream_inference_completions_cost": 0.002925
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00321425,
+  "seconds": 5.2,
+  "date": "2026-11-29 19:57:47",
+  "reply": "1. The father found the church.\n\n2. Can the old man see the world on the mountain?\n\n3. She asked him for one letter.\n\n4. The child learned and went to the town.\n\n5. The man found the house.\n\n6. The father lived in a small village by the river.\n\n7. The king's house was cold.\n\n8. Near the river, the brother found the first good woman.\n\n9. The hills were long, and the winter was small.\n\n10. Her brother held the letter, but he had no morning.\n\n11. In the fourth year, they came to the town at the second light.\n\n12. He said that he was very cold.\n\n13. This word was good, but some names were not.\n\n14. One snake wanted to see the world on the mountain.\n\n15. The second morning was cold, and they came to the town.\n\nRules worked out:\n- **qo** often marks past tense or completed action: *lulqo* = held, *demmiqo* = found, *avonoqo* = asked/looked.\n- **kas** means negation: *semmi ianen tik kas* = the king was not dead.\n- **ril** marks reported speech or \u201csaid.\u201d\n- **rapo** marks yes/no questions.\n- **sor** = and, **kal** = but.\n- **it** can mean he/she/it depending on context.\n- **xea-** often forms plurals or related noun classes: *xeakelmi* = hills, *xeadatmi* = winters, *xeabukami* = rivers.\n- **-mi / -mo / -oph / -zh** are case/article/role endings showing relationships like \u201cthe,\u201d possessive, location, or subject grouping.\n- Word order is flexible but often subject-object-verb, with modifiers after nouns.\n",
+  "response": {
+    "id": "gen-1796007462-3Hltq0ns9qL9fMdYXFoy",
+    "object": "chat.completion",
+    "created": 1796007462,
+    "model": "openai/gpt-5.4",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. The father found the church.\n\n2. Can the old man see the world on the mountain?\n\n3. She asked him for one letter.\n\n4. The child learned and went to the town.\n\n5. The man found the house.\n\n6. The father lived in a small village by the river.\n\n7. The king's house was cold.\n\n8. Near the river, the brother found the first good woman.\n\n9. The hills were long, and the winter was small.\n\n10. Her brother held the letter, but he had no morning.\n\n11. In the fourth year, they came to the town at the second light.\n\n12. He said that he was very cold.\n\n13. This word was good, but some names were not.\n\n14. One snake wanted to see the world on the mountain.\n\n15. The second morning was cold, and they came to the town.\n\nRules worked out:\n- **qo** often marks past tense or completed action: *lulqo* = held, *demmiqo* = found, *avonoqo* = asked/looked.\n- **kas** means negation: *semmi ianen tik kas* = the king was not dead.\n- **ril** marks reported speech or \u201csaid.\u201d\n- **rapo** marks yes/no questions.\n- **sor** = and, **kal** = but.\n- **it** can mean he/she/it depending on context.\n- **xea-** often forms plurals or related noun classes: *xeakelmi* = hills, *xeadatmi* = winters, *xeabukami* = rivers.\n- **-mi / -mo / -oph / -zh** are case/article/role endings showing relationships like \u201cthe,\u201d possessive, location, or subject grouping.\n- Word order is flexible but often subject-object-verb, with modifiers after nouns.\n",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1153,
+      "completion_tokens": 390,
+      "total_tokens": 1543,
+      "cost": 0.00321425,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1024,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00321425,
+        "upstream_inference_prompt_cost": 0.00028925,
+        "upstream_inference_completions_cost": 0.002925
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

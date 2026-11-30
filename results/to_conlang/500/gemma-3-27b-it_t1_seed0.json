@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 0,
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2223,
+    "completion_tokens": 1132,
+    "total_tokens": 3355,
+    "cost": 0.00035896,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00035896,
+      "upstream_inference_prompt_cost": 0.00017784,
+      "upstream_inference_completions_cost": 0.00018112
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00035896,
+  "seconds": 49.0,
+  "date": "2026-11-27 14:02:57",
+  "reply": "Okay, here are the translations of the sentences into the invented language, based on the patterns observed in the provided text. This is an imperfect process, as there are gaps in our understanding of the grammar. I've made best guesses based on the examples.  I'll follow that with a breakdown of the rules I've extrapolated.\n\n**Translations:**\n\n1.  Olga alolqo suta fas bhumos.\n2.  It Olgaqo lalnaqo bhumos.\n3.  Sesmi liyimoqoqo fus.\n4.  Soos it iadek tirakgo ren?\n5.  Soos tilmiph iafel tik?\n6.  It melismi rukmiqo kum girke.\n7.  It yos ataqqo tesim.\n8.  It lalnaqo nunamo ril.\n9.  Liyimoqo foyemo nis xeaworqo iazombos tiqe.\n10. Tikpo vus tilmoqo iazombos retu ren.\n11. Vus vur demph tik.\n12. Vus vur oalulos yal kas.\n13. Tikpo vus xeakelmi yal kas.\n14. Ris xeaitmozh fak xeakelmi vir.\n15. It birmizho tilmiph tatmo tife.\n16. It birmizh iatakareme vir.\n17. Fak Olgaqo iafet tik.\n18. It melismiko reda tik.\n19. Axeapinin rukmigo oagiyar tik.\n20. It itqo suta udemph fas.\n21. Ver kopakmoph vir.\n22. Tirakgo tilladokgo rutwiqo vir.\n23. Vur it puvil bawa tik, femleta.\n24. It iadek lulqo sesmizh vir.\n25. Akam oanalno tik, kal it xeaworqoqo ril.\n26. It alolgo xearigumizh, iageslan lelri sesmizh.\n27. It monlatmozh, tikpo tata demmiqo rar.\n28. Olga lulmiqo demph fus.\n29. Rukmi xeait birmizh xeakelmi girke.\n30. Olga alolqo rar.\n\n---\n\n**Rules of the Language (Extrapolated - likely incomplete & with possible errors):**\n\nThis is based on the limited data. It's a bit messy.\n\n*   **Word Order:** Appears to be fairly flexible, but with a tendency towards Subject-Object-Verb (SOV). Adjectives generally precede the noun (e.g., \"grey face\" -> \"oagiyar atul,\" or \"grey face\"). However, many sentences omit a clear subject.\n*   **Pronouns:**  `It` seems to be a common pronoun, possibly \"he/she/it.\"  \"Vur\" seems to refer to \"I,\" or \"my\".\n*   **Nouns:** No clear case endings are apparent. Placement in the sentence *seems* to indicate role (subject, object).\n*   **Verbs:** Appear to be the most complex part.\n    *   `kas` is frequently used, and appears to mean \"not\" or to negate the verb.\n    *  There is an imperfect tense is present, often using the structure `...rar`, which appears to indicate action happening (e.g \u201cgoing\u201d, \u201ccoming\u201d).\n    *   There are forms like `girke` and `fus` that seem to indicate a completed action (opened, flew etc.). \n    *   `ril` seems to indicate speech or saying something.\n*   **Adjectives:** Placed *before* the noun.  E.g., \"small key\" -> \"lulqo iadek\".\n*   **Prepositions:** Words like \"in,\" \"on,\" \"near,\" \"to\" are often expressed by placement or combining words (e.g., \"near the church\" -> \"foyemo nis\").\n*   **Questions:** Questions often begin with \"Soos\" or include \"tik?\" at the end.\n*   **Possessives:**  Are indicated by attaching the possessor to the possessed noun with \"qo\" (e.g., Olgaqo lalnaqo \u2013 Olga\u2019s letter).\n*   **Plurals:** No consistent way of forming plurals can be discerned from the data. \n*   **\"Of\":** Constructed using a combination of words that aren't directly translatable, but seem to serve the \"of\" function.\n*   **Determiners (the, a):** Often absent.\n*   **Common words appearing often:** `It, vur, ril, tik,qo`\n\n\n\n**Important Considerations:**\n\n*   This is a very rough analysis. More data would be needed for a more accurate understanding.\n*   The language may have nuances and idioms that are not apparent from these short sentences.\n*   The invention may have inconsistencies (like any natural language).\n\n\n\nI hope this is a helpful starting point!  Let me know if you\u2019d like me to refine any of these translations or focus on any particular aspect of the language further.",
+  "response": {
+    "id": "gen-1795813329-4LhTVKV8OngWToxJj9C5",
+    "object": "chat.completion",
+    "created": 1795813329,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, here are the translations of the sentences into the invented language, based on the patterns observed in the provided text. This is an imperfect process, as there are gaps in our understanding of the grammar. I've made best guesses based on the examples.  I'll follow that with a breakdown of the rules I've extrapolated.\n\n**Translations:**\n\n1.  Olga alolqo suta fas bhumos.\n2.  It Olgaqo lalnaqo bhumos.\n3.  Sesmi liyimoqoqo fus.\n4.  Soos it iadek tirakgo ren?\n5.  Soos tilmiph iafel tik?\n6.  It melismi rukmiqo kum girke.\n7.  It yos ataqqo tesim.\n8.  It lalnaqo nunamo ril.\n9.  Liyimoqo foyemo nis xeaworqo iazombos tiqe.\n10. Tikpo vus tilmoqo iazombos retu ren.\n11. Vus vur demph tik.\n12. Vus vur oalulos yal kas.\n13. Tikpo vus xeakelmi yal kas.\n14. Ris xeaitmozh fak xeakelmi vir.\n15. It birmizho tilmiph tatmo tife.\n16. It birmizh iatakareme vir.\n17. Fak Olgaqo iafet tik.\n18. It melismiko reda tik.\n19. Axeapinin rukmigo oagiyar tik.\n20. It itqo suta udemph fas.\n21. Ver kopakmoph vir.\n22. Tirakgo tilladokgo rutwiqo vir.\n23. Vur it puvil bawa tik, femleta.\n24. It iadek lulqo sesmizh vir.\n25. Akam oanalno tik, kal it xeaworqoqo ril.\n26. It alolgo xearigumizh, iageslan lelri sesmizh.\n27. It monlatmozh, tikpo tata demmiqo rar.\n28. Olga lulmiqo demph fus.\n29. Rukmi xeait birmizh xeakelmi girke.\n30. Olga alolqo rar.\n\n---\n\n**Rules of the Language (Extrapolated - likely incomplete & with possible errors):**\n\nThis is based on the limited data. It's a bit messy.\n\n*   **Word Order:** Appears to be fairly flexible, but with a tendency towards Subject-Object-Verb (SOV). Adjectives generally precede the noun (e.g., \"grey face\" -> \"oagiyar atul,\" or \"grey face\"). However, many sentences omit a clear subject.\n*   **Pronouns:**  `It` seems to be a common pronoun, possibly \"he/she/it.\"  \"Vur\" seems to refer to \"I,\" or \"my\".\n*   **Nouns:** No clear case endings are apparent. Placement in the sentence *seems* to indicate role (subject, object).\n*   **Verbs:** Appear to be the most complex part.\n    *   `kas` is frequently used, and appears to mean \"not\" or to negate the verb.\n    *  There is an imperfect tense is present, often using the structure `...rar`, which appears to indicate action happening (e.g \u201cgoing\u201d, \u201ccoming\u201d).\n    *   There are forms like `girke` and `fus` that seem to indicate a completed action (opened, flew etc.). \n    *   `ril` seems to indicate speech or saying something.\n*   **Adjectives:** Placed *before* the noun.  E.g., \"small key\" -> \"lulqo iadek\".\n*   **Prepositions:** Words like \"in,\" \"on,\" \"near,\" \"to\" are often expressed by placement or combining words (e.g., \"near the church\" -> \"foyemo nis\").\n*   **Questions:** Questions often begin with \"Soos\" or include \"tik?\" at the end.\n*   **Possessives:**  Are indicated by attaching the possessor to the possessed noun with \"qo\" (e.g., Olgaqo lalnaqo \u2013 Olga\u2019s letter).\n*   **Plurals:** No consistent way of forming plurals can be discerned from the data. \n*   **\"Of\":** Constructed using a combination of words that aren't directly translatable, but seem to serve the \"of\" function.\n*   **Determiners (the, a):** Often absent.\n*   **Common words appearing often:** `It, vur, ril, tik,qo`\n\n\n\n**Important Considerations:**\n\n*   This is a very rough analysis. More data would be needed for a more accurate understanding.\n*   The language may have nuances and idioms that are not apparent from these short sentences.\n*   The invention may have inconsistencies (like any natural language).\n\n\n\nI hope this is a helpful starting point!  Let me know if you\u2019d like me to refine any of these translations or focus on any particular aspect of the language further.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2223,
+      "completion_tokens": 1132,
+      "total_tokens": 3355,
+      "cost": 0.00035896,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035896,
+        "upstream_inference_prompt_cost": 0.00017784,
+        "upstream_inference_completions_cost": 0.00018112
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

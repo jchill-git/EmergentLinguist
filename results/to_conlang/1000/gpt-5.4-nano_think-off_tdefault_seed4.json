@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "openai/gpt-5.4-nano",
+  "temperature": "default",
+  "seed": 4,
+  "thinking": "off",
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "openai/gpt-5.4-nano",
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.12,
+        "completion": 0.75
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3986,
+    "completion_tokens": 1375,
+    "total_tokens": 5361,
+    "cost": 0.000912375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 3840,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000912375,
+      "upstream_inference_prompt_cost": 5.3e-05,
+      "upstream_inference_completions_cost": 0.000859375
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.000912375,
+  "seconds": 9.8,
+  "date": "2026-11-29 20:24:10",
+  "reply": "1. **Tismo iamis tik.**\n\n2. **Maria itqo xearakgamoph tasmiqo bhupalan.**\n\n3. **Soos tismo oapilfor tik?**\n\n4. **Alol nowarla tik, sor axeatak fak nawalqo fus bir?**  \n\n5. **Louise bekmo itqo tasmi mos.**\n\n6. **Semmi berokmoph vir, sor semmi vir iaseki itqo.**\n\n7. **Xearommo firkoqom oabanakta?**  \n\n8. **Hitya lukmomo ianenmi tik, sor ianalno kas.**\n\n9. **It fak hitya itqo balhe ren, sor semmi rosbi semmico nuna tik.**\n\n10. **Louise yos hitya tik.**\n\n11. **Bekmo ianen telmico rurdi.**\n\n12. **It vus rakga hitya tik.**\n\n13. **Wakmoqo semmi ialon tik.**\n\n14. **Datmi birmizh iaseki iamis tik.**\n\n15. **Alol birmizh iatakalale, iamis tik.**\n\n16. **Konikbol veritmo oroagora tik.**\n\n17. **Vus tasmiqo semmi tik.**\n\n18. **Ris itqo lotse rapo kas, oalulos bekmo.**\n\n19. **Ris it kirqo lotse rapo kas, kal oalulos.**\n\n20. **It atakph itqo suta fas maweqo.**\n\n21. **Sor bir innmoph vir.**\n\n22. **It lukmoqo wak telmiko nis tismo kut.**\n\n23. **Taklu demmimleqo mutmi dinva tekto.**\n\n24. **Retmelmooanen tismoqo aretmelqo xearommo vir.**\n\n25. **Mubirsomi iamis sor xeakelmiqo puros tik.**\n\n26. **Akammo oagaka tik.**\n\n27. **Xeatak oalon lukmozh ianen tik.**\n\n28. **Bekmo zasosolmizh ironmoph tik.**\n\n29. **Axeayisso taklumo oadugara sor oalupo tik.**\n\n30. **Liyimoco xeawormi tismoph vir.**\n\n31. **Veritmo it retu kum sor datmiph vir.**\n\n32. **Hitya nuri vir fissaph rar.**\n\n33. **Xeakelmi mut lirle.**\n\n34. **Lukmozh xeawormiph childqo avotenmirqo mos tik.**\n\n35. **Soos taklu tismoqom oanen tik?**\n\n36. **Soos nawalmo laltenmiqo lirot rar?**\n\n37. **Avotenmirqo firkoqom oabanakta tik.**\n\n38. **Xeawormi xearakgamoph tasmiqo bhupalan oalon tik.**\n\n39. **Tasmiqo ialon hitya oanalno tik.**\n\n40. **Hitya it tismo kut rar iamis tik.**\n\n41. **Xearommo itqo lotse rapo kas.**\n\n42. **Xearommo kar dok xeanasmi tik.**\n\n43. **Gemla oalon telmico ronlagarmizh tik, sor gorosmi oapilfor tik.**\n\n44. **Taklumo fus mutmi oadek tik.**\n\n45. **Bekmo tekto yal kas nihi, sor it kirqo.**\n\n46. **It nuri vir avotenmirqo kut.**\n\n47. **Itqo nuri vir lukmoph rar vusnamle dokmoco.**\n\n48. **Vusnamle dokmoco itzhaatakqo atakqo tesim.**\n\n49. **Lukmoco xeawormi ianen telmi.**\n\n50. **Oalon semmi rohon wakmoz rohon tik.**\n\n51. **Akam tismo oafes kammo tik.**\n\n52. **Xeawormi puvil itqo balhe ren, sor bekmo kislumi nihi.**\n\n53. **Rosbi tekto yasosolmizh fissamo oapilfor tik.**\n\n54. **Louise alol nowarla tik.**\n\n55. **It xeawormi xearigu hitya tik.**\n\n56. **Suta fas maweqo bhumos tik.**\n\n57. **Tikpo nawalmo bekmoo taklu itqo mol.**\n\n58. **Tasmiqo semmi tismoph vir xeawormi itqo tusbon.**\n\n59. **Soos datmi iafel lukmoph rar?**\n\n60. **Mubirsomi mutmi yeski.**\n\n---\n\n## Rules I inferred (brief)\n1. **Basic order:** often **Subject\u2013Verb\u2013Object/Complement**, with frequent **post-verbal particles/clitics** for tense/aspect (e.g., \u201cwas\u201d, \u201cwill\u201d, \u201cdidn\u2019t\u201d show up as particles near the verb).  \n2. **Questions:** frequently start with **Soos** (\u201cIs/Does/Can\u2026?\u201d).  \n3. **Possession:** expressed by attaching a possessive linker-like element (often near nouns, e.g., \u201cLouiseqo \u2026\u201d in the corpus).  \n4. **Location/Source/Goal:** handled by adpositions/postpositions (e.g., patterns like \u201ctelmizh rurdi\u201d, \u201ctismo kut\u201d, \u201crar\u201d, \u201ckolpa\u201d).  \n5. **Relative clauses:** introduced by a structure using a relative marker like **fak / ianen / ves\u2026**-type elements (varies by example), with the relative clause placed after/within the noun phrase.  \n6. **Negation:** uses a consistent negative word/particle (seen as **nihi / mol** patterns in the story) placed near the verb.  \n7. **Top/near/behind/front:** expressed by specific location words (e.g., **iatakalale** = \u201cat/into the top\u201d, **dinva tekto** = \u201cbehind\u201d, **retu kum** = \u201cover/along\u201d).  \n\nIf you want, I can also produce a cleaner \u201cglossed\u201d version for each new sentence once you confirm a couple of the tricky constructions (especially 4, 7, 10, 17, 19, 35, 36, 37, 45, 49, 50, 52, 53, 60).",
+  "response": {
+    "id": "gen-1796009040-guq661sMlxoqSKj8ZYpS",
+    "object": "chat.completion",
+    "created": 1796009040,
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. **Tismo iamis tik.**\n\n2. **Maria itqo xearakgamoph tasmiqo bhupalan.**\n\n3. **Soos tismo oapilfor tik?**\n\n4. **Alol nowarla tik, sor axeatak fak nawalqo fus bir?**  \n\n5. **Louise bekmo itqo tasmi mos.**\n\n6. **Semmi berokmoph vir, sor semmi vir iaseki itqo.**\n\n7. **Xearommo firkoqom oabanakta?**  \n\n8. **Hitya lukmomo ianenmi tik, sor ianalno kas.**\n\n9. **It fak hitya itqo balhe ren, sor semmi rosbi semmico nuna tik.**\n\n10. **Louise yos hitya tik.**\n\n11. **Bekmo ianen telmico rurdi.**\n\n12. **It vus rakga hitya tik.**\n\n13. **Wakmoqo semmi ialon tik.**\n\n14. **Datmi birmizh iaseki iamis tik.**\n\n15. **Alol birmizh iatakalale, iamis tik.**\n\n16. **Konikbol veritmo oroagora tik.**\n\n17. **Vus tasmiqo semmi tik.**\n\n18. **Ris itqo lotse rapo kas, oalulos bekmo.**\n\n19. **Ris it kirqo lotse rapo kas, kal oalulos.**\n\n20. **It atakph itqo suta fas maweqo.**\n\n21. **Sor bir innmoph vir.**\n\n22. **It lukmoqo wak telmiko nis tismo kut.**\n\n23. **Taklu demmimleqo mutmi dinva tekto.**\n\n24. **Retmelmooanen tismoqo aretmelqo xearommo vir.**\n\n25. **Mubirsomi iamis sor xeakelmiqo puros tik.**\n\n26. **Akammo oagaka tik.**\n\n27. **Xeatak oalon lukmozh ianen tik.**\n\n28. **Bekmo zasosolmizh ironmoph tik.**\n\n29. **Axeayisso taklumo oadugara sor oalupo tik.**\n\n30. **Liyimoco xeawormi tismoph vir.**\n\n31. **Veritmo it retu kum sor datmiph vir.**\n\n32. **Hitya nuri vir fissaph rar.**\n\n33. **Xeakelmi mut lirle.**\n\n34. **Lukmozh xeawormiph childqo avotenmirqo mos tik.**\n\n35. **Soos taklu tismoqom oanen tik?**\n\n36. **Soos nawalmo laltenmiqo lirot rar?**\n\n37. **Avotenmirqo firkoqom oabanakta tik.**\n\n38. **Xeawormi xearakgamoph tasmiqo bhupalan oalon tik.**\n\n39. **Tasmiqo ialon hitya oanalno tik.**\n\n40. **Hitya it tismo kut rar iamis tik.**\n\n41. **Xearommo itqo lotse rapo kas.**\n\n42. **Xearommo kar dok xeanasmi tik.**\n\n43. **Gemla oalon telmico ronlagarmizh tik, sor gorosmi oapilfor tik.**\n\n44. **Taklumo fus mutmi oadek tik.**\n\n45. **Bekmo tekto yal kas nihi, sor it kirqo.**\n\n46. **It nuri vir avotenmirqo kut.**\n\n47. **Itqo nuri vir lukmoph rar vusnamle dokmoco.**\n\n48. **Vusnamle dokmoco itzhaatakqo atakqo tesim.**\n\n49. **Lukmoco xeawormi ianen telmi.**\n\n50. **Oalon semmi rohon wakmoz rohon tik.**\n\n51. **Akam tismo oafes kammo tik.**\n\n52. **Xeawormi puvil itqo balhe ren, sor bekmo kislumi nihi.**\n\n53. **Rosbi tekto yasosolmizh fissamo oapilfor tik.**\n\n54. **Louise alol nowarla tik.**\n\n55. **It xeawormi xearigu hitya tik.**\n\n56. **Suta fas maweqo bhumos tik.**\n\n57. **Tikpo nawalmo bekmoo taklu itqo mol.**\n\n58. **Tasmiqo semmi tismoph vir xeawormi itqo tusbon.**\n\n59. **Soos datmi iafel lukmoph rar?**\n\n60. **Mubirsomi mutmi yeski.**\n\n---\n\n## Rules I inferred (brief)\n1. **Basic order:** often **Subject\u2013Verb\u2013Object/Complement**, with frequent **post-verbal particles/clitics** for tense/aspect (e.g., \u201cwas\u201d, \u201cwill\u201d, \u201cdidn\u2019t\u201d show up as particles near the verb).  \n2. **Questions:** frequently start with **Soos** (\u201cIs/Does/Can\u2026?\u201d).  \n3. **Possession:** expressed by attaching a possessive linker-like element (often near nouns, e.g., \u201cLouiseqo \u2026\u201d in the corpus).  \n4. **Location/Source/Goal:** handled by adpositions/postpositions (e.g., patterns like \u201ctelmizh rurdi\u201d, \u201ctismo kut\u201d, \u201crar\u201d, \u201ckolpa\u201d).  \n5. **Relative clauses:** introduced by a structure using a relative marker like **fak / ianen / ves\u2026**-type elements (varies by example), with the relative clause placed after/within the noun phrase.  \n6. **Negation:** uses a consistent negative word/particle (seen as **nihi / mol** patterns in the story) placed near the verb.  \n7. **Top/near/behind/front:** expressed by specific location words (e.g., **iatakalale** = \u201cat/into the top\u201d, **dinva tekto** = \u201cbehind\u201d, **retu kum** = \u201cover/along\u201d).  \n\nIf you want, I can also produce a cleaner \u201cglossed\u201d version for each new sentence once you confirm a couple of the tricky constructions (especially 4, 7, 10, 17, 19, 35, 36, 37, 45, 49, 50, 52, 53, 60).",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3986,
+      "completion_tokens": 1375,
+      "total_tokens": 5361,
+      "cost": 0.000912375,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 3840,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000912375,
+        "upstream_inference_prompt_cost": 5.3e-05,
+        "upstream_inference_completions_cost": 0.000859375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

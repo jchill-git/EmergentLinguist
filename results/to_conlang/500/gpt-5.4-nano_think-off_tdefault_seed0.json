@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "openai/gpt-5.4-nano",
+  "temperature": "default",
+  "seed": 0,
+  "thinking": "off",
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "openai/gpt-5.4-nano",
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.12,
+        "completion": 0.75
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2075,
+    "completion_tokens": 804,
+    "total_tokens": 2879,
+    "cost": 0.00071,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00071,
+      "upstream_inference_prompt_cost": 0.0002075,
+      "upstream_inference_completions_cost": 0.0005025
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00071,
+  "seconds": 8.6,
+  "date": "2026-11-29 20:20:19",
+  "reply": "1. Hityaqo alolgho suta fas maweqo bhumos.  \n2. Hityaqo demmiqo lalnaqo bhumos.  \n3. Fak lulmiqe luska ver bemenqo.  \n4. Rakgaquske vir yal kas?  \n5. Tismoqo iafes tik?  \n6. Melismi atakqo rukmi zanaer.  \n7. Yos oadilos atakqo bhumos.  \n8. Hityaqo lalnaqo puros tik.  \n9. Liyimoqo foyemo nis tik, xeaworqo iazombos kopa tik.  \n10. Liyimoph xeaworqo iazombos ren.  \n11. Vus vur demph tik.  \n12. Vus vur yoske tik.  \n13. Tikpo puske xeaworqo iazombos vir yal kas.  \n14. Birmicoqo xeakelmi iafes nis rutwiqo lirot.  \n15. It kirqo tismo kut rar birmizh.  \n16. Juneco birmizh iatakavola, fissa nis rutwiqo lirot.  \n17. Birmicoqozh hitya yosi tik.  \n18. It melismico redamoqo tik.  \n19. Axeapinin rukmizh oagiyar tik.  \n20. Vur itqo suta fas maweqo rukmi.  \n21. Lotosmizh kopakzh vir.  \n22. Tilladokgo sor tilladokgo xeaworqo vir.  \n23. Femleta.  \n24. Rakgaquske sesmizh bhunanruk tik.  \n25. Akam oanalno tik, kal it itqo xeaworqo bhumos.  \n26. Hitya lelri xirrigumizh, sor rukmi tife xearigumizh.  \n27. Udemph monlatmozh, xeaworqo nihi yal kas sor tismo kut rar.  \n28. Hityaqo bhunanruk lulmiqo oatakalale, saku rar.  \n29. Rukmi tife xearigumizh, sor rukmi zanaerg itph pekfamiph.  \n30. Hityaqo alolqo tesim.\n\n---\n\n## Rules inferred (brief)\n- **Basic clause pattern:** subject\u2013predicate often with particles that act like **\u201cis/was/there\u201d** and **tense/aspect** markers (e.g., *tik* for \u201cbe/is\u201d in many declaratives).\n- **Questions:** typically use **fronted interrogative** or fixed question particle (e.g., forms like *vir\u2026yal kas?* / *?* appear in questions).\n- **Agent marking / passives:** \u201cX was opened / made \u2026\u201d uses a passive-like construction where the **patient is first**, then a verb-like element (e.g., \u201cbox was opened\u201d patterns like *Fak lulmi\u2026*).\n- **Relatives:** \u201cwho/that\u2026\u201d are handled by inserting a **relative clause** after a noun phrase (e.g., \u201cwoman who lives near church\u2026\u201d).\n- **Possession:** typically expressed by **genitive-like \u201c-qo / -miph\u201d** style suffixes or \u201cof\u201d particles attached to nouns.\n- **Time phrases:** \u201con the Nth day / in the morning / each year\u201d appear **early** in the sentence (fronted time adverbials).\n- **Negation:** handled by a **fixed negative** element (often *yal kas* used as \u201cdid not / not \u2026\u201d depending on context).\n\nIf you want, I can also produce an alignment table for the key grammar pieces (negation, \u201cbe/tik\u201d, passive \u201copened/made\u201d, relative clauses) based strictly on the given parallel text.",
+  "response": {
+    "id": "gen-1796008810-BqRnlx6Qp3k3vcmnu6Lf",
+    "object": "chat.completion",
+    "created": 1796008810,
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Hityaqo alolgho suta fas maweqo bhumos.  \n2. Hityaqo demmiqo lalnaqo bhumos.  \n3. Fak lulmiqe luska ver bemenqo.  \n4. Rakgaquske vir yal kas?  \n5. Tismoqo iafes tik?  \n6. Melismi atakqo rukmi zanaer.  \n7. Yos oadilos atakqo bhumos.  \n8. Hityaqo lalnaqo puros tik.  \n9. Liyimoqo foyemo nis tik, xeaworqo iazombos kopa tik.  \n10. Liyimoph xeaworqo iazombos ren.  \n11. Vus vur demph tik.  \n12. Vus vur yoske tik.  \n13. Tikpo puske xeaworqo iazombos vir yal kas.  \n14. Birmicoqo xeakelmi iafes nis rutwiqo lirot.  \n15. It kirqo tismo kut rar birmizh.  \n16. Juneco birmizh iatakavola, fissa nis rutwiqo lirot.  \n17. Birmicoqozh hitya yosi tik.  \n18. It melismico redamoqo tik.  \n19. Axeapinin rukmizh oagiyar tik.  \n20. Vur itqo suta fas maweqo rukmi.  \n21. Lotosmizh kopakzh vir.  \n22. Tilladokgo sor tilladokgo xeaworqo vir.  \n23. Femleta.  \n24. Rakgaquske sesmizh bhunanruk tik.  \n25. Akam oanalno tik, kal it itqo xeaworqo bhumos.  \n26. Hitya lelri xirrigumizh, sor rukmi tife xearigumizh.  \n27. Udemph monlatmozh, xeaworqo nihi yal kas sor tismo kut rar.  \n28. Hityaqo bhunanruk lulmiqo oatakalale, saku rar.  \n29. Rukmi tife xearigumizh, sor rukmi zanaerg itph pekfamiph.  \n30. Hityaqo alolqo tesim.\n\n---\n\n## Rules inferred (brief)\n- **Basic clause pattern:** subject\u2013predicate often with particles that act like **\u201cis/was/there\u201d** and **tense/aspect** markers (e.g., *tik* for \u201cbe/is\u201d in many declaratives).\n- **Questions:** typically use **fronted interrogative** or fixed question particle (e.g., forms like *vir\u2026yal kas?* / *?* appear in questions).\n- **Agent marking / passives:** \u201cX was opened / made \u2026\u201d uses a passive-like construction where the **patient is first**, then a verb-like element (e.g., \u201cbox was opened\u201d patterns like *Fak lulmi\u2026*).\n- **Relatives:** \u201cwho/that\u2026\u201d are handled by inserting a **relative clause** after a noun phrase (e.g., \u201cwoman who lives near church\u2026\u201d).\n- **Possession:** typically expressed by **genitive-like \u201c-qo / -miph\u201d** style suffixes or \u201cof\u201d particles attached to nouns.\n- **Time phrases:** \u201con the Nth day / in the morning / each year\u201d appear **early** in the sentence (fronted time adverbials).\n- **Negation:** handled by a **fixed negative** element (often *yal kas* used as \u201cdid not / not \u2026\u201d depending on context).\n\nIf you want, I can also produce an alignment table for the key grammar pieces (negation, \u201cbe/tik\u201d, passive \u201copened/made\u201d, relative clauses) based strictly on the given parallel text.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2075,
+      "completion_tokens": 804,
+      "total_tokens": 2879,
+      "cost": 0.00071,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00071,
+        "upstream_inference_prompt_cost": 0.0002075,
+        "upstream_inference_completions_cost": 0.0005025
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

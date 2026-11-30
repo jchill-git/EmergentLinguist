@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "openai/gpt-5.4-nano",
+  "temperature": "default",
+  "seed": 1,
+  "thinking": "off",
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "openai/gpt-5.4-nano",
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.12,
+        "completion": 0.75
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1113,
+    "completion_tokens": 568,
+    "total_tokens": 1681,
+    "cost": 0.0004663,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0004663,
+      "upstream_inference_prompt_cost": 0.0001113,
+      "upstream_inference_completions_cost": 0.000355
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0004663,
+  "seconds": 9.4,
+  "date": "2026-11-29 20:13:18",
+  "reply": "1. **Demmizh tik kesar alolmiq.**\n\n2. **Soos oosmo ver kesar?**  \n\n3. **Avonoqi itqo lalna bul.**\n\n4. **Alol itph itqo torke wiknamozh.**\n\n5. **Yosmo lul semmico foyemo.**\n\n6. **Alol bukha bemenni rurdi lukzh oadek tismo winhak.**\n\n7. **Semmim demmizh xeakelmico.**\n\n8. **Bemen avonozh kesar foyemo, kal yos oanalno tik.**\n\n9. **Xeakelmi iamis tik kal datmi iafel tik, sor datmizh nazofo.**\n\n10. **Adosikco oadilos tik yipok, kal it ren lalna.**\n\n11. **Xeait dokmoco pekfamizh iatakareme nebamozh bekabirmi.**\n\n12. **Ril semmiqo, kal datmi iamis.**\n\n13. **It fak oalno tik, kal ianen tik kas.**\n\n14. **Bemenmi larokmo iabuginrer ver xeakelmico.**\n\n15. **Xeait birmizh avonozh pekfamizh, sor xeait xeabir kosi wiknamoph.**\n\n---\n\n## Rules inferred (brief)\n1. **Basic clause pattern** often resembles: **Subject \u2013 (time/location) \u2013 verb \u2013 objects**; verb usually near the middle.\n2. **Genitive/possession** is shown by a word inserted after the possessor (e.g., \u201cking\u2019s house\u201d style).\n3. **\u201cWho/which\u201d relative clauses** use a pattern like **\u201cbemen/it + relative marker + noun\u201d** (the relative word often appears before the referenced noun).\n4. **Negation** uses a dedicated negator particle (e.g., \u201cwas not dead\u201d pattern).\n5. **Questions** use **Soos \u2026 ?** at the start.\n6. **Time phrases** (\u201con the first day\u201d, \u201con the fourth morning\u201d) follow a consistent **day/morning + ordinal + preposition-like marker** style.\n7. **Numbers/ordinals** behave like modifiers before the day/time noun.\n8. **Some verbs are multi-part with particles** (e.g., \u201cfound\u201d, \u201copened\u201d, \u201cleft\u201d), where particles encode direction/causation.\n\nIf you want, I can also rewrite the invented translations to be more consistent with the exact word choices seen in the story (a few of the above are close-approximations because the story text doesn\u2019t cover every required verb/object pair).",
+  "response": {
+    "id": "gen-1796008389-civogwIRaRmgHEaUfdBq",
+    "object": "chat.completion",
+    "created": 1796008389,
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. **Demmizh tik kesar alolmiq.**\n\n2. **Soos oosmo ver kesar?**  \n\n3. **Avonoqi itqo lalna bul.**\n\n4. **Alol itph itqo torke wiknamozh.**\n\n5. **Yosmo lul semmico foyemo.**\n\n6. **Alol bukha bemenni rurdi lukzh oadek tismo winhak.**\n\n7. **Semmim demmizh xeakelmico.**\n\n8. **Bemen avonozh kesar foyemo, kal yos oanalno tik.**\n\n9. **Xeakelmi iamis tik kal datmi iafel tik, sor datmizh nazofo.**\n\n10. **Adosikco oadilos tik yipok, kal it ren lalna.**\n\n11. **Xeait dokmoco pekfamizh iatakareme nebamozh bekabirmi.**\n\n12. **Ril semmiqo, kal datmi iamis.**\n\n13. **It fak oalno tik, kal ianen tik kas.**\n\n14. **Bemenmi larokmo iabuginrer ver xeakelmico.**\n\n15. **Xeait birmizh avonozh pekfamizh, sor xeait xeabir kosi wiknamoph.**\n\n---\n\n## Rules inferred (brief)\n1. **Basic clause pattern** often resembles: **Subject \u2013 (time/location) \u2013 verb \u2013 objects**; verb usually near the middle.\n2. **Genitive/possession** is shown by a word inserted after the possessor (e.g., \u201cking\u2019s house\u201d style).\n3. **\u201cWho/which\u201d relative clauses** use a pattern like **\u201cbemen/it + relative marker + noun\u201d** (the relative word often appears before the referenced noun).\n4. **Negation** uses a dedicated negator particle (e.g., \u201cwas not dead\u201d pattern).\n5. **Questions** use **Soos \u2026 ?** at the start.\n6. **Time phrases** (\u201con the first day\u201d, \u201con the fourth morning\u201d) follow a consistent **day/morning + ordinal + preposition-like marker** style.\n7. **Numbers/ordinals** behave like modifiers before the day/time noun.\n8. **Some verbs are multi-part with particles** (e.g., \u201cfound\u201d, \u201copened\u201d, \u201cleft\u201d), where particles encode direction/causation.\n\nIf you want, I can also rewrite the invented translations to be more consistent with the exact word choices seen in the story (a few of the above are close-approximations because the story text doesn\u2019t cover every required verb/object pair).",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1113,
+      "completion_tokens": 568,
+      "total_tokens": 1681,
+      "cost": 0.0004663,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004663,
+        "upstream_inference_prompt_cost": 0.0001113,
+        "upstream_inference_completions_cost": 0.000355
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

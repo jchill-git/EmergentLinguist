@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "openai/gpt-5.4",
+  "temperature": "default",
+  "seed": 0,
+  "thinking": "off",
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "openai/gpt-5.4",
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 1.5,
+        "completion": 9
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2075,
+    "completion_tokens": 647,
+    "total_tokens": 2722,
+    "cost": 0.00744625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00744625,
+      "upstream_inference_prompt_cost": 0.00259375,
+      "upstream_inference_completions_cost": 0.0048525
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00744625,
+  "seconds": 12.6,
+  "date": "2026-11-29 20:20:19",
+  "reply": "1. Hitya alolqo maweqo alolqo bhumos.\n\n2. It itqo lalnaqo bhunanruk.\n\n3. Sesmi ialonmo bhusa tik.\n\n4. Rakga tilladokqo laro tik?\n\n5. Tismo iafel tik?\n\n6. Melismi rukmiqo kum zanaerg.\n\n7. Yos atakqo tesim.\n\n8. It lalnaqo puros.\n\n9. Ialon foyemo nis lirle bemen dekzh mol.\n\n10. Xeaworqo liyimoph retmelmizh xeanas fas.\n\n11. It vur udemph tik.\n\n12. Vus oalulos lamam yal tik.\n\n13. Tikpo xeaworqo tifeqo laro roske kas.\n\n14. Ris lirotko xeakelmi iatakavolaqo laro roske tik.\n\n15. It birmico tismo kut rar.\n\n16. Xeait birmizh iatakamigis, lirotph vir.\n\n17. Hitya iatakalale oadilos tik.\n\n18. It melismico redamo tik.\n\n19. Axeapinin rukmico oagiyar tik.\n\n20. It dokmozh xeaitqo mawe bhumos.\n\n21. Nunami vur kopakzh lirle.\n\n22. Tilladok sor taklugo rutwizh tik.\n\n23. Femleta it puvil tik.\n\n24. Rakga lulgo sesmizh iadek mol.\n\n25. Akam oanalno tik, kal it xeaworqoph har.\n\n26. Monlatmo vir, lelri ialon iageslan kazo.\n\n27. Monlatmo sesen wakmozh, xeaworqo dek tata sor nuri rar.\n\n28. Hitya lulmi mol demmiqo fus.\n\n29. Xearigumi kar, rukmi xeakelmi retu kum.\n\n30. Hitya alolgo yiposa tik.\n\nRules worked out:\n- Basic word order is usually subject-object-verb or subject-complement-copula; adjectives usually follow nouns.\n- Copula/past stative is often tik.\n- Negation uses yal kas after the verb phrase.\n- And is sor; but is kal; so is saku/lizos in context.\n- Possession is often with -co on the possessor: melismico demph = wizard\u2019s house.\n- Location/goal often uses -ph; inside/on can use -zh.\n- Near is nis; along is kut; over is retu.\n- Day/morning ordinals use iataka- forms: second iatakareme, third iatakamigis, fourth iatakalale, sixth iatakavola.\n- \u201cEach\u201d uses kar.\n- Give is bhumos; see is laro; speak is har/ril for \u201csay\u201d; go is rar; come is vir.\n- Open is fus; box = sesmi; key = lul/lulmi; house = demmi/demph.\n- Make/cause is zanaerg.\n- Passive-like meaning can be formed with object + agent + bhusa tik from the example pattern.",
+  "response": {
+    "id": "gen-1796008807-BZCeaIzVx64lMpUbWBFU",
+    "object": "chat.completion",
+    "created": 1796008807,
+    "model": "openai/gpt-5.4",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Hitya alolqo maweqo alolqo bhumos.\n\n2. It itqo lalnaqo bhunanruk.\n\n3. Sesmi ialonmo bhusa tik.\n\n4. Rakga tilladokqo laro tik?\n\n5. Tismo iafel tik?\n\n6. Melismi rukmiqo kum zanaerg.\n\n7. Yos atakqo tesim.\n\n8. It lalnaqo puros.\n\n9. Ialon foyemo nis lirle bemen dekzh mol.\n\n10. Xeaworqo liyimoph retmelmizh xeanas fas.\n\n11. It vur udemph tik.\n\n12. Vus oalulos lamam yal tik.\n\n13. Tikpo xeaworqo tifeqo laro roske kas.\n\n14. Ris lirotko xeakelmi iatakavolaqo laro roske tik.\n\n15. It birmico tismo kut rar.\n\n16. Xeait birmizh iatakamigis, lirotph vir.\n\n17. Hitya iatakalale oadilos tik.\n\n18. It melismico redamo tik.\n\n19. Axeapinin rukmico oagiyar tik.\n\n20. It dokmozh xeaitqo mawe bhumos.\n\n21. Nunami vur kopakzh lirle.\n\n22. Tilladok sor taklugo rutwizh tik.\n\n23. Femleta it puvil tik.\n\n24. Rakga lulgo sesmizh iadek mol.\n\n25. Akam oanalno tik, kal it xeaworqoph har.\n\n26. Monlatmo vir, lelri ialon iageslan kazo.\n\n27. Monlatmo sesen wakmozh, xeaworqo dek tata sor nuri rar.\n\n28. Hitya lulmi mol demmiqo fus.\n\n29. Xearigumi kar, rukmi xeakelmi retu kum.\n\n30. Hitya alolgo yiposa tik.\n\nRules worked out:\n- Basic word order is usually subject-object-verb or subject-complement-copula; adjectives usually follow nouns.\n- Copula/past stative is often tik.\n- Negation uses yal kas after the verb phrase.\n- And is sor; but is kal; so is saku/lizos in context.\n- Possession is often with -co on the possessor: melismico demph = wizard\u2019s house.\n- Location/goal often uses -ph; inside/on can use -zh.\n- Near is nis; along is kut; over is retu.\n- Day/morning ordinals use iataka- forms: second iatakareme, third iatakamigis, fourth iatakalale, sixth iatakavola.\n- \u201cEach\u201d uses kar.\n- Give is bhumos; see is laro; speak is har/ril for \u201csay\u201d; go is rar; come is vir.\n- Open is fus; box = sesmi; key = lul/lulmi; house = demmi/demph.\n- Make/cause is zanaerg.\n- Passive-like meaning can be formed with object + agent + bhusa tik from the example pattern.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2075,
+      "completion_tokens": 647,
+      "total_tokens": 2722,
+      "cost": 0.00744625,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00744625,
+        "upstream_inference_prompt_cost": 0.00259375,
+        "upstream_inference_completions_cost": 0.0048525
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

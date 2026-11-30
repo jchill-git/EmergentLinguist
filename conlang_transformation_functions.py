@@ -1,10 +1,7 @@
 import spacy
 import hashlib
-import re
-import string
-from collections import Counter
 from dataclasses import dataclass, field, replace
-from itertools import product
+from functools import cache
 from pathlib import Path
 from lemminflect import getInflection
 import random
@@ -1701,145 +1698,59 @@ def apply_morphology(records):
 
 
 # ==========================================================================
-# WORD TRANSLATION (Evan): English base words -> conlang words
+# WORD TRANSLATION (Evan): English lemmas -> conlang words
 # ==========================================================================
 """
-Word translation for the CPSC 532 conlang (Evan): a trigram cipher on the base
-word of every record, run as the last step of sentence_transform().
+Word translation for the CPSC 532 conlang (Evan): every English lemma has its own
+made-up word, listed in LEXICON_FILE (lexicon.tsv). Runs as the last step of
+sentence_transform(), after the morphology has added the affixes.
 
-Setup (one seed, WORD_SEED, done once when this file is imported)
-    1. Collect every word in WORD_SETUP_FILES (lowercase, letters only).
-       Words of 7 letters or more lose their last two letters, as in translation.
-    2. Split each word into trigrams. A word whose length isn't a multiple of 3
-       is padded with spaces, so "wolf" is "wol" + "f  ".
-    3. The most common trigrams (found in the most words) get one letter each.
-    4. The rest get a 2-letter or 4-letter chunk, drawn at random, about half of
-       each as far as the 676 two-letter chunks go. Every trigram gets a
-       different chunk, and no chunk spells an affix or the conlang's own words.
+The lexicon
+    lexicon.tsv pairs each word in the 1000/500/250 story lemma lists with a
+    made-up word, one-to-one. build_lexicon.py makes it (see that file for how
+    the words are made); run it again only to change the vocabulary.
 
-Translation (a fresh seed per word, from WORD_SEED and the word itself)
-    shorten -> split into trigrams -> swap each for its chunk -> shuffle -> join
-So a word always gets the same translation, whatever was translated before it.
-    "wolf" -> "tyhleqmh", "village" -> "villa" -> "umlzrj"
+Translation
+    The word's lemma is looked up, so every form of a word gets the same conlang
+    word and the pipeline's affixes carry the grammar: "went" -> "go" -> "rar".
+    Ordinals are the exception: "taka-two" translates the number "two", not the
+    lemma "second".
 
 Input and output
 ----------------
     translate_words(records: list[TokenRecord]) -> list[TokenRecord]
 
-Input:  TokenRecords after apply_morphology(). Fields read: surface, pos.
+Input:  TokenRecords after apply_morphology(). Fields read: surface, lemma, pos.
 Output: a NEW list of copied TokenRecords; only ``surface`` changes. The base word
         inside each surface is translated and its affixes stay:
-        "xea-star-mo-qo" -> "xea-cdr-mo-qo". Left as they are: names (PROPN),
-        punctuation, words with non-letters ("n't", numbers), and the conlang's
-        own words ("it", "xea-it", "soos", "who-do", "what-do").
-
-Known effects
--------------
-Different words can share a translation: the cut merges words that differ only
-in their last two letters ("return" / "returned"), and chunks of different
-lengths can join into the same letters ("come" and "had" are both "yt").
+        "xea-hill-mi-ph" -> "xea-kel-mi-ph". Left as they are: names (PROPN),
+        punctuation, the conlang's own words ("it", "xea-it", "soos", "who-do",
+        "what-do"), and any word whose lemma isn't in the lexicon.
 """
 
 
-WORD_SEED = 0
-WORD_SETUP_FILES = ("Sample_Passages.txt", "sentences.txt", "lemma_list.txt")
-TRIGRAM_PAD = " "
-LONG_WORD, LONG_WORD_CUT = 7, 2  # words this long or longer lose their last 2 letters
+LEXICON_FILE = "lexicon.tsv"
 
 # The morphology's affixes, without their hyphens.
 _AFFIX_PREFIXES = {p.strip("-") for p in [PLURAL_PREFIX, ORDINAL_PREFIX, APPLICATIVE_PREFIX,
                                           *POSSESSIVE_PREFIXES.values(), *ADJECTIVE_PREFIXES.values()]}
 _AFFIX_SUFFIXES = {s.strip("-") for s in [INDEFINITE_SUFFIX, CAUSATIVE_SUFFIX,
                                           *DEFINITE_SUFFIXES.values(), *CASE_ENDINGS.values()]}
-# No chunk may spell one of these, so a short translated word can't pass for an
-# affix or one of the conlang's own words.
-_RESERVED_CHUNKS = _AFFIX_PREFIXES | _AFFIX_SUFFIXES | {PRONOUN, QUESTION_PARTICLE}
 
 
-# --------------------------------------------------------------------------
-# Setup (internal)
-# --------------------------------------------------------------------------
-
-def _shorten(word):
-    """Words of LONG_WORD letters or more lose their last LONG_WORD_CUT letters."""
-    return word[:-LONG_WORD_CUT] if len(word) >= LONG_WORD else word
-
-
-def _trigrams(word):
-    """Split a word into trigrams, padding the last one with spaces."""
-    word = word + TRIGRAM_PAD * (-len(word) % 3)
-    return [word[i:i + 3] for i in range(0, len(word), 3)]
+@cache
+def load_lexicon():
+    """The lexicon as {english lemma: conlang word}, read once from LEXICON_FILE."""
+    path = Path(__file__).resolve().parent / LEXICON_FILE
+    if not path.exists():
+        raise FileNotFoundError(f"{LEXICON_FILE} is missing: run python build_lexicon.py")
+    rows = path.read_text(encoding="utf-8").splitlines()[1:]  # skip the header
+    return dict(row.split("\t") for row in rows if row)
 
 
-def _setup_words():
-    """Every word in the setup files, lowercase and letters only, shortened."""
-    here = Path(__file__).resolve().parent
-    words = set()
-    for name in WORD_SETUP_FILES:
-        words.update(_shorten(w) for w in re.findall(r"[a-z]+", (here / name).read_text(encoding="utf-8").lower()))
-    return sorted(words)
-
-
-def _all_chunks(length):
-    """Every chunk of the given length that doesn't spell a reserved word."""
-    chunks = ("".join(letters) for letters in product(string.ascii_lowercase, repeat=length))
-    return [c for c in chunks if c not in _RESERVED_CHUNKS]
-
-
-def _build_trigram_mapping(seed=WORD_SEED):
-    """Map every trigram in the setup words to its chunk, one-to-one."""
-    rng = random.Random(seed)
-    popularity = Counter(t for word in _setup_words() for t in set(_trigrams(word)))
-    # Most common first; ties go alphabetically, so the order is the same every run.
-    ranked = sorted(popularity, key=lambda t: (-popularity[t], t))
-
-    # One letter each for the most common trigrams, as many as there are letters.
-    letters = _all_chunks(1)
-    rng.shuffle(letters)
-    common, rest = ranked[:len(letters)], ranked[len(letters):]
-
-    # About half 2-letter and half 4-letter, as far as the 2-letter chunks go.
-    twos = _all_chunks(2)
-    n_two = min(len(rest) // 2, len(twos))
-    chunks = rng.sample(twos, n_two) + rng.sample(_all_chunks(4), len(rest) - n_two)
-    rng.shuffle(chunks)
-
-    mapping = dict(zip(common, letters))
-    mapping.update(zip(rest, chunks))
-    return mapping
-
-
-TRIGRAM_MAPPING = _build_trigram_mapping()
-_USED_CHUNKS = set(TRIGRAM_MAPPING.values())
-
-
-def _chunk_for(trigram):
-    """The trigram's chunk. A trigram the setup never saw gets a 4-letter chunk worked
-    out from the trigram itself, so it is the same every time. It never reuses a setup
-    chunk, but two unseen trigrams could share one."""
-    if trigram in TRIGRAM_MAPPING:
-        return TRIGRAM_MAPPING[trigram]
-    rng = random.Random(f"{WORD_SEED}:unseen:{trigram}")
-    while True:
-        chunk = "".join(rng.choice(string.ascii_lowercase) for _ in range(4))
-        if chunk not in _USED_CHUNKS and chunk not in _RESERVED_CHUNKS:
-            return chunk
-
-
-# --------------------------------------------------------------------------
-# Translation
-# --------------------------------------------------------------------------
-
-def translate_word(word):
-    """Translate one English word: shorten -> trigrams -> chunks -> shuffle -> join.
-
-    Example
-        "wolf" -> "tyhleqmh"
-    """
-    word = _shorten(word.lower())
-    chunks = [_chunk_for(t) for t in _trigrams(word)]
-    random.Random(f"{WORD_SEED}:word:{word}").shuffle(chunks)  # fresh seed, from the word
-    return "".join(chunks)
+def translate_word(lemma):
+    """The conlang word for an English lemma, or None if it isn't in the lexicon."""
+    return load_lexicon().get(lemma.lower())
 
 
 def _translate_surface(rec):
@@ -1857,9 +1768,14 @@ def _translate_surface(rec):
     if base in ([PRONOUN], [QUESTION_PARTICLE]) or (
             INDEFINITE_SUFFIX.strip("-") in pieces[end:] and base in (["who"], ["what"])):
         return rec.surface
-    if not all(p.isalpha() for p in base):
-        return rec.surface  # numbers, "n't" and the like stay as they are
-    return "-".join(pieces[:start] + [translate_word(p) for p in base] + pieces[end:])
+    # Look up the lemma ("went" -> "go"), except for an ordinal's number ("taka-two").
+    is_ordinal = ORDINAL_PREFIX.strip("-") in (p.lower() for p in pieces[:start])
+    if len(base) == 1 and not is_ordinal:
+        base = [rec.lemma.lower()]
+    words = [translate_word(p) for p in base]
+    if None in words:
+        return rec.surface  # not in the lexicon: stays English
+    return "-".join(pieces[:start] + words + pieces[end:])
 
 
 def translate_words(records):
@@ -1869,7 +1785,8 @@ def translate_words(records):
     Output: new list[TokenRecord] with conlang words; only surface changes.
 
     Example
-        "Sun-mo sky-mi-zh oa-high is." -> "Lz-mo qfpc-mi-zh oa-fok ru."
+        "Soos man-mo oa-old mountain-mi-qo see can?"
+            -> "Soos yos-mo oa-lon tel-mi-qo laro rapo?"
     """
     out = [_copy(r) for r in records]
     for rec in out:
@@ -1895,7 +1812,7 @@ def sentence_transform(sentence):
     records = mark_applicative(records)
     # 5. morphology: spells words, affixes and the markers above (reads English words)
     records = apply_morphology(records)
-    # 6. word translation: English base words -> conlang words (affixes stay)
+    # 6. word translation: English lemmas -> conlang words from lexicon.tsv (affixes stay)
     records = translate_words(records)
     # 7. the conlang is written without dashes: "sky-mi-zh" -> "skymizh"
     return render_sentence(records).replace("-", "")

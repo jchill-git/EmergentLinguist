@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 0,
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1207,
+    "completion_tokens": 787,
+    "total_tokens": 1994,
+    "cost": 0.00022248,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00022248,
+      "upstream_inference_prompt_cost": 9.656e-05,
+      "upstream_inference_completions_cost": 0.00012592
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00022248,
+  "seconds": 26.4,
+  "date": "2026-11-27 14:00:15",
+  "reply": "## Translations:\n\n1.  Alol tikfo bafomico ialen.\n2.  Soos ver itxeakelmi kesar?\n3.  Anna avonoqo lalna remal.\n4.  Alol itph wiknamoph ver kek.\n5.  Yosmo foyemqo fus.\n6.  Alol lukzh oadek tismo winhak rurdi iafel rigumizh.\n7.  Demmico semmico xeakelmico iafel.\n8.  Bemen yal foyemqo iafel bul, oalulos ren.\n9.  Xeakelmi iamis tik, kal datmiqo iafel tik sor xeakelmi.\n10. Adosikco lulqo ril, kal it lalna ren.\n11. Lalna dokmoco, wiknamoph virmi pes.\n12. It ril oamis, ril.\n13. Fak oalulos yal, kal it qo demmico.\n14. Yosmo laro zatafa vif rurdi.\n15. Birmizh dokqo xeakelmi tik, sor wiknamoph vir.\n\n## Rules of the Invented Language (Based on the Provided Text):\n\nHere's a breakdown of the rules I've discerned. Please note this is all based on limited data and may contain inaccuracies:\n\n*   **Word Order:** Generally Subject-Object-Verb (SOV), but is flexible. Adjectives typically *follow* the nouns they modify.\n*   **Gender/Case:** The language appears to have grammatical markers (-zh, -qo, -ico) that might indicate grammatical roles or gender (difficult to fully confirm without more data).\n*   **Articles:** It is unclear if there are definite or indefinite articles.\n*   **Verb Conjugation:**  Verb forms seem to change for tense, mood, and potentially person, but again, difficult to derive complete rules.  \"It\" is often used before verbs, possibly an auxiliary word or tense marker.\n*   **Pronouns:**  *Anna* and names are generally kept as is. *It* is a common pronoun, and likely corresponds to \"she\", \"he\", \"it\" or \"that\".\n*   **Possession:** Possession is shown by adding the possessor after the possessed item, connected by either a direct link or a \"co\". (e.g. *adosikco lalna ren* - brother's letter)\n*   **Prepositions:** Prepositions seem to come *after* the noun they relate to, like postpositions. (e.g. *iafel rigumizh* - by the river)\n*   **Questions:** Questions are formed using \"Soos\" at the beginning of the sentence.\n*   **Negation:** \"Kas\" is used for negation (\"not\"). It typically appears after the verb or the element being negated.\n*   **Common Particles/Markers:**\n    *   \"Tik\" \u2013 Likely a common particle marking a statement or fact, or used for emphasis, can function like \"is\".\n    *   \"Ril\" \u2013 Often used at the end of a sentence \u2013 possibly used a statement of fact or confirmation.\n    * \"Itph\" -  Can connect a noun to an action/verb, possibly meaning \"to\" or \"for\".\n* **Numbers:** \"Lalna\" is one, \"Birmizh\" is four, \"Migis\" is three, \"Birmico\" is six, and \"Dokmoco\" is two.\n\n\n\nThis is an initial analysis. More text would be needed to refine these rules and gain a more comprehensive understanding of the language.",
+  "response": {
+    "id": "gen-1795813189-WcTYJeCldllthv3vx9nW",
+    "object": "chat.completion",
+    "created": 1795813189,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## Translations:\n\n1.  Alol tikfo bafomico ialen.\n2.  Soos ver itxeakelmi kesar?\n3.  Anna avonoqo lalna remal.\n4.  Alol itph wiknamoph ver kek.\n5.  Yosmo foyemqo fus.\n6.  Alol lukzh oadek tismo winhak rurdi iafel rigumizh.\n7.  Demmico semmico xeakelmico iafel.\n8.  Bemen yal foyemqo iafel bul, oalulos ren.\n9.  Xeakelmi iamis tik, kal datmiqo iafel tik sor xeakelmi.\n10. Adosikco lulqo ril, kal it lalna ren.\n11. Lalna dokmoco, wiknamoph virmi pes.\n12. It ril oamis, ril.\n13. Fak oalulos yal, kal it qo demmico.\n14. Yosmo laro zatafa vif rurdi.\n15. Birmizh dokqo xeakelmi tik, sor wiknamoph vir.\n\n## Rules of the Invented Language (Based on the Provided Text):\n\nHere's a breakdown of the rules I've discerned. Please note this is all based on limited data and may contain inaccuracies:\n\n*   **Word Order:** Generally Subject-Object-Verb (SOV), but is flexible. Adjectives typically *follow* the nouns they modify.\n*   **Gender/Case:** The language appears to have grammatical markers (-zh, -qo, -ico) that might indicate grammatical roles or gender (difficult to fully confirm without more data).\n*   **Articles:** It is unclear if there are definite or indefinite articles.\n*   **Verb Conjugation:**  Verb forms seem to change for tense, mood, and potentially person, but again, difficult to derive complete rules.  \"It\" is often used before verbs, possibly an auxiliary word or tense marker.\n*   **Pronouns:**  *Anna* and names are generally kept as is. *It* is a common pronoun, and likely corresponds to \"she\", \"he\", \"it\" or \"that\".\n*   **Possession:** Possession is shown by adding the possessor after the possessed item, connected by either a direct link or a \"co\". (e.g. *adosikco lalna ren* - brother's letter)\n*   **Prepositions:** Prepositions seem to come *after* the noun they relate to, like postpositions. (e.g. *iafel rigumizh* - by the river)\n*   **Questions:** Questions are formed using \"Soos\" at the beginning of the sentence.\n*   **Negation:** \"Kas\" is used for negation (\"not\"). It typically appears after the verb or the element being negated.\n*   **Common Particles/Markers:**\n    *   \"Tik\" \u2013 Likely a common particle marking a statement or fact, or used for emphasis, can function like \"is\".\n    *   \"Ril\" \u2013 Often used at the end of a sentence \u2013 possibly used a statement of fact or confirmation.\n    * \"Itph\" -  Can connect a noun to an action/verb, possibly meaning \"to\" or \"for\".\n* **Numbers:** \"Lalna\" is one, \"Birmizh\" is four, \"Migis\" is three, \"Birmico\" is six, and \"Dokmoco\" is two.\n\n\n\nThis is an initial analysis. More text would be needed to refine these rules and gain a more comprehensive understanding of the language.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1207,
+      "completion_tokens": 787,
+      "total_tokens": 1994,
+      "cost": 0.00022248,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00022248,
+        "upstream_inference_prompt_cost": 9.656e-05,
+        "upstream_inference_completions_cost": 0.00012592
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

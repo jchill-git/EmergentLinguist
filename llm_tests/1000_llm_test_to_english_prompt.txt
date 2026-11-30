@@ -1,0 +1,417 @@
+We are working on a Rosetta Stone style translation problem.
+
+Below is a story told sentence by sentence. Each sentence in the invented language is followed directly by the same sentence in English. The invented language has its own vocabulary, word order and grammar, so words do not line up one-to-one with English.
+
+Study the parallel text, then translate the sentences at the end from the invented language into English. Each sentence stands on its own. Keep the numbering. After your translation, briefly list the rules of the language you worked out.
+
+=== Story, sentence by sentence ===
+
+Invented: Telmico Dwarfmo
+English: The Dwarf of the Mountain
+
+Invented: Sesen semmi ialon rohon, hitya Louise buka wakmozh oatakamigis tel iafes nis lukzh rurdi.
+English: In the third summer after the old king died, a girl named Louise lived in a village near a high mountain.
+
+Invented: Alol nowarla tik, sor avono ianen tik.
+English: Her father was a woodsman, and her mother was dead.
+
+Invented: Tismo lukmoqo aretmelqo sor agapiqo bhumos, kal it vus wak oadek kazo.
+English: The river gave the village its fish and its food, but that summer it grew small.
+
+Invented: Xearommo kar dok tismoph vir, sor tismo kar dok oagaka tik.
+English: Each morning the farmers came to the river, and each morning the river was lower.
+
+Invented: Retmelmo oanen tik, sor xeanasmi iarogano tik.
+English: The fish were dead, and the fields were red.
+
+Invented: Louise alolzh bul.
+English: Louise looked at her father.
+
+Invented: Soos " tismo rohon ritsa? "
+English: "Will the river die?"
+
+Invented: It ril.
+English: she said.
+
+Invented: " It vur ver yal kas, " ril.
+English: "I do not know," he said.
+
+Invented: " Tikpo vus toksiges telmizh rurdi ril.
+English: "Some say that a witch lives on the mountain.
+
+Invented: Xeadiren vus bek tismoqo dil ren ril.
+English: Others say that a dwarf has taken the river.
+
+Invented: Ris it kirqo lotse rapo kas. "
+English: One cannot trust a word of it."
+
+Invented: Xearommo vus bir innmoph vir, sor martikge yipok tik.
+English: That day the farmers came to the inn, and a vote was held.
+
+Invented: Xeakir iazombos har tik, sor rutwimo oabisa tik.
+English: Many words were spoken, and the inn was full.
+
+Invented: Mariazh iarareya, deniklum, xeawormiph har.
+English: At last Maria, a widow, spoke to the people.
+
+Invented: It lukmozh bemenmi ialon tik, sor xeait itqo lotse.
+English: She was the oldest woman in the village, and they trusted her.
+
+Invented: " It tismo telmiko vir, " ril, " sor telmi itqo mol dil rapo.
+English: "The river came from the mountain," she said, "and the mountain can take it back.
+
+Invented: Ris laltenmiph rar ritsa sor bekmogo har. "
+English: One will go to the top and speak with the dwarf."
+
+Invented: Gilwis whodo har.
+English: No one spoke.
+
+Invented: Xearommo xaxeatakzh bul.
+English: The farmers looked at their hands.
+
+Invented: Louise kek vur rar ritsa ril, ". "
+English: Then Louise said, "I will go."
+
+Invented: Alol fak vazik yal kas.
+English: Her father did not want this.
+
+Invented: " It rakga rar rapo kas, " ril.
+English: "A child cannot go," he said.
+
+Invented: " Datmi iafel tik, sor telmico laltenmi iamis tik. "
+English: "The road is long, and the top of the mountain is cold."
+
+Invented: " Louise vur vus ver, " ril.
+English: "I know that," said Louise.
+
+Invented: " Kal tismo lukmoco tirsekemo tik, sor vur ianalno, kas iageslan tik. "
+English: "But the river is the life of the village, and I am shy, not weak."
+
+Invented: Maria Louiseqo suta fas maweqo bhumos sor it nis tik.
+English: Maria gave Louise a cup of tea and was near her.
+
+Invented: Bekmo oalon tik, it ril, sor it yos oalulos tik, kal it oabawa tik kas.
+English: The dwarf was old, she said, and he was a good man, but he was not well.
+
+Invented: Lukmoco xeawormi semmiqo balhe ren, sor it vus it tasmiqo ialon, semmi rosbi tasmi vazik ril.
+English: The people of the village had forgotten the king, and she said that he wanted the old song, the song that the king liked.
+
+Invented: Maria itqo ver, sor it vus it Louiseph itqo palan rahele ril.
+English: Maria knew it, and she said that she would teach it to Louise.
+
+Invented: Maria migis xeabir vem zanaerg Louiseph tasmiqo kosi.
+English: For three days Maria made Louise learn the song.
+
+Invented: It tas ialon tik, sor axeakir kidoryako oalon tik.
+English: It was an old song, and its words were from an old language.
+
+Invented: Alol birmizh iatakalale, datmi vem avotenmirqo sor mebeyoqo mos.
+English: On the fourth day, her father gave her rice and honey for the road.
+
+Invented: Axeatak oalon tik, sor akam oagaka tik.
+English: His hands were old, and his voice was low.
+
+Invented: " It nuri vir, " ril.
+English: "Come home," he said.
+
+Invented: Vusnamle dokmoco pekfamizh iaseki tata.
+English: Louise left at the first light of the morning.
+
+Invented: Wakmo xeakelmiqo puros, sor tismo xeanasmizh fitbe mennalas iadek tik.
+English: The summer burned the hills, and the river was only a small line in the fields.
+
+Invented: Xeapiningo oalupo verit lukmo nis, velnin xeanasmi fas vir.
+English: Near the village, a butterfly with golden wings came out of the fields.
+
+Invented: It kek rimsi warek it kek mol it rimsi it fas kum, vir, kum.
+English: It flew ahead of her, then it came back, then it flew ahead again.
+
+Invented: Louise " it hafilit tik? " ril.
+English: "Is it a guide?" said Louise.
+
+Invented: Veritmo har yal kas, kal it tismo kut kum, sor it itqo tife.
+English: The butterfly did not speak, but it flew along the river, and she followed it.
+
+Invented: Datmi birmizh iatakareme, fissaph rar.
+English: On the second day, the road went into a forest.
+
+Invented: Fissamo oapilfor tik, sor gorosmi ialanhil tik.
+English: The forest was deep, and the air was cool.
+
+Invented: Louise tabo oafel vem kalte rar, sor it oageslan tik, kal it mol lesli yal kas.
+English: Louise went on for a long time, and she was weak, but she did not turn back.
+
+Invented: Datmi birmizh iatakamigis, xeakelmiph demmimle rar, sor xeakelmi mut lirle.
+English: On the third day, the road went up into the hills, and the hills became rock.
+
+Invented: Mubirsomi iamis sor iafes tik.
+English: The wind was cold and high.
+
+Invented: Taklu datmizh tutzor.
+English: A tiger lay on the road.
+
+Invented: Taklumo itzh bul, sor axeayisso oadugara sor oalupo tik.
+English: The tiger looked at her, and its eyes were large and golden.
+
+Invented: It oanalno tik, kal it abonlaqo fus sor taklumoqo tasmico xeakirmiqo iaseki mos.
+English: She was shy, but she opened her mouth and gave the tiger the first words of the song.
+
+Invented: Taklumo rire axeayissoqo lesli, sor it kek xeamutmiph fibalu rar.
+English: The tiger turned its eyes away, and then it went off into the rocks.
+
+Invented: Veritmo mol atakph vir, sor it kalte rar.
+English: The butterfly came back to her hand, and she went on.
+
+Invented: It birmizh iatakalale, laltenmiqo lirot.
+English: On the fourth day, she reached the top.
+
+Invented: Gemla oalon telmico ronlagarmizh tik, sor tismoco, oapilfor sor oafes kammo itko vir.
+English: An old mine was in the side of the mountain, and from it came the voice of the river, deep and high.
+
+Invented: Louise saku rar.
+English: Louise went in.
+
+Invented: Bek gemlamoco zasosolmizh, peditico yuwizh tik.
+English: In the middle of the mine, a dwarf was on a chair of iron.
+
+Invented: Mut iaweto it mirde tik, sor tismo mutmi dinva tekto.
+English: A great rock was before him, and behind the rock the river moved.
+
+Invented: Bekmo itzh bul.
+English: The dwarf looked at her.
+
+Invented: It oadek tik, sor atul dolamfik oalon rosbi tik.
+English: He was small, and his face was like old marble.
+
+Invented: " It fak hitya vesbelik tik? " ril.
+English: "Who is this girl?" he said.
+
+Invented: Soos " it tismo vem vir? "
+English: "Does she come for the river?"
+
+Invented: " It vur tismo nis lukmoko Louise, tik, " ril.
+English: "I am Louise, from the village near the river," she said.
+
+Invented: " Xearommo oageslan tik, sor retmelmo oanen tik.
+English: "The farmers are weak, and the fish are dead.
+
+Invented: Soos tismo fak gemlazh yipok tik? "
+English: Is the river held in this mine?"
+
+Invented: " Bekmo It tik, " ril.
+English: "It is," said the dwarf.
+
+Invented: " Vur semmico nuna tik.
+English: "I was the king's friend.
+
+Invented: Liyimoco xeawormi xearigu iazombos vem, tismo winhak kisluqo tusbon, sor semmi tismoph vir.
+English: For many years, the people of the valley played music by the river, and the king came to the river.
+
+Invented: Semmi kek rohon, sor kislumi nihi.
+English: Then the king died, and the music stopped.
+
+Invented: Xeawormi puvil itqo balhe ren.
+English: Now the people have forgotten him.
+
+Invented: Konikbol xeatak fak mutqo zana, sor it viwa tik ritsa konumsen tasmi mos tik. "
+English: This rock was made by these hands, and it will be there until the song is given."
+
+Invented: Louise kolipi kunki har yal kas.
+English: Louise did not speak at once.
+
+Invented: Axeatak oamis tik, sor akam oadek tik.
+English: Her hands were cold, and her voice was small.
+
+Invented: It kek bekmoco tulzh bul, sor it oanalno tik kas.
+English: Then she looked at the dwarf's face, and she was not shy.
+
+Invented: It abonlaqo fus sor tasmiqo ialon akamqo bhumos.
+English: She opened her mouth and gave the old song her voice.
+
+Invented: Xeakirmi gemlamoph pekfa rosbi rar.
+English: The words went into the mine like a light.
+
+Invented: Bekmo tekto yal kas.
+English: The dwarf did not move.
+
+Invented: Axeayisso oabisa tik, sor it atulph atakqo dil.
+English: His eyes were full, and he took his hand to his face.
+
+Invented: Gatal tasmi barda tik, it vus tasmi tik ril, ".
+English: When the song was finished, he said, "That is the song.
+
+Invented: Vus semmi rosbi rismo tik. "
+English: That is the one that the king liked."
+
+Invented: It tabo oafel vem har yal kas.
+English: For a long time he did not speak.
+
+Invented: It kek girke sor atakqo tesim.
+English: Then he rose and raised his hand.
+
+Invented: Mutmi yeski.
+English: The rock fell.
+
+Invented: Tismo velnin gemlamo fas sor kut telmi, iafes sor iamis sor iapilfor kolpa.
+English: The river ran out of the mine and along the mountain, high and cold and deep.
+
+Invented: Louise tismozh bul, sor bekmo itzh itgo bul, sor veritmo it retu kum.
+English: Louise looked at the river, and the dwarf looked at it with her, and the butterfly flew over it.
+
+Invented: " Bekmo nuri rar, " ril.
+English: "Go home," said the dwarf.
+
+Invented: " Xearakgamoph tasmiqo bhupalan.
+English: "Teach the song to the children.
+
+Invented: Zanaerg, sor vur gilwis oananakta itqo dil ritsa xeaitph tismo winhak kar wak itqo tusbon. "
+English: Make them play it by the river each summer, and I will take it no more."
+
+Invented: Louise tismo kut lukmoph rar, sor it nuri vir datmico birmizh iatakalale.
+English: Louise went along the river to the village, and on the fourth day of the road she came home.
+
+Invented: Xeawormi tismozh tik, sor it oafes tik.
+English: The people were at the river, and it was high.
+
+Invented: Alol xeaitgo tik.
+English: Her father was with them.
+
+Invented: It kirqo ril yal kas, kal it axeatakqo fus, sor it itph kolpa.
+English: He did not say a word, but he opened his hands, and she ran to him.
+
+Invented: Xeanasmi vus wak, kazo, sor retmelmo mol vir.
+English: That summer, the fields grew, and the fish came back.
+
+Invented: Maria lukmoco xearakgamoph tasmiqo bhupalan, sor Louise tismo winhak itqo tusbon.
+English: Maria taught the song to the children of the village, and Louise played it by the river.
+
+Invented: It tife xearigumizh, liyimoco tasmi lirle.
+English: In the years that followed, it became the song of the valley.
+
+Invented: Xeawormi kar rigu, wakco birmizh iaseki, tismoph vir sor semmi vem sor vem bekmo kislumiqo ialon tusbon.
+English: Each year, on the first day of summer, the people came to the river and played the old music for the king and for the dwarf.
+
+Invented: Sor tismo nihi yal kas.
+English: And the river did not stop.
+
+=== Sentences to translate into English ===
+
+1. Tismo oamis dokmozh tik.
+
+2. Maria xearakgamoph tasmiqo palan.
+
+3. Soos tismo oapilfor tik?
+
+4. Nowarlami zanaerg avonoqo yuwi.
+
+5. Louise bekmoqo tasqo bhutusbon.
+
+6. Semmi zanaerg xeawormiph kidoryamoqo kosi.
+
+7. Rommo yuwimiqo puros.
+
+8. Lukmozh rurdi hityami ianalno tik.
+
+9. Vur ver yosmo semmico nuna tik.
+
+10. Vusnamle hitya ialulos tik.
+
+11. Bekmo telmizh rurdi.
+
+12. It rakgamo oatakamigis tik.
+
+13. Wakmo oaseki oafel tik.
+
+14. Birmi iatakareme ialanhil tik.
+
+15. Dokmo oatakalale oamis tik.
+
+16. Fak verit oalupo tik.
+
+17. Vus semmico tasmi tik.
+
+18. Ris deniklummoqo oalon lotse rapo.
+
+19. Ris nunaqo ialulos balhe yal kas.
+
+20. It itqo votenmir fas maweqo bhumos.
+
+21. Xeait innmoph rar.
+
+22. It tismo nis luk oadek tik.
+
+23. Taklumo mutmi dinva tutzor.
+
+24. Xearommo tismoko retmelmoqo dil.
+
+25. Mubirsomi iafes xeakelmi retu tik.
+
+26. Avonoco kam oagaka tik.
+
+27. Deniklummoco xeatak oalon tik.
+
+28. Bekmoco yuwi pediti fas zana tik.
+
+29. Taklumoco xeayissomo oalupo tik.
+
+30. Liyimoco xeawormi kisluqo vazik.
+
+31. Veritmo datmi kut kum.
+
+32. Hityami nuri fissamoko vir.
+
+33. Konikbol xeakel iadugara tik.
+
+34. Deniklummo rakga mebeyomiqo mos.
+
+35. Soos taklumo retmelmoqo vazik?
+
+36. Soos nowarlami laltenmiqo lirot rapo?
+
+37. Rakgamo votenmirmoqo puros.
+
+38. Tasmiqo palan bemenmi ialon tik.
+
+39. Hityami kosi tasmi ialulos tik.
+
+40. Yos dokmo konumsen tismoqo tife.
+
+41. Xearommo itqo lotse.
+
+42. Kar rom nasqo ren.
+
+43. Gemlamo oapilfor tik, sor itzh gorosmi iamis tik.
+
+44. Taklumoco bonla oadugara tik.
+
+45. Bekmo warek har yal kas.
+
+46. Xeait votenmir nurimiqo dil.
+
+47. It pekfami iaseki mirde lukmoqo tata ritsa.
+
+48. Rakgamo atakqo tesim.
+
+49. Xeawor iazombos liyimozh rurdi.
+
+50. Yosmo oalon wakmozh rohon.
+
+51. Tismoco kammo oafes tik.
+
+52. Xeawormi kislumiqo ialon balhe, kal bekmo yal kas.
+
+53. Dolamfik yuwimi fissamoco zasosolmizh tik.
+
+54. Louiseco lol nowarla tik.
+
+55. It xeawormico yos tik.
+
+56. Mawemo oabisa suta fas tik.
+
+57. Toksigesmo takluph yosmoqo lesli.
+
+58. Xeawormi semmico tasqo tusbon.
+
+59. Soos fak lukmoph datmi tik?
+
+60. Mubirsomi mut yeskimiqo zana.

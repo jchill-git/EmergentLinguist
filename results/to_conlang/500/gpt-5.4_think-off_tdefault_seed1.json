@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "openai/gpt-5.4",
+  "temperature": "default",
+  "seed": 1,
+  "thinking": "off",
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "openai/gpt-5.4",
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 1.5,
+        "completion": 9
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2075,
+    "completion_tokens": 782,
+    "total_tokens": 2857,
+    "cost": 0.00629875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00629875,
+      "upstream_inference_prompt_cost": 0.00043375,
+      "upstream_inference_completions_cost": 0.005865
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00629875,
+  "seconds": 11.3,
+  "date": "2026-11-29 20:20:31",
+  "reply": "1. Hitya alolqo maweqo bhumos.  \n2. It itqo lalnaqo bhunanruk.  \n3. Sesmi ialonmo bhumofus.  \n4. Rakga tilladokqo laro tik?  \n5. Tismo iafel tik?  \n6. Melismi rukmiqo kumerg.  \n7. Yos atakqo tesim.  \n8. It lalnaqo puros.  \n9. Ialon foyemo nis lirle bemen iadek mol.  \n10. Xeanasmizh liyimoph retmelmizh xeaworqo mol.  \n11. It vur demmi tik.  \n12. Vus yos oalulos yal kas.  \n13. Tikpo xeaworqo tife laro roske kas.  \n14. Ris lirotko xeakelmoph iatakavola laro roske tik.  \n15. It birmico iatakareme, tismo kut rar.  \n16. Xeait birmizh iatakamigis, lirotph vir.  \n17. Hitya iatakalale oadilos tik.  \n18. It melismico redamo tik.  \n19. Rukmi axeapinin oagiyar tik.  \n20. It dokmozh xeaitqo maweqo bhumos.  \n21. Nunami vur kopakmizh lirle.  \n22. Tilladok sor taklugo rutwizh tik.  \n23. Femleta it puvil tik.  \n24. Rakga lulgo ses iadek mol.  \n25. Akam oanalno tik, kal it xeaworqoph har.  \n26. Monlatmo vir, lelri ialon iageslan kazo.  \n27. Monlatmo sesen, xeaworqo kumqo tata sor nur rar.  \n28. Hitya lulmi mol demmiqo fus.  \n29. Xearigumi rukmi xeakelmi retu kum.  \n30. Hitya alolgo yipok tik.  \n\nRules worked out:\n- Basic clause order is generally Subject\u2013Object\u2013Verb; adjectives usually follow nouns.\n- **tik** marks \u201cis/was\u201d; **yal kas** negates verbs/adjectives.\n- **sor** = and, **kal** = but, **saku** = so, **kek** = then.\n- **vir** = come, **rar** = go, **tata** = leave, **lirot** = reach/arrive.\n- **bhumos** = give; recipient takes **-qo**, thing given often also takes **-qo**.\n- **laro** = see/look at; **har** = speak; **bhunanruk** = write.\n- **fus** = open; **lesli** = turn; **tesim** = raise; **puros** = burn.\n- **mol** = have/there is with subject; possession is also shown with **-co** (\u201cof, \u2019s\u201d): **melismico demph** = wizard\u2019s house.\n- Location markers: **-zh** often \u201cin/on/at\u201d; **-ph** often goal \u201cto/toward\u201d; **kut** = along; **retu** = over.\n- Time words often come first or with endings: **dokmozh** morning, **birmi-** day forms, **xearigumi** year, etc.\n- Relative clauses follow the noun: **ialon foyemo nis lirle** = woman who lives near the church.\n- Questions keep statement order and use **tik?** at the end.\n- Causative-like forms appear in verbs such as **kumerg** = make fly.",
+  "response": {
+    "id": "gen-1796008820-SaMhvGlGUtjBQ8Cukv9h",
+    "object": "chat.completion",
+    "created": 1796008820,
+    "model": "openai/gpt-5.4",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Hitya alolqo maweqo bhumos.  \n2. It itqo lalnaqo bhunanruk.  \n3. Sesmi ialonmo bhumofus.  \n4. Rakga tilladokqo laro tik?  \n5. Tismo iafel tik?  \n6. Melismi rukmiqo kumerg.  \n7. Yos atakqo tesim.  \n8. It lalnaqo puros.  \n9. Ialon foyemo nis lirle bemen iadek mol.  \n10. Xeanasmizh liyimoph retmelmizh xeaworqo mol.  \n11. It vur demmi tik.  \n12. Vus yos oalulos yal kas.  \n13. Tikpo xeaworqo tife laro roske kas.  \n14. Ris lirotko xeakelmoph iatakavola laro roske tik.  \n15. It birmico iatakareme, tismo kut rar.  \n16. Xeait birmizh iatakamigis, lirotph vir.  \n17. Hitya iatakalale oadilos tik.  \n18. It melismico redamo tik.  \n19. Rukmi axeapinin oagiyar tik.  \n20. It dokmozh xeaitqo maweqo bhumos.  \n21. Nunami vur kopakmizh lirle.  \n22. Tilladok sor taklugo rutwizh tik.  \n23. Femleta it puvil tik.  \n24. Rakga lulgo ses iadek mol.  \n25. Akam oanalno tik, kal it xeaworqoph har.  \n26. Monlatmo vir, lelri ialon iageslan kazo.  \n27. Monlatmo sesen, xeaworqo kumqo tata sor nur rar.  \n28. Hitya lulmi mol demmiqo fus.  \n29. Xearigumi rukmi xeakelmi retu kum.  \n30. Hitya alolgo yipok tik.  \n\nRules worked out:\n- Basic clause order is generally Subject\u2013Object\u2013Verb; adjectives usually follow nouns.\n- **tik** marks \u201cis/was\u201d; **yal kas** negates verbs/adjectives.\n- **sor** = and, **kal** = but, **saku** = so, **kek** = then.\n- **vir** = come, **rar** = go, **tata** = leave, **lirot** = reach/arrive.\n- **bhumos** = give; recipient takes **-qo**, thing given often also takes **-qo**.\n- **laro** = see/look at; **har** = speak; **bhunanruk** = write.\n- **fus** = open; **lesli** = turn; **tesim** = raise; **puros** = burn.\n- **mol** = have/there is with subject; possession is also shown with **-co** (\u201cof, \u2019s\u201d): **melismico demph** = wizard\u2019s house.\n- Location markers: **-zh** often \u201cin/on/at\u201d; **-ph** often goal \u201cto/toward\u201d; **kut** = along; **retu** = over.\n- Time words often come first or with endings: **dokmozh** morning, **birmi-** day forms, **xearigumi** year, etc.\n- Relative clauses follow the noun: **ialon foyemo nis lirle** = woman who lives near the church.\n- Questions keep statement order and use **tik?** at the end.\n- Causative-like forms appear in verbs such as **kumerg** = make fly.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2075,
+      "completion_tokens": 782,
+      "total_tokens": 2857,
+      "cost": 0.00629875,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00629875,
+        "upstream_inference_prompt_cost": 0.00043375,
+        "upstream_inference_completions_cost": 0.005865
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

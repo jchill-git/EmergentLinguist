@@ -1,0 +1,100 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "qwen/qwen3.5-397b-a17b",
+  "temperature": 1,
+  "seed": 0,
+  "thinking": "off",
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "qwen/qwen3.5-397b-a17b",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "alibaba"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "enabled": false
+    }
+  },
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1293,
+    "completion_tokens": 1429,
+    "total_tokens": 2722,
+    "cost": 0.00384813,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00384813,
+      "upstream_inference_prompt_cost": 0.00050427,
+      "upstream_inference_completions_cost": 0.00334386
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00384813,
+  "seconds": 24.1,
+  "date": "2026-11-29 16:35:23",
+  "reply": "### Translations\n\n1. Her father gave (something) to the king.\n2. Can the man find that road in winter?\n3. He saw his friend's letter.\n4. The mother spoke a word and went to the town.\n5. The man found a house.\n6. Her father lived in a small village by the river.\n7. Someone said that the hill was cold.\n8. A letter was found near the river by a young woman who was good.\n9. The hills were cold in the first year, and the roads were long.\n10. Her brother had a key, but her friend did not have one.\n11. They arrived at the village, having come from the town at second light.\n12. He said that he was very weak.\n13. This day was good, but that woman was not (here/present).\n14. One person wanted to see the road in winter.\n15. The morning was good, and they came to the town at second light.\n\n***\n\n### Linguistic Rules Deduced\n\n**1. Word Order & Sentence Structure**\n*   **Basic Order:** Subject - Verb - Object (SVO).\n    *   *Example:* \"Alol rom tik\" (Her father was a farmer).\n*   **Adjectives:** Generally follow the noun they modify.\n    *   *Example:* \"bemen iabuginrer\" (first year), \"fafomico iafel\" (young woman).\n*   **Prepositions:** Appear before the noun phrase.\n    *   *Example:* \"lukzh oadek\" (by the river), \"nis kesar\" (near the church).\n\n**2. Noun Morphology (Suffixes indicate function/state)**\n*   **-mo / -mizh:** Marks the subject or agent of an active verb.\n    *   *Rom* (father) \u2192 *Rommo* (Her father/The father [subject]).\n    *   *Yos* (man) \u2192 *Yosmo* (The man [subject]).\n    *   *-mizh* seems to be used specifically for past tense subjects or perfective aspect subjects (e.g., *datmizh* \"road [that was traveled/was]\", *birmizh* \"found [subject]\").\n*   **-qo:** Marks the object of a verb or possession.\n    *   *Lalnar* (friend) \u2192 *lalnaqo* (friend [object]).\n    *   *Bhuma* (letter) \u2192 *bhunanruk* (her brother's letter - note the combination with pronoun).\n*   **-ko:** Plural marker or collective group.\n    *   *Semmi* (some/someone) \u2192 *Semmico* (Some people/Others).\n    *   *Adosikco* (brothers/her brothers).\n\n**3. Verb Morphology (Suffixes indicate tense/aspect)**\n*   **-qo:** Past tense or completed action (often correlates with object markers, creating ambiguity resolved by context).\n    *   *demmiqo* (gave), *avonoqo* (looked/saw), *birmico* (came/arrived - wait, *birmico* vs *birmizh*).\n    *   Correction: It appears **-qo** is often the past participle or past tense suffix attached to the verb stem.\n    *   *nidurimoqo* (wanted), *xeakelmi* (were cold - adjective acting as verb?).\n*   **-zho / -zh:** Passive voice or state of being found/existing.\n    *   *foyemoqo* (was found), *bhumos* (to her - wait, *bhumos* is likely dative).\n    *   Let's re-evaluate based on \"Adosik itqo nanruk\" (It was written by her brother). *itqo* = was written.\n    *   *rizh* / *mizh*: Seems to indicate a specific past narrative form or perfective.\n*   **-po:** Question marker (Yes/No questions).\n    *   *rapo?* (Can/Is it possible?).\n    *   Sentence starts with the question word or implies it, but *rapo* appears at the end of the question sentence.\n\n**4. Pronouns & Possession**\n*   **Prefixes/Suffixes for Possession:**\n    *   *Alol* = Her (possessive adjective before noun).\n    *   *-nruk* = His/Her (possessive suffix on the possessed noun, specifically for family/close relations?).\n        *   *nanruk* = her brother's (or by her brother).\n        *   *bhunanruk* = her brother's letter.\n*   **Independent Pronouns:**\n    *   *It* = He/She/It (Context dependent, often refers to the last mentioned subject).\n    *   *Vus* = That/Those.\n    *   *Fak* = This.\n\n**5. Specific Vocabulary Identified**\n*   *Rom* = Father; *Alol* = Her.\n*   *Yos* = Man; *Fafomico* = Young woman.\n*   *Kesar* = King; *Wiknamoph/namozh* = Town.\n*   *Datmi* = Road; *Kelmi* = Hill/Mountain.\n*   *Iamis* = Cold; *Oamis* = Weak/Sick (or \"had a cold\").\n*   *Dem-* = Give; *Bhir-* = Find/Come to; *Avon-* = Look/See.\n*   *Lul* = Key; *Ren* = Have/Possess (or \"one\" as in a key).\n*   *Telmiko* = Winter; *Oadek* = River; *Rurdi* = Village.\n*   *Tata* = Second light (time of day); *Pe kfamizh* = Left/departed.\n\n**6. Conjunctions**\n*   *Sor* = And.\n*   *Kal* = But.\n*   *Ril* = Said / Quotation marker (often appears after the quote or statement).\n\n**7. Negation**\n*   *Kas* = Not / No.\n    *   *kas* at the end of a sentence negates the verb.\n    *   *tik kas* = was not / is not.",
+  "response": {
+    "id": "gen-1795995299-2Eg8zqs6ZVABgN5cTFyH",
+    "object": "chat.completion",
+    "created": 1795995299,
+    "model": "qwen/qwen3.5-397b-a17b",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "### Translations\n\n1. Her father gave (something) to the king.\n2. Can the man find that road in winter?\n3. He saw his friend's letter.\n4. The mother spoke a word and went to the town.\n5. The man found a house.\n6. Her father lived in a small village by the river.\n7. Someone said that the hill was cold.\n8. A letter was found near the river by a young woman who was good.\n9. The hills were cold in the first year, and the roads were long.\n10. Her brother had a key, but her friend did not have one.\n11. They arrived at the village, having come from the town at second light.\n12. He said that he was very weak.\n13. This day was good, but that woman was not (here/present).\n14. One person wanted to see the road in winter.\n15. The morning was good, and they came to the town at second light.\n\n***\n\n### Linguistic Rules Deduced\n\n**1. Word Order & Sentence Structure**\n*   **Basic Order:** Subject - Verb - Object (SVO).\n    *   *Example:* \"Alol rom tik\" (Her father was a farmer).\n*   **Adjectives:** Generally follow the noun they modify.\n    *   *Example:* \"bemen iabuginrer\" (first year), \"fafomico iafel\" (young woman).\n*   **Prepositions:** Appear before the noun phrase.\n    *   *Example:* \"lukzh oadek\" (by the river), \"nis kesar\" (near the church).\n\n**2. Noun Morphology (Suffixes indicate function/state)**\n*   **-mo / -mizh:** Marks the subject or agent of an active verb.\n    *   *Rom* (father) \u2192 *Rommo* (Her father/The father [subject]).\n    *   *Yos* (man) \u2192 *Yosmo* (The man [subject]).\n    *   *-mizh* seems to be used specifically for past tense subjects or perfective aspect subjects (e.g., *datmizh* \"road [that was traveled/was]\", *birmizh* \"found [subject]\").\n*   **-qo:** Marks the object of a verb or possession.\n    *   *Lalnar* (friend) \u2192 *lalnaqo* (friend [object]).\n    *   *Bhuma* (letter) \u2192 *bhunanruk* (her brother's letter - note the combination with pronoun).\n*   **-ko:** Plural marker or collective group.\n    *   *Semmi* (some/someone) \u2192 *Semmico* (Some people/Others).\n    *   *Adosikco* (brothers/her brothers).\n\n**3. Verb Morphology (Suffixes indicate tense/aspect)**\n*   **-qo:** Past tense or completed action (often correlates with object markers, creating ambiguity resolved by context).\n    *   *demmiqo* (gave), *avonoqo* (looked/saw), *birmico* (came/arrived - wait, *birmico* vs *birmizh*).\n    *   Correction: It appears **-qo** is often the past participle or past tense suffix attached to the verb stem.\n    *   *nidurimoqo* (wanted), *xeakelmi* (were cold - adjective acting as verb?).\n*   **-zho / -zh:** Passive voice or state of being found/existing.\n    *   *foyemoqo* (was found), *bhumos* (to her - wait, *bhumos* is likely dative).\n    *   Let's re-evaluate based on \"Adosik itqo nanruk\" (It was written by her brother). *itqo* = was written.\n    *   *rizh* / *mizh*: Seems to indicate a specific past narrative form or perfective.\n*   **-po:** Question marker (Yes/No questions).\n    *   *rapo?* (Can/Is it possible?).\n    *   Sentence starts with the question word or implies it, but *rapo* appears at the end of the question sentence.\n\n**4. Pronouns & Possession**\n*   **Prefixes/Suffixes for Possession:**\n    *   *Alol* = Her (possessive adjective before noun).\n    *   *-nruk* = His/Her (possessive suffix on the possessed noun, specifically for family/close relations?).\n        *   *nanruk* = her brother's (or by her brother).\n        *   *bhunanruk* = her brother's letter.\n*   **Independent Pronouns:**\n    *   *It* = He/She/It (Context dependent, often refers to the last mentioned subject).\n    *   *Vus* = That/Those.\n    *   *Fak* = This.\n\n**5. Specific Vocabulary Identified**\n*   *Rom* = Father; *Alol* = Her.\n*   *Yos* = Man; *Fafomico* = Young woman.\n*   *Kesar* = King; *Wiknamoph/namozh* = Town.\n*   *Datmi* = Road; *Kelmi* = Hill/Mountain.\n*   *Iamis* = Cold; *Oamis* = Weak/Sick (or \"had a cold\").\n*   *Dem-* = Give; *Bhir-* = Find/Come to; *Avon-* = Look/See.\n*   *Lul* = Key; *Ren* = Have/Possess (or \"one\" as in a key).\n*   *Telmiko* = Winter; *Oadek* = River; *Rurdi* = Village.\n*   *Tata* = Second light (time of day); *Pe kfamizh* = Left/departed.\n\n**6. Conjunctions**\n*   *Sor* = And.\n*   *Kal* = But.\n*   *Ril* = Said / Quotation marker (often appears after the quote or statement).\n\n**7. Negation**\n*   *Kas* = Not / No.\n    *   *kas* at the end of a sentence negates the verb.\n    *   *tik kas* = was not / is not.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1293,
+      "completion_tokens": 1429,
+      "total_tokens": 2722,
+      "cost": 0.00384813,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00384813,
+        "upstream_inference_prompt_cost": 0.00050427,
+        "upstream_inference_completions_cost": 0.00334386
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

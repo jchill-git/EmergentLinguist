@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "openai/gpt-5.4",
+  "temperature": "default",
+  "seed": 4,
+  "thinking": "off",
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "openai/gpt-5.4",
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 1.5,
+        "completion": 9
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1153,
+    "completion_tokens": 528,
+    "total_tokens": 1681,
+    "cost": 0.00424925,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00424925,
+      "upstream_inference_prompt_cost": 0.00028925,
+      "upstream_inference_completions_cost": 0.00396
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00424925,
+  "seconds": 7.0,
+  "date": "2026-11-29 19:57:58",
+  "reply": "1. The father found the church.  \n\n2. Can the old man know the world on the way?  \n\n3. She asked for one letter.  \n\n4. The child made the town go away.  \n\n5. The man found the house.  \n\n6. The father lived in a small village by the river.  \n\n7. The king's house was cold.  \n\n8. The brother near the river was the first friend of the woman.  \n\n9. The hills were long, and the winter year was small.  \n\n10. Her brother held a letter, but he had no morning.  \n\n11. At the end of the fourth year, they came at the second light to the town.  \n\n12. Some said that he was very cold.  \n\n13. This word was good, but some names were not.  \n\n14. One snake wanted to see the world on the way.  \n\n15. The morning light was cold, and they had the town.\n\nRules worked out:\n- **tik** often marks \u201cwas/is.\u201d\n- **kas** means negation, \u201cnot/no.\u201d\n- **ril** means \u201csaid.\u201d\n- **sor** means \u201cand,\u201d **kal** means \u201cbut.\u201d\n- **rapo** marks a question.\n- **ris** = one; **vus** = some.\n- **rom** = father, **avono/bul** = mother, **adosik** = brother, **yosmo** = man, **soos** = she.\n- **semmi** = king, **wiknamo** = town, **rurdi** = village, **kesar** = church, **dem** = house, **datmi** = road, **laro** = world.\n- **lalna** = letter, **lul** = key, **zanaerg** = names, **buka** = long, **iamis** = cold, **rigumizh** = first, **birmizh** = fourth, **nebamozh** = sixth.\n- Prefixes seem to mark relationships:\n  - **ia-** often forms nouns like \u201cyear,\u201d \u201criver,\u201d \u201cwinter.\u201d\n  - **o(a)-** often means \u201chave/with\u201d in possessed forms.\n  - **xea-** appears in plurals like rivers/hills.\n- **-qo** often marks object/complement roles or infinitive-like meanings.\n- **-mi** often means \u201cof\u201d or adjectival relation, as in \u201cking\u2019s house,\u201d \u201cwinter road,\u201d \u201cfirst woman.\u201d\n",
+  "response": {
+    "id": "gen-1796007471-xapYKIu46ZvyWCEXNsAw",
+    "object": "chat.completion",
+    "created": 1796007471,
+    "model": "openai/gpt-5.4",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. The father found the church.  \n\n2. Can the old man know the world on the way?  \n\n3. She asked for one letter.  \n\n4. The child made the town go away.  \n\n5. The man found the house.  \n\n6. The father lived in a small village by the river.  \n\n7. The king's house was cold.  \n\n8. The brother near the river was the first friend of the woman.  \n\n9. The hills were long, and the winter year was small.  \n\n10. Her brother held a letter, but he had no morning.  \n\n11. At the end of the fourth year, they came at the second light to the town.  \n\n12. Some said that he was very cold.  \n\n13. This word was good, but some names were not.  \n\n14. One snake wanted to see the world on the way.  \n\n15. The morning light was cold, and they had the town.\n\nRules worked out:\n- **tik** often marks \u201cwas/is.\u201d\n- **kas** means negation, \u201cnot/no.\u201d\n- **ril** means \u201csaid.\u201d\n- **sor** means \u201cand,\u201d **kal** means \u201cbut.\u201d\n- **rapo** marks a question.\n- **ris** = one; **vus** = some.\n- **rom** = father, **avono/bul** = mother, **adosik** = brother, **yosmo** = man, **soos** = she.\n- **semmi** = king, **wiknamo** = town, **rurdi** = village, **kesar** = church, **dem** = house, **datmi** = road, **laro** = world.\n- **lalna** = letter, **lul** = key, **zanaerg** = names, **buka** = long, **iamis** = cold, **rigumizh** = first, **birmizh** = fourth, **nebamozh** = sixth.\n- Prefixes seem to mark relationships:\n  - **ia-** often forms nouns like \u201cyear,\u201d \u201criver,\u201d \u201cwinter.\u201d\n  - **o(a)-** often means \u201chave/with\u201d in possessed forms.\n  - **xea-** appears in plurals like rivers/hills.\n- **-qo** often marks object/complement roles or infinitive-like meanings.\n- **-mi** often means \u201cof\u201d or adjectival relation, as in \u201cking\u2019s house,\u201d \u201cwinter road,\u201d \u201cfirst woman.\u201d\n",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1153,
+      "completion_tokens": 528,
+      "total_tokens": 1681,
+      "cost": 0.00424925,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1024,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00424925,
+        "upstream_inference_prompt_cost": 0.00028925,
+        "upstream_inference_completions_cost": 0.00396
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

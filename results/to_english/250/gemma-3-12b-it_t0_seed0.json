@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 0,
+  "seed": 0,
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1256,
+    "completion_tokens": 1627,
+    "total_tokens": 2883,
+    "cost": 0.00030685,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00030685,
+      "upstream_inference_prompt_cost": 6.28e-05,
+      "upstream_inference_completions_cost": 0.00024405
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00030685,
+  "seconds": 25.6,
+  "date": "2026-11-27 13:54:31",
+  "reply": "Okay, this is a fun challenge! Here's my attempt at translating the sentences, followed by the rules I inferred about the invented language.\n\n**Translations:**\n\n1.  **Rommo demmiqo kesar.** - The house was found.\n2.  **Soos yosmo oalon telmiqo laro rapo?** - Can the man find the road in the winter?\n3.  **It avonoqo lalnaqo bhunanruk.** - It was written by her mother.\n4.  **Lolmo zanaerg itqo wiknamoph rar.** - The father did not know the names.\n5.  **Yosmo foyemoqo fus.** - The man gave a letter.\n6.  **Rommo tismo nis lukzh oadek rurdi.** - The first year was long and cold.\n7.  **Semmico dem kelmizh tik.** - The house was very good.\n8.  **Foyemo nis rurdi bemenmi nuna ialulos tik.** - A letter was found in the first village.\n9.  **Xeakelmi iamis fafomico tik, sor xeadatmi iafel tik.** - The hills were cold, and the road was very long.\n10. **Adosik lulqo ren, kal it lalnamoqo ren.** - Her brother's key was good, and the letter was good.\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.** - At the end of the sixth day, they came to the town.\n12. **It vus it rikim oamis tik ril.** - He said that she was good.\n13. **Fak kir ialulos tik, kal vus bukami tik kas.** - This wood was found, and it was not burned.\n14. **Ris telmiko nidurimoqo laro rapo.** - Did one day seem long?\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.** - It was found at the second light, and they knew the way.\n\n**Language Rules (Inferred):**\n\nThis is based on the provided text and is likely incomplete.  It's a fascinating language!\n\n1.  **Word Order:** The language appears to be Subject-Object-Verb (SOV) or at least flexible, but with a tendency towards placing the verb at the end.  Adjectives generally precede the nouns they modify.\n2.  **Case/Agreement:** There's evidence of case marking, but it's not immediately obvious how it works.  The suffixes \"-qo\" and \"-mi\" seem to indicate possession or relationship.  \"-ko\" might indicate a general descriptor.\n3.  **Tense/Aspect:**  The language uses suffixes to indicate tense and aspect. \"Tik\" seems to indicate a past tense or completed action. \"Ril\" seems to indicate that something was said.\n4.  **Negation:** \"Kas\" seems to indicate negation.\n5.  **Particles/Connectors:** \"Kal\" appears to be \"but\" or \"and.\" \"Sor\" seems to be \"and\" or \"because.\" \"Soos\" seems to be \"can\" or \"is it possible.\"\n6.  **Vocabulary:**\n    *   `Bemen` - In/At/First\n    *   `Iabuginrer` - Year\n    *   `Anna` - Anna (proper noun)\n    *   `Buka` - Small\n    *   `Fafomico` - Long\n    *   `Iafel` - River\n    *   `Rigumizh` - Village\n    *   `Iaseki` - End\n    *   `Lukzh` - Cold\n    *   `Oadek` - Very\n    *   `Tismo` - Winter\n    *   `Winhak` - Young\n    *   `Rurdi` - To be\n    *   `Alol` - Father\n    *   `Rom` - Farmer\n    *   `Tik` - Past tense marker\n    *   `Sor` - And/Because\n    *   `Adosik` - Brother\n    *   `Wiknamozh` - Serve\n    *   `Semmiqo` - Town\n    *   `Galotbi` - King\n    *   `Nidurimoqo` - To see\n    *   `Laro` - World/Road\n    *   `Zatafa` - To want\n    *   `Vazik` - To be\n    *   `Lalna` - Letter\n    *   `Itqo` - By\n    *   `Nanruk` - Written\n    *   `Vus` - That\n    *   `Xeadiren` - Weak\n    *   `Avonozh` - Look\n    *   `Bul` - Mother\n    *   `Soos` - Can\n    *   `Datmiqo` - In\n    *   `Kesar` - Find\n    *   `Rapo` - Question marker\n    *   `Pake` - Asked\n    *   `Kirqo` - Word\n    *   `Har` - Not\n    *   `Yal` - Speak\n    *   `Kas` - Not\n    *   `Zanaerg` - Learn\n    *   `Itph` - Name\n    *   `Xeatismoco` - Rivers\n    *   `Xeabukamiqo` - Hills\n    *   `Kosi` - To be\n    *   `Fak` - This\n    *   `Migis` - Three\n    *   `Xeabirqo` - Days\n    *   `Dil` - Took\n    *   `Iatakalale` - Friend\n    *   `Nuna` - Man\n    *   `Tel` - Who\n    *   `Ver` - Know\n    *   `Oadilos` - Mountain\n    *   `Pekfamizh` - Leave\n    *   `Tata` - Way\n    *   `Yipok` - Key\n    *   `Bhumos` - Give\n    *   `Oageslan` - Very\n    *   `Teve` - On the way\n    *   `Rir` - Snake\n    *   `Vir` - Came\n    *   `Xeawormi` - People\n    *   `Anuna` - She\n    *   `Alul` - Her\n    *   `Demmizh` - Place\n    *   `Lamamqo` - House\n    *   `Oanalno` - Shy\n    *   `Ren` - Good\n    *   `Oamis` - Cold\n    *   `Bukami` - Burned\n    *   `Telmiko` - Day\n    *   `Dokmo` - Second\n    *   `Oatakalale` - Found\n    *   `Wiknamoqo` - Know\n\n**Important Notes:**\n\n*   This is a preliminary analysis. More data would be needed to confirm these rules and uncover more complex grammatical features.\n*   The suffixes are particularly important and likely carry a lot of grammatical information.\n*   The language seems to be agglutinative, meaning that suffixes are added to words to modify their meaning.\n\n\n\nLet me know if you'd like me to refine my analysis or try translating more sentences!",
+  "response": {
+    "id": "gen-1795812846-IwkcXbkm8nlxWuD53sWh",
+    "object": "chat.completion",
+    "created": 1795812846,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fun challenge! Here's my attempt at translating the sentences, followed by the rules I inferred about the invented language.\n\n**Translations:**\n\n1.  **Rommo demmiqo kesar.** - The house was found.\n2.  **Soos yosmo oalon telmiqo laro rapo?** - Can the man find the road in the winter?\n3.  **It avonoqo lalnaqo bhunanruk.** - It was written by her mother.\n4.  **Lolmo zanaerg itqo wiknamoph rar.** - The father did not know the names.\n5.  **Yosmo foyemoqo fus.** - The man gave a letter.\n6.  **Rommo tismo nis lukzh oadek rurdi.** - The first year was long and cold.\n7.  **Semmico dem kelmizh tik.** - The house was very good.\n8.  **Foyemo nis rurdi bemenmi nuna ialulos tik.** - A letter was found in the first village.\n9.  **Xeakelmi iamis fafomico tik, sor xeadatmi iafel tik.** - The hills were cold, and the road was very long.\n10. **Adosik lulqo ren, kal it lalnamoqo ren.** - Her brother's key was good, and the letter was good.\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.** - At the end of the sixth day, they came to the town.\n12. **It vus it rikim oamis tik ril.** - He said that she was good.\n13. **Fak kir ialulos tik, kal vus bukami tik kas.** - This wood was found, and it was not burned.\n14. **Ris telmiko nidurimoqo laro rapo.** - Did one day seem long?\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.** - It was found at the second light, and they knew the way.\n\n**Language Rules (Inferred):**\n\nThis is based on the provided text and is likely incomplete.  It's a fascinating language!\n\n1.  **Word Order:** The language appears to be Subject-Object-Verb (SOV) or at least flexible, but with a tendency towards placing the verb at the end.  Adjectives generally precede the nouns they modify.\n2.  **Case/Agreement:** There's evidence of case marking, but it's not immediately obvious how it works.  The suffixes \"-qo\" and \"-mi\" seem to indicate possession or relationship.  \"-ko\" might indicate a general descriptor.\n3.  **Tense/Aspect:**  The language uses suffixes to indicate tense and aspect. \"Tik\" seems to indicate a past tense or completed action. \"Ril\" seems to indicate that something was said.\n4.  **Negation:** \"Kas\" seems to indicate negation.\n5.  **Particles/Connectors:** \"Kal\" appears to be \"but\" or \"and.\" \"Sor\" seems to be \"and\" or \"because.\" \"Soos\" seems to be \"can\" or \"is it possible.\"\n6.  **Vocabulary:**\n    *   `Bemen` - In/At/First\n    *   `Iabuginrer` - Year\n    *   `Anna` - Anna (proper noun)\n    *   `Buka` - Small\n    *   `Fafomico` - Long\n    *   `Iafel` - River\n    *   `Rigumizh` - Village\n    *   `Iaseki` - End\n    *   `Lukzh` - Cold\n    *   `Oadek` - Very\n    *   `Tismo` - Winter\n    *   `Winhak` - Young\n    *   `Rurdi` - To be\n    *   `Alol` - Father\n    *   `Rom` - Farmer\n    *   `Tik` - Past tense marker\n    *   `Sor` - And/Because\n    *   `Adosik` - Brother\n    *   `Wiknamozh` - Serve\n    *   `Semmiqo` - Town\n    *   `Galotbi` - King\n    *   `Nidurimoqo` - To see\n    *   `Laro` - World/Road\n    *   `Zatafa` - To want\n    *   `Vazik` - To be\n    *   `Lalna` - Letter\n    *   `Itqo` - By\n    *   `Nanruk` - Written\n    *   `Vus` - That\n    *   `Xeadiren` - Weak\n    *   `Avonozh` - Look\n    *   `Bul` - Mother\n    *   `Soos` - Can\n    *   `Datmiqo` - In\n    *   `Kesar` - Find\n    *   `Rapo` - Question marker\n    *   `Pake` - Asked\n    *   `Kirqo` - Word\n    *   `Har` - Not\n    *   `Yal` - Speak\n    *   `Kas` - Not\n    *   `Zanaerg` - Learn\n    *   `Itph` - Name\n    *   `Xeatismoco` - Rivers\n    *   `Xeabukamiqo` - Hills\n    *   `Kosi` - To be\n    *   `Fak` - This\n    *   `Migis` - Three\n    *   `Xeabirqo` - Days\n    *   `Dil` - Took\n    *   `Iatakalale` - Friend\n    *   `Nuna` - Man\n    *   `Tel` - Who\n    *   `Ver` - Know\n    *   `Oadilos` - Mountain\n    *   `Pekfamizh` - Leave\n    *   `Tata` - Way\n    *   `Yipok` - Key\n    *   `Bhumos` - Give\n    *   `Oageslan` - Very\n    *   `Teve` - On the way\n    *   `Rir` - Snake\n    *   `Vir` - Came\n    *   `Xeawormi` - People\n    *   `Anuna` - She\n    *   `Alul` - Her\n    *   `Demmizh` - Place\n    *   `Lamamqo` - House\n    *   `Oanalno` - Shy\n    *   `Ren` - Good\n    *   `Oamis` - Cold\n    *   `Bukami` - Burned\n    *   `Telmiko` - Day\n    *   `Dokmo` - Second\n    *   `Oatakalale` - Found\n    *   `Wiknamoqo` - Know\n\n**Important Notes:**\n\n*   This is a preliminary analysis. More data would be needed to confirm these rules and uncover more complex grammatical features.\n*   The suffixes are particularly important and likely carry a lot of grammatical information.\n*   The language seems to be agglutinative, meaning that suffixes are added to words to modify their meaning.\n\n\n\nLet me know if you'd like me to refine my analysis or try translating more sentences!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1256,
+      "completion_tokens": 1627,
+      "total_tokens": 2883,
+      "cost": 0.00030685,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030685,
+        "upstream_inference_prompt_cost": 6.28e-05,
+        "upstream_inference_completions_cost": 0.00024405
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

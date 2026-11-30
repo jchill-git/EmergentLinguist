@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 1,
+  "seed": 4,
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2326,
+    "completion_tokens": 1632,
+    "total_tokens": 3958,
+    "cost": 0.0002795,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002795,
+      "upstream_inference_prompt_cost": 0.0001163,
+      "upstream_inference_completions_cost": 0.0001632
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0002795,
+  "seconds": 25.7,
+  "date": "2026-11-27 13:55:32",
+  "reply": "Okay, let\u2019s break down this invented language and then translate the final sentences.\n\n**Language Rules (Based on the Provided Text)**\n\nHere's a breakdown of the apparent rules of this invented language, based on the parallel text:\n\n1. **Word Order:** The language appears to be Subject-Object-Verb (SOV), although it can be flexible depending on emphasis.  Adjectives generally precede the nouns they modify.\n\n2. **Case Marking (Implied):**  There's no explicit case marking (like suffixes), but word order and context strongly suggest that nouns have roles (subject, object, location). \u201c-qo\u201d seems to be a common suffix indicating location or a descriptor attached to a noun.\n\n3. **Verb Conjugation (Minimal):**  Verbs don\u2019t seem to change form to indicate tense or person.  Tense is primarily conveyed by context or adverbs.\n\n4. **Particles/Suffixes for Meaning:**\n   *   \u201c-zh\u201d appears frequently, often indicating a completed action or a state of being. (Like \u2018-mozh\u2019 in \u2018Hitya Olga buka monlatmozh\u2019)\n   *   \u201c-mi\u201d seems to indicate a location or connection. (Like \u2018-mi\u2019 in \u2018Hityami alolqo\u2019)\n   *   \u201c-tik\u201d frequently appears, acting as a marker of affirmation, possibility, or simply a sentence-ending particle. (Like \u2018it tik\u2019 \u2013 \u201cit is\u201d)\n   *   \u201c-qo\u201d seems to denote location or description (like \u2018alolqo\u2019)\n\n5. **Pronouns:** \"It\" seems to be a general pronoun for 'he' or 'she' or 'it'.  \u201cItqo\u201d is the pronoun for \u2018his\u2019 or \u2018her\u2019.\n\n6. **Vocabulary:**  The vocabulary is relatively limited and seems to draw from familiar-sounding roots.  \u201cHitya\u201d (girl), \u201cOlga\u201d (name), \u201cbuka\u201d (book), \u201cmonlatmo\u201d (summer), \u201cwak\u201d (father), \u201ckopak\u201d (island), \u201crurdi\u201d (lived), \u201clelri\u201d (falconer), \u201csor\u201d (and), \u201caruk\u201d (was), \u201clotse\u201d (friend), \u201ctik\u201d (is/are), \u201crukmi\u201d (morning), \u201ckar\u201d (each), \u201cdok\u201d (fly), \u201cxeayesirmi\u201d (over), \u201cretu\u201d (farm), \u201ckum\u201d (hand), \u201cJuneco\u201d (June), \u201cbirmizh\u201d (third), \u201ciatakamigis\u201d (did not come), \u201cyal\u201d (not), \u201ckas\u201d (affirmative/confirmation), \u201char\u201d (did not speak), \u201coagiyar\u201d (grey), \u201ckek\u201d (then), \u201cfoyemo\u201d (said), \u201crakga\u201d (near), \u201cItqo\u201d (his), \u201claro\u201d (seen/said).\n\n7. **Dialogue Markers:** \u201cSoos\u201d  seems to be a standard way to introduce a question or a direct quote. \u201cIt ril\u201d indicates speech.\n\n\n**Translation of the Final Sentences**\n\nNow, let\u2019s translate the given sentences:\n\n1.  Hityami alolqo suta fas maweqo bhumos.\n    *   *Translation:* Olga looked at the island, the sun, and the flowers. (Literally: Girl island at looked sun and flower gave.)\n\n2.  It itqo lalnaqo bhunanruk.\n    *   *Translation:* It was his falcon. (Literally: It his falcon is.)\n\n3.  Bemenmi ialon sesmiqo fus.\n    *   *Translation:* An old woman was at the box. (Literally: Old woman at box was.)\n\n4.  Soos rakgamo taklumoqo laro?\n    *   *Translation:* Is that the way long? (Literally: Question that way long is?)\n\n5.  Soos tismo oafel tik?\n    *   *Translation:* Is that the house/building there? (Literally: Question that house there is?)\n\n6.  Melismi kummoqo ruk zana.\n    *   *Translation:* The falcon's hand reached (it) quickly. (Literally:  The falcon's hand hand quickly reached.)\n\n7.  Yosmo atakqo tesim.\n    *   *Translation:* He gave a word of gratitude. (Literally: He word gratitude gave.)\n\n8.  It lalnamoqo puros.\n    *   *Translation:* His hands were burned. (Literally: It hands burned was.)\n\n9.  Foyemo nis rurdi bemenmi yesirqo iadek ren.\n    *   *Translation:* A child near the church saw it. (Literally: Said that near church child it saw.)\n\n10. Liyimozh xeawormi retmelqo oazombos ren.\n    *   *Translation:*  A long road was seen in the valley. (Literally: Third day of June, the falcon did not come back.)\n\n11. Fak udem tik.\n    *   *Translation:*  A key is needed. (Literally: Key is.)\n\n12. Vus lamam oalulos tik kas.\n    *   *Translation:*  That is the way to hope. (Literally: That way is.)\n\n13. Tikpo xeawor telmiqo laro roske kas.\n    *   *Translation:* Some said that the mountains were high. (Literally: Some said that the road led to the mountains.)\n\n14. Ris innmoko kelmiqo iatakavola laro roske.\n    *   *Translation:* The inn was seen in the island. (Literally: One could not trust a man like that, they said, but Olga went on.)\n\n15. It tismo kut birmizh iatakareme rar.\n    *   *Translation:* The house was at the end of the second day. (Literally: The box was on a chair near a mirror.)\n\n16. Xeait birmizh iatakamigis, innmoph vir.\n    *   *Translation:* On the sixth day, they reached the island. (Literally: On the sixth day, they came to the island.)\n\n17. Alol foyemo nis tik.\n    *   *Translation:* Her father was near the church. (Literally: Her father was near the church.)\n\n18. It kirqo har yal kas, kal it atakqo fus, sor rukmi itph kum.\n    *   *Translation:* He did not speak a word, but he opened his hand, and the falcon flew to it. (Literally: He did not speak a word, but he opened his hand, and the falcon flew to it.)\n\n19. Axeayisso oabisa xeayitpedol fas tik.\n    *   *Translation:* His eyes were full of tears. (Literally: His eyes were full of tears.)\n\n20. Rukmi tife xearigumizh, ialon kazo, sor Olga lelri lirle.\n    *   *Translation:* In the years that followed, the falcon grew old, and Olga became a falconer. (Literally: In the years that followed, the falcon grew old, and Olga became a falconer.)\n\n---\n\nI\u2019ve aimed for the most natural-sounding English translation while staying true to the apparent rules of the invented language.  Let me know if you\u2019d like me to refine any of these translations or explore more specific aspects of the language!",
+  "response": {
+    "id": "gen-1795812907-0yubjDLYuiE9n88SNv8m",
+    "object": "chat.completion",
+    "created": 1795812907,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let\u2019s break down this invented language and then translate the final sentences.\n\n**Language Rules (Based on the Provided Text)**\n\nHere's a breakdown of the apparent rules of this invented language, based on the parallel text:\n\n1. **Word Order:** The language appears to be Subject-Object-Verb (SOV), although it can be flexible depending on emphasis.  Adjectives generally precede the nouns they modify.\n\n2. **Case Marking (Implied):**  There's no explicit case marking (like suffixes), but word order and context strongly suggest that nouns have roles (subject, object, location). \u201c-qo\u201d seems to be a common suffix indicating location or a descriptor attached to a noun.\n\n3. **Verb Conjugation (Minimal):**  Verbs don\u2019t seem to change form to indicate tense or person.  Tense is primarily conveyed by context or adverbs.\n\n4. **Particles/Suffixes for Meaning:**\n   *   \u201c-zh\u201d appears frequently, often indicating a completed action or a state of being. (Like \u2018-mozh\u2019 in \u2018Hitya Olga buka monlatmozh\u2019)\n   *   \u201c-mi\u201d seems to indicate a location or connection. (Like \u2018-mi\u2019 in \u2018Hityami alolqo\u2019)\n   *   \u201c-tik\u201d frequently appears, acting as a marker of affirmation, possibility, or simply a sentence-ending particle. (Like \u2018it tik\u2019 \u2013 \u201cit is\u201d)\n   *   \u201c-qo\u201d seems to denote location or description (like \u2018alolqo\u2019)\n\n5. **Pronouns:** \"It\" seems to be a general pronoun for 'he' or 'she' or 'it'.  \u201cItqo\u201d is the pronoun for \u2018his\u2019 or \u2018her\u2019.\n\n6. **Vocabulary:**  The vocabulary is relatively limited and seems to draw from familiar-sounding roots.  \u201cHitya\u201d (girl), \u201cOlga\u201d (name), \u201cbuka\u201d (book), \u201cmonlatmo\u201d (summer), \u201cwak\u201d (father), \u201ckopak\u201d (island), \u201crurdi\u201d (lived), \u201clelri\u201d (falconer), \u201csor\u201d (and), \u201caruk\u201d (was), \u201clotse\u201d (friend), \u201ctik\u201d (is/are), \u201crukmi\u201d (morning), \u201ckar\u201d (each), \u201cdok\u201d (fly), \u201cxeayesirmi\u201d (over), \u201cretu\u201d (farm), \u201ckum\u201d (hand), \u201cJuneco\u201d (June), \u201cbirmizh\u201d (third), \u201ciatakamigis\u201d (did not come), \u201cyal\u201d (not), \u201ckas\u201d (affirmative/confirmation), \u201char\u201d (did not speak), \u201coagiyar\u201d (grey), \u201ckek\u201d (then), \u201cfoyemo\u201d (said), \u201crakga\u201d (near), \u201cItqo\u201d (his), \u201claro\u201d (seen/said).\n\n7. **Dialogue Markers:** \u201cSoos\u201d  seems to be a standard way to introduce a question or a direct quote. \u201cIt ril\u201d indicates speech.\n\n\n**Translation of the Final Sentences**\n\nNow, let\u2019s translate the given sentences:\n\n1.  Hityami alolqo suta fas maweqo bhumos.\n    *   *Translation:* Olga looked at the island, the sun, and the flowers. (Literally: Girl island at looked sun and flower gave.)\n\n2.  It itqo lalnaqo bhunanruk.\n    *   *Translation:* It was his falcon. (Literally: It his falcon is.)\n\n3.  Bemenmi ialon sesmiqo fus.\n    *   *Translation:* An old woman was at the box. (Literally: Old woman at box was.)\n\n4.  Soos rakgamo taklumoqo laro?\n    *   *Translation:* Is that the way long? (Literally: Question that way long is?)\n\n5.  Soos tismo oafel tik?\n    *   *Translation:* Is that the house/building there? (Literally: Question that house there is?)\n\n6.  Melismi kummoqo ruk zana.\n    *   *Translation:* The falcon's hand reached (it) quickly. (Literally:  The falcon's hand hand quickly reached.)\n\n7.  Yosmo atakqo tesim.\n    *   *Translation:* He gave a word of gratitude. (Literally: He word gratitude gave.)\n\n8.  It lalnamoqo puros.\n    *   *Translation:* His hands were burned. (Literally: It hands burned was.)\n\n9.  Foyemo nis rurdi bemenmi yesirqo iadek ren.\n    *   *Translation:* A child near the church saw it. (Literally: Said that near church child it saw.)\n\n10. Liyimozh xeawormi retmelqo oazombos ren.\n    *   *Translation:*  A long road was seen in the valley. (Literally: Third day of June, the falcon did not come back.)\n\n11. Fak udem tik.\n    *   *Translation:*  A key is needed. (Literally: Key is.)\n\n12. Vus lamam oalulos tik kas.\n    *   *Translation:*  That is the way to hope. (Literally: That way is.)\n\n13. Tikpo xeawor telmiqo laro roske kas.\n    *   *Translation:* Some said that the mountains were high. (Literally: Some said that the road led to the mountains.)\n\n14. Ris innmoko kelmiqo iatakavola laro roske.\n    *   *Translation:* The inn was seen in the island. (Literally: One could not trust a man like that, they said, but Olga went on.)\n\n15. It tismo kut birmizh iatakareme rar.\n    *   *Translation:* The house was at the end of the second day. (Literally: The box was on a chair near a mirror.)\n\n16. Xeait birmizh iatakamigis, innmoph vir.\n    *   *Translation:* On the sixth day, they reached the island. (Literally: On the sixth day, they came to the island.)\n\n17. Alol foyemo nis tik.\n    *   *Translation:* Her father was near the church. (Literally: Her father was near the church.)\n\n18. It kirqo har yal kas, kal it atakqo fus, sor rukmi itph kum.\n    *   *Translation:* He did not speak a word, but he opened his hand, and the falcon flew to it. (Literally: He did not speak a word, but he opened his hand, and the falcon flew to it.)\n\n19. Axeayisso oabisa xeayitpedol fas tik.\n    *   *Translation:* His eyes were full of tears. (Literally: His eyes were full of tears.)\n\n20. Rukmi tife xearigumizh, ialon kazo, sor Olga lelri lirle.\n    *   *Translation:* In the years that followed, the falcon grew old, and Olga became a falconer. (Literally: In the years that followed, the falcon grew old, and Olga became a falconer.)\n\n---\n\nI\u2019ve aimed for the most natural-sounding English translation while staying true to the apparent rules of the invented language.  Let me know if you\u2019d like me to refine any of these translations or explore more specific aspects of the language!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2326,
+      "completion_tokens": 1632,
+      "total_tokens": 3958,
+      "cost": 0.0002795,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002795,
+        "upstream_inference_prompt_cost": 0.0001163,
+        "upstream_inference_completions_cost": 0.0001632
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

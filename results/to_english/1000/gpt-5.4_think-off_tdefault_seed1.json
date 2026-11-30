@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "openai/gpt-5.4",
+  "temperature": "default",
+  "seed": 1,
+  "thinking": "off",
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "openai/gpt-5.4",
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 1.5,
+        "completion": 9
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4170,
+    "completion_tokens": 980,
+    "total_tokens": 5150,
+    "cost": 0.0125625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0125625,
+      "upstream_inference_prompt_cost": 0.0052125,
+      "upstream_inference_completions_cost": 0.00735
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0125625,
+  "seconds": 15.0,
+  "date": "2026-11-29 20:08:38",
+  "reply": "1. The river was cold in the morning.\n\n2. Maria will teach the children the song.\n\n3. Is the river deep?\n\n4. The mother made a chair of iron.\n\n5. Louise played the dwarf\u2019s song.\n\n6. The king made the people learn the old language.\n\n7. A burning iron chair.\n\n8. The girl near the village was weak.\n\n9. I know that the good man was the king\u2019s friend.\n\n10. In the morning the girl was good.\n\n11. The dwarf on the mountain.\n\n12. She was a third child.\n\n13. The summer was very short.\n\n14. The second road was cool.\n\n15. The fourth morning was cold.\n\n16. Who was the golden butterfly?\n\n17. That was the king\u2019s song.\n\n18. One can trust the widow\u2019s house.\n\n19. One has not forgotten the good man.\n\n20. She gave her rice in a cup.\n\n21. They went to the inn.\n\n22. He was a small man from the river village.\n\n23. The tiger lay behind the rock.\n\n24. Each day the river took the fish.\n\n25. The high wind flew over the hills.\n\n26. The mother\u2019s voice was low.\n\n27. The widow\u2019s hands were old.\n\n28. In the dwarf\u2019s chair there was a chair of stone.\n\n29. The tiger\u2019s eyes were golden.\n\n30. For many years the people liked the music.\n\n31. The butterfly came back on the road.\n\n32. The girl came home from the forest.\n\n33. This hill was large.\n\n34. The widow gave honey.\n\n35. Did the tiger like the fish?\n\n36. Can the mother reach the top of the mountain?\n\n37. The child burned the rice.\n\n38. The song\u2019s teacher was the oldest woman.\n\n39. The girl knew the old song.\n\n40. The good morning will follow the river.\n\n41. That day she trusted him.\n\n42. Every burning summer.\n\n43. The mine was deep, and its air was cold.\n\n44. The tiger\u2019s mouth was large.\n\n45. The dwarf did not speak again.\n\n46. They took the vote home.\n\n47. It came as the first light before the village.\n\n48. The child raised his hand.\n\n49. New words near the years.\n\n50. The good man was in the summer after.\n\n51. The river\u2019s voice was high.\n\n52. The people forgot the old music, but not the dwarf.\n\n53. A marble chair was in the middle of the forest.\n\n54. Louise\u2019s father was a woodsman.\n\n55. He was now a good man.\n\n56. The cup was full of tea.\n\n57. The witch took the good man\u2019s eyes away.\n\n58. The people played the king\u2019s song.\n\n59. Who came to the village on the day?\n\n60. The wind made the falling rock.\n\nBrief rules worked out:\n- Basic copula/predicate marker: **tik** = \u201cis/was/were.\u201d\n- **sor** = \u201cand,\u201d **kal** = \u201cbut.\u201d\n- **Soos** marks a yes/no question; **fak** = \u201cwho,\u201d **fak \u2026 ?** or **fak X ?** can ask identity.\n- **ril** = \u201csaid.\u201d\n- **kar** = \u201ceach/every.\u201d\n- **xearommo** = \u201cthat day / each morning\u201d depending context with nearby words; **dokmo** = morning, **wakmo** = summer, **birmi/datmi** = day/road forms with ordinals.\n- **nis** = \u201cfrom/near,\u201d **tel/telmizh/telmiko** = mountain / on the mountain / from the mountain.\n- Genitive/possessive is often marked with **-qo**: **tasmiqo** \u201cof the song,\u201d **avonoqo** \u201cof iron,\u201d **itqo** \u201cher/his.\u201d\n- Plurals often with **-mi/-mo** depending noun class: **xeawormi** people, **retmelmo** fish, **xeakelmi** hills.\n- **vir** often means \u201ccame,\u201d but can also help express motion in context.\n- **rar** = \u201cgo,\u201d **nuri vir/rar** = \u201ccome/go home.\u201d\n- **balhe** = forget, **ver** = know, **lotse** = trust.\n- **bhumos** = give, **palan** = teach, **kosi** = learn.\n- **tusbon** = music/play music, **tasmi** = song.\n- Adjectives often follow nouns: **yuwi avonoqo** \u201cchair of iron,\u201d **akam oagaka** \u201cvoice low,\u201d **gorosmi ialanhil** \u201cair cool.\u201d\n",
+  "response": {
+    "id": "gen-1796008103-i2VcFmiaxFR7lDBQlF9H",
+    "object": "chat.completion",
+    "created": 1796008103,
+    "model": "openai/gpt-5.4",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. The river was cold in the morning.\n\n2. Maria will teach the children the song.\n\n3. Is the river deep?\n\n4. The mother made a chair of iron.\n\n5. Louise played the dwarf\u2019s song.\n\n6. The king made the people learn the old language.\n\n7. A burning iron chair.\n\n8. The girl near the village was weak.\n\n9. I know that the good man was the king\u2019s friend.\n\n10. In the morning the girl was good.\n\n11. The dwarf on the mountain.\n\n12. She was a third child.\n\n13. The summer was very short.\n\n14. The second road was cool.\n\n15. The fourth morning was cold.\n\n16. Who was the golden butterfly?\n\n17. That was the king\u2019s song.\n\n18. One can trust the widow\u2019s house.\n\n19. One has not forgotten the good man.\n\n20. She gave her rice in a cup.\n\n21. They went to the inn.\n\n22. He was a small man from the river village.\n\n23. The tiger lay behind the rock.\n\n24. Each day the river took the fish.\n\n25. The high wind flew over the hills.\n\n26. The mother\u2019s voice was low.\n\n27. The widow\u2019s hands were old.\n\n28. In the dwarf\u2019s chair there was a chair of stone.\n\n29. The tiger\u2019s eyes were golden.\n\n30. For many years the people liked the music.\n\n31. The butterfly came back on the road.\n\n32. The girl came home from the forest.\n\n33. This hill was large.\n\n34. The widow gave honey.\n\n35. Did the tiger like the fish?\n\n36. Can the mother reach the top of the mountain?\n\n37. The child burned the rice.\n\n38. The song\u2019s teacher was the oldest woman.\n\n39. The girl knew the old song.\n\n40. The good morning will follow the river.\n\n41. That day she trusted him.\n\n42. Every burning summer.\n\n43. The mine was deep, and its air was cold.\n\n44. The tiger\u2019s mouth was large.\n\n45. The dwarf did not speak again.\n\n46. They took the vote home.\n\n47. It came as the first light before the village.\n\n48. The child raised his hand.\n\n49. New words near the years.\n\n50. The good man was in the summer after.\n\n51. The river\u2019s voice was high.\n\n52. The people forgot the old music, but not the dwarf.\n\n53. A marble chair was in the middle of the forest.\n\n54. Louise\u2019s father was a woodsman.\n\n55. He was now a good man.\n\n56. The cup was full of tea.\n\n57. The witch took the good man\u2019s eyes away.\n\n58. The people played the king\u2019s song.\n\n59. Who came to the village on the day?\n\n60. The wind made the falling rock.\n\nBrief rules worked out:\n- Basic copula/predicate marker: **tik** = \u201cis/was/were.\u201d\n- **sor** = \u201cand,\u201d **kal** = \u201cbut.\u201d\n- **Soos** marks a yes/no question; **fak** = \u201cwho,\u201d **fak \u2026 ?** or **fak X ?** can ask identity.\n- **ril** = \u201csaid.\u201d\n- **kar** = \u201ceach/every.\u201d\n- **xearommo** = \u201cthat day / each morning\u201d depending context with nearby words; **dokmo** = morning, **wakmo** = summer, **birmi/datmi** = day/road forms with ordinals.\n- **nis** = \u201cfrom/near,\u201d **tel/telmizh/telmiko** = mountain / on the mountain / from the mountain.\n- Genitive/possessive is often marked with **-qo**: **tasmiqo** \u201cof the song,\u201d **avonoqo** \u201cof iron,\u201d **itqo** \u201cher/his.\u201d\n- Plurals often with **-mi/-mo** depending noun class: **xeawormi** people, **retmelmo** fish, **xeakelmi** hills.\n- **vir** often means \u201ccame,\u201d but can also help express motion in context.\n- **rar** = \u201cgo,\u201d **nuri vir/rar** = \u201ccome/go home.\u201d\n- **balhe** = forget, **ver** = know, **lotse** = trust.\n- **bhumos** = give, **palan** = teach, **kosi** = learn.\n- **tusbon** = music/play music, **tasmi** = song.\n- Adjectives often follow nouns: **yuwi avonoqo** \u201cchair of iron,\u201d **akam oagaka** \u201cvoice low,\u201d **gorosmi ialanhil** \u201cair cool.\u201d\n",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4170,
+      "completion_tokens": 980,
+      "total_tokens": 5150,
+      "cost": 0.0125625,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0125625,
+        "upstream_inference_prompt_cost": 0.0052125,
+        "upstream_inference_completions_cost": 0.00735
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

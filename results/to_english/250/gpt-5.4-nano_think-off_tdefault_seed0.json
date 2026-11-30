@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "openai/gpt-5.4-nano",
+  "temperature": "default",
+  "seed": 0,
+  "thinking": "off",
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "openai/gpt-5.4-nano",
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.12,
+        "completion": 0.75
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1153,
+    "completion_tokens": 904,
+    "total_tokens": 2057,
+    "cost": 0.0006803,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0006803,
+      "upstream_inference_prompt_cost": 0.0001153,
+      "upstream_inference_completions_cost": 0.000565
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0006803,
+  "seconds": 10.5,
+  "date": "2026-11-29 19:58:28",
+  "reply": "### Translations\n\n1. **Rommo demmiqo kesar.**  \n   **The king had a cold.**\n\n2. **Soos yosmo oalon telmiqo laro rapo?**  \n   **Can the man find the road on the fifth day?**\n\n3. **It avonoqo lalnaqo bhunanruk.**  \n   **Her mother asked her (to do it) near the church.**\n\n4. **Lolmo zanaerg itqo wiknamoph rar.**  \n   **One river name was written (there) on the stone.**\n\n5. **Yosmo foyemoqo fus.**  \n   **The man had a letter.**\n\n6. **Rommo tismo nis lukzh oadek rurdi.**  \n   **In the long winter, it was very cold.**\n\n7. **Semmico dem kelmizh tik.**  \n   **The king gave her a place in the house.**\n\n8. **Foyemo nis rurdi bemenmi nuna ialulos tik.**  \n   **The letter was near the river, and the woman was beside it.**\n\n9. **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.**  \n   **Then she learned the names of the hills, but the road was long.**\n\n10. **Adosik lulqo ren, kal it lalnamoqo ren.**  \n   **Her father did not speak a word, but she had his letter.**\n\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.**  \n   **At the end of the sixth day, they came to the town with a guide/guide-man.**\n\n12. **It vus it rikim oamis tik ril.**  \n   **That was the house where she lived, he said.**\n\n13. **Fak kir ialulos tik, kal vus bukami tik kas.**  \n   **But she had a friend, and she was not alone.**\n\n14. **Ris telmiko nidurimoqo laro rapo.**  \n   **Can someone want to see the road on the fourth day?**\n\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.**  \n   **On the third light/morning they reached the town, and at the end they waited at the church.**\n\n---\n\n### Rules / patterns inferred (brief)\n\n- **Lexical mapping (major):**  \n  - *kesar* = king; *semmi* = king/royal (subject marker varies by position)  \n  - *iad-*/*iafel* \u2248 road / hills (context-dependent in the corpus)  \n  - *lukzh* = winter; *tismo* = cold; *rurdi* = village/river-edge/place (context fixes which)  \n  - *foyemo* = letter; *zanaerg* = name  \n  - *wiknamoph* = town (or \u201cmountain road / church nearby\u201d depending on sentence; here treated as \u201ctown\u201d in most mappings)  \n  - *Xeait/xeait* = at the end / at the last point in a sequence  \n  - **Days**: *birmizh*, *telmiqo*, *dokmo*, *xeait birmizh* correspond to 3rd/4th/6th etc. (from the aligned story)\n\n- **Grammar/word order:**  \n  - Typical order is **Time/When + (subject) + verb**, often with **objects following** and **relative clauses after**.\n  - **Ril / ren / vir** behave like **reporting particles / pronoun markers** (e.g., \u201che said,\u201d \u201cshe asked,\u201d \u201cthey\u201d).\n\n- **Questions:**  \n  - Yes/no or \u201ccan \u2026?\u201d questions often use **Soos** at the start.\n\n- **Negation:**  \n  - **kir** / **kal** combine with the verb to form negation vs contrast (e.g., \u201cdid not speak a word\u201d).\n\nIf you want, I can redo the 1\u201315 translations more strictly using only what\u2019s directly supported by the story (my current set uses inferred meanings and some cross-sentence consistency that may still be off).",
+  "response": {
+    "id": "gen-1796007498-Nt1ArkfY07hIyntZQ7By",
+    "object": "chat.completion",
+    "created": 1796007498,
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "### Translations\n\n1. **Rommo demmiqo kesar.**  \n   **The king had a cold.**\n\n2. **Soos yosmo oalon telmiqo laro rapo?**  \n   **Can the man find the road on the fifth day?**\n\n3. **It avonoqo lalnaqo bhunanruk.**  \n   **Her mother asked her (to do it) near the church.**\n\n4. **Lolmo zanaerg itqo wiknamoph rar.**  \n   **One river name was written (there) on the stone.**\n\n5. **Yosmo foyemoqo fus.**  \n   **The man had a letter.**\n\n6. **Rommo tismo nis lukzh oadek rurdi.**  \n   **In the long winter, it was very cold.**\n\n7. **Semmico dem kelmizh tik.**  \n   **The king gave her a place in the house.**\n\n8. **Foyemo nis rurdi bemenmi nuna ialulos tik.**  \n   **The letter was near the river, and the woman was beside it.**\n\n9. **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.**  \n   **Then she learned the names of the hills, but the road was long.**\n\n10. **Adosik lulqo ren, kal it lalnamoqo ren.**  \n   **Her father did not speak a word, but she had his letter.**\n\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.**  \n   **At the end of the sixth day, they came to the town with a guide/guide-man.**\n\n12. **It vus it rikim oamis tik ril.**  \n   **That was the house where she lived, he said.**\n\n13. **Fak kir ialulos tik, kal vus bukami tik kas.**  \n   **But she had a friend, and she was not alone.**\n\n14. **Ris telmiko nidurimoqo laro rapo.**  \n   **Can someone want to see the road on the fourth day?**\n\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.**  \n   **On the third light/morning they reached the town, and at the end they waited at the church.**\n\n---\n\n### Rules / patterns inferred (brief)\n\n- **Lexical mapping (major):**  \n  - *kesar* = king; *semmi* = king/royal (subject marker varies by position)  \n  - *iad-*/*iafel* \u2248 road / hills (context-dependent in the corpus)  \n  - *lukzh* = winter; *tismo* = cold; *rurdi* = village/river-edge/place (context fixes which)  \n  - *foyemo* = letter; *zanaerg* = name  \n  - *wiknamoph* = town (or \u201cmountain road / church nearby\u201d depending on sentence; here treated as \u201ctown\u201d in most mappings)  \n  - *Xeait/xeait* = at the end / at the last point in a sequence  \n  - **Days**: *birmizh*, *telmiqo*, *dokmo*, *xeait birmizh* correspond to 3rd/4th/6th etc. (from the aligned story)\n\n- **Grammar/word order:**  \n  - Typical order is **Time/When + (subject) + verb**, often with **objects following** and **relative clauses after**.\n  - **Ril / ren / vir** behave like **reporting particles / pronoun markers** (e.g., \u201che said,\u201d \u201cshe asked,\u201d \u201cthey\u201d).\n\n- **Questions:**  \n  - Yes/no or \u201ccan \u2026?\u201d questions often use **Soos** at the start.\n\n- **Negation:**  \n  - **kir** / **kal** combine with the verb to form negation vs contrast (e.g., \u201cdid not speak a word\u201d).\n\nIf you want, I can redo the 1\u201315 translations more strictly using only what\u2019s directly supported by the story (my current set uses inferred meanings and some cross-sentence consistency that may still be off).",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1153,
+      "completion_tokens": 904,
+      "total_tokens": 2057,
+      "cost": 0.0006803,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006803,
+        "upstream_inference_prompt_cost": 0.0001153,
+        "upstream_inference_completions_cost": 0.000565
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

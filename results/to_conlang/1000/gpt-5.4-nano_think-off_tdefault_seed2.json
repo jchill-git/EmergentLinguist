@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "openai/gpt-5.4-nano",
+  "temperature": "default",
+  "seed": 2,
+  "thinking": "off",
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "openai/gpt-5.4-nano",
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.12,
+        "completion": 0.75
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3986,
+    "completion_tokens": 1342,
+    "total_tokens": 5328,
+    "cost": 0.00089175,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 3840,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00089175,
+      "upstream_inference_prompt_cost": 5.3e-05,
+      "upstream_inference_completions_cost": 0.00083875
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00089175,
+  "seconds": 13.5,
+  "date": "2026-11-29 20:24:00",
+  "reply": "1. **Tismo iamis dokmi.**  \n2. **Maria xearakgamoph tasmiqo bhupalan itqo dil.**  \n3. **Soos tismo iapilfor tik?**  \n4. **Alol narvazhil tikpo yuwizh til atakxo ianen tik.**  \n5. **Louise bekmogo tasmiqo ialon akamqo bhumos.**  \n6. **Semmiqo semmi virqo ialon tik.**  \n7. **Xearommo zeakelmi yuwizh tik.**  \n8. **Hitya bukmogo lukmozh bemenmi ialon tik, kal it oanalno tik.**  \n9. **It fak hitya vesbelik bekmogo nuna semmi tik.**  \n10. **Louise vur oalulos tik.**  \n11. **Bekmo telmico rurdi.**  \n12. **It vus rakga hitya.**  \n13. **Wakmo vus tabo oafel vem tik.**  \n14. **Datmi birmizh iamis tik, sor gorosmi ialanhil tik.**  \n15. **Alol birmizh iamis dokmi iamis tik.**  \n16. **Konik, veritmo velninmi verit.**  \n17. **Tasmiqo semmi rosbi rismo tik.**  \n18. **Ris it kirqo lotse rapo kas.**  \n19. **Gilwis puvil itqo balhe ren.**  \n20. **Vur Mariaqo suta fas maweqo bhumos itko dil.**  \n21. **Xeawormi vus bir innmoph vir.**  \n22. **It lukmozh rurdi tismo nis.**  \n23. **Taklu datmizh tutzor mutqo dinva tekto.**  \n24. **Retmelmo oanen tik, sor xearommo tismo kut atakqo dil.**  \n25. **Mubirsomi iamis sor iafes tik.**  \n26. **It oapilfor aomis tik.**  \n27. **Itqo ianenmi oalupos axeatak oalon tik.**  \n28. **Bekmo oalon telmico zasosolmi.**  \n29. **Axeayisso oadugara sor oalupo tik.**  \n30. **Lukmoco xeawormi semmiqo balhe ren, sor xeawormi tasmi lirle.**  \n31. **Veritmo it retu kum kum sor fas kum vir.**  \n32. **Hitya mol lesli yal kas pekfa rosbi rar.**  \n33. **Xeakelmi demmimle rar tik.**  \n34. **Xeawormi widowqo bahumos mebeyoqo mos.**  \n35. **Soos takluo tismo vem vir?**  \n36. **Soos xearommo telmico laltenmi iamis tik?**  \n37. **Mebeyoqo zeakelmi iaseki tata.**  \n38. **Lukmoco xearakgamoph tasmiqo bhupalan oalon tik.**  \n39. **Tasmiqo xeawormi kosi, it yos oalulos tik.**  \n40. **It birmizh tismo kut kum, dokmi vir.**  \n41. **Xeawormi lotse rapo kas.**  \n42. **Xearommo kar dok xeanasmi iarogano tik.**  \n43. **Gemla oalon telmico ronlagarmizh tik, sor gorosmi ialanhil tik.**  \n44. **Takluqo fusbi iarogano tik.**  \n45. **Bekmo tekto yal kas pekfa.**  \n46. **Itqo tusbon xeawormi nuri vir.**  \n47. **Itqo palan rahele ril, vusnamle dokmoco pekfa.**  \n48. **Axatekph atakqo dil hitya.**  \n49. **Lukmoco xeawormi xearigumizh liyimoco.**  \n50. **Oalon rohon wakmo oalono tik.**  \n51. **Oapilfor tismo oafes kammo tik.**  \n52. **Xeawormi puvil itqo balhe ren, sor bekmo nihi yal kas.**  \n53. **Konikbol xeatak fak mutqo zana, sor fissamo.**  \n54. **Louiseqo alol narvazhil tik.**  \n55. **It semmiqo hitya nuna tik.**  \n56. **Maweqo bhumos it nis tik, sor itqo bhumos tik.**  \n57. **Tikpo vus toksiges bekmogo takluqo.**  \n58. **Semmi rosbi tasmiqo bhupalan xeawormi tismo winhak kar wak.**  \n59. **Soos it datmi birmizh lukmoph rar?**  \n60. **Mubirsomi mutmi yeski.**  \n\n## Rules inferred (brief)\n- **Yes/No questions** are formed with **\u201cSoos \u2026 ?\u201d** (seen repeatedly).\n- **Basic word order** often trends **Subject \u2192 Verb \u2192 Object**, with many phrases using **postpositions/particles** (e.g., \u201ctel- / rurdi / vir / tik / kas\u201d style markers).\n- **\u201cRil.\u201d** functions as a **reported-speech marker** (\u201che/she said\u201d / \u201c\u2014, he said\u201d).\n- **Noun possession** uses a **particle-like linkage** (e.g., \u201cLouiseqo \u2026\u201d = \u201cLouise\u2019s \u2026\u201d).\n- **Adverbs/time markers** typically appear **near the verb** (morning/day/summer phrases often precede the verb or sit just before it).\n- **Negation** uses a standalone particle like **\u201ckal\u201d / \u201cfak \u2026 kas\u201d** depending on the structure (contrast: \u201ckal it \u2026\u201d vs \u201cit fak \u2026 kas\u201d).\n- **The language has consistent \u201cparticles\u201d for tense/aspect** (e.g., **\u201ctik / vir / kas / nihi\u201d**) rather than English-like inflection; they appear in predictable positions.",
+  "response": {
+    "id": "gen-1796009027-myYmX3IOLnJT5l4rT0iG",
+    "object": "chat.completion",
+    "created": 1796009027,
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. **Tismo iamis dokmi.**  \n2. **Maria xearakgamoph tasmiqo bhupalan itqo dil.**  \n3. **Soos tismo iapilfor tik?**  \n4. **Alol narvazhil tikpo yuwizh til atakxo ianen tik.**  \n5. **Louise bekmogo tasmiqo ialon akamqo bhumos.**  \n6. **Semmiqo semmi virqo ialon tik.**  \n7. **Xearommo zeakelmi yuwizh tik.**  \n8. **Hitya bukmogo lukmozh bemenmi ialon tik, kal it oanalno tik.**  \n9. **It fak hitya vesbelik bekmogo nuna semmi tik.**  \n10. **Louise vur oalulos tik.**  \n11. **Bekmo telmico rurdi.**  \n12. **It vus rakga hitya.**  \n13. **Wakmo vus tabo oafel vem tik.**  \n14. **Datmi birmizh iamis tik, sor gorosmi ialanhil tik.**  \n15. **Alol birmizh iamis dokmi iamis tik.**  \n16. **Konik, veritmo velninmi verit.**  \n17. **Tasmiqo semmi rosbi rismo tik.**  \n18. **Ris it kirqo lotse rapo kas.**  \n19. **Gilwis puvil itqo balhe ren.**  \n20. **Vur Mariaqo suta fas maweqo bhumos itko dil.**  \n21. **Xeawormi vus bir innmoph vir.**  \n22. **It lukmozh rurdi tismo nis.**  \n23. **Taklu datmizh tutzor mutqo dinva tekto.**  \n24. **Retmelmo oanen tik, sor xearommo tismo kut atakqo dil.**  \n25. **Mubirsomi iamis sor iafes tik.**  \n26. **It oapilfor aomis tik.**  \n27. **Itqo ianenmi oalupos axeatak oalon tik.**  \n28. **Bekmo oalon telmico zasosolmi.**  \n29. **Axeayisso oadugara sor oalupo tik.**  \n30. **Lukmoco xeawormi semmiqo balhe ren, sor xeawormi tasmi lirle.**  \n31. **Veritmo it retu kum kum sor fas kum vir.**  \n32. **Hitya mol lesli yal kas pekfa rosbi rar.**  \n33. **Xeakelmi demmimle rar tik.**  \n34. **Xeawormi widowqo bahumos mebeyoqo mos.**  \n35. **Soos takluo tismo vem vir?**  \n36. **Soos xearommo telmico laltenmi iamis tik?**  \n37. **Mebeyoqo zeakelmi iaseki tata.**  \n38. **Lukmoco xearakgamoph tasmiqo bhupalan oalon tik.**  \n39. **Tasmiqo xeawormi kosi, it yos oalulos tik.**  \n40. **It birmizh tismo kut kum, dokmi vir.**  \n41. **Xeawormi lotse rapo kas.**  \n42. **Xearommo kar dok xeanasmi iarogano tik.**  \n43. **Gemla oalon telmico ronlagarmizh tik, sor gorosmi ialanhil tik.**  \n44. **Takluqo fusbi iarogano tik.**  \n45. **Bekmo tekto yal kas pekfa.**  \n46. **Itqo tusbon xeawormi nuri vir.**  \n47. **Itqo palan rahele ril, vusnamle dokmoco pekfa.**  \n48. **Axatekph atakqo dil hitya.**  \n49. **Lukmoco xeawormi xearigumizh liyimoco.**  \n50. **Oalon rohon wakmo oalono tik.**  \n51. **Oapilfor tismo oafes kammo tik.**  \n52. **Xeawormi puvil itqo balhe ren, sor bekmo nihi yal kas.**  \n53. **Konikbol xeatak fak mutqo zana, sor fissamo.**  \n54. **Louiseqo alol narvazhil tik.**  \n55. **It semmiqo hitya nuna tik.**  \n56. **Maweqo bhumos it nis tik, sor itqo bhumos tik.**  \n57. **Tikpo vus toksiges bekmogo takluqo.**  \n58. **Semmi rosbi tasmiqo bhupalan xeawormi tismo winhak kar wak.**  \n59. **Soos it datmi birmizh lukmoph rar?**  \n60. **Mubirsomi mutmi yeski.**  \n\n## Rules inferred (brief)\n- **Yes/No questions** are formed with **\u201cSoos \u2026 ?\u201d** (seen repeatedly).\n- **Basic word order** often trends **Subject \u2192 Verb \u2192 Object**, with many phrases using **postpositions/particles** (e.g., \u201ctel- / rurdi / vir / tik / kas\u201d style markers).\n- **\u201cRil.\u201d** functions as a **reported-speech marker** (\u201che/she said\u201d / \u201c\u2014, he said\u201d).\n- **Noun possession** uses a **particle-like linkage** (e.g., \u201cLouiseqo \u2026\u201d = \u201cLouise\u2019s \u2026\u201d).\n- **Adverbs/time markers** typically appear **near the verb** (morning/day/summer phrases often precede the verb or sit just before it).\n- **Negation** uses a standalone particle like **\u201ckal\u201d / \u201cfak \u2026 kas\u201d** depending on the structure (contrast: \u201ckal it \u2026\u201d vs \u201cit fak \u2026 kas\u201d).\n- **The language has consistent \u201cparticles\u201d for tense/aspect** (e.g., **\u201ctik / vir / kas / nihi\u201d**) rather than English-like inflection; they appear in predictable positions.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3986,
+      "completion_tokens": 1342,
+      "total_tokens": 5328,
+      "cost": 0.00089175,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 3840,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00089175,
+        "upstream_inference_prompt_cost": 5.3e-05,
+        "upstream_inference_completions_cost": 0.00083875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

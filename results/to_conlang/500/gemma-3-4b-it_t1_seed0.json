@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 1,
+  "seed": 0,
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2223,
+    "completion_tokens": 1712,
+    "total_tokens": 3935,
+    "cost": 0.00028235,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00028235,
+      "upstream_inference_prompt_cost": 0.00011115,
+      "upstream_inference_completions_cost": 0.0001712
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00028235,
+  "seconds": 38.7,
+  "date": "2026-11-27 14:01:32",
+  "reply": "Okay, let's break down the invented language and then tackle the translations.\n\n**Language Rules (Based on Observation)**\n\nHere\u2019s what I\u2019ve gathered about the invented language, \u201cAlolgo\u201d (let\u2019s call it that for now):\n\n*   **Word Order:** Subject-Object-Verb (SOV) is the dominant word order.  This is a fairly common structure in many languages.\n*   **Suffixes for Tense/Aspect:** Tense and aspect (e.g., continuous, perfect) are primarily indicated through suffixes attached to verbs.\n    *   `-zh` : Past tense (evident in \u201cbuka,\u201d \u201char,\u201d \u201clirle\u201d)\n    *   `-mo` : Future tense (evident in \u201csesen,\u201d \u201ctife\u201d)\n    *   `-tik` : Present tense (evident in \"it\", \"itqo\")\n    *   `-os` : Continuous/Ongoing action (evident in \u201cdar\u201d, \u201ctar\u201d)\n*   **Pluralization:** Appears to be indicated by adding \"-qo\" to the end of a noun. (e.g., \u201cxeanasmizh\u201d \u2013 people)\n*   **Possession:**  Possession is shown by placing the possessor *before* the possessed.  (e.g., \u201cOlga alol\u201d \u2013 Olga\u2019s father)\n*   **Articles/Definite Markers:**  \u201cIt\u201d (pronounced like \u201cit\u201d) seems to function as both a definite article (\u201cthe\u201d) and a pronoun (\u201cit\u201d).  The context determines its function.\n*   **Adjectives:** Adjectives generally follow the noun they modify (e.g., \u201ckopakzh oadek\u201d \u2013 small island).\n*   **Particles/Connectors:** \u201cSor\u201d seems to act as a connector between phrases/clauses. It often translates to \u201cand\u201d or \u201cthen\u201d in the English.\n*   **Pronouns:** Personal pronouns seem to be treated like \u201cit\u201d in English - they are often used to refer to things in general.\n\n**Translations**\n\nNow, let\u2019s translate the sentences:\n\n1.  The girl gave her father a cup of tea.\n    *   **Invented:** Olga alol qo demmiqo tiska fas maweqo bhumos.  (Olga father to tea cup give)\n\n2.  She wrote him a letter.\n    *   **Invented:** It Olgaqo lalnaqo bhunanruk sor itqo lulqo iadek bhumos. (It Olga wrote letter and it key gave)\n\n3.  The box was opened by the old woman.\n    *   **Invented:** Sesmi liyimoqo ver birmizh iatakareme tulu. (Box old woman to opened)\n\n4.  Did the child see the tiger?\n    *   **Invented:** It kitqo itso muriafo rus? (It child tiger see did?)\n\n5.  Is the river long?\n    *   **Invented:** It xeayesir tikos? (It river long is?)\n\n6.  The wizard made the falcon fly.\n    *   **Invented:** Melismi rukmi ittakmozh. (Wizard falcon make)\n\n7.  The man raised his hand.\n    *   **Invented:** Yos axeatak itop os. (Man hand raised)\n\n8.  She burned the letter.\n    *   **Invented:** It Olgaqo harzh lalnaqo sil. (It Olga letter burned)\n\n9.  The woman who lives near the church has a small farm.\n    *   **Invented:** Liyimoqo foyemo niski alol kopakzh bakta. (Woman church near to father small farm has)\n\n10. The people in the valley have many fish.\n    *   **Invented:** Valyeoq'qo it retmelqo dazis. (Valley people to fish many has)\n\n11. This is my house.\n    *   **Invented:** It fak mol aki. (It this house is)\n\n12. That is not a good place.\n    *   **Invented:** It ris naskol. (It that place not good)\n\n13. Some people could not see the mountain.\n    *   **Invented:** Tikpo vus it kopakzh doksa. (Some people mountain not see)\n\n14. One could see the sixth hill from the inn.\n    *   **Invented:** Yos iatakamigis kinzo sakal muriafo iaelmos. (One hill sixth from inn see)\n\n15. He went along the river on the second day.\n    *   **Invented:** Alol it taatxeko iatakamigis bikmozh. (Father river along day second go)\n\n16. On the third day, they came to the inn.\n    *   **Invented:** Rukmi Juneco birmizh iatakamigis, lor it demmiqo tulu. (Third day June, they inn to come)\n\n17. The fourth girl was tall.\n    *   **Invented:** It kapmigo yosim. (It fourth girl tall)\n\n18. It is the wizard's mirror.\n    *   **Invented:** It fak melismi. (It this wizard\u2019s mirror)\n\n19. The wings of the falcon were grey.\n    *   **Invented:** Rukmi axeapinin iageslan feok. (Falcon wings feathers grey)\n\n20. He gave them tea in the morning.\n    *   **Invented:** Melismi it qo demmiqo tiska bikmozh. (Wizard them to tea morning give)\n\n21. My friend lives on an island.\n    *   **Invented:** It malik qo kopakmozh ali. (It friend island on live)\n\n22. The tiger and the unicorn were in the forest.\n    *   **Invented:** Tiladokgo ren it futumiqo fol. (Tiger and unicorn forest in were)\n\n23. I hope he is well.\n    *   **Invented:** Femleta vus him tik. (Hope he is)\n\n24. The child has a small box with a key.\n    *   **Invented:** It kitqo yuwizh sak mi itqo lul. (It child box small with key has)\n\n25. Her voice was shy, but she spoke to the people.\n    *   **Invented:** Akam oanalno tik, kal it itqo laro har. (Her voice shy was, but it them to speak)\n\n26. When summer came, the old falconer grew weak.\n     * **Invented:** Hitya sokso ver, it alol lelri iageslan tutzor. (When summer came, old falconer weak became)\n\n27. After the fire, the people left the farm and went home.\n    *   **Invented:** Hitya monlatmozh mos, kopakmoph alol bakta. (After fire, people farm left and home went)\n\n28. The girl who had the key opened the house.\n    *   **Invented:** It Olgaqo iadek fes demmiqo tulu. (It Olga\u2019s key opened house)\n\n29. Each year, the falcon flew over the hills.\n     * **Invented:**  Rukmi tife mor taikfa, kopakmoph muriafo iaelmo. (Each year falcon flew over hills)\n\n30. The girl was held by her father.\n    *   **Invented:** Kal Olga alol tik kos. (The girl father by held)\n\nI've aimed for grammatical accuracy based on the patterns I\u2019ve observed, but given the limited data, there's always room for refinement!  Let me know if you\u2019d like me to elaborate on any particular rule or translation.",
+  "response": {
+    "id": "gen-1795813254-ykOJ8OUbblcM6PPwJnad",
+    "object": "chat.completion",
+    "created": 1795813254,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let's break down the invented language and then tackle the translations.\n\n**Language Rules (Based on Observation)**\n\nHere\u2019s what I\u2019ve gathered about the invented language, \u201cAlolgo\u201d (let\u2019s call it that for now):\n\n*   **Word Order:** Subject-Object-Verb (SOV) is the dominant word order.  This is a fairly common structure in many languages.\n*   **Suffixes for Tense/Aspect:** Tense and aspect (e.g., continuous, perfect) are primarily indicated through suffixes attached to verbs.\n    *   `-zh` : Past tense (evident in \u201cbuka,\u201d \u201char,\u201d \u201clirle\u201d)\n    *   `-mo` : Future tense (evident in \u201csesen,\u201d \u201ctife\u201d)\n    *   `-tik` : Present tense (evident in \"it\", \"itqo\")\n    *   `-os` : Continuous/Ongoing action (evident in \u201cdar\u201d, \u201ctar\u201d)\n*   **Pluralization:** Appears to be indicated by adding \"-qo\" to the end of a noun. (e.g., \u201cxeanasmizh\u201d \u2013 people)\n*   **Possession:**  Possession is shown by placing the possessor *before* the possessed.  (e.g., \u201cOlga alol\u201d \u2013 Olga\u2019s father)\n*   **Articles/Definite Markers:**  \u201cIt\u201d (pronounced like \u201cit\u201d) seems to function as both a definite article (\u201cthe\u201d) and a pronoun (\u201cit\u201d).  The context determines its function.\n*   **Adjectives:** Adjectives generally follow the noun they modify (e.g., \u201ckopakzh oadek\u201d \u2013 small island).\n*   **Particles/Connectors:** \u201cSor\u201d seems to act as a connector between phrases/clauses. It often translates to \u201cand\u201d or \u201cthen\u201d in the English.\n*   **Pronouns:** Personal pronouns seem to be treated like \u201cit\u201d in English - they are often used to refer to things in general.\n\n**Translations**\n\nNow, let\u2019s translate the sentences:\n\n1.  The girl gave her father a cup of tea.\n    *   **Invented:** Olga alol qo demmiqo tiska fas maweqo bhumos.  (Olga father to tea cup give)\n\n2.  She wrote him a letter.\n    *   **Invented:** It Olgaqo lalnaqo bhunanruk sor itqo lulqo iadek bhumos. (It Olga wrote letter and it key gave)\n\n3.  The box was opened by the old woman.\n    *   **Invented:** Sesmi liyimoqo ver birmizh iatakareme tulu. (Box old woman to opened)\n\n4.  Did the child see the tiger?\n    *   **Invented:** It kitqo itso muriafo rus? (It child tiger see did?)\n\n5.  Is the river long?\n    *   **Invented:** It xeayesir tikos? (It river long is?)\n\n6.  The wizard made the falcon fly.\n    *   **Invented:** Melismi rukmi ittakmozh. (Wizard falcon make)\n\n7.  The man raised his hand.\n    *   **Invented:** Yos axeatak itop os. (Man hand raised)\n\n8.  She burned the letter.\n    *   **Invented:** It Olgaqo harzh lalnaqo sil. (It Olga letter burned)\n\n9.  The woman who lives near the church has a small farm.\n    *   **Invented:** Liyimoqo foyemo niski alol kopakzh bakta. (Woman church near to father small farm has)\n\n10. The people in the valley have many fish.\n    *   **Invented:** Valyeoq'qo it retmelqo dazis. (Valley people to fish many has)\n\n11. This is my house.\n    *   **Invented:** It fak mol aki. (It this house is)\n\n12. That is not a good place.\n    *   **Invented:** It ris naskol. (It that place not good)\n\n13. Some people could not see the mountain.\n    *   **Invented:** Tikpo vus it kopakzh doksa. (Some people mountain not see)\n\n14. One could see the sixth hill from the inn.\n    *   **Invented:** Yos iatakamigis kinzo sakal muriafo iaelmos. (One hill sixth from inn see)\n\n15. He went along the river on the second day.\n    *   **Invented:** Alol it taatxeko iatakamigis bikmozh. (Father river along day second go)\n\n16. On the third day, they came to the inn.\n    *   **Invented:** Rukmi Juneco birmizh iatakamigis, lor it demmiqo tulu. (Third day June, they inn to come)\n\n17. The fourth girl was tall.\n    *   **Invented:** It kapmigo yosim. (It fourth girl tall)\n\n18. It is the wizard's mirror.\n    *   **Invented:** It fak melismi. (It this wizard\u2019s mirror)\n\n19. The wings of the falcon were grey.\n    *   **Invented:** Rukmi axeapinin iageslan feok. (Falcon wings feathers grey)\n\n20. He gave them tea in the morning.\n    *   **Invented:** Melismi it qo demmiqo tiska bikmozh. (Wizard them to tea morning give)\n\n21. My friend lives on an island.\n    *   **Invented:** It malik qo kopakmozh ali. (It friend island on live)\n\n22. The tiger and the unicorn were in the forest.\n    *   **Invented:** Tiladokgo ren it futumiqo fol. (Tiger and unicorn forest in were)\n\n23. I hope he is well.\n    *   **Invented:** Femleta vus him tik. (Hope he is)\n\n24. The child has a small box with a key.\n    *   **Invented:** It kitqo yuwizh sak mi itqo lul. (It child box small with key has)\n\n25. Her voice was shy, but she spoke to the people.\n    *   **Invented:** Akam oanalno tik, kal it itqo laro har. (Her voice shy was, but it them to speak)\n\n26. When summer came, the old falconer grew weak.\n     * **Invented:** Hitya sokso ver, it alol lelri iageslan tutzor. (When summer came, old falconer weak became)\n\n27. After the fire, the people left the farm and went home.\n    *   **Invented:** Hitya monlatmozh mos, kopakmoph alol bakta. (After fire, people farm left and home went)\n\n28. The girl who had the key opened the house.\n    *   **Invented:** It Olgaqo iadek fes demmiqo tulu. (It Olga\u2019s key opened house)\n\n29. Each year, the falcon flew over the hills.\n     * **Invented:**  Rukmi tife mor taikfa, kopakmoph muriafo iaelmo. (Each year falcon flew over hills)\n\n30. The girl was held by her father.\n    *   **Invented:** Kal Olga alol tik kos. (The girl father by held)\n\nI've aimed for grammatical accuracy based on the patterns I\u2019ve observed, but given the limited data, there's always room for refinement!  Let me know if you\u2019d like me to elaborate on any particular rule or translation.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2223,
+      "completion_tokens": 1712,
+      "total_tokens": 3935,
+      "cost": 0.00028235,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00028235,
+        "upstream_inference_prompt_cost": 0.00011115,
+        "upstream_inference_completions_cost": 0.0001712
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

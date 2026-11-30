@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 1,
+  "seed": 4,
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1256,
+    "completion_tokens": 1084,
+    "total_tokens": 2340,
+    "cost": 0.0001712,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001712,
+      "upstream_inference_prompt_cost": 6.28e-05,
+      "upstream_inference_completions_cost": 0.0001084
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0001712,
+  "seconds": 27.2,
+  "date": "2026-11-27 13:54:32",
+  "reply": "Okay, let\u2019s break down this invented language and translate those final sentences.\n\n**Language Rules (Based on the Parallel Text)**\n\nHere\u2019s a breakdown of the rules we can infer from the provided story:\n\n*   **Word Order:** Generally Subject-Object-Verb (SOV), though flexibility exists.  Adjectives typically precede nouns.\n*   **Case Markers (Implied):**  The text doesn\u2019t have explicit case markers, but the meaning suggests they exist. We can deduce that \"tik\" (the) is acting as a definite article.  \"it\" (he/she/it) frequently appears as a pronoun with no specific case marking.\n*   **Verb Conjugation:** There isn\u2019t overt verb conjugation for tense. Time is indicated by context and surrounding words (e.g., \u201cril\u201d - day, \u201ctel\u201d - morning, \u201cfal\u201d - winter).\n*   **Possession:**  The possessive is often indicated by juxtaposition \u2013 \u201cAnna buka fafomico\u201d translates to \u201cAnna\u2019s village.\u201d\n*   **Particles:** \u201ctik\u201d frequently appears and seems to denote definiteness, existence, or a general statement.\n*   **Compound Words:** Words are often formed by combining root words.  \"xeakelmico\" (learning) is a good example.\n*   **\u2018it\u2019 as pronoun:** the pronoun \u2018it\u2019 has multiple functions, including the most recent object, subject and even acting as a verb in the present.\n*   **\u201cris\u201d - related to location/movement:** \u201cRis\u201d seems to be closely tied to movement or location \u2013 \u201cris xeawormi\u201d (one of the people) is a way of saying \u2018a person\u2019.\n\n**Translations of the Final Sentences**\n\nNow, let\u2019s translate the remaining sentences:\n\n1.  **Rommo demmiqo kesar.**\n    *   Translation:  \u201cThe king is grand.\u201d (Or \u201cThe king is important.\u201d)\n\n2.  **Soos yosmo oalon telmiqo laro rapo?**\n    *   Translation:  \u201cDoes the man know the road in the morning?\u201d\n\n3.  **It avonoqo lalnaqo bhunanruk.**\n    *   Translation: \u201cShe was shy in the way.\u201d (Or \u201cShe was shy on the path.\u201d)\n\n4.  **Lolmo zanaerg itqo wiknamoph rar.**\n    *   Translation: \u201cThen he learned the name of the wind.\u201d (Or \u201cThen he learned the name of the breeze.\u201d)\n\n5.  **Yosmo foyemoqo fus.**\n    *   Translation:  \u201cThe man has a letter.\u201d (Or \u201cHe has a letter.\u201d)\n\n6.  **Rommo tismo nis lukzh oadek rurdi.**\n    *   Translation: \u201cThe king is not cold, not grey.\u201d (Or \u201cThe king is not cold and not pale.\u201d)\n\n7.  **Semmico dem kelmizh tik.**\n     * Translation: \u201cThe house has a room.\u201d\n\n8.  **Foyemo nis rurdi bemenmi nuna ialulos tik.**\n    *   Translation:  \u201cThe mother did not see the woman\u2019s child.\u201d (Or \u201cThe mother did not see the child of the woman.\u201d)\n\n9.  **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.**\n    *   Translation: \u201cLearning was in the village, and he learned there.\u201d (Or \u201cLearning came from the village, and he learned there.\u201d)\n\n10. **Adosik lulqo ren, kal it lalnamoqo ren.**\n    *   Translation: \u201cShe held the letter, but he held his.\u201d\n\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.**\n    *   Translation: \u201cAt the end of the sixth day, they arrived at the town.\u201d\n\n12. **It vus it rikim oamis tik ril.**\n     * Translation: \u201cThat key opened the king\u2019s weakness.\u201d (Or \u201cThat key opened the king\u2019s illness.\u201d)\n\n13. **Fak kir ialulos tik, kal vus bukami tik kas.**\n    *   Translation: \u201cThen he burned the old wood, but they had no more.\u201d (Or \u201cThen he burned the old wood, but they had nothing left.\u201d)\n\n14. **Ris telmiko nidurimoqo laro rapo.**\n    *   Translation: \u201cOne of the long winters to see.\u201d (Or \u201cOne of the winter roads to travel.\u201d) \u2013 This is a slightly ambiguous sentence, implying a path/journey through winter.\n\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.**\n    *   Translation: \u201cOn the fourth day he found a friend, the end of the mountain road.\u201d\n\nLet me know if you'd like me to elaborate on any of these translations or further analyze the language rules! Would you like me to tackle a set of new sentences?",
+  "response": {
+    "id": "gen-1795812846-C8oFIQM4P6HKbcpUqoJm",
+    "object": "chat.completion",
+    "created": 1795812846,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let\u2019s break down this invented language and translate those final sentences.\n\n**Language Rules (Based on the Parallel Text)**\n\nHere\u2019s a breakdown of the rules we can infer from the provided story:\n\n*   **Word Order:** Generally Subject-Object-Verb (SOV), though flexibility exists.  Adjectives typically precede nouns.\n*   **Case Markers (Implied):**  The text doesn\u2019t have explicit case markers, but the meaning suggests they exist. We can deduce that \"tik\" (the) is acting as a definite article.  \"it\" (he/she/it) frequently appears as a pronoun with no specific case marking.\n*   **Verb Conjugation:** There isn\u2019t overt verb conjugation for tense. Time is indicated by context and surrounding words (e.g., \u201cril\u201d - day, \u201ctel\u201d - morning, \u201cfal\u201d - winter).\n*   **Possession:**  The possessive is often indicated by juxtaposition \u2013 \u201cAnna buka fafomico\u201d translates to \u201cAnna\u2019s village.\u201d\n*   **Particles:** \u201ctik\u201d frequently appears and seems to denote definiteness, existence, or a general statement.\n*   **Compound Words:** Words are often formed by combining root words.  \"xeakelmico\" (learning) is a good example.\n*   **\u2018it\u2019 as pronoun:** the pronoun \u2018it\u2019 has multiple functions, including the most recent object, subject and even acting as a verb in the present.\n*   **\u201cris\u201d - related to location/movement:** \u201cRis\u201d seems to be closely tied to movement or location \u2013 \u201cris xeawormi\u201d (one of the people) is a way of saying \u2018a person\u2019.\n\n**Translations of the Final Sentences**\n\nNow, let\u2019s translate the remaining sentences:\n\n1.  **Rommo demmiqo kesar.**\n    *   Translation:  \u201cThe king is grand.\u201d (Or \u201cThe king is important.\u201d)\n\n2.  **Soos yosmo oalon telmiqo laro rapo?**\n    *   Translation:  \u201cDoes the man know the road in the morning?\u201d\n\n3.  **It avonoqo lalnaqo bhunanruk.**\n    *   Translation: \u201cShe was shy in the way.\u201d (Or \u201cShe was shy on the path.\u201d)\n\n4.  **Lolmo zanaerg itqo wiknamoph rar.**\n    *   Translation: \u201cThen he learned the name of the wind.\u201d (Or \u201cThen he learned the name of the breeze.\u201d)\n\n5.  **Yosmo foyemoqo fus.**\n    *   Translation:  \u201cThe man has a letter.\u201d (Or \u201cHe has a letter.\u201d)\n\n6.  **Rommo tismo nis lukzh oadek rurdi.**\n    *   Translation: \u201cThe king is not cold, not grey.\u201d (Or \u201cThe king is not cold and not pale.\u201d)\n\n7.  **Semmico dem kelmizh tik.**\n     * Translation: \u201cThe house has a room.\u201d\n\n8.  **Foyemo nis rurdi bemenmi nuna ialulos tik.**\n    *   Translation:  \u201cThe mother did not see the woman\u2019s child.\u201d (Or \u201cThe mother did not see the child of the woman.\u201d)\n\n9.  **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.**\n    *   Translation: \u201cLearning was in the village, and he learned there.\u201d (Or \u201cLearning came from the village, and he learned there.\u201d)\n\n10. **Adosik lulqo ren, kal it lalnamoqo ren.**\n    *   Translation: \u201cShe held the letter, but he held his.\u201d\n\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.**\n    *   Translation: \u201cAt the end of the sixth day, they arrived at the town.\u201d\n\n12. **It vus it rikim oamis tik ril.**\n     * Translation: \u201cThat key opened the king\u2019s weakness.\u201d (Or \u201cThat key opened the king\u2019s illness.\u201d)\n\n13. **Fak kir ialulos tik, kal vus bukami tik kas.**\n    *   Translation: \u201cThen he burned the old wood, but they had no more.\u201d (Or \u201cThen he burned the old wood, but they had nothing left.\u201d)\n\n14. **Ris telmiko nidurimoqo laro rapo.**\n    *   Translation: \u201cOne of the long winters to see.\u201d (Or \u201cOne of the winter roads to travel.\u201d) \u2013 This is a slightly ambiguous sentence, implying a path/journey through winter.\n\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.**\n    *   Translation: \u201cOn the fourth day he found a friend, the end of the mountain road.\u201d\n\nLet me know if you'd like me to elaborate on any of these translations or further analyze the language rules! Would you like me to tackle a set of new sentences?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1256,
+      "completion_tokens": 1084,
+      "total_tokens": 2340,
+      "cost": 0.0001712,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001712,
+        "upstream_inference_prompt_cost": 6.28e-05,
+        "upstream_inference_completions_cost": 0.0001084
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

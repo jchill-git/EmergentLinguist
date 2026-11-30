@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 0,
+  "thinking": "off",
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2075,
+    "completion_tokens": 679,
+    "total_tokens": 2754,
+    "cost": 0.002305875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.002305875,
+      "upstream_inference_prompt_cost": 0.000778125,
+      "upstream_inference_completions_cost": 0.00152775
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.002305875,
+  "seconds": 3.0,
+  "date": "2026-11-29 20:04:05",
+  "reply": "1. Olga bhumosqo lelri tik.  \n\n2. Itqo lalnaqo bhumos.  \n\n3. Sesmi liyimoqo ver bemen ialon itqo suta fas maweqo bhumos.  \n\n4. Itqo xaladokgo lar?  \n\n5. Datmi iafel tik?  \n\n6. Melismi rukmi kum.  \n\n7. Yos atakqo tesim.  \n\n8. Olga lalnaqo monlatmozh kar.  \n\n9. Foyemoqo ver bemen ialon itqo suta fas maweqo bhunos.  \n\n10. Xeanasmizh xeaworqo iazombos tik.  \n\n11. Vur demph tik.  \n\n12. Datmi gur oalulos tik.  \n\n13. Tikpo vus xeakelmi laro roske kas.  \n\n14. It birmico iatakavola, xeakelmi laro rosbi vir.  \n\n15. It birmizh iatakareme, tismoqo rar.  \n\n16. Rukmi birmizh iatakamigis, kopakmoph vir.  \n\n17. Xeakpo Olga oadilos tik.  \n\n18. Vus melismi reda tik.  \n\n19. Rukmi axeapinin oagiyar tik.  \n\n20. Itqo bhumos rukmi birmizh ril.  \n\n21. Vur oaloqo kopakmoph lirle.  \n\n22. Rukmi sor tilladokgo rutwiqo tife.  \n\n23. Vur it puvil bawa tik.  \n\n24. Itqo lulmi sesmi iadek tik.  \n\n25. Akam oanalno tik, kal it xeanasmizh ril.  \n\n26. Hitya bukmozh, lelri ialon iageslan kazo.  \n\n27. Hitya monlatmozh, xeanasmizh datmiqo tata sor demmiqo rar.  \n\n28. Itqo lulqo ver bemen ialon demph fus.  \n\n29. Xeayigum, rukmi xeakelmi tife kazo.  \n\n30. Olga alolgo bhumos.  \n\nRules I worked out:\n- Word order is fairly flexible, but core patterns are: subject + verb, and possession/location are marked with endings/particles on the following noun.\n- Possession uses a form like **Xqo Y** = \u201cY of X / X\u2019s Y\u201d.\n- Several verbs are distinctive: **ril** = say, **lalnaqo** = write, **bhumos** = give, **fus** = open, **kum** = fly, **kar** = come back, **tata** = leave, **lirle** = become.\n- Negation appears as **yal kas** after the verb.\n- Questions are made by question word order/particle at the end, often with **?** in the translation equivalent.\n- Time expressions often go at the beginning: **hitya** = after, **ruko/rukmi** type forms relate to morning/day, and numbered days use special forms.\n- \u201cWith\u201d / accompaniment is often expressed by a noun-plus-marker structure, and location uses endings like **-qo / -mizh / -moph / -ph** depending on role.",
+  "response": {
+    "id": "gen-1796007842-yajUDClinZgrW6DjNlbW",
+    "object": "chat.completion",
+    "created": 1796007842,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Olga bhumosqo lelri tik.  \n\n2. Itqo lalnaqo bhumos.  \n\n3. Sesmi liyimoqo ver bemen ialon itqo suta fas maweqo bhumos.  \n\n4. Itqo xaladokgo lar?  \n\n5. Datmi iafel tik?  \n\n6. Melismi rukmi kum.  \n\n7. Yos atakqo tesim.  \n\n8. Olga lalnaqo monlatmozh kar.  \n\n9. Foyemoqo ver bemen ialon itqo suta fas maweqo bhunos.  \n\n10. Xeanasmizh xeaworqo iazombos tik.  \n\n11. Vur demph tik.  \n\n12. Datmi gur oalulos tik.  \n\n13. Tikpo vus xeakelmi laro roske kas.  \n\n14. It birmico iatakavola, xeakelmi laro rosbi vir.  \n\n15. It birmizh iatakareme, tismoqo rar.  \n\n16. Rukmi birmizh iatakamigis, kopakmoph vir.  \n\n17. Xeakpo Olga oadilos tik.  \n\n18. Vus melismi reda tik.  \n\n19. Rukmi axeapinin oagiyar tik.  \n\n20. Itqo bhumos rukmi birmizh ril.  \n\n21. Vur oaloqo kopakmoph lirle.  \n\n22. Rukmi sor tilladokgo rutwiqo tife.  \n\n23. Vur it puvil bawa tik.  \n\n24. Itqo lulmi sesmi iadek tik.  \n\n25. Akam oanalno tik, kal it xeanasmizh ril.  \n\n26. Hitya bukmozh, lelri ialon iageslan kazo.  \n\n27. Hitya monlatmozh, xeanasmizh datmiqo tata sor demmiqo rar.  \n\n28. Itqo lulqo ver bemen ialon demph fus.  \n\n29. Xeayigum, rukmi xeakelmi tife kazo.  \n\n30. Olga alolgo bhumos.  \n\nRules I worked out:\n- Word order is fairly flexible, but core patterns are: subject + verb, and possession/location are marked with endings/particles on the following noun.\n- Possession uses a form like **Xqo Y** = \u201cY of X / X\u2019s Y\u201d.\n- Several verbs are distinctive: **ril** = say, **lalnaqo** = write, **bhumos** = give, **fus** = open, **kum** = fly, **kar** = come back, **tata** = leave, **lirle** = become.\n- Negation appears as **yal kas** after the verb.\n- Questions are made by question word order/particle at the end, often with **?** in the translation equivalent.\n- Time expressions often go at the beginning: **hitya** = after, **ruko/rukmi** type forms relate to morning/day, and numbered days use special forms.\n- \u201cWith\u201d / accompaniment is often expressed by a noun-plus-marker structure, and location uses endings like **-qo / -mizh / -moph / -ph** depending on role.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2075,
+      "completion_tokens": 679,
+      "total_tokens": 2754,
+      "cost": 0.002305875,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002305875,
+        "upstream_inference_prompt_cost": 0.000778125,
+        "upstream_inference_completions_cost": 0.00152775
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

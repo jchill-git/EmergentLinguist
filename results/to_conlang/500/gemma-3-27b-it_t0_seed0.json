@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 0,
+  "seed": 0,
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2223,
+    "completion_tokens": 1050,
+    "total_tokens": 3273,
+    "cost": 0.00034584,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00034584,
+      "upstream_inference_prompt_cost": 0.00017784,
+      "upstream_inference_completions_cost": 0.000168
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00034584,
+  "seconds": 51.5,
+  "date": "2026-11-27 14:02:58",
+  "reply": "Okay, here are the translations of the sentences into the invented language, based on the patterns I've identified.  Following the translations, I'll list the rules I've deduced.\n\n**Translations:**\n\n1.  Olga alolqo suta fas bhumos.\n2.  It Olgaqo lalnaqo bhumos.\n3.  Liyimoqo sesmi fus.\n4.  Soos it ren laro?\n5.  Soos tismo iafel tik?\n6.  Melismi rukmi kum rar.\n7.  Yos atakqo tesim.\n8.  It lalnaqo puros rar.\n9.  Foyemo nis liyimoqo xeaworqo iazombos laro.\n10. Vus xeaworqo retmelqo iazombos laro.\n11. Vus vur demph tik.\n12. Vus vur oalulos gilwis tik.\n13. Tikpo vus xeakelmi gilwis kas.\n14. Ris xeait birmizh xeakelmi laro.\n15. It birmico tismo kut rar.\n16. It birmizh iatakareme nebamozh.\n17. It dokmozh Olgaqo yos tik.\n18. It melismico redamoqo tik.\n19. Axeapinin rukmiko oagiyar tik.\n20. It itqo suta fas kar bhumos.\n21. Vur kopakmoph iazombos tik.\n22. Ren tilladokgo tife laro.\n23. Vur it puvil bawa tik, femleta.\n24. Itqo lulqo sesmiqo iadek fas.\n25. Akam oanalno tik, kal it pulbaco laro.\n26. It kek xearigumizh, lelri iageslan tutzor.\n27. It kek monlatmozh, vus xeaworqo tata rar.\n28. Olga lulqo demph fus.\n29. Rukmi kar xeakelmi kum.\n30. Olga alolqo atakqo tesim.\n\n**Rules of the Invented Language (as deduced from the text):**\n\n*   **Word Order:**  Generally Subject-Object-Verb (SOV), but flexible. Adjectives usually precede the nouns they modify. Prepositions seem to be postpositions (following the noun).\n*   **Pronouns:** \"It\" seems to be a general pronoun, used for he/she/it.  \"Vur\" means \"my\".\n*   **Verb Conjugation:**  Verbs don't seem to change much based on tense.  \"Yal kas\" is a common negative construction (\"did not\"). \"Rar\" seems to indicate movement or going somewhere.\n*   **Possession:** Possession is indicated by adding a suffix to the possessor (e.g., \"Olgaqo\" = Olga's).\n*   **Questions:** Questions are formed by starting with \"Soos\" and ending with \"?\".\n*   **Articles:** There don't appear to be definite or indefinite articles (\"the,\" \"a\").\n*   **Pluralization:** Pluralization isn't explicitly shown, but \"xeaworqo\" seems to indicate \"people\".\n*   **Adjectives:** Adjectives generally precede the noun they modify (e.g., \"oagiyar tik\" - grey face).\n*   **Prepositions:** Appear to be postpositions, following the noun (e.g., \"foyemo nis\" - near the church).\n*   **\"Itqo\"**: Seems to be a general connector or \"to\" when giving something to someone.\n*   **\"Ril\"**: Seems to be a general statement marker, like \"said\".\n*   **\"Tik\"**: Often used as a general descriptor or \"is\".\n*   **\"Lul\"**: Seems to be related to keys or opening things.\n*   **\"Sesmi\"**: Seems to be related to boxes.\n*   **\"Rukmi\"**: Seems to be related to time or days.\n*   **\"Demph\"**: Seems to be related to houses.\n*   **\"Tismo\"**: Seems to be related to rivers.\n\n\n\n**Important Notes:**\n\n*   This is based on a limited sample size. There may be exceptions to these rules.\n*   The language appears to be agglutinative (adding suffixes to words to change their meaning).\n*   Some words may have multiple meanings depending on context.\n*   I've made educated guesses where the patterns weren't clear.\n\n\n\nI hope this is a helpful translation and analysis! Let me know if you'd like me to refine anything or explore specific aspects of the language further.",
+  "response": {
+    "id": "gen-1795813326-kluWE6UzSiIGr59yTLAf",
+    "object": "chat.completion",
+    "created": 1795813326,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, here are the translations of the sentences into the invented language, based on the patterns I've identified.  Following the translations, I'll list the rules I've deduced.\n\n**Translations:**\n\n1.  Olga alolqo suta fas bhumos.\n2.  It Olgaqo lalnaqo bhumos.\n3.  Liyimoqo sesmi fus.\n4.  Soos it ren laro?\n5.  Soos tismo iafel tik?\n6.  Melismi rukmi kum rar.\n7.  Yos atakqo tesim.\n8.  It lalnaqo puros rar.\n9.  Foyemo nis liyimoqo xeaworqo iazombos laro.\n10. Vus xeaworqo retmelqo iazombos laro.\n11. Vus vur demph tik.\n12. Vus vur oalulos gilwis tik.\n13. Tikpo vus xeakelmi gilwis kas.\n14. Ris xeait birmizh xeakelmi laro.\n15. It birmico tismo kut rar.\n16. It birmizh iatakareme nebamozh.\n17. It dokmozh Olgaqo yos tik.\n18. It melismico redamoqo tik.\n19. Axeapinin rukmiko oagiyar tik.\n20. It itqo suta fas kar bhumos.\n21. Vur kopakmoph iazombos tik.\n22. Ren tilladokgo tife laro.\n23. Vur it puvil bawa tik, femleta.\n24. Itqo lulqo sesmiqo iadek fas.\n25. Akam oanalno tik, kal it pulbaco laro.\n26. It kek xearigumizh, lelri iageslan tutzor.\n27. It kek monlatmozh, vus xeaworqo tata rar.\n28. Olga lulqo demph fus.\n29. Rukmi kar xeakelmi kum.\n30. Olga alolqo atakqo tesim.\n\n**Rules of the Invented Language (as deduced from the text):**\n\n*   **Word Order:**  Generally Subject-Object-Verb (SOV), but flexible. Adjectives usually precede the nouns they modify. Prepositions seem to be postpositions (following the noun).\n*   **Pronouns:** \"It\" seems to be a general pronoun, used for he/she/it.  \"Vur\" means \"my\".\n*   **Verb Conjugation:**  Verbs don't seem to change much based on tense.  \"Yal kas\" is a common negative construction (\"did not\"). \"Rar\" seems to indicate movement or going somewhere.\n*   **Possession:** Possession is indicated by adding a suffix to the possessor (e.g., \"Olgaqo\" = Olga's).\n*   **Questions:** Questions are formed by starting with \"Soos\" and ending with \"?\".\n*   **Articles:** There don't appear to be definite or indefinite articles (\"the,\" \"a\").\n*   **Pluralization:** Pluralization isn't explicitly shown, but \"xeaworqo\" seems to indicate \"people\".\n*   **Adjectives:** Adjectives generally precede the noun they modify (e.g., \"oagiyar tik\" - grey face).\n*   **Prepositions:** Appear to be postpositions, following the noun (e.g., \"foyemo nis\" - near the church).\n*   **\"Itqo\"**: Seems to be a general connector or \"to\" when giving something to someone.\n*   **\"Ril\"**: Seems to be a general statement marker, like \"said\".\n*   **\"Tik\"**: Often used as a general descriptor or \"is\".\n*   **\"Lul\"**: Seems to be related to keys or opening things.\n*   **\"Sesmi\"**: Seems to be related to boxes.\n*   **\"Rukmi\"**: Seems to be related to time or days.\n*   **\"Demph\"**: Seems to be related to houses.\n*   **\"Tismo\"**: Seems to be related to rivers.\n\n\n\n**Important Notes:**\n\n*   This is based on a limited sample size. There may be exceptions to these rules.\n*   The language appears to be agglutinative (adding suffixes to words to change their meaning).\n*   Some words may have multiple meanings depending on context.\n*   I've made educated guesses where the patterns weren't clear.\n\n\n\nI hope this is a helpful translation and analysis! Let me know if you'd like me to refine anything or explore specific aspects of the language further.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2223,
+      "completion_tokens": 1050,
+      "total_tokens": 3273,
+      "cost": 0.00034584,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00034584,
+        "upstream_inference_prompt_cost": 0.00017784,
+        "upstream_inference_completions_cost": 0.000168
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

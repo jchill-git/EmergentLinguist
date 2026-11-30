@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 4,
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4497,
+    "completion_tokens": 2179,
+    "total_tokens": 6676,
+    "cost": 0.0005517,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0005517,
+      "upstream_inference_prompt_cost": 0.00022485,
+      "upstream_inference_completions_cost": 0.00032685
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0005517,
+  "seconds": 37.5,
+  "date": "2026-11-27 13:58:05",
+  "reply": "Okay, this is a fun challenge! Here are my translations of the sentences, followed by a breakdown of the language rules I inferred. **Please read the rules section carefully as it forms the basis for my translations and may contain assumptions.**\n\n**Translations**\n\n1.  Tismo oamis dokmozh tik. - The river flowed from the hills.\n2.  Maria xearakgamoph tasmiqo palan. - Maria taught the children the song.\n3.  Soos tismo oapilfor tik? - Will the river be deep?\n4.  Nowarlami zanaerg avonoqo yuwi. - The father\u2019s words are cold.\n5.  Louise bekmoqo tasqo bhutusbon. - Louise offered the dwarf a gift.\n6.  Semmi zanaerg xeawormiph kidoryamoqo kosi. - Many years, the people forgot the old language.\n7.  Rommo yuwimiqo puros. -  A deep voice spoke.\n8.  Lukmozh rurdi hityami ianalno tik. - The village is near the cold mountain.\n9.  Vur ver yosmo semmico nuna tik. - I do not know the old song.\n10. Vusnamle hitya ialulos tik. - The first light of morning appeared.\n11. Bekmo telmizh rurdi. - The dwarf is on the mountain.\n12. It rakgamo oatakamigis tik. - It cannot go into the forest.\n13. Wakmo oaseki oafel tik. - The summer burned the field.\n14. Birmi iatakareme ialanhil tik. - On the second day, the road was deep.\n15. Dokmo oatakalale oamis tik. - The rock gave a voice.\n16. Fak verit oalupo tik. - A butterfly was in the field.\n17. Vur ver yosmo semmico nuna tik. - I do not know the old song.\n18. Ris deniklummoqo oalon lotse rapo. - One could not speak to the people.\n19. Ris nunaqo ialulos balhe yal kas. - One will not see the field anymore.\n20. It itqo votenmir fas maweqo bhumos. - They gave her a cup of honey.\n21. Xeait innmoph rar. - The inn was filled.\n22. It tismo nis luk oadek tik. - It is a small river village.\n23. Taklumo mutmi dinva tutzor. - The tiger stood before a rock.\n24. Xearommo tismoko retmelmoqo dil. - The people were coming near the fish.\n25. Mubirsomi iafes xeakelmi retu tik. - The wind was high and cold.\n26. Avonoco kam oagaka tik. - The father\u2019s voice was low.\n27. Deniklummoco xeatak oalon tik. - The people's hands were old.\n28. Bekmoco yuwi pediti fas zana tik. - The dwarf's iron chair was cold.\n29. Taklumoco xeayissomo oalupo tik. - The tiger's eyes were in the field.\n30. Liyimoco xeawormi kisluqo vazik. - For years, the people played the music.\n31. Veritmo datmi kut kum. - The butterfly flew for a long time.\n32. Hityami nuri fissamoko vir. - The cold came into the forest.\n33. Konikbol xeakel iadugara tik. - Those hands guided.\n34. Deniklummo rakga mebeyomiqo mos. - The people could not trust the honey.\n35. Soos taklumo retmelmoqo vazik? - Will the tiger take the fish?\n36. Soos nowarlami laltenmiqo lirot rapo? - Will the father not go to the top?\n37. Rakgamo votenmirmoqo puros. - It could not speak to the people.\n38. Tasmiqo palan bemenmi ialon tik. - The song was learned from the old woman.\n39. Hityami kosi tasmi ialulos tik. - The cold learned the song.\n40. Yos dokmo konumsen tismoqo tife. - The summer gave the river a new life.\n41. Xearommo itqo lotse. - The people trusted it.\n42. Kar rom nasqo ren. - Each year, the valley spoke.\n43. Gemlamo oapilfor tik, sor itzh gorosmi iamis tik. - The mine was deep and the voice was high.\n44. Taklumoco bonla oadugara tik. - The tiger\u2019s eyes were large.\n45. Bekmo warek har yal kas. - The dwarf did not speak at all.\n46. Xeait votenmir nurimiqo dil. - The people's song was coming near.\n47. It pekfami iaseki mirde lukmoqo tata ritsa. - It left at the first light of the morning.\n48. Rakgamo atakqo tesim. - It could not raise itself.\n49. Xeawor iazombos liyimozh rurdi. - The people will speak to the old songs.\n50. Yosmo oalon wakmozh rohon. - The summer played on the mountain.\n51. Tismoco kammo oafes tik. - The river came into the field.\n52. Xeawormi kislumiqo ialon balhe, kal bekmo yal kas. - The people\u2019s music was old, but the dwarf did not move.\n53. Dolamfik yuwimi fissamoco zasosolmizh tik. - The old face spoke into the forest.\n54. Louiseco lol nowarla tik. - Louise\u2019s father was small.\n55. It xeawormico yos tik. - It was for the people.\n56. Mawemo oabisa suta fas tik. - Many days they gave her a cup.\n57. Toksigesmo takluph yosmoqo lesli. - Some of the tiger\u2019s shade appeared.\n58. Xeawormi semmico tasqo tusbon. - The people gave the old song.\n59. Soos fak lukmoph datmi tik? - Will she give the song on the fourth day?\n60. Mubirsomi mut yeskimiqo zana. - The wind was cold and made of stone.\n\n**Rules of the Language (Inferred - Subject to Change with More Data!)**\n\nThis is an educated guess. More sentences would drastically improve accuracy.\n\n1.  **Word Order:** Generally Subject-Object-Verb (SOV), but it's flexible. Adjectives tend to precede the nouns they modify.\n2.  **Plurals:**  Not explicitly indicated. Context is likely used.\n3.  **Tense:** Indicated by particles/suffixes. \"Tik\" seems to mark a general present/ongoing action. \"Ronlagarmizh\" might suggest a past event.\n4.  **Articles:** No definite or indefinite articles (\"the,\" \"a,\" \"an\").  This is consistent with many languages.\n5.  **Prepositions:** Appear to be postpositions (placed *after* the noun/phrase). \u201cTel iafes\u201d (on/at the mountain) is an example. The meaning of \u201ctel\u201d may be contextually determined.\n6.  **Possession:**  Indicated by \"qo\" after the possessor (e.g., \"Louiseqo\" - Louise's).\n7.  **Negation:** The word \"vur\" seems to indicate negation (\u201cnot\u201d).\n8.  **Questions:** Might be indicated by the sentence structure or a specific particle (e.g., \"Soos\" indicating \"Will/Does\").\n9.  **Verbs:** Likely have conjugations, but the patterns aren\u2019t yet clear.\n10. **Particles/Suffixes:**  These are heavily used and appear to carry grammatical information (tense, mood, possession, etc.).  These are the key to unlocking the language! \"Mizh\" seems to denote a temporal marker (days, time).\n11. **Compound Words:** The language seems to use compound words easily (e.g., \"xeawormiph\" could mean \"of the people\").\n12. **Emphasis:** Word order and repetition are likely used for emphasis.\n13. **Lexical Categories:**\n    *   **People:** \u201cAlol\u201d, \u201cMariazh\u201d, \u201cLouise\u201d\n    *   **Places:** \u201cTelmico\u201d (mountain), \u201cGemla\u201d (mine), \u201cInnmoph\u201d (inn)\n    *   **Things:** \u201cTismo\u201d (river), \u201cBekmo\u201d (dwarf), \u201cWakmo\u201d (summer), \u201cItqo\u201d (song)\n    *   **Actions:** \u201cRitsa\u201d (die), \u201cIanalno\u201d (shy), \u201cPalan\u201d (teach)\n\n\n\n**Important Notes & Further Steps**\n\n*   **Ambiguity:** Many words have multiple possible meanings. Context is crucial.\n*   **Assumptions:** My translations are based on my best guesses. Some words could have entirely different meanings.\n*   **More Data:** The more parallel sentences you provide, the better I can refine the rules and improve accuracy.\n*   **Look for Patterns:** Search for words that consistently appear in similar contexts. This can help identify grammatical functions.\n*   **Experiment:** Try formulating sentences in the invented language based on the rules I've inferred and see if they make sense.\n\n\n\nI'm ready for more sentences if you want to refine the translations!  This is an exciting puzzle.",
+  "response": {
+    "id": "gen-1795813047-F4YvSSYNNj8vRqQlCWgh",
+    "object": "chat.completion",
+    "created": 1795813047,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fun challenge! Here are my translations of the sentences, followed by a breakdown of the language rules I inferred. **Please read the rules section carefully as it forms the basis for my translations and may contain assumptions.**\n\n**Translations**\n\n1.  Tismo oamis dokmozh tik. - The river flowed from the hills.\n2.  Maria xearakgamoph tasmiqo palan. - Maria taught the children the song.\n3.  Soos tismo oapilfor tik? - Will the river be deep?\n4.  Nowarlami zanaerg avonoqo yuwi. - The father\u2019s words are cold.\n5.  Louise bekmoqo tasqo bhutusbon. - Louise offered the dwarf a gift.\n6.  Semmi zanaerg xeawormiph kidoryamoqo kosi. - Many years, the people forgot the old language.\n7.  Rommo yuwimiqo puros. -  A deep voice spoke.\n8.  Lukmozh rurdi hityami ianalno tik. - The village is near the cold mountain.\n9.  Vur ver yosmo semmico nuna tik. - I do not know the old song.\n10. Vusnamle hitya ialulos tik. - The first light of morning appeared.\n11. Bekmo telmizh rurdi. - The dwarf is on the mountain.\n12. It rakgamo oatakamigis tik. - It cannot go into the forest.\n13. Wakmo oaseki oafel tik. - The summer burned the field.\n14. Birmi iatakareme ialanhil tik. - On the second day, the road was deep.\n15. Dokmo oatakalale oamis tik. - The rock gave a voice.\n16. Fak verit oalupo tik. - A butterfly was in the field.\n17. Vur ver yosmo semmico nuna tik. - I do not know the old song.\n18. Ris deniklummoqo oalon lotse rapo. - One could not speak to the people.\n19. Ris nunaqo ialulos balhe yal kas. - One will not see the field anymore.\n20. It itqo votenmir fas maweqo bhumos. - They gave her a cup of honey.\n21. Xeait innmoph rar. - The inn was filled.\n22. It tismo nis luk oadek tik. - It is a small river village.\n23. Taklumo mutmi dinva tutzor. - The tiger stood before a rock.\n24. Xearommo tismoko retmelmoqo dil. - The people were coming near the fish.\n25. Mubirsomi iafes xeakelmi retu tik. - The wind was high and cold.\n26. Avonoco kam oagaka tik. - The father\u2019s voice was low.\n27. Deniklummoco xeatak oalon tik. - The people's hands were old.\n28. Bekmoco yuwi pediti fas zana tik. - The dwarf's iron chair was cold.\n29. Taklumoco xeayissomo oalupo tik. - The tiger's eyes were in the field.\n30. Liyimoco xeawormi kisluqo vazik. - For years, the people played the music.\n31. Veritmo datmi kut kum. - The butterfly flew for a long time.\n32. Hityami nuri fissamoko vir. - The cold came into the forest.\n33. Konikbol xeakel iadugara tik. - Those hands guided.\n34. Deniklummo rakga mebeyomiqo mos. - The people could not trust the honey.\n35. Soos taklumo retmelmoqo vazik? - Will the tiger take the fish?\n36. Soos nowarlami laltenmiqo lirot rapo? - Will the father not go to the top?\n37. Rakgamo votenmirmoqo puros. - It could not speak to the people.\n38. Tasmiqo palan bemenmi ialon tik. - The song was learned from the old woman.\n39. Hityami kosi tasmi ialulos tik. - The cold learned the song.\n40. Yos dokmo konumsen tismoqo tife. - The summer gave the river a new life.\n41. Xearommo itqo lotse. - The people trusted it.\n42. Kar rom nasqo ren. - Each year, the valley spoke.\n43. Gemlamo oapilfor tik, sor itzh gorosmi iamis tik. - The mine was deep and the voice was high.\n44. Taklumoco bonla oadugara tik. - The tiger\u2019s eyes were large.\n45. Bekmo warek har yal kas. - The dwarf did not speak at all.\n46. Xeait votenmir nurimiqo dil. - The people's song was coming near.\n47. It pekfami iaseki mirde lukmoqo tata ritsa. - It left at the first light of the morning.\n48. Rakgamo atakqo tesim. - It could not raise itself.\n49. Xeawor iazombos liyimozh rurdi. - The people will speak to the old songs.\n50. Yosmo oalon wakmozh rohon. - The summer played on the mountain.\n51. Tismoco kammo oafes tik. - The river came into the field.\n52. Xeawormi kislumiqo ialon balhe, kal bekmo yal kas. - The people\u2019s music was old, but the dwarf did not move.\n53. Dolamfik yuwimi fissamoco zasosolmizh tik. - The old face spoke into the forest.\n54. Louiseco lol nowarla tik. - Louise\u2019s father was small.\n55. It xeawormico yos tik. - It was for the people.\n56. Mawemo oabisa suta fas tik. - Many days they gave her a cup.\n57. Toksigesmo takluph yosmoqo lesli. - Some of the tiger\u2019s shade appeared.\n58. Xeawormi semmico tasqo tusbon. - The people gave the old song.\n59. Soos fak lukmoph datmi tik? - Will she give the song on the fourth day?\n60. Mubirsomi mut yeskimiqo zana. - The wind was cold and made of stone.\n\n**Rules of the Language (Inferred - Subject to Change with More Data!)**\n\nThis is an educated guess. More sentences would drastically improve accuracy.\n\n1.  **Word Order:** Generally Subject-Object-Verb (SOV), but it's flexible. Adjectives tend to precede the nouns they modify.\n2.  **Plurals:**  Not explicitly indicated. Context is likely used.\n3.  **Tense:** Indicated by particles/suffixes. \"Tik\" seems to mark a general present/ongoing action. \"Ronlagarmizh\" might suggest a past event.\n4.  **Articles:** No definite or indefinite articles (\"the,\" \"a,\" \"an\").  This is consistent with many languages.\n5.  **Prepositions:** Appear to be postpositions (placed *after* the noun/phrase). \u201cTel iafes\u201d (on/at the mountain) is an example. The meaning of \u201ctel\u201d may be contextually determined.\n6.  **Possession:**  Indicated by \"qo\" after the possessor (e.g., \"Louiseqo\" - Louise's).\n7.  **Negation:** The word \"vur\" seems to indicate negation (\u201cnot\u201d).\n8.  **Questions:** Might be indicated by the sentence structure or a specific particle (e.g., \"Soos\" indicating \"Will/Does\").\n9.  **Verbs:** Likely have conjugations, but the patterns aren\u2019t yet clear.\n10. **Particles/Suffixes:**  These are heavily used and appear to carry grammatical information (tense, mood, possession, etc.).  These are the key to unlocking the language! \"Mizh\" seems to denote a temporal marker (days, time).\n11. **Compound Words:** The language seems to use compound words easily (e.g., \"xeawormiph\" could mean \"of the people\").\n12. **Emphasis:** Word order and repetition are likely used for emphasis.\n13. **Lexical Categories:**\n    *   **People:** \u201cAlol\u201d, \u201cMariazh\u201d, \u201cLouise\u201d\n    *   **Places:** \u201cTelmico\u201d (mountain), \u201cGemla\u201d (mine), \u201cInnmoph\u201d (inn)\n    *   **Things:** \u201cTismo\u201d (river), \u201cBekmo\u201d (dwarf), \u201cWakmo\u201d (summer), \u201cItqo\u201d (song)\n    *   **Actions:** \u201cRitsa\u201d (die), \u201cIanalno\u201d (shy), \u201cPalan\u201d (teach)\n\n\n\n**Important Notes & Further Steps**\n\n*   **Ambiguity:** Many words have multiple possible meanings. Context is crucial.\n*   **Assumptions:** My translations are based on my best guesses. Some words could have entirely different meanings.\n*   **More Data:** The more parallel sentences you provide, the better I can refine the rules and improve accuracy.\n*   **Look for Patterns:** Search for words that consistently appear in similar contexts. This can help identify grammatical functions.\n*   **Experiment:** Try formulating sentences in the invented language based on the rules I've inferred and see if they make sense.\n\n\n\nI'm ready for more sentences if you want to refine the translations!  This is an exciting puzzle.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4497,
+      "completion_tokens": 2179,
+      "total_tokens": 6676,
+      "cost": 0.0005517,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005517,
+        "upstream_inference_prompt_cost": 0.00022485,
+        "upstream_inference_completions_cost": 0.00032685
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 3,
+  "thinking": "off",
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1113,
+    "completion_tokens": 552,
+    "total_tokens": 1665,
+    "cost": 0.001659375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.001659375,
+      "upstream_inference_prompt_cost": 0.000417375,
+      "upstream_inference_completions_cost": 0.001242
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.001659375,
+  "seconds": 2.6,
+  "date": "2026-11-29 20:02:27",
+  "reply": "1. **Bhumos tikqo alol.**\n\n2. **Oadosik telmiqo kesar rapo?**\n\n3. **Ril itph avono lalna ren.**\n\n4. **Alol kek zanaerg itph wiknamozhqo vir.**\n\n5. **Yosmo semmico demqo fus.**\n\n6. **Alol buka fafomico iafel ritumizh iaseki, lukzh oadek.**\n\n7. **Semmico demo iatakale.**\n\n8. **Bemenmi iafel kesar lukzh oadek ril aolulos anuna.**\n\n9. **Xeakelmi sor datmi iamis tik, kal xeakelmico sor datmico iafel tik.**\n\n10. **Adosik anunaqo yipok, kal ril lalnaqo anuna.**\n\n11. **Lalna xeait, xeait dokmoco wiknamozh vir.**\n\n12. **It ril oanieslan tik, ril.**\n\n13. **It fak oadesik tik, kal it fak kas semmi.**\n\n14. **Ris oadekmo iamiseqo iafel vus.**\n\n15. **Xeait birmizh oamis tik, sor xeait wiknamoph vir.**\n\nRules I worked out:\n- **Word order is flexible but often follows a pattern like** action/verb + object + modifiers.\n- **Proper names stay the same**: Anna, etc.\n- **`tik` / `ril`** are common sentence particles used in copular statements and reported speech-like clauses.\n- **`kas`** = negation (\u201cnot\u201d).\n- **`qo`** often marks possession or relation: \u201cof / \u2019s / by / with\u201d depending on context.\n- **`ph`** marks giving/transfer or the indirect object-like relation (\u201cto her\u201d).\n- **`mi`** often makes adjectives/objects into nouns or relational forms, especially with people/places.\n- **`zh`** is used in several place/locative forms and with movement/location nouns.\n- **`semmi`** = king; **`alol`** = father; **`bemen`** = woman; **`oadek`** = river; **`wiknam`** = town; **`iafel`** = small; **`datmi`** = long; **`xeakel`** = cold; **`buka`** = young.\n- **Past tense is often unmarked**; context and particles like `it`, `ril`, or sentence structure indicate time.",
+  "response": {
+    "id": "gen-1796007744-eKFbCdjH8ATxjje9sU5M",
+    "object": "chat.completion",
+    "created": 1796007744,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. **Bhumos tikqo alol.**\n\n2. **Oadosik telmiqo kesar rapo?**\n\n3. **Ril itph avono lalna ren.**\n\n4. **Alol kek zanaerg itph wiknamozhqo vir.**\n\n5. **Yosmo semmico demqo fus.**\n\n6. **Alol buka fafomico iafel ritumizh iaseki, lukzh oadek.**\n\n7. **Semmico demo iatakale.**\n\n8. **Bemenmi iafel kesar lukzh oadek ril aolulos anuna.**\n\n9. **Xeakelmi sor datmi iamis tik, kal xeakelmico sor datmico iafel tik.**\n\n10. **Adosik anunaqo yipok, kal ril lalnaqo anuna.**\n\n11. **Lalna xeait, xeait dokmoco wiknamozh vir.**\n\n12. **It ril oanieslan tik, ril.**\n\n13. **It fak oadesik tik, kal it fak kas semmi.**\n\n14. **Ris oadekmo iamiseqo iafel vus.**\n\n15. **Xeait birmizh oamis tik, sor xeait wiknamoph vir.**\n\nRules I worked out:\n- **Word order is flexible but often follows a pattern like** action/verb + object + modifiers.\n- **Proper names stay the same**: Anna, etc.\n- **`tik` / `ril`** are common sentence particles used in copular statements and reported speech-like clauses.\n- **`kas`** = negation (\u201cnot\u201d).\n- **`qo`** often marks possession or relation: \u201cof / \u2019s / by / with\u201d depending on context.\n- **`ph`** marks giving/transfer or the indirect object-like relation (\u201cto her\u201d).\n- **`mi`** often makes adjectives/objects into nouns or relational forms, especially with people/places.\n- **`zh`** is used in several place/locative forms and with movement/location nouns.\n- **`semmi`** = king; **`alol`** = father; **`bemen`** = woman; **`oadek`** = river; **`wiknam`** = town; **`iafel`** = small; **`datmi`** = long; **`xeakel`** = cold; **`buka`** = young.\n- **Past tense is often unmarked**; context and particles like `it`, `ril`, or sentence structure indicate time.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1113,
+      "completion_tokens": 552,
+      "total_tokens": 1665,
+      "cost": 0.001659375,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001659375,
+        "upstream_inference_prompt_cost": 0.000417375,
+        "upstream_inference_completions_cost": 0.001242
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

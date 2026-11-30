@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 2,
+  "thinking": "off",
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1113,
+    "completion_tokens": 493,
+    "total_tokens": 1606,
+    "cost": 0.001526625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.001526625,
+      "upstream_inference_prompt_cost": 0.000417375,
+      "upstream_inference_completions_cost": 0.00110925
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.001526625,
+  "seconds": 2.4,
+  "date": "2026-11-29 20:02:24",
+  "reply": "1. Bhumos rom tik, sor adosik wiknamozh semmiqo galotbi.  \n2. Soos yos oadilos kesar rapo?  \n3. Anna alolqo lalna nanruk.  \n4. Alol kek zanaerg itph wiknamozh galotbi.  \n5. Yosmo fus semmico demqo.  \n6. Alol buk fafomico iafel rigumizh iaseki.  \n7. Semmico dem birmi iaseki.  \n8. It fak bemenmi tik, nis kesar rikim oalos it.  \n9. Xeakelmi iamis tik, sor datmi iafel tik.  \n10. Adosik alulqo yipok, kal it lalnaqo.  \n11. Lalna ris dok, xeait birmizh wiknamoph vir.  \n12. It vus oamis rikim tik, ril.  \n13. It fak oalulos kas, kal it kas semmiqo.  \n14. Ris oadilos kesar iasekiqo vir.  \n15. Xeait birmizh iamis tik, sor xeait wiknamoph rar.  \n\nRules I worked out:\n- Word order is fairly flexible, but basic clauses often use a subject + verb + object pattern.\n- Possession is marked by **-co** on the possessor: **semmico** \u201cking\u2019s\u201d, **adosikco** \u201cbrother\u2019s\u201d.\n- People/animate objects can take **-qo** when they are the object or the thing affected: **lalnaqo** \u201ca letter\u201d, **itph** \u201cto her\u201d.\n- **rikim** means \u201cvery\u201d.\n- **tik** is a copular element used in \u201cis/was\u201d statements and can appear in questions.\n- **kas** is negation.\n- **vus** introduces reported speech / \u201cthat\u201d.\n- **ril** marks a quoted speaker clause or \u201che said/she said\u201d style reporting.\n- **xeait** means \u201cone / on the first...\u201d, and ordinal-style expressions use forms like **birmi** \u201cfourth\u201d, **birmizh** \u201con the fourth\u201d.\n- **iafel / iaseki / iamis / iafel** are location/time words used for \u201cnear/by/in/on\u201d depending on context.",
+  "response": {
+    "id": "gen-1796007742-KWjlyWgdiM7Slfy7FoOQ",
+    "object": "chat.completion",
+    "created": 1796007742,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Bhumos rom tik, sor adosik wiknamozh semmiqo galotbi.  \n2. Soos yos oadilos kesar rapo?  \n3. Anna alolqo lalna nanruk.  \n4. Alol kek zanaerg itph wiknamozh galotbi.  \n5. Yosmo fus semmico demqo.  \n6. Alol buk fafomico iafel rigumizh iaseki.  \n7. Semmico dem birmi iaseki.  \n8. It fak bemenmi tik, nis kesar rikim oalos it.  \n9. Xeakelmi iamis tik, sor datmi iafel tik.  \n10. Adosik alulqo yipok, kal it lalnaqo.  \n11. Lalna ris dok, xeait birmizh wiknamoph vir.  \n12. It vus oamis rikim tik, ril.  \n13. It fak oalulos kas, kal it kas semmiqo.  \n14. Ris oadilos kesar iasekiqo vir.  \n15. Xeait birmizh iamis tik, sor xeait wiknamoph rar.  \n\nRules I worked out:\n- Word order is fairly flexible, but basic clauses often use a subject + verb + object pattern.\n- Possession is marked by **-co** on the possessor: **semmico** \u201cking\u2019s\u201d, **adosikco** \u201cbrother\u2019s\u201d.\n- People/animate objects can take **-qo** when they are the object or the thing affected: **lalnaqo** \u201ca letter\u201d, **itph** \u201cto her\u201d.\n- **rikim** means \u201cvery\u201d.\n- **tik** is a copular element used in \u201cis/was\u201d statements and can appear in questions.\n- **kas** is negation.\n- **vus** introduces reported speech / \u201cthat\u201d.\n- **ril** marks a quoted speaker clause or \u201che said/she said\u201d style reporting.\n- **xeait** means \u201cone / on the first...\u201d, and ordinal-style expressions use forms like **birmi** \u201cfourth\u201d, **birmizh** \u201con the fourth\u201d.\n- **iafel / iaseki / iamis / iafel** are location/time words used for \u201cnear/by/in/on\u201d depending on context.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1113,
+      "completion_tokens": 493,
+      "total_tokens": 1606,
+      "cost": 0.001526625,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001526625,
+        "upstream_inference_prompt_cost": 0.000417375,
+        "upstream_inference_completions_cost": 0.00110925
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

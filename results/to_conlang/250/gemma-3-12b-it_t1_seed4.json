@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 4,
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1207,
+    "completion_tokens": 1213,
+    "total_tokens": 2420,
+    "cost": 0.0002423,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002423,
+      "upstream_inference_prompt_cost": 6.035e-05,
+      "upstream_inference_completions_cost": 0.00018195
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0002423,
+  "seconds": 22.0,
+  "date": "2026-11-27 14:00:07",
+  "reply": "Okay, this is a fun challenge! Here are my translations, followed by the rules I've deduced about this invented language.  I'll make some assumptions where necessary, but I'll explain those as I go.\n\n**Translations**\n\n1.  The house was found by the farmer.  `Alolmico demqo bok itqo.` (Literally: Farmer-by house found it.)\n2.  Can the old man see the mountain? `Tel yosmo kesar vus tigra rapo?` (Literally: Old man mountain see can?)\n3.  She wrote her mother a letter. `It lalna avonozh ren.` (Literally: Letter mother to wrote.)\n4.  The father made her go to the town. `Alol it wiknamo tigra zanaerg.` (Literally: Father her town go made.)\n5.  The man opened the church. `Yosmo foyemo fum.` (Literally: Man church opened.)\n6.  The farmer lives in a small village near the river. `Alol fafomico iafel rigumizh oadek buka lukzh.` (Literally: Farmer small village near river lives.)\n7.  The king's house is on the hill. `Semmico demqo xeakelmi yos.` (Literally: King's house hill on.)\n8.  The woman who lives near the church is a good friend. `Fas anunaqo foyemo tismo it rikimo bul.` (Literally: Woman near church living good friend.)\n9.  The hills are cold in the winter, and the roads are long. `Xeakelmi xeakelmi datmi qo fak, kal datmizh luro qo fak.` (Literally: Hills cold winter in and roads long in.)\n10. Her brother has a key, but she has the letter. `Adosik alulmo lulqo, kal it lalna ren.` (Literally: Brother key has but she letter has.)\n11. On the first day, they came to the second town. `It fak migis vir wiknamoph tata.` (Literally: First day they town second to came.)\n12. He said that it was very cold. `Ril it oagis rikim oageslan tik.` (Literally: He it cold very said.)\n13. This is a good word, but that is not the name. `It rikim yal, kal itk ta nena kas.` (Literally: This good word, but that not name not.)\n14. One can see the world from the mountain. `Ris laro zatafa vazik tigra kesarmo.` (Literally: One world see mountain from.)\n15. The fourth morning was cold, and they left the town. `It birmizh qo datmi, kal it wiknamoph tata rik.` (Literally: Fourth morning cold, and they town left.)\n\n**Language Rules (Deductions)**\n\nThis is based entirely on the provided parallel text.  These rules are provisional and might be inaccurate.\n\n1.  **Word Order:**  The language seems to be generally Subject-Object-Verb (SOV), but with flexibility, especially when describing locations.  Adjectives frequently *follow* the nouns they modify. Postpositions (following the noun) seem common.\n2.  **Case/Grammatical Roles:** It appears there is a system of postpositions to indicate roles.\n    *   `-qo` or `-mico` often seems to indicate \"by\" or \"from\" \u2013 showing an agent/source. `Alolmico` means \"by the farmer\"\n    *   `-mo` or `-zh` potentially indicates the location of an action or object.\n    *   `-ren` seems to be a \"to\" or \"for\" marker for indirect objects.\n3.  **Noun-Adjective Agreement:**  Adjectives generally *follow* the noun.  \"Small village\" is `buka lukzh` (village small).\n4.  **Verb Conjugation:**  Very little evidence of verb conjugation, but 'tik' is commonly used, potentially to act as a particle of affirmation or completion.\n5.  **Pronouns:** The provided text is short, so identifying all pronouns is difficult. 'It' refers to 'it'. 'Ris' could be 'one'.\n6.  **Definiteness:** There's no clear article (\"the,\" \"a\"). Context seems to determine definiteness.\n7.  **Negation:** The word \"kas\" appears to mean \"not\".\n8. **Questions:** Questions are indicated by putting the verb at the end.\n9. **Particles:** \u201cRil\u201d often acts as a particle to indicate speech or reporting.\n10. **Compound Words:** Words are combined to describe complex concepts (e.g., `xeatismoco` \u2013 'hill-like' or 'hilly').\n11. **Time and Days:** Days are indicated as a numerical followed by the word for \"day,\" \"Migis\" is \"first,\" \"Birmizh\" is \"fourth.\"\n\n**Assumptions & Uncertainties**\n\n*   **Word Meaning:** This is the biggest uncertainty! I've made educated guesses based on context.\n*   **Complex Grammar:** The language likely has far more complex grammatical structures that I can't deduce from this limited sample.\n*   **Idioms:** There might be idiomatic expressions that I haven't recognized.\n\nThis was a very interesting exercise.  A larger corpus of text would be needed to confirm these rules and understand the language's nuances.\n",
+  "response": {
+    "id": "gen-1795813185-0u8axySPGsQcTjvxUY7e",
+    "object": "chat.completion",
+    "created": 1795813185,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fun challenge! Here are my translations, followed by the rules I've deduced about this invented language.  I'll make some assumptions where necessary, but I'll explain those as I go.\n\n**Translations**\n\n1.  The house was found by the farmer.  `Alolmico demqo bok itqo.` (Literally: Farmer-by house found it.)\n2.  Can the old man see the mountain? `Tel yosmo kesar vus tigra rapo?` (Literally: Old man mountain see can?)\n3.  She wrote her mother a letter. `It lalna avonozh ren.` (Literally: Letter mother to wrote.)\n4.  The father made her go to the town. `Alol it wiknamo tigra zanaerg.` (Literally: Father her town go made.)\n5.  The man opened the church. `Yosmo foyemo fum.` (Literally: Man church opened.)\n6.  The farmer lives in a small village near the river. `Alol fafomico iafel rigumizh oadek buka lukzh.` (Literally: Farmer small village near river lives.)\n7.  The king's house is on the hill. `Semmico demqo xeakelmi yos.` (Literally: King's house hill on.)\n8.  The woman who lives near the church is a good friend. `Fas anunaqo foyemo tismo it rikimo bul.` (Literally: Woman near church living good friend.)\n9.  The hills are cold in the winter, and the roads are long. `Xeakelmi xeakelmi datmi qo fak, kal datmizh luro qo fak.` (Literally: Hills cold winter in and roads long in.)\n10. Her brother has a key, but she has the letter. `Adosik alulmo lulqo, kal it lalna ren.` (Literally: Brother key has but she letter has.)\n11. On the first day, they came to the second town. `It fak migis vir wiknamoph tata.` (Literally: First day they town second to came.)\n12. He said that it was very cold. `Ril it oagis rikim oageslan tik.` (Literally: He it cold very said.)\n13. This is a good word, but that is not the name. `It rikim yal, kal itk ta nena kas.` (Literally: This good word, but that not name not.)\n14. One can see the world from the mountain. `Ris laro zatafa vazik tigra kesarmo.` (Literally: One world see mountain from.)\n15. The fourth morning was cold, and they left the town. `It birmizh qo datmi, kal it wiknamoph tata rik.` (Literally: Fourth morning cold, and they town left.)\n\n**Language Rules (Deductions)**\n\nThis is based entirely on the provided parallel text.  These rules are provisional and might be inaccurate.\n\n1.  **Word Order:**  The language seems to be generally Subject-Object-Verb (SOV), but with flexibility, especially when describing locations.  Adjectives frequently *follow* the nouns they modify. Postpositions (following the noun) seem common.\n2.  **Case/Grammatical Roles:** It appears there is a system of postpositions to indicate roles.\n    *   `-qo` or `-mico` often seems to indicate \"by\" or \"from\" \u2013 showing an agent/source. `Alolmico` means \"by the farmer\"\n    *   `-mo` or `-zh` potentially indicates the location of an action or object.\n    *   `-ren` seems to be a \"to\" or \"for\" marker for indirect objects.\n3.  **Noun-Adjective Agreement:**  Adjectives generally *follow* the noun.  \"Small village\" is `buka lukzh` (village small).\n4.  **Verb Conjugation:**  Very little evidence of verb conjugation, but 'tik' is commonly used, potentially to act as a particle of affirmation or completion.\n5.  **Pronouns:** The provided text is short, so identifying all pronouns is difficult. 'It' refers to 'it'. 'Ris' could be 'one'.\n6.  **Definiteness:** There's no clear article (\"the,\" \"a\"). Context seems to determine definiteness.\n7.  **Negation:** The word \"kas\" appears to mean \"not\".\n8. **Questions:** Questions are indicated by putting the verb at the end.\n9. **Particles:** \u201cRil\u201d often acts as a particle to indicate speech or reporting.\n10. **Compound Words:** Words are combined to describe complex concepts (e.g., `xeatismoco` \u2013 'hill-like' or 'hilly').\n11. **Time and Days:** Days are indicated as a numerical followed by the word for \"day,\" \"Migis\" is \"first,\" \"Birmizh\" is \"fourth.\"\n\n**Assumptions & Uncertainties**\n\n*   **Word Meaning:** This is the biggest uncertainty! I've made educated guesses based on context.\n*   **Complex Grammar:** The language likely has far more complex grammatical structures that I can't deduce from this limited sample.\n*   **Idioms:** There might be idiomatic expressions that I haven't recognized.\n\nThis was a very interesting exercise.  A larger corpus of text would be needed to confirm these rules and understand the language's nuances.\n",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1207,
+      "completion_tokens": 1213,
+      "total_tokens": 2420,
+      "cost": 0.0002423,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002423,
+        "upstream_inference_prompt_cost": 6.035e-05,
+        "upstream_inference_completions_cost": 0.00018195
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

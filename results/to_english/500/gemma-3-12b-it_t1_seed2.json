@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 2,
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2326,
+    "completion_tokens": 1680,
+    "total_tokens": 4006,
+    "cost": 0.0003683,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0003683,
+      "upstream_inference_prompt_cost": 0.0001163,
+      "upstream_inference_completions_cost": 0.000252
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0003683,
+  "seconds": 28.1,
+  "date": "2026-11-27 13:55:49",
+  "reply": "Okay, this is a fascinating challenge! Here's my translation of the sentences, followed by the language rules I deduced. **Please read the notes at the very end \u2013 this is a *very* tentative analysis.**\n\n**Translations:**\n\n1.  Hityami alolqo suta fas maweqo bhumos.\n    *   In summer, the father gave her a cup of tea.\n\n2.  It itqo lalnaqo bhunanruk.\n    *   He wrote a letter to it.\n\n3.  Bemenmi ialon sesmiqo fus.\n    *   An old woman opened the box.\n\n4.  Soos rakgamo taklumoqo laro?\n    *   Is a wizard in the fields?\n\n5.  Soos tismo oafel tik?\n    *   Is it gone from the mountain?\n\n6.  Melismi kummoqo ruk zana.\n    *   The wizard knew the falcon.\n\n7.  Yosmo atakqo tesim.\n    *   A man raised his hand.\n\n8.  It lalnamoqo puros.\n    *   The letter was burned.\n\n9.  Foyemo nis rurdi bemenmi yesirqo iadek ren.\n    *   Near the church, an old man gave it to her.\n\n10. Liyimozh xeawormi retmelqo oazombos ren.\n    *   The valley's fields gave food to them.\n\n11. Fak udem tik.\n    *   This is morning.\n\n12. Vus lamam oalulos tik kas.\n    *   That fish looked good to him.\n\n13. Tikpo xeawor telmiqo laro roske kas.\n    *   Some day, they could not get food.\n\n14. Ris innmoko kelmiqo iatakavola laro roske.\n    *   One could not trust a journey to the inn.\n\n15. It tismo kut birmizh iatakareme rar.\n    *   It was the second day of the mountain.\n\n16. Xeait birmizh iatakamigis, innmoph vir.\n    *   On the third day, the inn was on the horizon.\n\n17. Hityami iatakalale iadilos tik.\n    *   In summer, she reached the house.\n\n18. It melismico reda tik.\n    *   He was the wizard.\n\n19. Rukmico xeapininmo oagiyar tik.\n    *   The falcon's wings were grey.\n\n20. It dokmozh xeaitqo sutaqo bhumos.\n    *   In the fourth morning, he gave a drink.\n\n21. Ununa kopakzh rurdi.\n    *   Sometimes the father is sad.\n\n22. Taklumo sor tilladokmi fissamozh tik.\n    *   Fields were full of tears.\n\n23. Vur it oabawa tik femleta.\n    *   Now it is well, I hope.\n\n24. Rakgamo lulgo sesqo iadek ren.\n    *   A wizard gave a box to it.\n\n25. Akam oanalno tik, kal it xeawormiph har.\n    *   Her voice was shy, but it spoke of fields.\n\n26. Gatal wak vir, lelrimi ialon iageslan kazo.\n    *   When it saw, an old man's location was hidden.\n\n27. Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar.\n    *   The valley\u2019s summer passed, the father saw it.\n\n28. Lulmiqo ren hityami demmiqo fus.\n    *   The key turned in summer.\n\n29. Rukmi kar rigu, xeakelmi retu kum.\n    *   Each morning the falcon flew, he gave food.\n\n30. Alol hityamiqo yipok.\n    *   Her father's summer.\n\n\n**Language Rules (Tentative!):**\n\n1.  **Word Order:** Subject-Object-Verb (SOV) seems to be the dominant order, although deviations occur for emphasis or flow.\n2.  **Suffixes:** The language relies heavily on suffixes to indicate grammatical function (case, tense, possession, etc.). These are the most challenging to decipher.\n    *   `-zh` and `-qo` frequently appear at the end of nouns and seem to denote possession or location (\"Olga's father\" would be `alolzh`).\n    *   `-mi` often seems to indicate a location (e.g., `hityami` \u2013 \u201cin summer\u201d).\n    *   `-mo` appears to indicate a general state or condition.\n    *   `-ta` may relate to giving.\n    *   `-qo` can also indicate the thing doing an action.\n3.  **Nouns:**\n    *   `Hitya` = Summer.\n    *   `Olga` = Olga (name)\n    *   `Rukmi` = Falcon.\n    *   `It` = Pronoun (it/he/she/they \u2013 context dependent).\n    *   `Alol` = Father.\n    *   `Datmi` = Road.\n    *   `Lelri` = Falconer.\n    *   `Juneco` = Third (day)\n    *   `Melismi` = Wizard.\n    *   `Fak` = Key.\n    *   `Sesmi` = Box\n    *   `Yos` = Man\n4.  **Verbs:**  Tense is indicated by suffixes. The root verb appears before the tense marker.\n    *   `-kas` = Past tense.\n    *   `-tik` = Present tense/ongoing action.\n    *   `-ren` = To, toward, or with (as in \u201cwent toward\u201d)\n    *   `-vir` = To go or come.\n    *   `-fus` = To Open\n5.  **Adjectives:** Often precede the nouns they modify.\n6.  **Prepositions:** Seem to be incorporated into the suffixes rather than standing as separate words.  Location is especially embedded in suffixes.\n7.  **Connectives:**  `Sor` seems to function as \"and\". `Kal` is used for contrast/but.\n8.  **Demonstratives:**  \"It\" is a general demonstrative, likely equivalent to \"this\" or \"that.\"\n9.  **Questions:** Formed by `Soos` at the beginning of the sentence.\n10. **Repetition:** Using the same word multiple times within a sentence highlights the importance.\n\n**Important Notes:**\n\n*   **This is a very preliminary analysis.** I have based this translation on patterns I could discern from the given text. There are likely subtleties and complexities that I have missed.\n*   **Ambiguity:**  Many words have multiple possible meanings based on context. I have tried to choose the most plausible meaning given the story.\n*   **Limited Data:** The accuracy of my rules depends on how representative this small corpus of text is of the larger language. A larger dataset would be needed for more confidence.\n*   **Idioms:** I have not accounted for possible idioms or figurative language that might be present.\n*   **Word Families:** It would be useful to determine if any of the suffixes create related words (e.g., are there \"falconer\" and \"falconry\" forms?).\n\n\n\nI'm eager to hear your feedback and any corrections you might have!  This was a fun exercise. Let me know how I did!",
+  "response": {
+    "id": "gen-1795812922-UYwhWepD9wOJ4zgcrrJz",
+    "object": "chat.completion",
+    "created": 1795812922,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fascinating challenge! Here's my translation of the sentences, followed by the language rules I deduced. **Please read the notes at the very end \u2013 this is a *very* tentative analysis.**\n\n**Translations:**\n\n1.  Hityami alolqo suta fas maweqo bhumos.\n    *   In summer, the father gave her a cup of tea.\n\n2.  It itqo lalnaqo bhunanruk.\n    *   He wrote a letter to it.\n\n3.  Bemenmi ialon sesmiqo fus.\n    *   An old woman opened the box.\n\n4.  Soos rakgamo taklumoqo laro?\n    *   Is a wizard in the fields?\n\n5.  Soos tismo oafel tik?\n    *   Is it gone from the mountain?\n\n6.  Melismi kummoqo ruk zana.\n    *   The wizard knew the falcon.\n\n7.  Yosmo atakqo tesim.\n    *   A man raised his hand.\n\n8.  It lalnamoqo puros.\n    *   The letter was burned.\n\n9.  Foyemo nis rurdi bemenmi yesirqo iadek ren.\n    *   Near the church, an old man gave it to her.\n\n10. Liyimozh xeawormi retmelqo oazombos ren.\n    *   The valley's fields gave food to them.\n\n11. Fak udem tik.\n    *   This is morning.\n\n12. Vus lamam oalulos tik kas.\n    *   That fish looked good to him.\n\n13. Tikpo xeawor telmiqo laro roske kas.\n    *   Some day, they could not get food.\n\n14. Ris innmoko kelmiqo iatakavola laro roske.\n    *   One could not trust a journey to the inn.\n\n15. It tismo kut birmizh iatakareme rar.\n    *   It was the second day of the mountain.\n\n16. Xeait birmizh iatakamigis, innmoph vir.\n    *   On the third day, the inn was on the horizon.\n\n17. Hityami iatakalale iadilos tik.\n    *   In summer, she reached the house.\n\n18. It melismico reda tik.\n    *   He was the wizard.\n\n19. Rukmico xeapininmo oagiyar tik.\n    *   The falcon's wings were grey.\n\n20. It dokmozh xeaitqo sutaqo bhumos.\n    *   In the fourth morning, he gave a drink.\n\n21. Ununa kopakzh rurdi.\n    *   Sometimes the father is sad.\n\n22. Taklumo sor tilladokmi fissamozh tik.\n    *   Fields were full of tears.\n\n23. Vur it oabawa tik femleta.\n    *   Now it is well, I hope.\n\n24. Rakgamo lulgo sesqo iadek ren.\n    *   A wizard gave a box to it.\n\n25. Akam oanalno tik, kal it xeawormiph har.\n    *   Her voice was shy, but it spoke of fields.\n\n26. Gatal wak vir, lelrimi ialon iageslan kazo.\n    *   When it saw, an old man's location was hidden.\n\n27. Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar.\n    *   The valley\u2019s summer passed, the father saw it.\n\n28. Lulmiqo ren hityami demmiqo fus.\n    *   The key turned in summer.\n\n29. Rukmi kar rigu, xeakelmi retu kum.\n    *   Each morning the falcon flew, he gave food.\n\n30. Alol hityamiqo yipok.\n    *   Her father's summer.\n\n\n**Language Rules (Tentative!):**\n\n1.  **Word Order:** Subject-Object-Verb (SOV) seems to be the dominant order, although deviations occur for emphasis or flow.\n2.  **Suffixes:** The language relies heavily on suffixes to indicate grammatical function (case, tense, possession, etc.). These are the most challenging to decipher.\n    *   `-zh` and `-qo` frequently appear at the end of nouns and seem to denote possession or location (\"Olga's father\" would be `alolzh`).\n    *   `-mi` often seems to indicate a location (e.g., `hityami` \u2013 \u201cin summer\u201d).\n    *   `-mo` appears to indicate a general state or condition.\n    *   `-ta` may relate to giving.\n    *   `-qo` can also indicate the thing doing an action.\n3.  **Nouns:**\n    *   `Hitya` = Summer.\n    *   `Olga` = Olga (name)\n    *   `Rukmi` = Falcon.\n    *   `It` = Pronoun (it/he/she/they \u2013 context dependent).\n    *   `Alol` = Father.\n    *   `Datmi` = Road.\n    *   `Lelri` = Falconer.\n    *   `Juneco` = Third (day)\n    *   `Melismi` = Wizard.\n    *   `Fak` = Key.\n    *   `Sesmi` = Box\n    *   `Yos` = Man\n4.  **Verbs:**  Tense is indicated by suffixes. The root verb appears before the tense marker.\n    *   `-kas` = Past tense.\n    *   `-tik` = Present tense/ongoing action.\n    *   `-ren` = To, toward, or with (as in \u201cwent toward\u201d)\n    *   `-vir` = To go or come.\n    *   `-fus` = To Open\n5.  **Adjectives:** Often precede the nouns they modify.\n6.  **Prepositions:** Seem to be incorporated into the suffixes rather than standing as separate words.  Location is especially embedded in suffixes.\n7.  **Connectives:**  `Sor` seems to function as \"and\". `Kal` is used for contrast/but.\n8.  **Demonstratives:**  \"It\" is a general demonstrative, likely equivalent to \"this\" or \"that.\"\n9.  **Questions:** Formed by `Soos` at the beginning of the sentence.\n10. **Repetition:** Using the same word multiple times within a sentence highlights the importance.\n\n**Important Notes:**\n\n*   **This is a very preliminary analysis.** I have based this translation on patterns I could discern from the given text. There are likely subtleties and complexities that I have missed.\n*   **Ambiguity:**  Many words have multiple possible meanings based on context. I have tried to choose the most plausible meaning given the story.\n*   **Limited Data:** The accuracy of my rules depends on how representative this small corpus of text is of the larger language. A larger dataset would be needed for more confidence.\n*   **Idioms:** I have not accounted for possible idioms or figurative language that might be present.\n*   **Word Families:** It would be useful to determine if any of the suffixes create related words (e.g., are there \"falconer\" and \"falconry\" forms?).\n\n\n\nI'm eager to hear your feedback and any corrections you might have!  This was a fun exercise. Let me know how I did!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2326,
+      "completion_tokens": 1680,
+      "total_tokens": 4006,
+      "cost": 0.0003683,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003683,
+        "upstream_inference_prompt_cost": 0.0001163,
+        "upstream_inference_completions_cost": 0.000252
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

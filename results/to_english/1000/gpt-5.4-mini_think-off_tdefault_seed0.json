@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 0,
+  "thinking": "off",
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4170,
+    "completion_tokens": 800,
+    "total_tokens": 4970,
+    "cost": 0.00336375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00336375,
+      "upstream_inference_prompt_cost": 0.00156375,
+      "upstream_inference_completions_cost": 0.0018
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00336375,
+  "seconds": 3.3,
+  "date": "2026-11-29 19:38:18",
+  "reply": "1. The river was cold.\n2. Maria taught the song to the people.\n3. Does the river run deep?\n4. The father made the child play.\n5. Louise played the dwarf\u2019s song.\n6. Then the people learned the children\u2019s song.\n7. The old man sat on a chair.\n8. The village near the mountain was shy.\n9. Do you know the king\u2019s friend?\n10. The child left at dawn.\n11. The dwarf lives near the mountain.\n12. It is impossible to reach the third hill.\n13. Summer lasted a long time.\n14. The air was cool in the forest.\n15. The road was cold and long.\n16. Who is the butterfly?\n17. The king\u2019s friend knew the song.\n18. One cannot trust the widow\u2019s words.\n19. One did not trust the friend\u2019s widow.\n20. She gave her mother flowers.\n21. She came from the village.\n22. The river in the village was small.\n23. The tiger lay behind the rock.\n24. The farmers took the fish from the river.\n25. The wind was high above the hills.\n26. The mother sang loudly.\n27. The widow knew the hands.\n28. The dwarf\u2019s chair was iron.\n29. The tiger looked at the eyes.\n30. For a long time the people did not want.\n31. The butterfly came back yesterday.\n32. The child came home from the forest.\n33. This rock was made of iron.\n34. The child cannot make the honey.\n35. What does the tiger want?\n36. Can her father reach the top of the mountain?\n37. The child burned the hills.\n38. The song of the people was old.\n39. The child knew the old song.\n40. The good man is the river\u2019s guide.\n41. The farmers trusted her.\n42. The mountain\u2019s stone is big.\n43. The mine was deep, and its air was cool.\n44. The tiger opened its mouth.\n45. The dwarf flew away.\n46. They gave a hand to the child.\n47. It fell before dawn in the mine.\n48. The children raised their hand.\n49. The people looked at the valley.\n50. The good man died in the summer.\n51. The river was high in the mountain.\n52. The people knew the old man, but the dwarf did not.\n53. The marble-faced face was in the mine.\n54. Louise heard her father.\n55. She was with the people.\n56. The cup was full of tea.\n57. The life of the tiger was weak.\n58. The people stopped the song.\n59. Who can come by the road?\n60. The wind made the rock fall.\n\nRules I worked out:\n- Basic word order is flexible, but a common pattern is subject + verb + object/complements.\n- `tismo` = river; `wakmo` = summer; `hitya` = child/girl; `bekmo` = dwarf; `taklumo` = tiger; `veritmo` = butterfly.\n- Possession/association often uses attached forms like `-qo`, e.g. `tasmiqo` = song of, `xeawormiph` = of the people, `nowarlami` = father\u2019s.\n- `har` often marks \u201cto/for the people\u201d or a recipient/group in context.\n- `yal kas` means negation: \u201cdid not / not / no\u201d.\n- `vus` introduces \u201cto be/was/is\u201d in many contexts.\n- `ril` marks reported speech (\u201che/she said\u201d).\n- `Soos` introduces a question; `fak` means \u201cwho\u201d.\n- `kek` often means then/next.\n- Verbs change with tense/aspect via endings/context, but many past events are just plain verb forms in narrative.\n",
+  "response": {
+    "id": "gen-1796006295-DzpMgsUgZNoMBRITSQBW",
+    "object": "chat.completion",
+    "created": 1796006295,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. The river was cold.\n2. Maria taught the song to the people.\n3. Does the river run deep?\n4. The father made the child play.\n5. Louise played the dwarf\u2019s song.\n6. Then the people learned the children\u2019s song.\n7. The old man sat on a chair.\n8. The village near the mountain was shy.\n9. Do you know the king\u2019s friend?\n10. The child left at dawn.\n11. The dwarf lives near the mountain.\n12. It is impossible to reach the third hill.\n13. Summer lasted a long time.\n14. The air was cool in the forest.\n15. The road was cold and long.\n16. Who is the butterfly?\n17. The king\u2019s friend knew the song.\n18. One cannot trust the widow\u2019s words.\n19. One did not trust the friend\u2019s widow.\n20. She gave her mother flowers.\n21. She came from the village.\n22. The river in the village was small.\n23. The tiger lay behind the rock.\n24. The farmers took the fish from the river.\n25. The wind was high above the hills.\n26. The mother sang loudly.\n27. The widow knew the hands.\n28. The dwarf\u2019s chair was iron.\n29. The tiger looked at the eyes.\n30. For a long time the people did not want.\n31. The butterfly came back yesterday.\n32. The child came home from the forest.\n33. This rock was made of iron.\n34. The child cannot make the honey.\n35. What does the tiger want?\n36. Can her father reach the top of the mountain?\n37. The child burned the hills.\n38. The song of the people was old.\n39. The child knew the old song.\n40. The good man is the river\u2019s guide.\n41. The farmers trusted her.\n42. The mountain\u2019s stone is big.\n43. The mine was deep, and its air was cool.\n44. The tiger opened its mouth.\n45. The dwarf flew away.\n46. They gave a hand to the child.\n47. It fell before dawn in the mine.\n48. The children raised their hand.\n49. The people looked at the valley.\n50. The good man died in the summer.\n51. The river was high in the mountain.\n52. The people knew the old man, but the dwarf did not.\n53. The marble-faced face was in the mine.\n54. Louise heard her father.\n55. She was with the people.\n56. The cup was full of tea.\n57. The life of the tiger was weak.\n58. The people stopped the song.\n59. Who can come by the road?\n60. The wind made the rock fall.\n\nRules I worked out:\n- Basic word order is flexible, but a common pattern is subject + verb + object/complements.\n- `tismo` = river; `wakmo` = summer; `hitya` = child/girl; `bekmo` = dwarf; `taklumo` = tiger; `veritmo` = butterfly.\n- Possession/association often uses attached forms like `-qo`, e.g. `tasmiqo` = song of, `xeawormiph` = of the people, `nowarlami` = father\u2019s.\n- `har` often marks \u201cto/for the people\u201d or a recipient/group in context.\n- `yal kas` means negation: \u201cdid not / not / no\u201d.\n- `vus` introduces \u201cto be/was/is\u201d in many contexts.\n- `ril` marks reported speech (\u201che/she said\u201d).\n- `Soos` introduces a question; `fak` means \u201cwho\u201d.\n- `kek` often means then/next.\n- Verbs change with tense/aspect via endings/context, but many past events are just plain verb forms in narrative.\n",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4170,
+      "completion_tokens": 800,
+      "total_tokens": 4970,
+      "cost": 0.00336375,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00336375,
+        "upstream_inference_prompt_cost": 0.00156375,
+        "upstream_inference_completions_cost": 0.0018
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 4,
+  "thinking": "off",
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1153,
+    "completion_tokens": 315,
+    "total_tokens": 1468,
+    "cost": 0.000795525,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000795525,
+      "upstream_inference_prompt_cost": 8.6775e-05,
+      "upstream_inference_completions_cost": 0.00070875
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.000795525,
+  "seconds": 1.8,
+  "date": "2026-11-29 19:55:51",
+  "reply": "1. The road was long.\n\n2. Can the man find the town in winter?\n\n3. Her mother looked at her.\n\n4. He made the king learn to speak.\n\n5. The man opened the house.\n\n6. The village was near the river.\n\n7. The house opened slowly.\n\n8. The farmer knew a woman from the village.\n\n9. The hills were cold, and the river was long.\n\n10. Her brother held a letter, but the letter was old.\n\n11. On the first day, they came to the river, at the end of the morning.\n\n12. He said that it was his key.\n\n13. This friend knew her, but she did not know the friend.\n\n14. One of the people wanted to see the world.\n\n15. At night she was good to the farmer, and the end came.\n\nRules worked out:\n- Word order is generally Subject\u2013Verb\u2013Object, with modifiers following the nouns they describe.\n- Adjectives/relative descriptions come after the noun they modify.\n- Possession is marked by placing the possessor before the possessed thing with a suffix-like form on the possessor/possessed phrase.\n- Questions can be formed with a sentence-initial question word like **soos** (\u201ccan?\u201d).\n- Negation is done with a separate negative word like **kas**.\n- Many sentences use **it** as a pronoun for \u201che/she/it,\u201d and context determines which.\n- Prepositions and location/time phrases often appear at the start of the sentence.",
+  "response": {
+    "id": "gen-1796007349-oenyFDsE57fEvigToG7B",
+    "object": "chat.completion",
+    "created": 1796007349,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. The road was long.\n\n2. Can the man find the town in winter?\n\n3. Her mother looked at her.\n\n4. He made the king learn to speak.\n\n5. The man opened the house.\n\n6. The village was near the river.\n\n7. The house opened slowly.\n\n8. The farmer knew a woman from the village.\n\n9. The hills were cold, and the river was long.\n\n10. Her brother held a letter, but the letter was old.\n\n11. On the first day, they came to the river, at the end of the morning.\n\n12. He said that it was his key.\n\n13. This friend knew her, but she did not know the friend.\n\n14. One of the people wanted to see the world.\n\n15. At night she was good to the farmer, and the end came.\n\nRules worked out:\n- Word order is generally Subject\u2013Verb\u2013Object, with modifiers following the nouns they describe.\n- Adjectives/relative descriptions come after the noun they modify.\n- Possession is marked by placing the possessor before the possessed thing with a suffix-like form on the possessor/possessed phrase.\n- Questions can be formed with a sentence-initial question word like **soos** (\u201ccan?\u201d).\n- Negation is done with a separate negative word like **kas**.\n- Many sentences use **it** as a pronoun for \u201che/she/it,\u201d and context determines which.\n- Prepositions and location/time phrases often appear at the start of the sentence.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1153,
+      "completion_tokens": 315,
+      "total_tokens": 1468,
+      "cost": 0.000795525,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1024,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000795525,
+        "upstream_inference_prompt_cost": 8.6775e-05,
+        "upstream_inference_completions_cost": 0.00070875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

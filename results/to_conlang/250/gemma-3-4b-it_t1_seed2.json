@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 1,
+  "seed": 2,
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1207,
+    "completion_tokens": 1132,
+    "total_tokens": 2339,
+    "cost": 0.00017355,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00017355,
+      "upstream_inference_prompt_cost": 6.035e-05,
+      "upstream_inference_completions_cost": 0.0001132
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00017355,
+  "seconds": 23.2,
+  "date": "2026-11-27 13:59:26",
+  "reply": "Okay, let\u2019s break down this invented language and translate the provided sentences.\n\n**Language Rules (as inferred from the parallel text)**\n\nHere's a breakdown of the rules I\u2019ve observed, based on the provided data:\n\n1.  **Word Order:** Generally Subject-Object-Verb (SOV). However, this isn't rigidly followed and seems to be influenced by emphasis. Adjectives often precede the nouns they modify.\n2.  **Case Marking:**  Suffixes are used to indicate grammatical roles (nominative, accusative, genitive, etc.).  I've observed the following suffixes:\n    *   `-ko`:  Genitive (possessive) - \u201cher,\u201d \u201chis,\u201d \u201cits,\u201d etc.\n    *   `-mi`:  Nominative (subject) - Used sparingly; appears to be a default or implied case marker.\n    *   `-azh`:  Adjective marker \u2013 Indicates an adjective modifies a noun.\n    *   `-o`:  Accusative (direct object) -  Used frequently, particularly with verbs of action.\n    *   `-qo`:  Instrumental \u2013 Used to express \"with\" or \"by means of.\"\n    *   `-ren`:  Dative -  Used to express \"to\" or \u201cfor\u201d (recipient of an action).\n3.  **Verb Conjugation:**  There doesn\u2019t seem to be explicit verb conjugation for tense. Tense is likely indicated through context or adverbs.  Present tense is generally implied.\n4.  **Pluralization:**  Not consistently used. Plurality may be implied by context or through the use of multiple nouns.\n5. **\"It\" as Pronoun:** \"It\" is frequently used as a pronoun and doesn't always refer to a specific noun.  Its usage seems context-dependent.\n6. **Adverbs and Time:** Adverbs such as \"first,\" \"fourth,\" and \"sixth\" are incorporated into the main verb, indicating the time or sequence.\n\n**Translations of New Sentences:**\n\nHere are the translations of the provided sentences into the invented language, based on the above rules:\n\n1.  The house was found by the farmer.\n    *   `Alol itloo itrifok. (Farmer it found house.)`\n\n2.  Can the old man see the mountain?\n    *   `Yosmi ver iatke zatafa tik? (Man old mountain see can?)`\n\n3.  She wrote her mother a letter.\n    *   `Sor adosik ren annazh lalna itqo ren. (Brother wrote mother letter to.)`\n\n4.  The father made her go to the town.\n    *   `Alol it oadeko annazh ko itqo ren. (Father made her town to go.)`\n\n5.  The man opened the church.\n    *   `Yosmo folol itfol. (Man church opened.)`\n\n6.  The farmer lives in a small village near the river.\n    *   `Alol it bamenazh tismo iafel rigumizh iaseki rikim oanalno tik. (Farmer small village near river lives.)`\n\n7.  The king\u2019s house is on the hill.\n    *   `Semmi demqo kit iatke tik. (King house hill on is.)`\n\n8.  The woman who lives near the church is a good friend.\n    *   `Fas tik folol adosikko azazh, sor adosik ko bafenomi tik. (Woman near church good friend is.)`\n\n9.  The hills are cold in the winter, and the roads are long.\n    *   `Iatke it oalulos tik, sor it oadeko tik. (Hills cold are, and roads long are.)`\n\n10. Her brother has a key, but she has the letter.\n    *   `Sor adosik it oalulos, kal annazh ko it oadeko. (Brother key has, but she letter has.)`\n\n11. On the first day, they came to the second town.\n    *   `Bemen it birmiz kosi folol iko nuna iato miko. (First day they came town second to.)`\n\n12. He said that it was very cold.\n    *   `Ril it oamiso ko it oalulos. (He said it was cold very.)`\n\n13. This is a good word, but that is not the name.\n    *   `It fak bemen ren, kal it besanmi tik. (This good word is, but that name not is.)`\n\n14. One can see the world from the mountain.\n    *   `Tikitit oadilos iatke tik. (World see can mountain from.)`\n\n15. The fourth morning was cold, and they left the town.\n    *   `It birmizh fak tik it oalulos, kal it birmiz wiknamoph ver. (Fourth morning was cold, and they left town.)`\n\n---\n\nLet me know if you'd like me to elaborate on any aspect of the language or adjust the translations based on specific preferences!",
+  "response": {
+    "id": "gen-1795813143-UeCrQ7zDoZGVEm9mGNJ7",
+    "object": "chat.completion",
+    "created": 1795813143,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let\u2019s break down this invented language and translate the provided sentences.\n\n**Language Rules (as inferred from the parallel text)**\n\nHere's a breakdown of the rules I\u2019ve observed, based on the provided data:\n\n1.  **Word Order:** Generally Subject-Object-Verb (SOV). However, this isn't rigidly followed and seems to be influenced by emphasis. Adjectives often precede the nouns they modify.\n2.  **Case Marking:**  Suffixes are used to indicate grammatical roles (nominative, accusative, genitive, etc.).  I've observed the following suffixes:\n    *   `-ko`:  Genitive (possessive) - \u201cher,\u201d \u201chis,\u201d \u201cits,\u201d etc.\n    *   `-mi`:  Nominative (subject) - Used sparingly; appears to be a default or implied case marker.\n    *   `-azh`:  Adjective marker \u2013 Indicates an adjective modifies a noun.\n    *   `-o`:  Accusative (direct object) -  Used frequently, particularly with verbs of action.\n    *   `-qo`:  Instrumental \u2013 Used to express \"with\" or \"by means of.\"\n    *   `-ren`:  Dative -  Used to express \"to\" or \u201cfor\u201d (recipient of an action).\n3.  **Verb Conjugation:**  There doesn\u2019t seem to be explicit verb conjugation for tense. Tense is likely indicated through context or adverbs.  Present tense is generally implied.\n4.  **Pluralization:**  Not consistently used. Plurality may be implied by context or through the use of multiple nouns.\n5. **\"It\" as Pronoun:** \"It\" is frequently used as a pronoun and doesn't always refer to a specific noun.  Its usage seems context-dependent.\n6. **Adverbs and Time:** Adverbs such as \"first,\" \"fourth,\" and \"sixth\" are incorporated into the main verb, indicating the time or sequence.\n\n**Translations of New Sentences:**\n\nHere are the translations of the provided sentences into the invented language, based on the above rules:\n\n1.  The house was found by the farmer.\n    *   `Alol itloo itrifok. (Farmer it found house.)`\n\n2.  Can the old man see the mountain?\n    *   `Yosmi ver iatke zatafa tik? (Man old mountain see can?)`\n\n3.  She wrote her mother a letter.\n    *   `Sor adosik ren annazh lalna itqo ren. (Brother wrote mother letter to.)`\n\n4.  The father made her go to the town.\n    *   `Alol it oadeko annazh ko itqo ren. (Father made her town to go.)`\n\n5.  The man opened the church.\n    *   `Yosmo folol itfol. (Man church opened.)`\n\n6.  The farmer lives in a small village near the river.\n    *   `Alol it bamenazh tismo iafel rigumizh iaseki rikim oanalno tik. (Farmer small village near river lives.)`\n\n7.  The king\u2019s house is on the hill.\n    *   `Semmi demqo kit iatke tik. (King house hill on is.)`\n\n8.  The woman who lives near the church is a good friend.\n    *   `Fas tik folol adosikko azazh, sor adosik ko bafenomi tik. (Woman near church good friend is.)`\n\n9.  The hills are cold in the winter, and the roads are long.\n    *   `Iatke it oalulos tik, sor it oadeko tik. (Hills cold are, and roads long are.)`\n\n10. Her brother has a key, but she has the letter.\n    *   `Sor adosik it oalulos, kal annazh ko it oadeko. (Brother key has, but she letter has.)`\n\n11. On the first day, they came to the second town.\n    *   `Bemen it birmiz kosi folol iko nuna iato miko. (First day they came town second to.)`\n\n12. He said that it was very cold.\n    *   `Ril it oamiso ko it oalulos. (He said it was cold very.)`\n\n13. This is a good word, but that is not the name.\n    *   `It fak bemen ren, kal it besanmi tik. (This good word is, but that name not is.)`\n\n14. One can see the world from the mountain.\n    *   `Tikitit oadilos iatke tik. (World see can mountain from.)`\n\n15. The fourth morning was cold, and they left the town.\n    *   `It birmizh fak tik it oalulos, kal it birmiz wiknamoph ver. (Fourth morning was cold, and they left town.)`\n\n---\n\nLet me know if you'd like me to elaborate on any aspect of the language or adjust the translations based on specific preferences!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1207,
+      "completion_tokens": 1132,
+      "total_tokens": 2339,
+      "cost": 0.00017355,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017355,
+        "upstream_inference_prompt_cost": 6.035e-05,
+        "upstream_inference_completions_cost": 0.0001132
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

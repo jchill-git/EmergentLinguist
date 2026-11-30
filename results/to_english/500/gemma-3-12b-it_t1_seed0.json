@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 0,
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2326,
+    "completion_tokens": 1632,
+    "total_tokens": 3958,
+    "cost": 0.0003611,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0003611,
+      "upstream_inference_prompt_cost": 0.0001163,
+      "upstream_inference_completions_cost": 0.0002448
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0003611,
+  "seconds": 27.6,
+  "date": "2026-11-27 13:55:37",
+  "reply": "Okay, this is a fun challenge! Here's my attempt at translating the sentences, along with the rules I've deduced about the invented language.  I'll provide explanations along the way, noting where my confidence is lower.\n\n**Translations of the Final Sentences**\n\n1.  Hityami alolqo suta fas maweqo bhumos. - *In the summer, her father gave her a cup of tea.*\n2.  It itqo lalnaqo bhunanruk. - *It wrote him a letter.*\n3.  Bemenmi ialon sesmiqo fus. - *The old woman opened the box.*\n4.  Soos rakgamo taklumoqo laro? - *Did a wizard come to the valley?*\n5.  Soos tismo oafel tik? - *Did she leave the house?*\n6.  Melismi kummoqo ruk zana. - *The wizard knew of the falcon.*\n7.  Yosmo atakqo tesim. - *A man raised his hand.*\n8.  It lalnamoqo puros. - *The letter was burned.*\n9.  Foyemo nis rurdi bemenmi yesirqo iadek ren. - *An old woman near the church gave him a key.*\n10. Liyimozh xeawormi retmelqo oazombos ren. - *She followed the river back to the fields.*\n11. Fak udem tik. - *The key is new.*\n12. Vus lamam oalulos tik kas. - *That is the man who helps.*\n13. Tikpo xeawor telmiqo laro roske kas. - *Some days the river was not seen.*\n14. Ris innmoko kelmiqo iatakavola laro roske. - *One inn at the end of the road he did not know.*\n15. It tismo kut birmizh iatakareme rar. - *It went along the river for two days.*\n16. Xeait birmizh iatakamigis, innmoph vir. - *On the sixth day, it was near the inn.*\n17. Hityami iatakalale iadilos tik. - *In the summer she reached the house.*\n18. It melismico reda tik. - *He was the wizard.*\n19. Rukmico xeapininmo oagiyar tik. - *With the falcon's wings, his face was grey.*\n20. It dokmozh xeaitqo sutaqo bhumos. - *On the fourth morning, he gave tea.*\n21. Ununa kopakzh rurdi. - *Always her father lives.*\n22. Taklumo sor tilladokmi fissamozh tik. - *Some said that a tiger was with them.*\n23. Vur it oabawa tik femleta. - *Now it is well, I hope.*\n24. Rakgamo lulgo sesqo iadek ren. - *A wizard gave the box to him.*\n25. Akam oanalno tik, kal it xeawormiph har. - *Her voice was shy, but she didn't speak.*\n26. Gatal wak vir, lelrimi ialon iageslan kazo. - *When it saw her, she grew old.*\n27. Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar. - *The river of summer, her father\u2019s light was seen.*\n28. Lulmiqo ren hityami demmiqo fus. - *The key opened the house.*\n29. Rukmi kar rigu, xeakelmi retu kum. - *Each morning they flew over the farms.*\n30. Alol hityamiqo yipok. - *Her father\u2019s summer.*\n\n\n\n**Rules of the Language (As Best as I Can Determine)**\n\nThis is an educated guess and could be wrong; I've based it on the provided text. I'll break it down into categories.\n\n*   **Word Order:** Generally, the Subject-Object-Verb (SOV) order is dominant. However, this appears flexible, and context and emphasis influence it. Descriptive elements (adjectives, adverbs) can drift around.\n*   **Nouns and Pronouns:**\n    *   `Olga`: Name, likely followed by a suffix that marks it as a noun.\n    *   `It`: A very versatile pronoun, acting as 'he', 'she', 'it', 'they' and also used to refer to things/objects. Very context-dependent.\n    *   `Alol` (father) - Uses a suffix to denote possession, \"her father\".\n    *   Possessive Marking: Appears to be done by placing the possessor before the thing possessed. `Olga alol` (Olga\u2019s father).\n    *   Pluralization:  Unclear. There's no obvious plural marker. Context is likely key.\n*   **Verbs:**\n    *   Verbs end with suffixes that indicate tense and aspect.\n    *   `-mozh`: Indicates a past action that is completed/done. (e.g., `wakmozh` \u2013 lived)\n    *   `-zh`: Another past tense marker, possibly indicating a more continuous or habitual action. (e.g. `kopakzh` \u2013 lived)\n    *   `-tik`: Often indicates a present or ongoing action.  (e.g., `oamis tik` \u2013 was)\n    *   `-ren`:  Indicates action completed recently.\n    *   `-kas`:  Indicates action has been done or happened.\n    *   `-vir`: Indicates Action from the subject.\n    *   `-fus`:  Means to \"open\".\n*   **Adjectives/Descriptive Words:**\n    *   They usually precede the noun they modify. (e.g., `xeait` [good/tall] appears before nouns.)\n    *   Suffixes may indicate degree (e.g., `xeaitqo` \u2013 very good/tall)\n*   **Prepositions/Relationship Words:**\n    *   Many appear to be embedded within the words themselves, acting as suffixes.  (e.g., `monlatmo` \u2013  \u2018in/after the summer\u2019)\n    *   `sor`: Seems to function as \"and\" or a connector.\n*   **Other Common Words:**\n    *   `Rukmi`: Seems to refer to the falcon.\n    *   `Ses`: Indicates a box, container\n    *   `Fak`: A key\n    *   `Laro`:  Place or position.\n    *   `Tata`: Light\n*   **Word Creation:** I suspect many words are built from root words combined with suffixes to convey nuanced meanings.\n*   **Intonation/Question Formation:** Question formation appears to involve a specific word at the beginning (`Soos?`).\n\n**Things I'm Less Sure About**\n\n*   The nuances between different past tense suffixes (`-mozh`, `-zh`)\n*   How plurals are indicated.\n*   The full range of prepositional functions conveyed by suffixes.\n*   The rules for creating new words.\n\n\n\n**Disclaimer:** This is based on a relatively small sample size. A larger dataset would be needed to confirm these rules and refine the translation. I've attempted to provide the most logical and consistent interpretation of the language based on the provided text.",
+  "response": {
+    "id": "gen-1795812909-WVBYToXDJNxrjDUDNm8r",
+    "object": "chat.completion",
+    "created": 1795812909,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fun challenge! Here's my attempt at translating the sentences, along with the rules I've deduced about the invented language.  I'll provide explanations along the way, noting where my confidence is lower.\n\n**Translations of the Final Sentences**\n\n1.  Hityami alolqo suta fas maweqo bhumos. - *In the summer, her father gave her a cup of tea.*\n2.  It itqo lalnaqo bhunanruk. - *It wrote him a letter.*\n3.  Bemenmi ialon sesmiqo fus. - *The old woman opened the box.*\n4.  Soos rakgamo taklumoqo laro? - *Did a wizard come to the valley?*\n5.  Soos tismo oafel tik? - *Did she leave the house?*\n6.  Melismi kummoqo ruk zana. - *The wizard knew of the falcon.*\n7.  Yosmo atakqo tesim. - *A man raised his hand.*\n8.  It lalnamoqo puros. - *The letter was burned.*\n9.  Foyemo nis rurdi bemenmi yesirqo iadek ren. - *An old woman near the church gave him a key.*\n10. Liyimozh xeawormi retmelqo oazombos ren. - *She followed the river back to the fields.*\n11. Fak udem tik. - *The key is new.*\n12. Vus lamam oalulos tik kas. - *That is the man who helps.*\n13. Tikpo xeawor telmiqo laro roske kas. - *Some days the river was not seen.*\n14. Ris innmoko kelmiqo iatakavola laro roske. - *One inn at the end of the road he did not know.*\n15. It tismo kut birmizh iatakareme rar. - *It went along the river for two days.*\n16. Xeait birmizh iatakamigis, innmoph vir. - *On the sixth day, it was near the inn.*\n17. Hityami iatakalale iadilos tik. - *In the summer she reached the house.*\n18. It melismico reda tik. - *He was the wizard.*\n19. Rukmico xeapininmo oagiyar tik. - *With the falcon's wings, his face was grey.*\n20. It dokmozh xeaitqo sutaqo bhumos. - *On the fourth morning, he gave tea.*\n21. Ununa kopakzh rurdi. - *Always her father lives.*\n22. Taklumo sor tilladokmi fissamozh tik. - *Some said that a tiger was with them.*\n23. Vur it oabawa tik femleta. - *Now it is well, I hope.*\n24. Rakgamo lulgo sesqo iadek ren. - *A wizard gave the box to him.*\n25. Akam oanalno tik, kal it xeawormiph har. - *Her voice was shy, but she didn't speak.*\n26. Gatal wak vir, lelrimi ialon iageslan kazo. - *When it saw her, she grew old.*\n27. Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar. - *The river of summer, her father\u2019s light was seen.*\n28. Lulmiqo ren hityami demmiqo fus. - *The key opened the house.*\n29. Rukmi kar rigu, xeakelmi retu kum. - *Each morning they flew over the farms.*\n30. Alol hityamiqo yipok. - *Her father\u2019s summer.*\n\n\n\n**Rules of the Language (As Best as I Can Determine)**\n\nThis is an educated guess and could be wrong; I've based it on the provided text. I'll break it down into categories.\n\n*   **Word Order:** Generally, the Subject-Object-Verb (SOV) order is dominant. However, this appears flexible, and context and emphasis influence it. Descriptive elements (adjectives, adverbs) can drift around.\n*   **Nouns and Pronouns:**\n    *   `Olga`: Name, likely followed by a suffix that marks it as a noun.\n    *   `It`: A very versatile pronoun, acting as 'he', 'she', 'it', 'they' and also used to refer to things/objects. Very context-dependent.\n    *   `Alol` (father) - Uses a suffix to denote possession, \"her father\".\n    *   Possessive Marking: Appears to be done by placing the possessor before the thing possessed. `Olga alol` (Olga\u2019s father).\n    *   Pluralization:  Unclear. There's no obvious plural marker. Context is likely key.\n*   **Verbs:**\n    *   Verbs end with suffixes that indicate tense and aspect.\n    *   `-mozh`: Indicates a past action that is completed/done. (e.g., `wakmozh` \u2013 lived)\n    *   `-zh`: Another past tense marker, possibly indicating a more continuous or habitual action. (e.g. `kopakzh` \u2013 lived)\n    *   `-tik`: Often indicates a present or ongoing action.  (e.g., `oamis tik` \u2013 was)\n    *   `-ren`:  Indicates action completed recently.\n    *   `-kas`:  Indicates action has been done or happened.\n    *   `-vir`: Indicates Action from the subject.\n    *   `-fus`:  Means to \"open\".\n*   **Adjectives/Descriptive Words:**\n    *   They usually precede the noun they modify. (e.g., `xeait` [good/tall] appears before nouns.)\n    *   Suffixes may indicate degree (e.g., `xeaitqo` \u2013 very good/tall)\n*   **Prepositions/Relationship Words:**\n    *   Many appear to be embedded within the words themselves, acting as suffixes.  (e.g., `monlatmo` \u2013  \u2018in/after the summer\u2019)\n    *   `sor`: Seems to function as \"and\" or a connector.\n*   **Other Common Words:**\n    *   `Rukmi`: Seems to refer to the falcon.\n    *   `Ses`: Indicates a box, container\n    *   `Fak`: A key\n    *   `Laro`:  Place or position.\n    *   `Tata`: Light\n*   **Word Creation:** I suspect many words are built from root words combined with suffixes to convey nuanced meanings.\n*   **Intonation/Question Formation:** Question formation appears to involve a specific word at the beginning (`Soos?`).\n\n**Things I'm Less Sure About**\n\n*   The nuances between different past tense suffixes (`-mozh`, `-zh`)\n*   How plurals are indicated.\n*   The full range of prepositional functions conveyed by suffixes.\n*   The rules for creating new words.\n\n\n\n**Disclaimer:** This is based on a relatively small sample size. A larger dataset would be needed to confirm these rules and refine the translation. I've attempted to provide the most logical and consistent interpretation of the language based on the provided text.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2326,
+      "completion_tokens": 1632,
+      "total_tokens": 3958,
+      "cost": 0.0003611,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003611,
+        "upstream_inference_prompt_cost": 0.0001163,
+        "upstream_inference_completions_cost": 0.0002448
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

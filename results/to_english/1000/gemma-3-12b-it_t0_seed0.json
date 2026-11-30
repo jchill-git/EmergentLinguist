@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 0,
+  "seed": 0,
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4497,
+    "completion_tokens": 2337,
+    "total_tokens": 6834,
+    "cost": 0.0005754,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0005754,
+      "upstream_inference_prompt_cost": 0.00022485,
+      "upstream_inference_completions_cost": 0.00035055
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0005754,
+  "seconds": 39.8,
+  "date": "2026-11-27 13:57:31",
+  "reply": "Okay, this is a fun challenge! Here's my attempt at translating the sentences, followed by the rules I've inferred.  **Please read the notes at the very end \u2013 this is a complex language, and my interpretations are provisional.**\n\n**Translations:**\n\n1.  Tismo oamis dokmozh tik. - The river is drying up.\n2.  Maria xearakgamoph tasmiqo palan. - Maria is teaching the children the song.\n3.  Soos tismo oapilfor tik? - Will the river be deep?\n4.  Nowarlami zanaerg avonoqo yuwi. - The father's rice is golden.\n5.  Louise bekmoqo tasqo bhutusbon. - Louise gave the dwarf a gift.\n6.  Semmi zanaerg xeawormiph kidoryamoqo kosi. - The people of the valley have forgotten the old language.\n7.  Rommo yuwimiqo puros. - The deep is a path.\n8.  Lukmozh rurdi hityami ianalno tik. - The village is near the mountain, but it is shy.\n9.  Vur ver yosmo semmico nuna tik. - I do not know the old song.\n10. Vusnamle hitya ialulos tik. - The first light is beautiful.\n11. Bekmo telmizh rurdi. - The dwarf is on the mountain.\n12. It rakgamo oatakamigis tik. - It cannot be taken to the top.\n13. Wakmo oaseki oafel tik. - The summer burned the fields.\n14. Birmi iatakareme ialanhil tik. - On the road, the air is cool.\n15. Dokmo oatakalale oamis tik. - The rock is old and dry.\n16. Fak verit oalupo tik. - A butterfly was in the fields.\n17. Vur ver yosmo semmico nuna tik. - I do not know the old song.\n18. Ris deniklummoqo oalon lotse rapo. - One cannot speak to the people.\n19. Ris nunaqo ialulos balhe yal kas. - One will not see the beautiful fields.\n20. It itqo votenmir fas maweqo bhumos. - She gave her voice a cup of honey.\n21. Xeait innmoph rar. - The inn was with them.\n22. It tismo nis luk oadek tik. - It is the life of the village.\n23. Taklumo mutmi dinva tutzor. - The tiger was before a great rock.\n24. Xearommo tismoko retmelmoqo dil. - The people of the river are deep.\n25. Mubirsomi iafes xeakelmi retu tik. - The wind was cold and high in the hills.\n26. Avonoco kam oagaka tik. - The father's voice was low.\n27. Deniklummoco xeatak oalon tik. - The widow's hands were old.\n28. Bekmoco yuwi pediti fas zana tik. - The dwarf's rice was made golden.\n29. Taklumoco xeayissomo oalupo tik. - The tiger's eyes were in the fields.\n30. Liyimoco xeawormi kisluqo vazik. - The valley's people have forgotten the music.\n31. Veritmo datmi kut kum. - The butterfly came back on the second day.\n32. Hityami nuri fissamoko vir. - The mountain is a path into the forest.\n33. Konikbol xeakel iadugara tik. - The rock was made to be seen.\n34. Deniklummo rakga mebeyomiqo mos. - The widow cannot go to the road.\n35. Soos taklumo retmelmoqo vazik? - Will the tiger take the river?\n36. Soos nowarlami laltenmiqo lirot rapo? - Will the father go to the top?\n37. Rakgamo votenmirmoqo puros. - It cannot be a path of voices.\n38. Tasmiqo palan bemenmi ialon tik. - The song is taught to the oldest woman.\n39. Hityami kosi tasmi ialulos tik. - The mountain has a beautiful song.\n40. Yos dokmo konumsen tismoqo tife. - The summer's rock is the river's life.\n41. Xearommo itqo lotse. - The people have words.\n42. Kar rom nasqo ren. - Each deep is a path.\n43. Gemlamo oapilfor tik, sor itzh gorosmi iamis tik. - The mine is deep, and the voice of the river is high.\n44. Taklumoco bonla oadugara tik. - The tiger's eyes were made to be seen.\n45. Bekmo warek har yal kas. - The dwarf did not speak at all.\n46. Xeait votenmir nurimiqo dil. - The people's voices are deep.\n47. It pekfami iaseki mirde lukmoqo tata ritsa. - It was the first light that the village's father saw.\n48. Rakgamo atakqo tesim. - It cannot be raised.\n49. Xeawor iazombos liyimozh rurdi. - The people of the valley are on the mountain.\n50. Yosmo oalon wakmozh rohon. - The summer is the life of the mountain.\n51. Tismoco kammo oafes tik. - The river is the life of the fields.\n52. Xeawormi kislumiqo ialon balhe, kal bekmo yal kas. - The people's music is deep, but the dwarf did not move.\n53. Dolamfik yuwimi fissamoco zasosolmizh tik. - The old rock's deep path was made golden.\n54. Louiseco lol nowarla tik. - Louise's father is a path.\n55. It xeawormico yos tik. - It is the people's.\n56. Mawemo oabisa suta fas tik. - The honey was given a cup of tea.\n57. Toksigesmo takluph yosmoqo lesli. - The witch's tiger is beautiful.\n58. Xeawormi semmico tasqo tusbon. - The people have forgotten the old gift.\n59. Soos fak lukmoph datmi tik? - Will a gift be on the fourth day?\n60. Mubirsomi mut yeskimiqo zana. - The wind made the rock golden.\n\n**Inferred Language Rules (Highly Provisional):**\n\n1.  **Word Order:** Seems to be Subject-Object-Verb (SOV) or a flexible order where the verb often comes last.  Adjectives generally precede nouns.\n2.  **Case/Grammatical Markers:**  There are suffixes (like \"-zh,\" \"-qo,\" \"-mi\") that likely indicate case (subject, object, location, etc.) or grammatical function.  These are *crucial* and need more data to decipher.\n3.  **Repetition:**  Repetition of words (e.g., \"xeawormi xeawormi\") likely emphasizes the concept.\n4.  **\"Tik\" as a Verb/State Marker:**  \"Tik\" appears frequently and seems to indicate a state of being, a verb, or a general descriptor.\n5.  **\"Sor\" as a Conjunction:** \"Sor\" appears to be a conjunction, similar to \"and.\"\n6.  **\"It\" as a Pronoun:** \"It\" is a pronoun, likely meaning \"it\" or \"he/she.\"\n7.  **\"Vur\" as a Negative:** \"Vur\" seems to indicate negation (\"not\").\n8.  **\"Kas\" as a Modal/Possibility:** \"Kas\" might indicate possibility, permission, or a future action.\n9.  **\"Ril\" as a Speech Marker:** \"Ril\" indicates that the preceding phrase is spoken dialogue.\n10. **\"Bekmo\" as a Location/Possession:** \"Bekmo\" seems to indicate a location or possession (\"in the,\" \"of the\").\n11. **\"Nowarla\" as a Kinship Term:** \"Nowarla\" seems to be a kinship term, likely \"father.\"\n12. **\"Tismo\" as a Core Concept:** \"Tismo\" is a very important word, likely related to \"river,\" \"water,\" or \"life.\"\n13. **\"Telmico\" as a Core Concept:** \"Telmico\" is a very important word, likely related to \"mountain,\" \"dwarf,\" or \"stone.\"\n14. **\"Xeawormi\" as a People/Community:** \"Xeawormi\" likely refers to \"people\" or a community.\n15. **\"Zanaerg\" as a Descriptor:** \"Zanaerg\" seems to be a descriptor, likely related to \"golden\" or \"beautiful.\"\n16. **\"Yuwimi\" as a Descriptor:** \"Yuwimi\" seems to be a descriptor, likely related to \"deep\" or \"dark.\"\n17. **\"Oalon\" as a Descriptor:** \"Oalon\" seems to be a descriptor, likely related to \"old\" or \"ancient.\"\n18. **\"Fak\" as a Giver:** \"Fak\" seems to be a giver.\n\n**Important Notes & Caveats:**\n\n*   **Limited Data:** This is a *very* small dataset. My rules are based on only 60 sentences. More data would be needed to confirm or refine them.\n*   **Ambiguity:** Many words could have multiple meanings depending on context.\n*   **Complex Grammar:** The language likely has a complex grammatical structure that I haven't fully grasped. The suffixes are key to understanding this.\n*   **Cultural Context:** The story itself provides clues about the culture and values of the speakers, which could influence the language.\n*   **Idioms:** There are likely idioms and figurative language that I'm missing.\n*   **This is a first pass:** My translations are educated guesses. A more thorough analysis would require a much larger corpus of text.\n\n\n\nI'm eager to hear your feedback and any corrections you might have! This was a fascinating exercise.",
+  "response": {
+    "id": "gen-1795813012-0S4GjD4q7V0D1n2UABYi",
+    "object": "chat.completion",
+    "created": 1795813012,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fun challenge! Here's my attempt at translating the sentences, followed by the rules I've inferred.  **Please read the notes at the very end \u2013 this is a complex language, and my interpretations are provisional.**\n\n**Translations:**\n\n1.  Tismo oamis dokmozh tik. - The river is drying up.\n2.  Maria xearakgamoph tasmiqo palan. - Maria is teaching the children the song.\n3.  Soos tismo oapilfor tik? - Will the river be deep?\n4.  Nowarlami zanaerg avonoqo yuwi. - The father's rice is golden.\n5.  Louise bekmoqo tasqo bhutusbon. - Louise gave the dwarf a gift.\n6.  Semmi zanaerg xeawormiph kidoryamoqo kosi. - The people of the valley have forgotten the old language.\n7.  Rommo yuwimiqo puros. - The deep is a path.\n8.  Lukmozh rurdi hityami ianalno tik. - The village is near the mountain, but it is shy.\n9.  Vur ver yosmo semmico nuna tik. - I do not know the old song.\n10. Vusnamle hitya ialulos tik. - The first light is beautiful.\n11. Bekmo telmizh rurdi. - The dwarf is on the mountain.\n12. It rakgamo oatakamigis tik. - It cannot be taken to the top.\n13. Wakmo oaseki oafel tik. - The summer burned the fields.\n14. Birmi iatakareme ialanhil tik. - On the road, the air is cool.\n15. Dokmo oatakalale oamis tik. - The rock is old and dry.\n16. Fak verit oalupo tik. - A butterfly was in the fields.\n17. Vur ver yosmo semmico nuna tik. - I do not know the old song.\n18. Ris deniklummoqo oalon lotse rapo. - One cannot speak to the people.\n19. Ris nunaqo ialulos balhe yal kas. - One will not see the beautiful fields.\n20. It itqo votenmir fas maweqo bhumos. - She gave her voice a cup of honey.\n21. Xeait innmoph rar. - The inn was with them.\n22. It tismo nis luk oadek tik. - It is the life of the village.\n23. Taklumo mutmi dinva tutzor. - The tiger was before a great rock.\n24. Xearommo tismoko retmelmoqo dil. - The people of the river are deep.\n25. Mubirsomi iafes xeakelmi retu tik. - The wind was cold and high in the hills.\n26. Avonoco kam oagaka tik. - The father's voice was low.\n27. Deniklummoco xeatak oalon tik. - The widow's hands were old.\n28. Bekmoco yuwi pediti fas zana tik. - The dwarf's rice was made golden.\n29. Taklumoco xeayissomo oalupo tik. - The tiger's eyes were in the fields.\n30. Liyimoco xeawormi kisluqo vazik. - The valley's people have forgotten the music.\n31. Veritmo datmi kut kum. - The butterfly came back on the second day.\n32. Hityami nuri fissamoko vir. - The mountain is a path into the forest.\n33. Konikbol xeakel iadugara tik. - The rock was made to be seen.\n34. Deniklummo rakga mebeyomiqo mos. - The widow cannot go to the road.\n35. Soos taklumo retmelmoqo vazik? - Will the tiger take the river?\n36. Soos nowarlami laltenmiqo lirot rapo? - Will the father go to the top?\n37. Rakgamo votenmirmoqo puros. - It cannot be a path of voices.\n38. Tasmiqo palan bemenmi ialon tik. - The song is taught to the oldest woman.\n39. Hityami kosi tasmi ialulos tik. - The mountain has a beautiful song.\n40. Yos dokmo konumsen tismoqo tife. - The summer's rock is the river's life.\n41. Xearommo itqo lotse. - The people have words.\n42. Kar rom nasqo ren. - Each deep is a path.\n43. Gemlamo oapilfor tik, sor itzh gorosmi iamis tik. - The mine is deep, and the voice of the river is high.\n44. Taklumoco bonla oadugara tik. - The tiger's eyes were made to be seen.\n45. Bekmo warek har yal kas. - The dwarf did not speak at all.\n46. Xeait votenmir nurimiqo dil. - The people's voices are deep.\n47. It pekfami iaseki mirde lukmoqo tata ritsa. - It was the first light that the village's father saw.\n48. Rakgamo atakqo tesim. - It cannot be raised.\n49. Xeawor iazombos liyimozh rurdi. - The people of the valley are on the mountain.\n50. Yosmo oalon wakmozh rohon. - The summer is the life of the mountain.\n51. Tismoco kammo oafes tik. - The river is the life of the fields.\n52. Xeawormi kislumiqo ialon balhe, kal bekmo yal kas. - The people's music is deep, but the dwarf did not move.\n53. Dolamfik yuwimi fissamoco zasosolmizh tik. - The old rock's deep path was made golden.\n54. Louiseco lol nowarla tik. - Louise's father is a path.\n55. It xeawormico yos tik. - It is the people's.\n56. Mawemo oabisa suta fas tik. - The honey was given a cup of tea.\n57. Toksigesmo takluph yosmoqo lesli. - The witch's tiger is beautiful.\n58. Xeawormi semmico tasqo tusbon. - The people have forgotten the old gift.\n59. Soos fak lukmoph datmi tik? - Will a gift be on the fourth day?\n60. Mubirsomi mut yeskimiqo zana. - The wind made the rock golden.\n\n**Inferred Language Rules (Highly Provisional):**\n\n1.  **Word Order:** Seems to be Subject-Object-Verb (SOV) or a flexible order where the verb often comes last.  Adjectives generally precede nouns.\n2.  **Case/Grammatical Markers:**  There are suffixes (like \"-zh,\" \"-qo,\" \"-mi\") that likely indicate case (subject, object, location, etc.) or grammatical function.  These are *crucial* and need more data to decipher.\n3.  **Repetition:**  Repetition of words (e.g., \"xeawormi xeawormi\") likely emphasizes the concept.\n4.  **\"Tik\" as a Verb/State Marker:**  \"Tik\" appears frequently and seems to indicate a state of being, a verb, or a general descriptor.\n5.  **\"Sor\" as a Conjunction:** \"Sor\" appears to be a conjunction, similar to \"and.\"\n6.  **\"It\" as a Pronoun:** \"It\" is a pronoun, likely meaning \"it\" or \"he/she.\"\n7.  **\"Vur\" as a Negative:** \"Vur\" seems to indicate negation (\"not\").\n8.  **\"Kas\" as a Modal/Possibility:** \"Kas\" might indicate possibility, permission, or a future action.\n9.  **\"Ril\" as a Speech Marker:** \"Ril\" indicates that the preceding phrase is spoken dialogue.\n10. **\"Bekmo\" as a Location/Possession:** \"Bekmo\" seems to indicate a location or possession (\"in the,\" \"of the\").\n11. **\"Nowarla\" as a Kinship Term:** \"Nowarla\" seems to be a kinship term, likely \"father.\"\n12. **\"Tismo\" as a Core Concept:** \"Tismo\" is a very important word, likely related to \"river,\" \"water,\" or \"life.\"\n13. **\"Telmico\" as a Core Concept:** \"Telmico\" is a very important word, likely related to \"mountain,\" \"dwarf,\" or \"stone.\"\n14. **\"Xeawormi\" as a People/Community:** \"Xeawormi\" likely refers to \"people\" or a community.\n15. **\"Zanaerg\" as a Descriptor:** \"Zanaerg\" seems to be a descriptor, likely related to \"golden\" or \"beautiful.\"\n16. **\"Yuwimi\" as a Descriptor:** \"Yuwimi\" seems to be a descriptor, likely related to \"deep\" or \"dark.\"\n17. **\"Oalon\" as a Descriptor:** \"Oalon\" seems to be a descriptor, likely related to \"old\" or \"ancient.\"\n18. **\"Fak\" as a Giver:** \"Fak\" seems to be a giver.\n\n**Important Notes & Caveats:**\n\n*   **Limited Data:** This is a *very* small dataset. My rules are based on only 60 sentences. More data would be needed to confirm or refine them.\n*   **Ambiguity:** Many words could have multiple meanings depending on context.\n*   **Complex Grammar:** The language likely has a complex grammatical structure that I haven't fully grasped. The suffixes are key to understanding this.\n*   **Cultural Context:** The story itself provides clues about the culture and values of the speakers, which could influence the language.\n*   **Idioms:** There are likely idioms and figurative language that I'm missing.\n*   **This is a first pass:** My translations are educated guesses. A more thorough analysis would require a much larger corpus of text.\n\n\n\nI'm eager to hear your feedback and any corrections you might have! This was a fascinating exercise.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4497,
+      "completion_tokens": 2337,
+      "total_tokens": 6834,
+      "cost": 0.0005754,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005754,
+        "upstream_inference_prompt_cost": 0.00022485,
+        "upstream_inference_completions_cost": 0.00035055
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

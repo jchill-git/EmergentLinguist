@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 0,
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4311,
+    "completion_tokens": 2077,
+    "total_tokens": 6388,
+    "cost": 0.0005271,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0005271,
+      "upstream_inference_prompt_cost": 0.00021555,
+      "upstream_inference_completions_cost": 0.00031155
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0005271,
+  "seconds": 41.3,
+  "date": "2026-11-27 14:04:52",
+  "reply": "Okay, this is a fun challenge! Here's my attempt at translating the sentences, along with my deduced language rules. **Please read the notes at the very bottom after the translations \u2013 they are critical for understanding my assumptions and potential errors.**\n\n**Language Rules (Based on the Provided Text)**\n\n1.  **Word Order:** Primarily Subject-Object-Verb (SOV), but with some flexibility. Adjectives generally *follow* the nouns they modify.\n2.  **Possession:**  Possessor precedes the possessed, connected with a suffix (e.g., Louiseph for \"Louise's\").\n3.  **Tense/Aspect:** Not clearly defined with specific verb conjugations.  The order of elements and usage of words like \"tasmi\" (implied past) or \"vem\" (implied future/ongoing) likely indicate tense/aspect. \"Tik\" seems to mark completed actions or states of being.\n4.  **Definiteness:**  No specific articles (\"the,\" \"a\"). Context likely determines definiteness.\n5.  **Plurality:** Not explicitly marked. Context is key.\n6.  **Adverbs:** Appear before the verb.  Examples: \"oafel\" (long), \"oamisi\" (small), \"ialon\" (old).\n7.  **Questions:** Likely signaled by \"Soos\" at the beginning of the sentence or a question-like intonation (indicated with quotation marks).\n8.  **Relative Clauses:** \"Vus\" seems to introduce relative clauses (like \"who\" or \"that\").\n9.  **Particles:** \"It\" appears to be a general pronoun, and can also be used to signal direct speech (like a quote marker).\n10. **\"Kas\" :** Seems to be used as an intensifier or affirmation in negative statements, similar to \"not\".\n11. **\"Ril\"**: Likely signals that someone is speaking.\n\n**Translations**\n\n1.  Tismo oamis wakmo nis tismo. (*River cold morning river-is*)\n2.  Maria lukmoco xearakgamoph tasmiqo bhupalan. (*Maria village-children song-to taught*)\n3.  Soos tismo iapilfor tik? (*Question river deep-is?*)\n4.  Alol mother-ph tik wakmozi fal. (*Woodsmen mother-his chair made*)\n5.  Louise bekmogo tasmiqo har. (*Louise dwarf song played*)\n6.  Semmi xeawormi yipok tilmiqo tasmi. (*King people learn language-to made*)\n7.  Kar xeakelmi tik peditico pekos. (*Farmer chair burned*)\n8.  Hitya lukmoko vir oanalno tik. (*Girl village-in lives shy-is*)\n9.  Man it vus ver, semmico nuna tik. (*Man that I know, king-his friend is*)\n10. Louise yos tik. (*Louise good girl is*)\n11. Bekmo telmiko rar. (*Dwarf mountain-in lives*)\n12. It telmico mumi tik. (*It mountain third child-is*)\n13. Wakmo oafel tik. (*Summer long was*)\n14. Datmi birmizh oamisi tik. (*Second day cool was*)\n15. Datmi birmizh oamis tik. (*Fourth morning cold was*)\n16. It oalupo velnin tik. (*It golden wings-has*)\n17. It tasmiqo semmico riza tik. (*That song king-his is*)\n18. Ris it oalulos lotse taktik. (*One old widow trust-can*)\n19. Gilwis puvil itqo balhe ren. (*One forget not friend-good*)\n20. It avotenmirqo suta mos. (*He rice cup gave*)\n21. Xeawormi innmoph vir. (*People inn-to go*)\n22. It oamisi lukmo nis tismoqo rivi. (*It small village near river-is*)\n23. Taklu telmiko rar mutmi za. (*Tiger behind rock lay*)\n24. Retmelmo kar tismoph dinva tak. (*Fish farmers river-from took*)\n25. Mubirsomi iafes telmiko rile. (*Wind high hills-over was*)\n26. Akam mother-ph oagaka tik. (*Voice mother-his low was*)\n27. Axeatak widow-ph oalon tik. (*Hands widow-his old were*)\n28. Peditico bekmoqo zana tig. (*Chair dwarf-his iron-of made*)\n29. Axeayisso taklumo oalupo tik. (*Eyes tiger golden were*)\n30. Xeawormi lukmoko semmiqo tusbon rik. (*People valley music want*)\n31. Veritmo ras telmoko ras vir. (*Butterfly road along flew*)\n32. Hitya fissaph tar rokmo rar. (*Girl forest from home came*)\n33. Xeakelmi lirle. (*Hills large are*)\n34. Widow ditmiph eni mos. (*Widow child honey gave*)\n35. Soos taklu retmelmo rik? (*Question tiger fish want?*)\n36. Soos alol telmico rar fekim? (*Question woodsman top reach-can?*)\n37. Rakga ditmiph amak pekos. (*Rice child burned*)\n38. Hitya tasmiqo bhupalan tilmimi oalon tik. (*Woman song-to taught old is*)\n39. Tasmiqo Louiseph tozik tasmiqo yos tik. (*Song Louise-his learned good is*)\n40. Man tismo lukmo oafen tismo nib. (*Man river village until morning followed*)\n41. Xeawormi itqo lotse tak. (*People her trust*)\n42. Kar kar felemoko felemem tik. (*Farmer farmer field has*)\n43. Gemla iapilfor tik, sor gorosmi itqo iamis tik. (*Mine deep-is, air it-in cold is*)\n44. Taklumo zonmo lirle tik. (*Tiger mouth large was*)\n45. Bekmo har yal kas. (*Dwarf spoke again not*)\n46. It avotenmirqo rokmo tar. (*They rice home took*)\n47. It lukmoko va sifamle pekfamizh tife. (*It village before first light leave-will*)\n48. Ditmiph atakqo tesim. (*Child hand raised*)\n49. Liyimoco xeawormi vir tik. (*People valley many live*)\n50. Semmi wakco rohon tik. (*King summer died*)\n51. Tismoco oafes kammo vir. (*River voice high was*)\n52. Xeawormi tasmi kislumiqo puvil, sor bekmo tasmiqo puvil yal kas. (*People music old forgot, dwarf\u2019s music forgot not*)\n53. Gemla peditico fosselmi fissaph vas. (*Mine chair marble middle forest-in was*)\n54. Alol Louiseph woodsman tik. (*Father Louise-his woodsman is*)\n55. It nuna semmico pemik tik. (*He people man is*)\n56. Suta bir suta birmos tik. (*Cup full tea was*)\n57. Sifamle woman taklulumo vir. (*Witch man tiger made*)\n58. Semmi tasmiqo kislumi xeawormi kosa. (*King song people played*)\n59. Soos it iatakareme lukmo vir? (*Question this road village-to is?*)\n60. Mubirsomi mut yeski pekos. (*Wind rock fell made*)\n\n---\n\n**CRITICAL NOTES AND CAVEATS**\n\n*   **Limited Data:** This is based on a very small corpus. My understanding of the language is *highly* tentative. There are likely rules I've missed or misinterpreted.\n*   **Inference, Not Deduction:**  I\u2019m *inferring* rules based on patterns. This is more like educated guesswork than rigorous linguistic analysis.\n*   **Ambiguity:** Many words likely have multiple meanings or grammatical functions. I've made choices based on the context of the provided sentences.\n*   **Verb Tense/Aspect:** My biggest struggle is with verb tense and aspect. \"Tik\" seems to be a completion marker, but beyond that, it's unclear how aspect is handled.\n*   **Word Order Flexibility:** The SOV order isn\u2019t absolute. While it\u2019s dominant, I've occasionally shifted elements for readability, assuming it's possible within the language.\n*   **Direct Translation vs. Natural Language:** I've tried to stay as close as possible to a literal translation while still producing something that vaguely resembles a coherent sentence.  A truly \"natural\" translation might require restructuring the sentences considerably.\n*   **No \"Good\" or \"Bad\" Words:** I haven\u2019t tried to discern if any words have positive or negative connotations.\n*   **Assumed familiarity**: For question 35. I\u2019m assuming the word for \u201cwant\u201d is the same as \u201cneed\u201d.\n\n\n\n**To improve this, I would need much more parallel text, ideally with annotations from a native speaker (if this were a real language).**",
+  "response": {
+    "id": "gen-1795813451-Z7OCnmW3DyXuR6sJsLmv",
+    "object": "chat.completion",
+    "created": 1795813451,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fun challenge! Here's my attempt at translating the sentences, along with my deduced language rules. **Please read the notes at the very bottom after the translations \u2013 they are critical for understanding my assumptions and potential errors.**\n\n**Language Rules (Based on the Provided Text)**\n\n1.  **Word Order:** Primarily Subject-Object-Verb (SOV), but with some flexibility. Adjectives generally *follow* the nouns they modify.\n2.  **Possession:**  Possessor precedes the possessed, connected with a suffix (e.g., Louiseph for \"Louise's\").\n3.  **Tense/Aspect:** Not clearly defined with specific verb conjugations.  The order of elements and usage of words like \"tasmi\" (implied past) or \"vem\" (implied future/ongoing) likely indicate tense/aspect. \"Tik\" seems to mark completed actions or states of being.\n4.  **Definiteness:**  No specific articles (\"the,\" \"a\"). Context likely determines definiteness.\n5.  **Plurality:** Not explicitly marked. Context is key.\n6.  **Adverbs:** Appear before the verb.  Examples: \"oafel\" (long), \"oamisi\" (small), \"ialon\" (old).\n7.  **Questions:** Likely signaled by \"Soos\" at the beginning of the sentence or a question-like intonation (indicated with quotation marks).\n8.  **Relative Clauses:** \"Vus\" seems to introduce relative clauses (like \"who\" or \"that\").\n9.  **Particles:** \"It\" appears to be a general pronoun, and can also be used to signal direct speech (like a quote marker).\n10. **\"Kas\" :** Seems to be used as an intensifier or affirmation in negative statements, similar to \"not\".\n11. **\"Ril\"**: Likely signals that someone is speaking.\n\n**Translations**\n\n1.  Tismo oamis wakmo nis tismo. (*River cold morning river-is*)\n2.  Maria lukmoco xearakgamoph tasmiqo bhupalan. (*Maria village-children song-to taught*)\n3.  Soos tismo iapilfor tik? (*Question river deep-is?*)\n4.  Alol mother-ph tik wakmozi fal. (*Woodsmen mother-his chair made*)\n5.  Louise bekmogo tasmiqo har. (*Louise dwarf song played*)\n6.  Semmi xeawormi yipok tilmiqo tasmi. (*King people learn language-to made*)\n7.  Kar xeakelmi tik peditico pekos. (*Farmer chair burned*)\n8.  Hitya lukmoko vir oanalno tik. (*Girl village-in lives shy-is*)\n9.  Man it vus ver, semmico nuna tik. (*Man that I know, king-his friend is*)\n10. Louise yos tik. (*Louise good girl is*)\n11. Bekmo telmiko rar. (*Dwarf mountain-in lives*)\n12. It telmico mumi tik. (*It mountain third child-is*)\n13. Wakmo oafel tik. (*Summer long was*)\n14. Datmi birmizh oamisi tik. (*Second day cool was*)\n15. Datmi birmizh oamis tik. (*Fourth morning cold was*)\n16. It oalupo velnin tik. (*It golden wings-has*)\n17. It tasmiqo semmico riza tik. (*That song king-his is*)\n18. Ris it oalulos lotse taktik. (*One old widow trust-can*)\n19. Gilwis puvil itqo balhe ren. (*One forget not friend-good*)\n20. It avotenmirqo suta mos. (*He rice cup gave*)\n21. Xeawormi innmoph vir. (*People inn-to go*)\n22. It oamisi lukmo nis tismoqo rivi. (*It small village near river-is*)\n23. Taklu telmiko rar mutmi za. (*Tiger behind rock lay*)\n24. Retmelmo kar tismoph dinva tak. (*Fish farmers river-from took*)\n25. Mubirsomi iafes telmiko rile. (*Wind high hills-over was*)\n26. Akam mother-ph oagaka tik. (*Voice mother-his low was*)\n27. Axeatak widow-ph oalon tik. (*Hands widow-his old were*)\n28. Peditico bekmoqo zana tig. (*Chair dwarf-his iron-of made*)\n29. Axeayisso taklumo oalupo tik. (*Eyes tiger golden were*)\n30. Xeawormi lukmoko semmiqo tusbon rik. (*People valley music want*)\n31. Veritmo ras telmoko ras vir. (*Butterfly road along flew*)\n32. Hitya fissaph tar rokmo rar. (*Girl forest from home came*)\n33. Xeakelmi lirle. (*Hills large are*)\n34. Widow ditmiph eni mos. (*Widow child honey gave*)\n35. Soos taklu retmelmo rik? (*Question tiger fish want?*)\n36. Soos alol telmico rar fekim? (*Question woodsman top reach-can?*)\n37. Rakga ditmiph amak pekos. (*Rice child burned*)\n38. Hitya tasmiqo bhupalan tilmimi oalon tik. (*Woman song-to taught old is*)\n39. Tasmiqo Louiseph tozik tasmiqo yos tik. (*Song Louise-his learned good is*)\n40. Man tismo lukmo oafen tismo nib. (*Man river village until morning followed*)\n41. Xeawormi itqo lotse tak. (*People her trust*)\n42. Kar kar felemoko felemem tik. (*Farmer farmer field has*)\n43. Gemla iapilfor tik, sor gorosmi itqo iamis tik. (*Mine deep-is, air it-in cold is*)\n44. Taklumo zonmo lirle tik. (*Tiger mouth large was*)\n45. Bekmo har yal kas. (*Dwarf spoke again not*)\n46. It avotenmirqo rokmo tar. (*They rice home took*)\n47. It lukmoko va sifamle pekfamizh tife. (*It village before first light leave-will*)\n48. Ditmiph atakqo tesim. (*Child hand raised*)\n49. Liyimoco xeawormi vir tik. (*People valley many live*)\n50. Semmi wakco rohon tik. (*King summer died*)\n51. Tismoco oafes kammo vir. (*River voice high was*)\n52. Xeawormi tasmi kislumiqo puvil, sor bekmo tasmiqo puvil yal kas. (*People music old forgot, dwarf\u2019s music forgot not*)\n53. Gemla peditico fosselmi fissaph vas. (*Mine chair marble middle forest-in was*)\n54. Alol Louiseph woodsman tik. (*Father Louise-his woodsman is*)\n55. It nuna semmico pemik tik. (*He people man is*)\n56. Suta bir suta birmos tik. (*Cup full tea was*)\n57. Sifamle woman taklulumo vir. (*Witch man tiger made*)\n58. Semmi tasmiqo kislumi xeawormi kosa. (*King song people played*)\n59. Soos it iatakareme lukmo vir? (*Question this road village-to is?*)\n60. Mubirsomi mut yeski pekos. (*Wind rock fell made*)\n\n---\n\n**CRITICAL NOTES AND CAVEATS**\n\n*   **Limited Data:** This is based on a very small corpus. My understanding of the language is *highly* tentative. There are likely rules I've missed or misinterpreted.\n*   **Inference, Not Deduction:**  I\u2019m *inferring* rules based on patterns. This is more like educated guesswork than rigorous linguistic analysis.\n*   **Ambiguity:** Many words likely have multiple meanings or grammatical functions. I've made choices based on the context of the provided sentences.\n*   **Verb Tense/Aspect:** My biggest struggle is with verb tense and aspect. \"Tik\" seems to be a completion marker, but beyond that, it's unclear how aspect is handled.\n*   **Word Order Flexibility:** The SOV order isn\u2019t absolute. While it\u2019s dominant, I've occasionally shifted elements for readability, assuming it's possible within the language.\n*   **Direct Translation vs. Natural Language:** I've tried to stay as close as possible to a literal translation while still producing something that vaguely resembles a coherent sentence.  A truly \"natural\" translation might require restructuring the sentences considerably.\n*   **No \"Good\" or \"Bad\" Words:** I haven\u2019t tried to discern if any words have positive or negative connotations.\n*   **Assumed familiarity**: For question 35. I\u2019m assuming the word for \u201cwant\u201d is the same as \u201cneed\u201d.\n\n\n\n**To improve this, I would need much more parallel text, ideally with annotations from a native speaker (if this were a real language).**",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4311,
+      "completion_tokens": 2077,
+      "total_tokens": 6388,
+      "cost": 0.0005271,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005271,
+        "upstream_inference_prompt_cost": 0.00021555,
+        "upstream_inference_completions_cost": 0.00031155
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

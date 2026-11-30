@@ -1,0 +1,7 @@
+model,total_billions,active_billions,source
+gemma-3-4b-it,4,4,size in the model's name
+gemma-3-12b-it,12,12,size in the model's name
+gemma-3-27b-it,27,27,size in the model's name
+qwen3.5-35b-a3b,35,3,size in the model's name; https://rits.shanghai.nyu.edu/ai/qwen-3-5-medium-series-frontier-ai-that-fits-on-your-gpu/
+qwen3.5-122b-a10b,122,10,size in the model's name; https://rits.shanghai.nyu.edu/ai/qwen-3-5-medium-series-frontier-ai-that-fits-on-your-gpu/
+qwen3.5-397b-a17b,397,17,size in the model's name; https://huggingface.co/Qwen/Qwen3.5-397B-A17B

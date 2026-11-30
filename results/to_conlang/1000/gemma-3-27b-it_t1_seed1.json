@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 1,
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4311,
+    "completion_tokens": 1512,
+    "total_tokens": 5823,
+    "cost": 0.0005868,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0005868,
+      "upstream_inference_prompt_cost": 0.00034488,
+      "upstream_inference_completions_cost": 0.00024192
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0005868,
+  "seconds": 67.9,
+  "date": "2026-11-27 14:06:00",
+  "reply": "Okay, here are the translations of the sentences, followed by my breakdown of the invented language's rules.\n\n**Translations**\n\n1. Tismo oamis wakmozh pekfamizh.\n2. Maria xearakgamoph tasmiqo palan.\n3. Soos tismo oapilfor ritsa?\n4. Nowarla alol avono deniklum zana.\n5. Louise bekmogo tasmiqo kosi.\n6. Semmi lukmoco tasmiqo kosi yal.\n7. Xearomla bir yuwizh oanen.\n8. Hitya lukmoco nis oanalno tik.\n9. Jos ver luno semmicqo nuna tik.\n10. Louise yos hitya tik.\n11. Bek telmico rurdi dil.\n12. It tismo hitya tik.\n13. Wakmo birmo iafel tik.\n14. Birmizh birmemo ialanhil tik.\n15. Tatamizh birmemo iamis tik.\n16. It tas oalupo veritmo tik.\n17. Vus semmico tasmi tik.\n18. Ris deniklum lotse rapo kas.\n19. Ris yos tur sonuk yal kas.\n20. It oalulo agois mos.\n21. Xearormi bir vir.\n22. It lukmoco oadek nis tismoqo.\n23. Taklu mutmi dinva tekto.\n24. Retmelmo xearormikgo ekli.\n25. Mubirsomi iafes xeakelmiqo.\n26. Oalol akam oagaka tik.\n27. Deniklum axeatak oalon tik.\n28. Bekmo yuwizh peditico zar.\n29. Taklumo axeayisso oalupo tik kaz.\n30. Lukmoco xeawormi kislumi kis.\n31. Veritmo datmis kumi.\n32. Hitya fissamo mol nuri vir.\n33. Kon zapl xeakelmi tik.\n34. Deniklum itqo hitya mebeyoqo mos.\n35. Soos taklu retmelmo kis?\n36. Soos nowarla laltenmiph rapo?\n37.  Rakga agois burdo.\n38.  Xeauormo tasmiqo oalonmo.\n39.  Hitya tasmiqo zana yos tik.\n40. Jos tismo tekto tatumizh.\n41. Xearommo itqo lotse.\n42. Xearommo xeanasmi iadek tik.\n43. Gemla oapilfor tik, sor gorosmi itko iamis tik.\n44. Taklumo abonlaqo zalok tik.\n45. Bekmo har yal kas.\n46. Itago nuri vir.\n47. It wak rurdi molpekipekfi yal.\n48. Rakga atakqo tesim.\n49. Xeawormi libimo inilikmo.\n50. Oolon tirsem wakpas rohon.\n51. Tismoco iafes kolpa tik.\n52. Lukmoco kislumi wilkis, kal bekmo yal kas.\n53. Dolamfik yuwizh fissamo zasosolmo tik.\n54. Alol nowarla tik.\n55. It pauto lukmopho.\n56. Suta fas oabisa tik.\n57. Toksiges tismow patlu kazo.\n58. Semmi tas xeawormi kosi.\n59. Soos datmi lukmopho?\n60. Mubirsomi mutmi yeski.\n\n---\n\n**Language Rules (as deduced from the text):**\n\n**1. Word Order:** Generally Subject-Object-Verb (SOV), but very flexible. Adjectives typically *follow* the nouns they modify. Prepositions seem to be postpositions (come *after* the noun).  There's a lot of variation suggesting either a highly flexible word order or that order contributes meaning.\n\n**2. Nouns:** Pluralization isn't consistently indicated (could be minimal marking, or reliant on context).  Nouns are often combined or modified by other words acting as classifiers or descriptors (e.g., \"Dwarfmo\" modifies \"Telmico\" \u2013 the 'of the' construction is inverted).\n\n**3. Verbs:** Verb conjugation is apparent, but seems complex. The verb often comes last in the sentence. \"Ris\" seems to indicate possibility or \"one can,\" and is always followed by a different verb.\n\n**4. Pronouns:** Pronouns are present (e.g., \"it\" seems to cover various forms of \"he/she/it\"). Pronoun usage isn't always clear and can sometimes be omitted.\n\n**5. Adjectives:** Adjectives follow the noun. (e.g. \"butterfly golden\" rather than \"golden butterfly\").\n\n**6. Question Formation:** Questions are often formed by adding \"Soos\" at the beginning of a sentence and ending with a question mark (?).\n\n**7. Negation:** Negation is indicated by \"kas\" (\u201cnot\u201d) following the verb.\n\n**8. Prepositions/Postpositions:** Appear to follow the noun they modify. For example, \"lukmoco nis\" (\"village near\").\n\n**9. Possessives:** Often denoted by a direct combination of nouns or the addition of \"qo\" \u2013 though this isn't always consistent. (e.g. \"Louiseqo suta\" - Louise's cup).\n\n**10. Tense:** Tense is not indicated by clear conjugations, using adverbs for timing (birmizh - 'day').\n\n**11. Combining & Compounding:** Words are often combined to create new meanings (e.g., \u201cinnmoph\u201d is \u201cto the inn\u201d - note the postposition).\n\n**12. \"Tik\":** Appears frequently, acting like a standalone statement or to indicate a state of being. It's often found at the end of clauses.\n\n**13. \"Ril\":** Is almost always at the end of a section of dialogue. It appears to be used as a quote attribution.\n\n\n\n**Important Notes:**\n\n*   **Incomplete Data:**  This analysis is based on a limited corpus of text.  There are inconsistencies and ambiguities that may be resolved with more data.\n*   **Context Dependency:** This language seems *heavily* reliant on context for disambiguation.\n*   **Agglutination:** The language appears to be agglutinative, meaning that words are formed by stringing together many meaningful morphemes.\n\n\n\nI hope this is a helpful start!  A larger parallel text would dramatically improve the accuracy of this analysis.",
+  "response": {
+    "id": "gen-1795813492-IsizGG8Sj7bi08WzRQTe",
+    "object": "chat.completion",
+    "created": 1795813492,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, here are the translations of the sentences, followed by my breakdown of the invented language's rules.\n\n**Translations**\n\n1. Tismo oamis wakmozh pekfamizh.\n2. Maria xearakgamoph tasmiqo palan.\n3. Soos tismo oapilfor ritsa?\n4. Nowarla alol avono deniklum zana.\n5. Louise bekmogo tasmiqo kosi.\n6. Semmi lukmoco tasmiqo kosi yal.\n7. Xearomla bir yuwizh oanen.\n8. Hitya lukmoco nis oanalno tik.\n9. Jos ver luno semmicqo nuna tik.\n10. Louise yos hitya tik.\n11. Bek telmico rurdi dil.\n12. It tismo hitya tik.\n13. Wakmo birmo iafel tik.\n14. Birmizh birmemo ialanhil tik.\n15. Tatamizh birmemo iamis tik.\n16. It tas oalupo veritmo tik.\n17. Vus semmico tasmi tik.\n18. Ris deniklum lotse rapo kas.\n19. Ris yos tur sonuk yal kas.\n20. It oalulo agois mos.\n21. Xearormi bir vir.\n22. It lukmoco oadek nis tismoqo.\n23. Taklu mutmi dinva tekto.\n24. Retmelmo xearormikgo ekli.\n25. Mubirsomi iafes xeakelmiqo.\n26. Oalol akam oagaka tik.\n27. Deniklum axeatak oalon tik.\n28. Bekmo yuwizh peditico zar.\n29. Taklumo axeayisso oalupo tik kaz.\n30. Lukmoco xeawormi kislumi kis.\n31. Veritmo datmis kumi.\n32. Hitya fissamo mol nuri vir.\n33. Kon zapl xeakelmi tik.\n34. Deniklum itqo hitya mebeyoqo mos.\n35. Soos taklu retmelmo kis?\n36. Soos nowarla laltenmiph rapo?\n37.  Rakga agois burdo.\n38.  Xeauormo tasmiqo oalonmo.\n39.  Hitya tasmiqo zana yos tik.\n40. Jos tismo tekto tatumizh.\n41. Xearommo itqo lotse.\n42. Xearommo xeanasmi iadek tik.\n43. Gemla oapilfor tik, sor gorosmi itko iamis tik.\n44. Taklumo abonlaqo zalok tik.\n45. Bekmo har yal kas.\n46. Itago nuri vir.\n47. It wak rurdi molpekipekfi yal.\n48. Rakga atakqo tesim.\n49. Xeawormi libimo inilikmo.\n50. Oolon tirsem wakpas rohon.\n51. Tismoco iafes kolpa tik.\n52. Lukmoco kislumi wilkis, kal bekmo yal kas.\n53. Dolamfik yuwizh fissamo zasosolmo tik.\n54. Alol nowarla tik.\n55. It pauto lukmopho.\n56. Suta fas oabisa tik.\n57. Toksiges tismow patlu kazo.\n58. Semmi tas xeawormi kosi.\n59. Soos datmi lukmopho?\n60. Mubirsomi mutmi yeski.\n\n---\n\n**Language Rules (as deduced from the text):**\n\n**1. Word Order:** Generally Subject-Object-Verb (SOV), but very flexible. Adjectives typically *follow* the nouns they modify. Prepositions seem to be postpositions (come *after* the noun).  There's a lot of variation suggesting either a highly flexible word order or that order contributes meaning.\n\n**2. Nouns:** Pluralization isn't consistently indicated (could be minimal marking, or reliant on context).  Nouns are often combined or modified by other words acting as classifiers or descriptors (e.g., \"Dwarfmo\" modifies \"Telmico\" \u2013 the 'of the' construction is inverted).\n\n**3. Verbs:** Verb conjugation is apparent, but seems complex. The verb often comes last in the sentence. \"Ris\" seems to indicate possibility or \"one can,\" and is always followed by a different verb.\n\n**4. Pronouns:** Pronouns are present (e.g., \"it\" seems to cover various forms of \"he/she/it\"). Pronoun usage isn't always clear and can sometimes be omitted.\n\n**5. Adjectives:** Adjectives follow the noun. (e.g. \"butterfly golden\" rather than \"golden butterfly\").\n\n**6. Question Formation:** Questions are often formed by adding \"Soos\" at the beginning of a sentence and ending with a question mark (?).\n\n**7. Negation:** Negation is indicated by \"kas\" (\u201cnot\u201d) following the verb.\n\n**8. Prepositions/Postpositions:** Appear to follow the noun they modify. For example, \"lukmoco nis\" (\"village near\").\n\n**9. Possessives:** Often denoted by a direct combination of nouns or the addition of \"qo\" \u2013 though this isn't always consistent. (e.g. \"Louiseqo suta\" - Louise's cup).\n\n**10. Tense:** Tense is not indicated by clear conjugations, using adverbs for timing (birmizh - 'day').\n\n**11. Combining & Compounding:** Words are often combined to create new meanings (e.g., \u201cinnmoph\u201d is \u201cto the inn\u201d - note the postposition).\n\n**12. \"Tik\":** Appears frequently, acting like a standalone statement or to indicate a state of being. It's often found at the end of clauses.\n\n**13. \"Ril\":** Is almost always at the end of a section of dialogue. It appears to be used as a quote attribution.\n\n\n\n**Important Notes:**\n\n*   **Incomplete Data:**  This analysis is based on a limited corpus of text.  There are inconsistencies and ambiguities that may be resolved with more data.\n*   **Context Dependency:** This language seems *heavily* reliant on context for disambiguation.\n*   **Agglutination:** The language appears to be agglutinative, meaning that words are formed by stringing together many meaningful morphemes.\n\n\n\nI hope this is a helpful start!  A larger parallel text would dramatically improve the accuracy of this analysis.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4311,
+      "completion_tokens": 1512,
+      "total_tokens": 5823,
+      "cost": 0.0005868,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005868,
+        "upstream_inference_prompt_cost": 0.00034488,
+        "upstream_inference_completions_cost": 0.00024192
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

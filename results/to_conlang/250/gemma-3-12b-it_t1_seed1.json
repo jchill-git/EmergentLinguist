@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 1,
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1207,
+    "completion_tokens": 1234,
+    "total_tokens": 2441,
+    "cost": 0.00024545,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00024545,
+      "upstream_inference_prompt_cost": 6.035e-05,
+      "upstream_inference_completions_cost": 0.0001851
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00024545,
+  "seconds": 21.9,
+  "date": "2026-11-27 13:59:48",
+  "reply": "Okay, this is a fun challenge! Let's break down the invented language and then translate the sentences.\n\n**Language Rules (Based on the Provided Text):**\n\nIt's challenging to derive comprehensive grammar rules from a small corpus, but here's what I've inferred:\n\n1. **Basic Word Order:** Seems to be Subject-Object-Verb (SOV) quite consistently. However, adjectives often precede nouns.\n2. **Case/Relationship Markers:**  Postfixes appear to mark relationships between words.  Some likely functions:\n    *   `-qo` frequently appears to show possession, or a relation \"of\".  \"Alol *rom* tik\" - Alol *of* tik (father of the king/farmer).  \"Adosik *itqo* nanruk\" - Brother *of* wrote.\n    *   `-mi`  seems to denote a \u201cbelonging to\u201d or \u201cof\u201d state, e.g. \"Ris xeawormi fas Annazh bul\" - One *of the people* looked at Anna.\n    *   `-zo` seems to indicate an action done by, e.g. \"Anna avonozh bul\" - Anna looked *at* mother.\n    *   `-sh` seems to show direction or place relation, e.g. \u201cTevemi rire rar\u201d - snake went *away*.\n3. **Tense:** Present tense seems to be unmarked.  Past tense is often indicated by \"tik\" or \"ril.\" It appears that \"tik\" is used for statements of fact in the past, and \"ril\" for reported speech.\n4. **Emphasis/Certainty:** \"It\" appears to be used to emphasize a word, or to denote a concrete instance.\n5. **Demonstratives:**  \"It\" likely means \"this/that\"\n6. **Copula (is/are):** Appears to be \"be\" or \"fuk,\" possibly \"fukmi\" (to be like).\n7. **Numbers:** \"lalna\" (one), \"birmizh\" (four), \"fak\" (three), \"pekfamizh\" (second)\n8. **Negative:** \"kas\" appears to mean \"not.\"\n9. **Question Formation:** The word \"rapo\" seems to indicate a question.\n\n**Translations:**\n\nHere are the translations of the sentences, based on the rules outlined above.  I've included comments explaining my reasoning.  Note:  Due to the limited data, these translations are *interpretations* and could be slightly off.\n\n1.  **The house was found by the farmer.**  *Alol nis fosam. * (Farmer found house).\n2.  **Can the old man see the mountain?** *Tel ver yosrapo kesar rapo?* (Old man see mountain can?)\n3.  **She wrote her mother a letter.** *Anna avonozh lalna it nanruk. * (Anna mother to letter wrote)\n4.  **The father made her go to the town.** *Alol anunaqo wiknamoph tirakmi itph. * (Father town to her go made).\n5.  **The man opened the church.** *Yosmo kesar demqo bhumos.* (Man church opened).\n6.  **The farmer lives in a small village near the river.** *Alol xeat mizh bukzh oadek tismo rurdiqo vir. * (Farmer village small near river in lives).\n7.  **The king's house is on the hill.** *Semmico demqo sor xeakelmi. * (King's house on hill).\n8.  **The woman who lives near the church is a good friend.** *Fas kesar oadek tismo buka fak bul vus bemenzi. * (Woman church near lives good friend is).\n9.  **The hills are cold in the winter, and the roads are long.** *Xeakelmi iafel datmi ril, sor xeatismomi tiafel ril.* (Hills cold winter are, and roads long are.)\n10. **Her brother has a key, but she has the letter.** *Adosik alul fuk, kal it lalna fuk.* (Brother key has, but she letter has.)\n11. **On the first day, they came to the second town.** *Lalna xeait wiknamoph nebamozh iatakavola. * (First day town second came.)\n12. **He said that it was very cold.** *Ril it rikim oageslan tik. * (Said it very cold was.)\n13. **This is a good word, but that is not the name.** *It fak oalulos, kal it fas kas nome. * (This good word, but that not name.)\n14. **One can see the world from the mountain.** *Ris ver tismo tazazh zatafa vazik. * (One mountain from world see).\n15. **The fourth morning was cold, and they left the town.** *Birmizh xeait datmi rire rar wiknamoph. * (Fourth morning cold went town from).\n\n\n\n**Important Notes:**\n\n*   **Guesses:** These translations contain educated guesses. The lack of more text makes it impossible to be completely certain.\n*   **Ambiguity:**  Certain words could have multiple meanings in context that isn't clear from the limited information.\n*   **Further Research:** More text would be needed to refine the rules and improve the accuracy of translations. Examining the placement of certain particles and phrases would give a better understanding.\n\n\n\n\nLet me know if you want me to elaborate on any aspect of the analysis or try other sentence translations!",
+  "response": {
+    "id": "gen-1795813166-HKygbEewgDkgE3cus7fG",
+    "object": "chat.completion",
+    "created": 1795813166,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fun challenge! Let's break down the invented language and then translate the sentences.\n\n**Language Rules (Based on the Provided Text):**\n\nIt's challenging to derive comprehensive grammar rules from a small corpus, but here's what I've inferred:\n\n1. **Basic Word Order:** Seems to be Subject-Object-Verb (SOV) quite consistently. However, adjectives often precede nouns.\n2. **Case/Relationship Markers:**  Postfixes appear to mark relationships between words.  Some likely functions:\n    *   `-qo` frequently appears to show possession, or a relation \"of\".  \"Alol *rom* tik\" - Alol *of* tik (father of the king/farmer).  \"Adosik *itqo* nanruk\" - Brother *of* wrote.\n    *   `-mi`  seems to denote a \u201cbelonging to\u201d or \u201cof\u201d state, e.g. \"Ris xeawormi fas Annazh bul\" - One *of the people* looked at Anna.\n    *   `-zo` seems to indicate an action done by, e.g. \"Anna avonozh bul\" - Anna looked *at* mother.\n    *   `-sh` seems to show direction or place relation, e.g. \u201cTevemi rire rar\u201d - snake went *away*.\n3. **Tense:** Present tense seems to be unmarked.  Past tense is often indicated by \"tik\" or \"ril.\" It appears that \"tik\" is used for statements of fact in the past, and \"ril\" for reported speech.\n4. **Emphasis/Certainty:** \"It\" appears to be used to emphasize a word, or to denote a concrete instance.\n5. **Demonstratives:**  \"It\" likely means \"this/that\"\n6. **Copula (is/are):** Appears to be \"be\" or \"fuk,\" possibly \"fukmi\" (to be like).\n7. **Numbers:** \"lalna\" (one), \"birmizh\" (four), \"fak\" (three), \"pekfamizh\" (second)\n8. **Negative:** \"kas\" appears to mean \"not.\"\n9. **Question Formation:** The word \"rapo\" seems to indicate a question.\n\n**Translations:**\n\nHere are the translations of the sentences, based on the rules outlined above.  I've included comments explaining my reasoning.  Note:  Due to the limited data, these translations are *interpretations* and could be slightly off.\n\n1.  **The house was found by the farmer.**  *Alol nis fosam. * (Farmer found house).\n2.  **Can the old man see the mountain?** *Tel ver yosrapo kesar rapo?* (Old man see mountain can?)\n3.  **She wrote her mother a letter.** *Anna avonozh lalna it nanruk. * (Anna mother to letter wrote)\n4.  **The father made her go to the town.** *Alol anunaqo wiknamoph tirakmi itph. * (Father town to her go made).\n5.  **The man opened the church.** *Yosmo kesar demqo bhumos.* (Man church opened).\n6.  **The farmer lives in a small village near the river.** *Alol xeat mizh bukzh oadek tismo rurdiqo vir. * (Farmer village small near river in lives).\n7.  **The king's house is on the hill.** *Semmico demqo sor xeakelmi. * (King's house on hill).\n8.  **The woman who lives near the church is a good friend.** *Fas kesar oadek tismo buka fak bul vus bemenzi. * (Woman church near lives good friend is).\n9.  **The hills are cold in the winter, and the roads are long.** *Xeakelmi iafel datmi ril, sor xeatismomi tiafel ril.* (Hills cold winter are, and roads long are.)\n10. **Her brother has a key, but she has the letter.** *Adosik alul fuk, kal it lalna fuk.* (Brother key has, but she letter has.)\n11. **On the first day, they came to the second town.** *Lalna xeait wiknamoph nebamozh iatakavola. * (First day town second came.)\n12. **He said that it was very cold.** *Ril it rikim oageslan tik. * (Said it very cold was.)\n13. **This is a good word, but that is not the name.** *It fak oalulos, kal it fas kas nome. * (This good word, but that not name.)\n14. **One can see the world from the mountain.** *Ris ver tismo tazazh zatafa vazik. * (One mountain from world see).\n15. **The fourth morning was cold, and they left the town.** *Birmizh xeait datmi rire rar wiknamoph. * (Fourth morning cold went town from).\n\n\n\n**Important Notes:**\n\n*   **Guesses:** These translations contain educated guesses. The lack of more text makes it impossible to be completely certain.\n*   **Ambiguity:**  Certain words could have multiple meanings in context that isn't clear from the limited information.\n*   **Further Research:** More text would be needed to refine the rules and improve the accuracy of translations. Examining the placement of certain particles and phrases would give a better understanding.\n\n\n\n\nLet me know if you want me to elaborate on any aspect of the analysis or try other sentence translations!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1207,
+      "completion_tokens": 1234,
+      "total_tokens": 2441,
+      "cost": 0.00024545,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00024545,
+        "upstream_inference_prompt_cost": 6.035e-05,
+        "upstream_inference_completions_cost": 0.0001851
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

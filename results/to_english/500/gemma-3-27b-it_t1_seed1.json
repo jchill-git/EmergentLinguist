@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 1,
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2326,
+    "completion_tokens": 756,
+    "total_tokens": 3082,
+    "cost": 0.00030704,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00030704,
+      "upstream_inference_prompt_cost": 0.00018608,
+      "upstream_inference_completions_cost": 0.00012096
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00030704,
+  "seconds": 25.6,
+  "date": "2026-11-27 13:56:03",
+  "reply": "## Translations:\n\n1.  In the beginning, she gave a cup of tea.\n2.  She wrote a letter.\n3.  An old woman opened the box.\n4.  Is the church near the valley?\n5.  Is the river far?\n6.  The wizard could not see.\n7.  A good hand.\n8.  His letter was burned.\n9.  The church was near the island of the old man.\n10. Many hills gave a place to fly.\n11. This is a home.\n12. That box is trustworthy. \n13. Some people saw the hills.\n14. One could not find the inn on the sixth day. \n15. She went back along the road on the third day.\n16. On the third day, to the inn they came.\n17. In the beginning, he was tall.\n18. He was the wizard.\n19. The falcon's face was grey.\n20. On the fourth day, she gave him the cup.\n21. A small island.\n22. People and wizards were present.\n23. Now it is well, hoping.\n24. The key to the box is here.\n25. Her voice was shy, but she didn't speak of the hills.\n26. When he came, the old woman saw the small one.\n27. After the fire in the summer, she followed the road.\n28. The key to the beginning is in the house.\n29. Each morning the falcon flew, and the hills were high.\n30. Look at the beginning.\n\n## Language Rules (Based on the provided text):\n\n*   **Word Order:** Relatively flexible, but appears to lean towards Subject-Object-Verb (SOV) or Topic-Comment structure. Adjectives usually precede the nouns they modify. Postpositions appear common (e.g. \"\u2026qo\" suggesting \"of/to\").\n*   **Nouns:** Appear to be unmarked for number.\n*   **Verbs:**  May have affixes or separate words indicating tense and mood. \u201cTik\u201d seems to be a common marker for the present and past tense, but isn\u2019t always present.\n*   **Pronouns:** \"It\" likely represents \"she\" or \"he\", context dependent.  \n*   **Prepositions/Postpositions:** Words ending in \"qo\" may act as postpositions indicating location, relation, or possession (\"\u2026qo\" - of, to).\n*   **Emphasis/Topic Marking:** Words at the beginning of a sentence seem to be emphasized or introduce the topic (Hitya at the beginning of many sentences).\n*   **Negation:** The particle \"yal\" seems to function as a negation marker (e.g., \"yal kas\" = did not).\n*   **Question Formation:** Questions are formed, at least sometimes, by placing \"Soos\" at the beginning (like \"Is\u2026?\")\n*   **Repetition for Emphasis:** Sometimes words are repeated to add emphasis (\"yos yos\" = good good).\n*   **Vocabulary:** A larger vocabulary is emerging, based on recursions in the text. For instance, \u201clulmi\u201d definitely relates to keys and boxes, \u201cxeawor\u201d to hills, \u201cfus\u201d to opening.\n\n\n\n**Note:**  These rules are preliminary and based only on the limited parallel text. Further analysis and more text would be needed to confirm and refine these observations.",
+  "response": {
+    "id": "gen-1795812937-l2jrZ44ecIrnSCs50UxF",
+    "object": "chat.completion",
+    "created": 1795812937,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## Translations:\n\n1.  In the beginning, she gave a cup of tea.\n2.  She wrote a letter.\n3.  An old woman opened the box.\n4.  Is the church near the valley?\n5.  Is the river far?\n6.  The wizard could not see.\n7.  A good hand.\n8.  His letter was burned.\n9.  The church was near the island of the old man.\n10. Many hills gave a place to fly.\n11. This is a home.\n12. That box is trustworthy. \n13. Some people saw the hills.\n14. One could not find the inn on the sixth day. \n15. She went back along the road on the third day.\n16. On the third day, to the inn they came.\n17. In the beginning, he was tall.\n18. He was the wizard.\n19. The falcon's face was grey.\n20. On the fourth day, she gave him the cup.\n21. A small island.\n22. People and wizards were present.\n23. Now it is well, hoping.\n24. The key to the box is here.\n25. Her voice was shy, but she didn't speak of the hills.\n26. When he came, the old woman saw the small one.\n27. After the fire in the summer, she followed the road.\n28. The key to the beginning is in the house.\n29. Each morning the falcon flew, and the hills were high.\n30. Look at the beginning.\n\n## Language Rules (Based on the provided text):\n\n*   **Word Order:** Relatively flexible, but appears to lean towards Subject-Object-Verb (SOV) or Topic-Comment structure. Adjectives usually precede the nouns they modify. Postpositions appear common (e.g. \"\u2026qo\" suggesting \"of/to\").\n*   **Nouns:** Appear to be unmarked for number.\n*   **Verbs:**  May have affixes or separate words indicating tense and mood. \u201cTik\u201d seems to be a common marker for the present and past tense, but isn\u2019t always present.\n*   **Pronouns:** \"It\" likely represents \"she\" or \"he\", context dependent.  \n*   **Prepositions/Postpositions:** Words ending in \"qo\" may act as postpositions indicating location, relation, or possession (\"\u2026qo\" - of, to).\n*   **Emphasis/Topic Marking:** Words at the beginning of a sentence seem to be emphasized or introduce the topic (Hitya at the beginning of many sentences).\n*   **Negation:** The particle \"yal\" seems to function as a negation marker (e.g., \"yal kas\" = did not).\n*   **Question Formation:** Questions are formed, at least sometimes, by placing \"Soos\" at the beginning (like \"Is\u2026?\")\n*   **Repetition for Emphasis:** Sometimes words are repeated to add emphasis (\"yos yos\" = good good).\n*   **Vocabulary:** A larger vocabulary is emerging, based on recursions in the text. For instance, \u201clulmi\u201d definitely relates to keys and boxes, \u201cxeawor\u201d to hills, \u201cfus\u201d to opening.\n\n\n\n**Note:**  These rules are preliminary and based only on the limited parallel text. Further analysis and more text would be needed to confirm and refine these observations.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2326,
+      "completion_tokens": 756,
+      "total_tokens": 3082,
+      "cost": 0.00030704,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030704,
+        "upstream_inference_prompt_cost": 0.00018608,
+        "upstream_inference_completions_cost": 0.00012096
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

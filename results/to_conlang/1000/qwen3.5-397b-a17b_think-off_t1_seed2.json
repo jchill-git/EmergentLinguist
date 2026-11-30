@@ -1,0 +1,100 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "qwen/qwen3.5-397b-a17b",
+  "temperature": 1,
+  "seed": 2,
+  "thinking": "off",
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "qwen/qwen3.5-397b-a17b",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "alibaba"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "enabled": false
+    }
+  },
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4403,
+    "completion_tokens": 2494,
+    "total_tokens": 6897,
+    "cost": 0.00755313,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00755313,
+      "upstream_inference_prompt_cost": 0.00171717,
+      "upstream_inference_completions_cost": 0.00583596
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00755313,
+  "seconds": 41.1,
+  "date": "2026-11-29 17:48:53",
+  "reply": "Based on the parallel text provided, here is the translation of the sentences into the invented language, followed by the deduced grammatical rules.\n\n### Translations\n\n1. Tismo dokmoco iamis tik.\n2. Tasmi xearakgamoph Mariaph bhupalan tik.\n3. Soos tismo iapilfor tik?\n4. Nowarla alolqo peditico zana.\n5. Louise bekmoqo tasmi tusbon.\n6. Semmi xeawormi kidoryako kosi.\n7. Xearommo peditico puro.\n8. Hitya lukmizh vir oanalno tik.\n9. It vur semmico nuna tik rosbi vur ver.\n10. Louise hitya yos tik.\n11. Bekmo telmizh vir.\n12. It xeabirmizh rakga tik.\n13. Wakco iaseki iafel tik.\n14. Datmi birmizh ialanhil tik.\n15. Dokmo birmizh iamis tik.\n16. Konik Verit oalupo tik.\n17. Vus semmico tasmi tik.\n18. Ris iarareyaqo lotse rapo.\n19. Ris yos nunam balhe yal kas.\n20. It itqo suta avotenmirqo mos.\n21. Xeait innmoph vir.\n22. It lukmo tismo nis oadek tik.\n23. Taklu mutmi dinva tutzor.\n24. Retmelmo tismoph xearommiph dil ren tik.\n25. Mubirsomo xeakelmiph retu iafes tik.\n26. Avonoco akam oagaka tik.\n27. Iarareyaco axeatak oalon tik.\n28. Bekco peditico yuwizh zana tik.\n29. Taklumo axeayisso oalupo tik.\n30. Liyimoco xeawormi kislu vazik.\n31. Veritmo datmizh kut kum.\n32. Hitya fissamoph nuri vir.\n33. Konik xeakelmi oadugara tik.\n34. Iarareya rakgamoqo mebeyoqo mos.\n35. Soos taklumo retmelmo vazik?\n36. Soos nowarla laltenmiqo liro rapo?\n37. Avotenmir rakgaph puro tik.\n38. Hitya tasmiqo bhupalanmoshiarareya oalon tik.\n39. Tasmi rosbi hityaqo kosimo yos tik.\n40. Nuna ris tismozh kolpa dokmoco vem.\n41. Xearommo itqo lotse.\n42. Kar xearommo xeanasmo har.\n43. Gemla oapilfor tik, sor gomor itko oamis tik.\n44. Taklumo abonlaqo oadugara tik.\n45. Bekmo kunki har yal kas.\n46. Xeait avotenmirqo nuri dil.\n47. It lukmoph tata pekfa iaseki davam.\n48. Rakgamo atakqo tesim.\n49. Liyimizh xeawormi xeavir.\n50. Oalulos wakmo rohon.\n51. Tismoco kammo oafes tik.\n52. Xeawormi kislumiqo ialon balhe ren, kal bekmo yal kas.\n53. Dolamfiko peditico fissamoco zasosolmizh tik.\n54. Louiseco alol nowarla tik.\n55. It xeawormico nuna tik.\n56. Suta fasqi oabisa tik.\n57. Telmizh nunam taklumizh lesli.\n58. Semmico tasmi xeawormiph tusbon tik.\n59. Soos konik datmi lukmoph tik?\n60. Mubirsomo mutmi yeski.\n\n***\n\n### Deduced Language Rules\n\n**1. Word Order**\n*   **Basic Sentence Structure:** Subject - Object - Verb (SOV).\n    *   *Example:* \"Louise looked at her father\" \u2192 *Louise alolzh bul* (Louise father-her look).\n*   **Adjectives:** Follow the noun they modify.\n    *   *Example:* \"old king\" \u2192 *semmi ialon* (king old); \"high mountain\" \u2192 *telmi iafes* (mountain high).\n*   **Prepositions/Postpositions:** The language uses postpositions (words come after the noun).\n    *   *Example:* \"in the village\" \u2192 *lukmoph*; \"near the river\" \u2192 *tismo nis*.\n\n**2. Nouns and Plurals**\n*   Plurality is often indicated by the suffix **-mo** or **-mi** added to the root noun.\n    *   *farmer* \u2192 *xearom*; *farmers* \u2192 *xearommo*.\n    *   *river* \u2192 *tismo*; *fish* \u2192 *retmelmo*.\n    *   Sometimes the plural seems to be inherent or context-dependent, but *-mo/-mi* is the most common marker for animate or countable plurals in the text.\n\n**3. Verbs and Tense**\n*   **Verb Root:** The verb usually appears at the end of the sentence.\n*   **Tense Marker:** The word **tik** acts as a copula (\"is/was\") or a past tense marker depending on context, often appearing at the end of declarative sentences.\n    *   \"The river was lower\" \u2192 *tismo ... oagaka tik*.\n    *   \"It is cold\" \u2192 *iamis tik*.\n*   **Negation:** Formed with **yal kas** (literally \"not exist\" or \"did not\") placed after the verb.\n    *   \"did not speak\" \u2192 *har yal kas*.\n*   **Questions:** Yes/No questions start with **Soos**.\n    *   \"Is the river deep?\" \u2192 *Soos tismo iapilfor tik?*\n\n**4. Possession and Genitive Case**\n*   Possession is indicated by the suffix **-qo** attached to the possessor.\n    *   \"her father\" \u2192 *alolqo* (in some contexts *alolzh* is used for specific object relations, but *-qo* is standard for \"of\").\n    *   \"the king's friend\" \u2192 *semmico nuna* (Note: *semmi* + *co*? Or perhaps *-co* is a variant of *-qo* for proper nouns/endings in vowels? Looking closer: *semmino* isn't used, but *semmico* appears. Actually, looking at *Alolqo*, *Mariaqo*, *Bekmoqo*: The suffix is **-qo**. In \"king's friend\", the text says *semmico nuna*. Wait, re-reading source: \"Vur semmico nuna tik\". It seems *-co* might be a phonetic variation of *-qo* or specific to 'i' endings? Let's re-examine: *Lukmoco* (village's), *Tasmico* (song's). It seems **-co** is used when the root ends in a vowel or specifically for certain stems, while **-qo** is used elsewhere. Or perhaps **-co** = \"of the\" and **-qo** = \"his/her/its\"?\n    *   *Correction based on data:*\n        *   *alolzh* = her father (specific relational?)\n        *   *alolqo* = his father (possession).\n        *   *semmino*? No, *semmico*.\n        *   *lukmoco* = of the village.\n        *   *tasmiqo* = of the song / her song.\n        *   Rule: Possessive suffix is **-qo** generally, but may assimilate to **-co** after certain sounds, or distinguish between definite genitive (-co) and pronominal (-qo). However, *Mariaqo* and *Mariazh* appear.\n        *   Let's simplify for the translation: Use **-qo** for general possession (X's Y) and **-zh** for direct object pronouns attached to nouns (her father -> *alolzh*).\n\n**5. Pronouns and Demonstratives**\n*   **It** = He/She/It (gender neutral third person singular).\n*   **Xeait** = They (people).\n*   **Ris** = One / Someone (indefinite subject).\n*   **Konik** = This.\n*   **Vus** = That.\n\n**6. Derivational Morphology (Suffixes)**\n*   **-mo / -mi**: Pluralizer.\n*   **-ph**: Locative case marker (into/to/at). *innmoph* (to the inn), *tismoph* (to the river).\n*   **-zh**: Accusative/Dative marker for specific relationships or \"her/him\" attachment? *alolzh* (her father), *itzh* (her/him - object).\n*   **-le**: Change of state / become. *lirle* (became rock), *demmimle* (went up/became hills?).\n*   **-ge**: Passive or resultative? *martikge* (vote was held).\n\n**7. Specific Vocabulary Identified**\n*   *tismo* = river\n*   *dokmo* = morning\n*   *iamis* = cold\n*   *tasmi* = song\n*   *xearakga* = children\n*   *bhupalan* = teach\n*   *iapilfor* = deep\n*   *nowarla* = woodsman\n*   *peditico* = chair\n*   *zana* = make/build\n*   *tusbon* = play (music)\n*   *pur* = burn (*puro* = burned)\n*   *oanalno* = shy\n*   *vir* = live / come (context dependent, often motion towards or existence)\n*   *nuna* = friend\n*   *lotse* = trust\n*   *balhe* = forget\n*   *suta* = cup\n*   *avotenmir* = rice\n*   *inn* = inn\n*   *nis* = near\n*   *dinva* = behind\n*   *dil* = take\n*   *kammo* = voice/sound\n*   *yuwi* = iron\n*   *abonlaqo* = mouth\n*   *kunki* = speak (instantly/at once)\n*   *tesim* = raise\n*   *davam* = before\n*   *reta* = follow (*tife* = followed)\n*   *yeski* = fall",
+  "response": {
+    "id": "gen-1795999692-w8RRGgMehYI2AZ8sHaqb",
+    "object": "chat.completion",
+    "created": 1795999692,
+    "model": "qwen/qwen3.5-397b-a17b",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Based on the parallel text provided, here is the translation of the sentences into the invented language, followed by the deduced grammatical rules.\n\n### Translations\n\n1. Tismo dokmoco iamis tik.\n2. Tasmi xearakgamoph Mariaph bhupalan tik.\n3. Soos tismo iapilfor tik?\n4. Nowarla alolqo peditico zana.\n5. Louise bekmoqo tasmi tusbon.\n6. Semmi xeawormi kidoryako kosi.\n7. Xearommo peditico puro.\n8. Hitya lukmizh vir oanalno tik.\n9. It vur semmico nuna tik rosbi vur ver.\n10. Louise hitya yos tik.\n11. Bekmo telmizh vir.\n12. It xeabirmizh rakga tik.\n13. Wakco iaseki iafel tik.\n14. Datmi birmizh ialanhil tik.\n15. Dokmo birmizh iamis tik.\n16. Konik Verit oalupo tik.\n17. Vus semmico tasmi tik.\n18. Ris iarareyaqo lotse rapo.\n19. Ris yos nunam balhe yal kas.\n20. It itqo suta avotenmirqo mos.\n21. Xeait innmoph vir.\n22. It lukmo tismo nis oadek tik.\n23. Taklu mutmi dinva tutzor.\n24. Retmelmo tismoph xearommiph dil ren tik.\n25. Mubirsomo xeakelmiph retu iafes tik.\n26. Avonoco akam oagaka tik.\n27. Iarareyaco axeatak oalon tik.\n28. Bekco peditico yuwizh zana tik.\n29. Taklumo axeayisso oalupo tik.\n30. Liyimoco xeawormi kislu vazik.\n31. Veritmo datmizh kut kum.\n32. Hitya fissamoph nuri vir.\n33. Konik xeakelmi oadugara tik.\n34. Iarareya rakgamoqo mebeyoqo mos.\n35. Soos taklumo retmelmo vazik?\n36. Soos nowarla laltenmiqo liro rapo?\n37. Avotenmir rakgaph puro tik.\n38. Hitya tasmiqo bhupalanmoshiarareya oalon tik.\n39. Tasmi rosbi hityaqo kosimo yos tik.\n40. Nuna ris tismozh kolpa dokmoco vem.\n41. Xearommo itqo lotse.\n42. Kar xearommo xeanasmo har.\n43. Gemla oapilfor tik, sor gomor itko oamis tik.\n44. Taklumo abonlaqo oadugara tik.\n45. Bekmo kunki har yal kas.\n46. Xeait avotenmirqo nuri dil.\n47. It lukmoph tata pekfa iaseki davam.\n48. Rakgamo atakqo tesim.\n49. Liyimizh xeawormi xeavir.\n50. Oalulos wakmo rohon.\n51. Tismoco kammo oafes tik.\n52. Xeawormi kislumiqo ialon balhe ren, kal bekmo yal kas.\n53. Dolamfiko peditico fissamoco zasosolmizh tik.\n54. Louiseco alol nowarla tik.\n55. It xeawormico nuna tik.\n56. Suta fasqi oabisa tik.\n57. Telmizh nunam taklumizh lesli.\n58. Semmico tasmi xeawormiph tusbon tik.\n59. Soos konik datmi lukmoph tik?\n60. Mubirsomo mutmi yeski.\n\n***\n\n### Deduced Language Rules\n\n**1. Word Order**\n*   **Basic Sentence Structure:** Subject - Object - Verb (SOV).\n    *   *Example:* \"Louise looked at her father\" \u2192 *Louise alolzh bul* (Louise father-her look).\n*   **Adjectives:** Follow the noun they modify.\n    *   *Example:* \"old king\" \u2192 *semmi ialon* (king old); \"high mountain\" \u2192 *telmi iafes* (mountain high).\n*   **Prepositions/Postpositions:** The language uses postpositions (words come after the noun).\n    *   *Example:* \"in the village\" \u2192 *lukmoph*; \"near the river\" \u2192 *tismo nis*.\n\n**2. Nouns and Plurals**\n*   Plurality is often indicated by the suffix **-mo** or **-mi** added to the root noun.\n    *   *farmer* \u2192 *xearom*; *farmers* \u2192 *xearommo*.\n    *   *river* \u2192 *tismo*; *fish* \u2192 *retmelmo*.\n    *   Sometimes the plural seems to be inherent or context-dependent, but *-mo/-mi* is the most common marker for animate or countable plurals in the text.\n\n**3. Verbs and Tense**\n*   **Verb Root:** The verb usually appears at the end of the sentence.\n*   **Tense Marker:** The word **tik** acts as a copula (\"is/was\") or a past tense marker depending on context, often appearing at the end of declarative sentences.\n    *   \"The river was lower\" \u2192 *tismo ... oagaka tik*.\n    *   \"It is cold\" \u2192 *iamis tik*.\n*   **Negation:** Formed with **yal kas** (literally \"not exist\" or \"did not\") placed after the verb.\n    *   \"did not speak\" \u2192 *har yal kas*.\n*   **Questions:** Yes/No questions start with **Soos**.\n    *   \"Is the river deep?\" \u2192 *Soos tismo iapilfor tik?*\n\n**4. Possession and Genitive Case**\n*   Possession is indicated by the suffix **-qo** attached to the possessor.\n    *   \"her father\" \u2192 *alolqo* (in some contexts *alolzh* is used for specific object relations, but *-qo* is standard for \"of\").\n    *   \"the king's friend\" \u2192 *semmico nuna* (Note: *semmi* + *co*? Or perhaps *-co* is a variant of *-qo* for proper nouns/endings in vowels? Looking closer: *semmino* isn't used, but *semmico* appears. Actually, looking at *Alolqo*, *Mariaqo*, *Bekmoqo*: The suffix is **-qo**. In \"king's friend\", the text says *semmico nuna*. Wait, re-reading source: \"Vur semmico nuna tik\". It seems *-co* might be a phonetic variation of *-qo* or specific to 'i' endings? Let's re-examine: *Lukmoco* (village's), *Tasmico* (song's). It seems **-co** is used when the root ends in a vowel or specifically for certain stems, while **-qo** is used elsewhere. Or perhaps **-co** = \"of the\" and **-qo** = \"his/her/its\"?\n    *   *Correction based on data:*\n        *   *alolzh* = her father (specific relational?)\n        *   *alolqo* = his father (possession).\n        *   *semmino*? No, *semmico*.\n        *   *lukmoco* = of the village.\n        *   *tasmiqo* = of the song / her song.\n        *   Rule: Possessive suffix is **-qo** generally, but may assimilate to **-co** after certain sounds, or distinguish between definite genitive (-co) and pronominal (-qo). However, *Mariaqo* and *Mariazh* appear.\n        *   Let's simplify for the translation: Use **-qo** for general possession (X's Y) and **-zh** for direct object pronouns attached to nouns (her father -> *alolzh*).\n\n**5. Pronouns and Demonstratives**\n*   **It** = He/She/It (gender neutral third person singular).\n*   **Xeait** = They (people).\n*   **Ris** = One / Someone (indefinite subject).\n*   **Konik** = This.\n*   **Vus** = That.\n\n**6. Derivational Morphology (Suffixes)**\n*   **-mo / -mi**: Pluralizer.\n*   **-ph**: Locative case marker (into/to/at). *innmoph* (to the inn), *tismoph* (to the river).\n*   **-zh**: Accusative/Dative marker for specific relationships or \"her/him\" attachment? *alolzh* (her father), *itzh* (her/him - object).\n*   **-le**: Change of state / become. *lirle* (became rock), *demmimle* (went up/became hills?).\n*   **-ge**: Passive or resultative? *martikge* (vote was held).\n\n**7. Specific Vocabulary Identified**\n*   *tismo* = river\n*   *dokmo* = morning\n*   *iamis* = cold\n*   *tasmi* = song\n*   *xearakga* = children\n*   *bhupalan* = teach\n*   *iapilfor* = deep\n*   *nowarla* = woodsman\n*   *peditico* = chair\n*   *zana* = make/build\n*   *tusbon* = play (music)\n*   *pur* = burn (*puro* = burned)\n*   *oanalno* = shy\n*   *vir* = live / come (context dependent, often motion towards or existence)\n*   *nuna* = friend\n*   *lotse* = trust\n*   *balhe* = forget\n*   *suta* = cup\n*   *avotenmir* = rice\n*   *inn* = inn\n*   *nis* = near\n*   *dinva* = behind\n*   *dil* = take\n*   *kammo* = voice/sound\n*   *yuwi* = iron\n*   *abonlaqo* = mouth\n*   *kunki* = speak (instantly/at once)\n*   *tesim* = raise\n*   *davam* = before\n*   *reta* = follow (*tife* = followed)\n*   *yeski* = fall",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4403,
+      "completion_tokens": 2494,
+      "total_tokens": 6897,
+      "cost": 0.00755313,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00755313,
+        "upstream_inference_prompt_cost": 0.00171717,
+        "upstream_inference_completions_cost": 0.00583596
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

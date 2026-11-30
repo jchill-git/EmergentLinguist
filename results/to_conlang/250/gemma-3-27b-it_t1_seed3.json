@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 3,
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1207,
+    "completion_tokens": 959,
+    "total_tokens": 2166,
+    "cost": 0.00025,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00025,
+      "upstream_inference_prompt_cost": 9.656e-05,
+      "upstream_inference_completions_cost": 0.00015344
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00025,
+  "seconds": 43.4,
+  "date": "2026-11-27 14:00:53",
+  "reply": "Okay, here's my attempt at translating the sentences, followed by the rules I've deduced from the parallel text.\n\n**Translations**\n\n1.  Alol demmizh tik kas. (Farmer house find not)\n2.  Soos tel datmiqo xeakelmi bul rapo? (Can old man mountain see question?)\n3.  It avonoqo lalna ren. (She mother letter write)\n4.  Alol it wiknamoph tal. (Farmer her town send)\n5.  Yosmo foyemo lulqo. (Man church open)\n6.  Alol lukzh oadek tismo winhak rurdi. (Farmer small village river by live)\n7.  Semmico demmizh xeakelmiqo iaseki. (King house hill on)\n8.   Ris foyemoko xeawormi fas bul oalulos. (Church near live woman good friend.)\n9.  Iafelmico til rikim oageslan tik, sor datmico iabuginrer. (Winter cold very, and roads long.)\n10. Adosik lulqo, kal it lalna ren. (Brother key have, but she letter have)\n11. It birmizh wiknamoph vir iatakalale. (They first town second come)\n12. It oamis rer ril. (He cold very say)\n13. It fak oalulos itph, kal it nanruk demmizh kas. (This good word, but it name not)\n14.  Xeakelmico laro zatafa. (Mountain from world see)\n15. Iatakalale xeait birmizh oageslan tik, sor it wiknamoph tal. (Fourth morning cold, and they town send.)\n\n**Rules of the Language (Deductions)**\n\nHere's what I've observed about the invented language's grammar and vocabulary:\n\n*   **Word Order:** The language appears to be quite flexible, but generally leans towards Subject-Object-Verb (SOV), or a subject-focused structure.  Adjectives *generally* come after the nouns they modify.  Prepositions generally follow the noun it relates to.\n*   **Possession:** Possession is indicated by adding a suffix (\"co\" sometimes) to the possessor. For example, \"adosikco lalna\" means \"brother's letter.\"\n*   **Articles & Determiners:** There appear to be no clear articles (\"a,\" \"an,\" \"the\").\n*   **Verb Conjugation:** Verb conjugation is difficult to discern from the examples, appears to use suffixes to indicate tense.\n*   **Questions:** Questions are marked by the word \"rapo\" at the end of the sentence.\n*   **Negation:**  \"Kas\" (not) is used for negation, and typically comes at the end of the clause it negates.\n*   **\"It\" :** This seems to be a versatile pronoun. Seems to translate to \"He\", or \"She\", \"it\", \"That\" in different positions.\n*   **Common Words:**\n    *   *Anna* - Anna\n    *   *lalna* - letter\n    *   *demmizh* - house\n    *   *datmi* - road\n    *   *wiknamoph* - town\n    *   *iadosik* - brother\n    *    *Semmi* - King\n    *    *Alol* - Farmer\n    *   *xeakelmi* - hill/mountain\n    *   *bul* -  to see/look at\n    *   *Avonozh* - mother\n    *   *Yos* - man\n\n\n\n**Limitations & Caveats**\n\n*   **Limited Data:** This translation is based on a very small corpus of text. More examples would be needed to refine these rules.\n*   **Ambiguity:**  Many words have multiple potential meanings. Context is key, and without more text, some of my choices are best guesses.\n*   **Idioms:**  I haven't identified any clear idioms yet, but they may exist.\n*   **Grammatical Nuances:**  Subtleties of grammar (e.g., different verb tenses, precise cases) are difficult to determine with this limited data.\n\n\n\nI'm confident in the general direction of these translations, but there's definitely room for improvement with more information about the language!",
+  "response": {
+    "id": "gen-1795813210-UpYwK50Cjpe4pB3g5AiA",
+    "object": "chat.completion",
+    "created": 1795813210,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, here's my attempt at translating the sentences, followed by the rules I've deduced from the parallel text.\n\n**Translations**\n\n1.  Alol demmizh tik kas. (Farmer house find not)\n2.  Soos tel datmiqo xeakelmi bul rapo? (Can old man mountain see question?)\n3.  It avonoqo lalna ren. (She mother letter write)\n4.  Alol it wiknamoph tal. (Farmer her town send)\n5.  Yosmo foyemo lulqo. (Man church open)\n6.  Alol lukzh oadek tismo winhak rurdi. (Farmer small village river by live)\n7.  Semmico demmizh xeakelmiqo iaseki. (King house hill on)\n8.   Ris foyemoko xeawormi fas bul oalulos. (Church near live woman good friend.)\n9.  Iafelmico til rikim oageslan tik, sor datmico iabuginrer. (Winter cold very, and roads long.)\n10. Adosik lulqo, kal it lalna ren. (Brother key have, but she letter have)\n11. It birmizh wiknamoph vir iatakalale. (They first town second come)\n12. It oamis rer ril. (He cold very say)\n13. It fak oalulos itph, kal it nanruk demmizh kas. (This good word, but it name not)\n14.  Xeakelmico laro zatafa. (Mountain from world see)\n15. Iatakalale xeait birmizh oageslan tik, sor it wiknamoph tal. (Fourth morning cold, and they town send.)\n\n**Rules of the Language (Deductions)**\n\nHere's what I've observed about the invented language's grammar and vocabulary:\n\n*   **Word Order:** The language appears to be quite flexible, but generally leans towards Subject-Object-Verb (SOV), or a subject-focused structure.  Adjectives *generally* come after the nouns they modify.  Prepositions generally follow the noun it relates to.\n*   **Possession:** Possession is indicated by adding a suffix (\"co\" sometimes) to the possessor. For example, \"adosikco lalna\" means \"brother's letter.\"\n*   **Articles & Determiners:** There appear to be no clear articles (\"a,\" \"an,\" \"the\").\n*   **Verb Conjugation:** Verb conjugation is difficult to discern from the examples, appears to use suffixes to indicate tense.\n*   **Questions:** Questions are marked by the word \"rapo\" at the end of the sentence.\n*   **Negation:**  \"Kas\" (not) is used for negation, and typically comes at the end of the clause it negates.\n*   **\"It\" :** This seems to be a versatile pronoun. Seems to translate to \"He\", or \"She\", \"it\", \"That\" in different positions.\n*   **Common Words:**\n    *   *Anna* - Anna\n    *   *lalna* - letter\n    *   *demmizh* - house\n    *   *datmi* - road\n    *   *wiknamoph* - town\n    *   *iadosik* - brother\n    *    *Semmi* - King\n    *    *Alol* - Farmer\n    *   *xeakelmi* - hill/mountain\n    *   *bul* -  to see/look at\n    *   *Avonozh* - mother\n    *   *Yos* - man\n\n\n\n**Limitations & Caveats**\n\n*   **Limited Data:** This translation is based on a very small corpus of text. More examples would be needed to refine these rules.\n*   **Ambiguity:**  Many words have multiple potential meanings. Context is key, and without more text, some of my choices are best guesses.\n*   **Idioms:**  I haven't identified any clear idioms yet, but they may exist.\n*   **Grammatical Nuances:**  Subtleties of grammar (e.g., different verb tenses, precise cases) are difficult to determine with this limited data.\n\n\n\nI'm confident in the general direction of these translations, but there's definitely room for improvement with more information about the language!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1207,
+      "completion_tokens": 959,
+      "total_tokens": 2166,
+      "cost": 0.00025,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025,
+        "upstream_inference_prompt_cost": 9.656e-05,
+        "upstream_inference_completions_cost": 0.00015344
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

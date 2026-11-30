@@ -1,0 +1,96 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "openai/gpt-4.1",
+  "temperature": 1,
+  "seed": 3,
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "openai/gpt-4.1",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "openai"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3987,
+    "completion_tokens": 2105,
+    "total_tokens": 6092,
+    "cost": 0.019054,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 3840,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.019054,
+      "upstream_inference_prompt_cost": 0.002214,
+      "upstream_inference_completions_cost": 0.01684
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.019054,
+  "seconds": 12.0,
+  "date": "2026-11-27 14:05:44",
+  "reply": "Here are translations for the 60 sentences into the invented language, followed by linguistic rules deduced from the parallels.\n\n---\n\n### Translations\n\n**1. The river is cold in the morning.**  \nTismo iamis dokmi tata.\n\n**2. The song was taught to the children by Maria.**  \nMaria xearakgamoph tasmiqo bhupalan.\n\n**3. Is the river deep?**  \nSoos tismo oapilfor tik?\n\n**4. The woodsman made his mother a chair.**  \nNowarlmo atakmo ianenqo yuwi zana.\n\n**5. Louise played the dwarf a song.**  \nLouise bekmoph tasmiqo tusbon.\n\n**6. The king made the people learn the language.**  \nSemmi xeawormi kosi kidoryaph zana.\n\n**7. The farmer burned the chair.**  \nXearommo yuwizho puros.\n\n**8. The girl who lives in the village is shy.**  \nHitya lukmizho buka nis oanalno tik.\n\n**9. The man that I know is the king's friend.**  \nNuna vus vur ver semmico nuna tik.\n\n**10. Louise is a good girl.**  \nLouise hitya oalulos tik.\n\n**11. The dwarf lives in the mountain.**  \nBekmo telmi buka.\n\n**12. She is the third child.**  \nIt rakga ialon sesen tik.\n\n**13. The first summer was long.**  \nWakmi iaseki iafel tik.\n\n**14. The second day was cool.**  \nBirmi iatakareme ialanhil tik.\n\n**15. The fourth morning was cold.**  \nDokmi iatakalale iamis tik.\n\n**16. This is a golden butterfly.**  \nKonikbol veritmo oalupo tik.\n\n**17. That is the song of the king.**  \nVus tasmi semmiqo tik.\n\n**18. One can trust the old widow.**  \nRis iarareya ialon kirqo lotse.\n\n**19. One does not forget a good friend.**  \nRis oalulos nuna balhe yal kas.\n\n**20. He gave her a cup of rice.**  \nIt itph suta fas maweqo bhumos.\n\n**21. They go to the inn.**  \nXearommi innph rar.\n\n**22. It is a small village near the river.**  \nIt lukmo oadek nis tismo tik.\n\n**23. The tiger lay behind the rock.**  \nTaklu mutmi lesli tutzor.\n\n**24. The fish were taken from the river by the farmers.**  \nXearommo tismoqo retmelqo dil ren.\n\n**25. The wind was high over the hills.**  \nMubirsomo iafes xeakelmi retu tik.\n\n**26. Her mother's voice was low.**  \nAkam avonozho oagaka tik.\n\n**27. The widow's hands are old.**  \nAxeatak iarareyazho oalon tik.\n\n**28. The dwarf's chair was made of iron.**  \nBekmoco yuwizho pediticqo zana tik.\n\n**29. The eyes of the tiger were golden.**  \nAxeayisso takluqo oalupo tik.\n\n**30. The people of the valley want music.**  \nXeawormi liyimo vazik kislumiqo.\n\n**31. The butterfly flew along the road.**  \nVeritmo datmi kut kum.\n\n**32. The girl came home from the forest.**  \nHitya fissamo nuri vir.\n\n**33. These hills are large.**  \nXeakelmi konikguzo oadugara tik.\n\n**34. The widow gave the child honey.**  \nIarareyamo rakgaph mebeyoqo bhumos.\n\n**35. Does the tiger want the fish?**  \nSoos taklumo retmelqo vazik tik?\n\n**36. Can the woodsman reach the top?**  \nNowarlmo laltenmiqo lirot rapo kas?\n\n**37. The rice was burned by the child.**  \nRakga avotenmirqo puros ren.\n\n**38. The woman who taught the song is old.**  \nDenikli tasmiqo palan rahele ialon tik.\n\n**39. The song that the girl learned is good.**  \nTasmi hitya kosiqo oalulos tik.\n\n**40. A man followed the river until the morning.**  \nNuna tismoqo tife ritsa dokmi tata.\n\n**41. The farmers trust her.**  \nXearommi itqo lotse.\n\n**42. Each farmer has a field.**  \nXearommo kar xeanasmiqo hos.\n\n**43. The mine is deep, and the air in it is cold.**  \nGemlamo oapilfor tik, sor gorosmo gemla iamis tik.\n\n**44. The tiger's mouth was large.**  \nFus takluqo oadugara tik.\n\n**45. The dwarf did not speak again.**  \nBekmo kum har yal kas.\n\n**46. They took the rice home.**  \nXeadiren avotenmirqo nuri dil.\n\n**47. She will leave the village before the first light.**  \nIt kolipi lukmozh rar gavo pekfami iaseki tata.\n\n**48. The child raised her hand.**  \nRakga axeatakph tesim.\n\n**49. Many people live in the valley.**  \nXeawormi xeliyim buka liyimiqo.\n\n**50. The old man died in the summer.**  \nNuna ialon wakmo rohon.\n\n**51. The voice of the river was high.**  \nAkam tismoqo iafes tik.\n\n**52. The people forgot the old music, but the dwarf did not.**  \nXeawormi kislumiqo ialon balhe ren, kal bekmo balhe yal kas.\n\n**53. The marble chair was in the middle of the forest.**  \nYuwi dolamfiqo zasomizh fissamo tik.\n\n**54. Louise's father is a woodsman.**  \nNowarlmo alolzh Louise tik.\n\n**55. He is a man of the people.**  \nIt xeawormiqo nuna tik.\n\n**56. The cup was full of tea.**  \nSutamo oabisa maqmo tik.\n\n**57. The witch turned the man into a tiger.**  \nToksiges nunaqo taklu lesli rire.\n\n**58. The king's song was played by the people.**  \nXeawormi tasmi semmico tusbon ren.\n\n**59. Is this the road to the village?**  \nSoos konikbol datmi lukmiph tik?\n\n**60. The wind made the rock fall.**  \nMubirsomo mutmi yeski zana.\n\n---\n\n## Rules of the Invented Language (Deduced)\n- **Word Order**: Subject\u2013object\u2013verb (SOV) is the default, but often flexible, especially with topic/subject/fronting for context. Adjectives follow nouns. Genitives (\"of X\") are shown with -qo suffix attached to the possessor, placed before the possessed noun.\n- **Definite Article/The**: No explicit \u201cthe.\u201d\n- **Gender**: No marking for gender, though pronouns distinguish \"it\" for she/he (it), and sometimes for objects (\"it\") as well.\n- **Possessive**: Possessor gets -qo (e.g., Louiseqo = Louise's, tismoqo = river's). This can be stacked or compounded.\n- **Adjectives**: Adjectives follow nouns (e.g., hitya oalulos = good girl).\n- **Verbal Tense**: Markers like \"tik\" indicate present/past (was/is, context-dependent), \"yal kas\" for negative, \"ratsa\" or \"rapo kas\" for ability/can-not, \"dil\" for take, \"reld\" for said, \"vir\" for came/went, etc.\n- **Subject Pronouns**: \"It\" is used for third person.\n- **Plurals**: Marked with -mo (xeawormi = people, xearommi = farmers).\n- **Questions**: Soos or context, and final \"tik?\" or \u201ckas?\u201d often signal questions.\n- **Relative Clauses**: Use \"vus\" for \u201cthat/which/who,\u201d placed before the clause.\n- **Each/Indefinites**: \"Kar\" used for \"each/every.\" \"Ris\" for indefinite/impersonal \"one.\"\n- **Location/Prepositions**: Derived from context (e.g., \"nis\" = near, \"rar\" = to, \"vir\" = from).\n- **Voice**: Agent marked with -mo, recipient gets dative (often with -qo), passive by agent \"ren\" (by).\n- **Aspect**: \"mol\" for come/go back, \"kek\" for then/again, \"ratsa\" for ability/future, \u201cyana kas\u201d for negative (do not).\n- **Numbers/Ordering**: Cardinal numbers are sesen=third, kareme=second, iaseki=first, iatakalale=fourth (ordinal), etc.\n- **Negation**: \"Yal kas\" after verb.\n- **Conjunctions**: \"Sor\" for and, \"kal\" for but.\n- **Pronouns**: it (he/she/it), vur (I), you=unknown, itqo (his/her/their).\n- **Vocabulary**: Many roots are clear from context, e.g., \"tasmi\"=song, \"nuna\"=man, \"rakga\"=child, etc.\n\n---\n\nLet me know which sentences you want step-by-step justifications for!",
+  "response": {
+    "id": "gen-1795813532-3di3cpM0DkqTaSVld6wf",
+    "object": "chat.completion",
+    "created": 1795813532,
+    "model": "openai/gpt-4.1",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Here are translations for the 60 sentences into the invented language, followed by linguistic rules deduced from the parallels.\n\n---\n\n### Translations\n\n**1. The river is cold in the morning.**  \nTismo iamis dokmi tata.\n\n**2. The song was taught to the children by Maria.**  \nMaria xearakgamoph tasmiqo bhupalan.\n\n**3. Is the river deep?**  \nSoos tismo oapilfor tik?\n\n**4. The woodsman made his mother a chair.**  \nNowarlmo atakmo ianenqo yuwi zana.\n\n**5. Louise played the dwarf a song.**  \nLouise bekmoph tasmiqo tusbon.\n\n**6. The king made the people learn the language.**  \nSemmi xeawormi kosi kidoryaph zana.\n\n**7. The farmer burned the chair.**  \nXearommo yuwizho puros.\n\n**8. The girl who lives in the village is shy.**  \nHitya lukmizho buka nis oanalno tik.\n\n**9. The man that I know is the king's friend.**  \nNuna vus vur ver semmico nuna tik.\n\n**10. Louise is a good girl.**  \nLouise hitya oalulos tik.\n\n**11. The dwarf lives in the mountain.**  \nBekmo telmi buka.\n\n**12. She is the third child.**  \nIt rakga ialon sesen tik.\n\n**13. The first summer was long.**  \nWakmi iaseki iafel tik.\n\n**14. The second day was cool.**  \nBirmi iatakareme ialanhil tik.\n\n**15. The fourth morning was cold.**  \nDokmi iatakalale iamis tik.\n\n**16. This is a golden butterfly.**  \nKonikbol veritmo oalupo tik.\n\n**17. That is the song of the king.**  \nVus tasmi semmiqo tik.\n\n**18. One can trust the old widow.**  \nRis iarareya ialon kirqo lotse.\n\n**19. One does not forget a good friend.**  \nRis oalulos nuna balhe yal kas.\n\n**20. He gave her a cup of rice.**  \nIt itph suta fas maweqo bhumos.\n\n**21. They go to the inn.**  \nXearommi innph rar.\n\n**22. It is a small village near the river.**  \nIt lukmo oadek nis tismo tik.\n\n**23. The tiger lay behind the rock.**  \nTaklu mutmi lesli tutzor.\n\n**24. The fish were taken from the river by the farmers.**  \nXearommo tismoqo retmelqo dil ren.\n\n**25. The wind was high over the hills.**  \nMubirsomo iafes xeakelmi retu tik.\n\n**26. Her mother's voice was low.**  \nAkam avonozho oagaka tik.\n\n**27. The widow's hands are old.**  \nAxeatak iarareyazho oalon tik.\n\n**28. The dwarf's chair was made of iron.**  \nBekmoco yuwizho pediticqo zana tik.\n\n**29. The eyes of the tiger were golden.**  \nAxeayisso takluqo oalupo tik.\n\n**30. The people of the valley want music.**  \nXeawormi liyimo vazik kislumiqo.\n\n**31. The butterfly flew along the road.**  \nVeritmo datmi kut kum.\n\n**32. The girl came home from the forest.**  \nHitya fissamo nuri vir.\n\n**33. These hills are large.**  \nXeakelmi konikguzo oadugara tik.\n\n**34. The widow gave the child honey.**  \nIarareyamo rakgaph mebeyoqo bhumos.\n\n**35. Does the tiger want the fish?**  \nSoos taklumo retmelqo vazik tik?\n\n**36. Can the woodsman reach the top?**  \nNowarlmo laltenmiqo lirot rapo kas?\n\n**37. The rice was burned by the child.**  \nRakga avotenmirqo puros ren.\n\n**38. The woman who taught the song is old.**  \nDenikli tasmiqo palan rahele ialon tik.\n\n**39. The song that the girl learned is good.**  \nTasmi hitya kosiqo oalulos tik.\n\n**40. A man followed the river until the morning.**  \nNuna tismoqo tife ritsa dokmi tata.\n\n**41. The farmers trust her.**  \nXearommi itqo lotse.\n\n**42. Each farmer has a field.**  \nXearommo kar xeanasmiqo hos.\n\n**43. The mine is deep, and the air in it is cold.**  \nGemlamo oapilfor tik, sor gorosmo gemla iamis tik.\n\n**44. The tiger's mouth was large.**  \nFus takluqo oadugara tik.\n\n**45. The dwarf did not speak again.**  \nBekmo kum har yal kas.\n\n**46. They took the rice home.**  \nXeadiren avotenmirqo nuri dil.\n\n**47. She will leave the village before the first light.**  \nIt kolipi lukmozh rar gavo pekfami iaseki tata.\n\n**48. The child raised her hand.**  \nRakga axeatakph tesim.\n\n**49. Many people live in the valley.**  \nXeawormi xeliyim buka liyimiqo.\n\n**50. The old man died in the summer.**  \nNuna ialon wakmo rohon.\n\n**51. The voice of the river was high.**  \nAkam tismoqo iafes tik.\n\n**52. The people forgot the old music, but the dwarf did not.**  \nXeawormi kislumiqo ialon balhe ren, kal bekmo balhe yal kas.\n\n**53. The marble chair was in the middle of the forest.**  \nYuwi dolamfiqo zasomizh fissamo tik.\n\n**54. Louise's father is a woodsman.**  \nNowarlmo alolzh Louise tik.\n\n**55. He is a man of the people.**  \nIt xeawormiqo nuna tik.\n\n**56. The cup was full of tea.**  \nSutamo oabisa maqmo tik.\n\n**57. The witch turned the man into a tiger.**  \nToksiges nunaqo taklu lesli rire.\n\n**58. The king's song was played by the people.**  \nXeawormi tasmi semmico tusbon ren.\n\n**59. Is this the road to the village?**  \nSoos konikbol datmi lukmiph tik?\n\n**60. The wind made the rock fall.**  \nMubirsomo mutmi yeski zana.\n\n---\n\n## Rules of the Invented Language (Deduced)\n- **Word Order**: Subject\u2013object\u2013verb (SOV) is the default, but often flexible, especially with topic/subject/fronting for context. Adjectives follow nouns. Genitives (\"of X\") are shown with -qo suffix attached to the possessor, placed before the possessed noun.\n- **Definite Article/The**: No explicit \u201cthe.\u201d\n- **Gender**: No marking for gender, though pronouns distinguish \"it\" for she/he (it), and sometimes for objects (\"it\") as well.\n- **Possessive**: Possessor gets -qo (e.g., Louiseqo = Louise's, tismoqo = river's). This can be stacked or compounded.\n- **Adjectives**: Adjectives follow nouns (e.g., hitya oalulos = good girl).\n- **Verbal Tense**: Markers like \"tik\" indicate present/past (was/is, context-dependent), \"yal kas\" for negative, \"ratsa\" or \"rapo kas\" for ability/can-not, \"dil\" for take, \"reld\" for said, \"vir\" for came/went, etc.\n- **Subject Pronouns**: \"It\" is used for third person.\n- **Plurals**: Marked with -mo (xeawormi = people, xearommi = farmers).\n- **Questions**: Soos or context, and final \"tik?\" or \u201ckas?\u201d often signal questions.\n- **Relative Clauses**: Use \"vus\" for \u201cthat/which/who,\u201d placed before the clause.\n- **Each/Indefinites**: \"Kar\" used for \"each/every.\" \"Ris\" for indefinite/impersonal \"one.\"\n- **Location/Prepositions**: Derived from context (e.g., \"nis\" = near, \"rar\" = to, \"vir\" = from).\n- **Voice**: Agent marked with -mo, recipient gets dative (often with -qo), passive by agent \"ren\" (by).\n- **Aspect**: \"mol\" for come/go back, \"kek\" for then/again, \"ratsa\" for ability/future, \u201cyana kas\u201d for negative (do not).\n- **Numbers/Ordering**: Cardinal numbers are sesen=third, kareme=second, iaseki=first, iatakalale=fourth (ordinal), etc.\n- **Negation**: \"Yal kas\" after verb.\n- **Conjunctions**: \"Sor\" for and, \"kal\" for but.\n- **Pronouns**: it (he/she/it), vur (I), you=unknown, itqo (his/her/their).\n- **Vocabulary**: Many roots are clear from context, e.g., \"tasmi\"=song, \"nuna\"=man, \"rakga\"=child, etc.\n\n---\n\nLet me know which sentences you want step-by-step justifications for!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3987,
+      "completion_tokens": 2105,
+      "total_tokens": 6092,
+      "cost": 0.019054,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 3840,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.019054,
+        "upstream_inference_prompt_cost": 0.002214,
+        "upstream_inference_completions_cost": 0.01684
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

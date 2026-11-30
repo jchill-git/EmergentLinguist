@@ -1,0 +1,228 @@
+We are working on a Rosetta Stone style translation problem.
+
+Below is a story told sentence by sentence. Each sentence in the invented language is followed directly by the same sentence in English. The invented language has its own vocabulary, word order and grammar, so words do not line up one-to-one with English.
+
+Study the parallel text, then translate the sentences at the end from the invented language into English. Each sentence stands on its own. Keep the numbering. After your translation, briefly list the rules of the language you worked out.
+
+=== Story, sentence by sentence ===
+
+Invented: Hitya Olga buka monlatmo sesen wakmozh, alolgo kopakzh oadek rurdi.
+English: In the summer after the fire, a girl named Olga lived on a small island with her father.
+
+Invented: It lelri tik, sor aruk it lotse nunami iafitbe tik.
+English: He was a falconer, and his falcon was the only friend that he trusted.
+
+Invented: Rukmi kar dok xeayesirmi retu kum, sor it kar bir mol atakph vir.
+English: Each morning the falcon flew over the farms, and each day it came back to his hand.
+
+Invented: Rukmi Juneco birmizh iatakamigis, mol vir yal kas.
+English: On the third day of June, the falcon did not come back.
+
+Invented: Olga alolzh bul.
+English: Olga looked at her father.
+
+Invented: Soos " it oanen tik? "
+English: "Is it dead?"
+
+Invented: It ril.
+English: she said.
+
+Invented: It har yal kas.
+English: He did not speak.
+
+Invented: Atul oagiyar tik, sor axeatak oamis tik.
+English: His face was grey, and his hands were cold.
+
+Invented: It kek foyemo nis rakga Itqo laro ril, ".
+English: Then he said, "It was seen by a child near the church.
+
+Invented: Vus vur ver kusba tik. "
+English: That is all I know."
+
+Invented: Olga nihi yal kas.
+English: Olga did not stop.
+
+Invented: It demmiqo tata sor telmiph tismoqo tife.
+English: She left the house and followed the river to the mountain.
+
+Invented: Datmi iafel tik, sor xeakelmi iafes tik.
+English: The road was long, and the hills were high.
+
+Invented: It datmi kut, xeanasmizh xeaworqo iazombos laro.
+English: Along the road, she saw many people in the fields.
+
+Invented: Tikpo vus melis liyimoph taklugo sor tilladokgo vir ren ril.
+English: Some said that a wizard had come to the valley with a tiger and a unicorn.
+
+Invented: Xeadiren vus it wensol tik ril.
+English: Others said that he was a criminal.
+
+Invented: Ris vus rosbi yosqo lotse roske kas, xeait ril, kal Olga kalte rar.
+English: One could not trust a man like that, they said, but Olga went on.
+
+Invented: It birmico iatakareme nebamozh, fissa nis rutwiqo lirot.
+English: At the end of the second day, she reached an inn near a forest.
+
+Invented: Liyimoqo ver bemen ialon itqo suta fas maweqo bhumos.
+English: An old woman who knew the valley gave her a cup of tea.
+
+Invented: Olga alol sor rukmi fas har.
+English: Olga spoke of her father and the falcon.
+
+Invented: It kek Olgaqo lalnaqo bhunanruk sor itqo lulqo iadek bhumos.
+English: Then she wrote Olga a letter and gave her a small key.
+
+Invented: " It fak melismico demph lulmi tik, " ril.
+English: "This is the key to the wizard's house," she said.
+
+Invented: " It it molmizh sesqo ren.
+English: "He has a box in the back of it.
+
+Invented: Fak lul sesmiqo fus. "
+English: This key opens the box."
+
+Invented: Olga dokmozh oatakalale, demmiqo lirot.
+English: On the fourth morning, Olga reached the house.
+
+Invented: It lizos gilwis whodo viwa tik, saku rar.
+English: No one was there, so she went in.
+
+Invented: Sesmi yuwizh reda nis tik.
+English: The box was on a chair near a mirror.
+
+Invented: Lulmi lesli, sor sesmi fus.
+English: The key turned, and the box opened.
+
+Invented: Rukmi sesmizh, iadek sor iageslan tutzor.
+English: In the box, the falcon lay small and weak.
+
+Invented: Axeapinin wilupolgo bunsa tik.
+English: Its wings were covered with soot.
+
+Invented: Gatal it itqo laro, it itqo bulqo bhumos.
+English: When it saw her, it gave her a look.
+
+Invented: " It dinva kam vur itqo dil yal kas, " ril.
+English: "I did not take it," said a voice behind her.
+
+Invented: Olga lesli.
+English: Olga turned.
+
+Invented: Yos oadilos yuwimi nis tik.
+English: A tall man was near the chair.
+
+Invented: It melismi tik, sor axeatak puros tik.
+English: He was the wizard, and his hands were burned.
+
+Invented: " Rukmi udemph monlatmozh vir.
+English: "The falcon came to my house in the fire.
+
+Invented: Vur itqo retmelqo sor sesmizh lamamqo bhumos.
+English: I gave it fish and a place in the box.
+
+Invented: It kum roske kas, lizos vur nuri itqo dil roske kas.
+English: It could not fly, so I could not take it home.
+
+Invented: Vur it puvil bawa tik, femleta. "
+English: Now it is well, I hope."
+
+Invented: Olga vus it rukmiqo torwi ren ver.
+English: Olga knew that he had helped the falcon.
+
+Invented: Akam oanalno tik, kal it itqo pulbaco kirqo bhumos.
+English: Her voice was shy, but she gave him a word of gratitude.
+
+Invented: Melismi atakqo tesim, sor rukmi sesmiko girke.
+English: The wizard raised his hand, and the falcon rose from the box.
+
+Invented: Olga zanaerg, sor it mol itph vir itph pekfamiph atakqo tife.
+English: Olga made it follow her hand to the light, and it came back to her.
+
+Invented: It kek atulph redamoqo yipok.
+English: Then she held the mirror to his face.
+
+Invented: " It rukqo torwi yos yos oalulos tik, " ril.
+English: "A man who helps a falcon is a good man," she said.
+
+Invented: " Vus vur laro yosmo tik. "
+English: "That is the man I see."
+
+Invented: It rukmigo tata, sor xeait mol tismo kut rar.
+English: She left with the falcon, and they went back along the river.
+
+Invented: Xeait birmizh iatakavola, kopakmoph vir.
+English: On the sixth day, they came to the island.
+
+Invented: Alol foyemo nis tik.
+English: Her father was near the church.
+
+Invented: It kirqo har yal kas, kal it atakqo fus, sor rukmi itph kum.
+English: He did not speak a word, but he opened his hand, and the falcon flew to it.
+
+Invented: Axeayisso oabisa xeayitpedol fas tik.
+English: His eyes were full of tears.
+
+Invented: Rukmi tife xearigumizh, ialon kazo, sor Olga lelri lirle.
+English: In the years that followed, the falcon grew old, and Olga became a falconer.
+
+=== Sentences to translate into English ===
+
+1. Hityami alolqo suta fas maweqo bhumos.
+
+2. It itqo lalnaqo bhunanruk.
+
+3. Bemenmi ialon sesmiqo fus.
+
+4. Soos rakgamo taklumoqo laro?
+
+5. Soos tismo oafel tik?
+
+6. Melismi kummoqo ruk zana.
+
+7. Yosmo atakqo tesim.
+
+8. It lalnamoqo puros.
+
+9. Foyemo nis rurdi bemenmi yesirqo iadek ren.
+
+10. Liyimozh xeawormi retmelqo oazombos ren.
+
+11. Fak udem tik.
+
+12. Vus lamam oalulos tik kas.
+
+13. Tikpo xeawor telmiqo laro roske kas.
+
+14. Ris innmoko kelmiqo iatakavola laro roske.
+
+15. It tismo kut birmizh iatakareme rar.
+
+16. Xeait birmizh iatakamigis, innmoph vir.
+
+17. Hityami iatakalale iadilos tik.
+
+18. It melismico reda tik.
+
+19. Rukmico xeapininmo oagiyar tik.
+
+20. It dokmozh xeaitqo sutaqo bhumos.
+
+21. Ununa kopakzh rurdi.
+
+22. Taklumo sor tilladokmi fissamozh tik.
+
+23. Vur it oabawa tik femleta.
+
+24. Rakgamo lulgo sesqo iadek ren.
+
+25. Akam oanalno tik, kal it xeawormiph har.
+
+26. Gatal wak vir, lelrimi ialon iageslan kazo.
+
+27. Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar.
+
+28. Lulmiqo ren hityami demmiqo fus.
+
+29. Rukmi kar rigu, xeakelmi retu kum.
+
+30. Alol hityamiqo yipok.

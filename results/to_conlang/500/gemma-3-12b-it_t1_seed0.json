@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 0,
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2223,
+    "completion_tokens": 1424,
+    "total_tokens": 3647,
+    "cost": 0.00032475,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00032475,
+      "upstream_inference_prompt_cost": 0.00011115,
+      "upstream_inference_completions_cost": 0.0002136
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00032475,
+  "seconds": 28.8,
+  "date": "2026-11-27 14:02:01",
+  "reply": "Okay, this is a fun challenge! Here's my attempt at translating the sentences, along with my deduced language rules. **Please read the notes at the very bottom regarding potential errors and assumptions.**\n\n**Translations:**\n\n1.  The girl gave her father a cup of tea. -  Ialonti alolzh tataqo bhumos.\n2.  She wrote him a letter. - It lalnaqo rurdi ril.\n3.  The box was opened by the old woman. - Sesmi liromizh liyimoqo ver fus.\n4.  Did the child see the tiger? - Taklugo laro rasmo rikmo zhut?\n5.  Is the river long? - Tismo iafel rasmo tiko?\n6.  The wizard made the falcon fly. - Melismi rukmi kum yos.\n7.  The man raised his hand. - Yos atakqo tesim.\n8.  She burned the letter. - It lalnaqo puros ril.\n9.  The woman who lives near the church has a small farm. - Liyimoqo foyemo nis tismoqo iazombos kus.\n10. The people in the valley have many fish. - Liyimoph iazombos retmelqo kus kus.\n11. This is my house. - It demph kus.\n12. That is not a good place. - Vus yosmo iafel yal kus.\n13. Some people could not see the mountain. - Tikpo iazombos xeakelmi roske kas.\n14. One could see the sixth hill from the inn. - Ris xeakelmi birmico yuwik tismo vir.\n15. He went along the river on the second day. - It tismo kut birmico iatakareme rar.\n16. On the third day, they came to the inn. - Rukmi birmizh iatakareme vir.\n17. The fourth girl was tall. - Yos tife yuwih ti.\n18. It is the wizard\u2019s mirror. - It melismico redam.\n19. The wings of the falcon were grey. - Axeapinin oagiyar rukmi fas tik.\n20. He gave them tea in the morning. - It iazombos ialon kus kus vir.\n21. My friend lives on an island. - Roski kopakzh kus.\n22. The tiger and the unicorn were in the forest. - Taklugo sor tilladokgo liyimoph vir.\n23. I hope he is well. - Femleta it puvil bawa tik.\n24. The child has a small box with a key. - Rikmo sesmiqo lulqo kus.\n25. Her voice was shy, but she spoke to the people. - Akam oanalno tik, kal it iazombos har.\n26. When summer came, the old falconer grew weak. - Hityazh rukmiqo lelri iageslan tutzor.\n27. After the fire, the people left the farm and went home. - Monlatmo vir iazombos tismoqo tata kus kus.\n28. The girl who had the key opened the house. - Fak lul zhus Olga demmiqo fus.\n29. Each year, the falcon flew over the hills. - Xearigumizh rukmi xeakelmi vir.\n30. The girl was held by her father. - Alolzh Tataqo Olga torwi.\n\n**Language Rules (Deductions):**\n\n1.  **Basic Word Order:** Seems to be Subject-Object-Verb (SOV), but flexible. Some elements appear before the verb, others after. Adjectives generally follow nouns.\n2.  **Possession:**  Indicated by placing the possessor before the possessed, connected by *qo*. (e.g., `Olgaqo lalnaqo` = Olga's letter).\n3.  **\"Of\" Construction:** Seemingly handled by a prepositional relationship using *qo*  (e.g., `Rukmi qo sesmizh` \u2013 \"of the falcon's box\").\n4.  **Tense/Aspect:** Likely indicated by suffixes or particles that are not clear in this limited sample.  \"Tik\" appears to mark something as a state of being.\n5.  **\"To\" or Direction:** Indicated by particle/suffix: \u201c-rh\u201d can be for direction to somewhere.\n6.  **\"And\":** The word \"sor\" is used consistently as \"and.\"\n7.  **Negation:** \"Yal Kas\" appears to indicate \"did not\" or \"not\".\n8.  **Question Marker:**  I suspect \"rasmo\" or similar particles mark questions.\n9.  **Demonstrative Pronouns:** \"It\" is the general demonstrative pronoun (\"this\" or \"that\").\n10. **Verb Conjugation:** Not fully discernible from this data, but likely present. The same verb stem (\"fus\" from \"open\") is used in multiple contexts.\n11. **Adjectives:** Usually follow the noun they modify. (e.g. \"xeakelmi iafel\" - \"high hill\").\n12. **Agent Markers:** Might be using suffixes to signify who performed the action.\n13. **Emphasis and Particles:** Particles like \"kus\" appear to emphasize possession or being. \"vir\" seems to indicate movement.\n\n**Notes & Caveats:**\n\n*   **Limited Data:** This is a *very* limited dataset.  My deductions are based on patterns I've observed, but they could easily be incorrect.\n*   **Ambiguity:** Many words could have multiple meanings, depending on context. I've assumed the most likely meaning based on the sentence.\n*   **Assumptions:** I've made assumptions about grammatical structures (e.g., SOV order). These might be inaccurate.\n*   **Particles:** The function of many particles is unclear. I've tried to guess based on their position and surrounding words.\n*   **Word Forms:** I haven't attempted to analyze the internal structure of words (morphology).\n*   **No Context:** The sentences are isolated. Real-world context would provide valuable clues.\n*   **\"False Friends\":**  I've tried to avoid making assumptions based on English word similarity.\n\nThis was a fascinating exercise!  I'd love to hear if my translations and rules are even remotely close to correct. More data would be invaluable.\n",
+  "response": {
+    "id": "gen-1795813292-AJa4XvT9LeB579Yk3igi",
+    "object": "chat.completion",
+    "created": 1795813292,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fun challenge! Here's my attempt at translating the sentences, along with my deduced language rules. **Please read the notes at the very bottom regarding potential errors and assumptions.**\n\n**Translations:**\n\n1.  The girl gave her father a cup of tea. -  Ialonti alolzh tataqo bhumos.\n2.  She wrote him a letter. - It lalnaqo rurdi ril.\n3.  The box was opened by the old woman. - Sesmi liromizh liyimoqo ver fus.\n4.  Did the child see the tiger? - Taklugo laro rasmo rikmo zhut?\n5.  Is the river long? - Tismo iafel rasmo tiko?\n6.  The wizard made the falcon fly. - Melismi rukmi kum yos.\n7.  The man raised his hand. - Yos atakqo tesim.\n8.  She burned the letter. - It lalnaqo puros ril.\n9.  The woman who lives near the church has a small farm. - Liyimoqo foyemo nis tismoqo iazombos kus.\n10. The people in the valley have many fish. - Liyimoph iazombos retmelqo kus kus.\n11. This is my house. - It demph kus.\n12. That is not a good place. - Vus yosmo iafel yal kus.\n13. Some people could not see the mountain. - Tikpo iazombos xeakelmi roske kas.\n14. One could see the sixth hill from the inn. - Ris xeakelmi birmico yuwik tismo vir.\n15. He went along the river on the second day. - It tismo kut birmico iatakareme rar.\n16. On the third day, they came to the inn. - Rukmi birmizh iatakareme vir.\n17. The fourth girl was tall. - Yos tife yuwih ti.\n18. It is the wizard\u2019s mirror. - It melismico redam.\n19. The wings of the falcon were grey. - Axeapinin oagiyar rukmi fas tik.\n20. He gave them tea in the morning. - It iazombos ialon kus kus vir.\n21. My friend lives on an island. - Roski kopakzh kus.\n22. The tiger and the unicorn were in the forest. - Taklugo sor tilladokgo liyimoph vir.\n23. I hope he is well. - Femleta it puvil bawa tik.\n24. The child has a small box with a key. - Rikmo sesmiqo lulqo kus.\n25. Her voice was shy, but she spoke to the people. - Akam oanalno tik, kal it iazombos har.\n26. When summer came, the old falconer grew weak. - Hityazh rukmiqo lelri iageslan tutzor.\n27. After the fire, the people left the farm and went home. - Monlatmo vir iazombos tismoqo tata kus kus.\n28. The girl who had the key opened the house. - Fak lul zhus Olga demmiqo fus.\n29. Each year, the falcon flew over the hills. - Xearigumizh rukmi xeakelmi vir.\n30. The girl was held by her father. - Alolzh Tataqo Olga torwi.\n\n**Language Rules (Deductions):**\n\n1.  **Basic Word Order:** Seems to be Subject-Object-Verb (SOV), but flexible. Some elements appear before the verb, others after. Adjectives generally follow nouns.\n2.  **Possession:**  Indicated by placing the possessor before the possessed, connected by *qo*. (e.g., `Olgaqo lalnaqo` = Olga's letter).\n3.  **\"Of\" Construction:** Seemingly handled by a prepositional relationship using *qo*  (e.g., `Rukmi qo sesmizh` \u2013 \"of the falcon's box\").\n4.  **Tense/Aspect:** Likely indicated by suffixes or particles that are not clear in this limited sample.  \"Tik\" appears to mark something as a state of being.\n5.  **\"To\" or Direction:** Indicated by particle/suffix: \u201c-rh\u201d can be for direction to somewhere.\n6.  **\"And\":** The word \"sor\" is used consistently as \"and.\"\n7.  **Negation:** \"Yal Kas\" appears to indicate \"did not\" or \"not\".\n8.  **Question Marker:**  I suspect \"rasmo\" or similar particles mark questions.\n9.  **Demonstrative Pronouns:** \"It\" is the general demonstrative pronoun (\"this\" or \"that\").\n10. **Verb Conjugation:** Not fully discernible from this data, but likely present. The same verb stem (\"fus\" from \"open\") is used in multiple contexts.\n11. **Adjectives:** Usually follow the noun they modify. (e.g. \"xeakelmi iafel\" - \"high hill\").\n12. **Agent Markers:** Might be using suffixes to signify who performed the action.\n13. **Emphasis and Particles:** Particles like \"kus\" appear to emphasize possession or being. \"vir\" seems to indicate movement.\n\n**Notes & Caveats:**\n\n*   **Limited Data:** This is a *very* limited dataset.  My deductions are based on patterns I've observed, but they could easily be incorrect.\n*   **Ambiguity:** Many words could have multiple meanings, depending on context. I've assumed the most likely meaning based on the sentence.\n*   **Assumptions:** I've made assumptions about grammatical structures (e.g., SOV order). These might be inaccurate.\n*   **Particles:** The function of many particles is unclear. I've tried to guess based on their position and surrounding words.\n*   **Word Forms:** I haven't attempted to analyze the internal structure of words (morphology).\n*   **No Context:** The sentences are isolated. Real-world context would provide valuable clues.\n*   **\"False Friends\":**  I've tried to avoid making assumptions based on English word similarity.\n\nThis was a fascinating exercise!  I'd love to hear if my translations and rules are even remotely close to correct. More data would be invaluable.\n",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2223,
+      "completion_tokens": 1424,
+      "total_tokens": 3647,
+      "cost": 0.00032475,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00032475,
+        "upstream_inference_prompt_cost": 0.00011115,
+        "upstream_inference_completions_cost": 0.0002136
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

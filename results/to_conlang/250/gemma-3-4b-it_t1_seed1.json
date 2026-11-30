@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 1,
+  "seed": 1,
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1207,
+    "completion_tokens": 1415,
+    "total_tokens": 2622,
+    "cost": 0.00020185,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00020185,
+      "upstream_inference_prompt_cost": 6.035e-05,
+      "upstream_inference_completions_cost": 0.0001415
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00020185,
+  "seconds": 27.6,
+  "date": "2026-11-27 13:59:21",
+  "reply": "Okay, let's break down this invented language and then tackle the translation tasks.\n\n**Language Rules (Based on the Parallel Text)**\n\nHere\u2019s what I\u2019ve observed and established for the invented language, \u201cXylos\u201d (let\u2019s call it that for now):\n\n1. **Word Order:** Subject-Object-Verb (SOV) is the dominant word order.  This is a key distinguishing feature.\n2. **Case Markers:** Nouns frequently have suffixes to indicate their role in the sentence (case). I\u2019ve observed the following:\n   * `-i`:  Likely indicates a subject.\n   * `-o`: Likely indicates an object.\n   * `-ko`: Likely indicates possession.\n3. **Verb Conjugation:**  Verbs appear to be largely invariable, likely relying on context and suffixes for tense or aspect. I haven't found consistent conjugation patterns based on the text.  \u201cIt\u201d seems to be the base form of the verb.\n4. **Adjectives:**  Adjectives usually follow the noun they modify.\n5. **Pluralization:**  Plurality seems to be indicated by repetition of the noun, or perhaps a suffix I haven't yet observed.\n6. **Particles:** \u201cTik\u201d seems to act as a general marker for \u201cis\u201d or \u201cwas\u201d, indicating a state of being.  \"Ril\" indicates a statement or assertion.\n7. **Prefixes:**  \u201cBemen\u201d (in the first sentence) seems to indicate a period of time (in this case, the first year).  \u201cIt\u201d is a very common prefix, potentially indicating \"this\", \"that\", \"the\", or \"it\" in a general sense.\n8. **Possession:**  Indicated using the suffix `-ko`. (e.g., `adosikko` \u2013 \u201chis brother\u2019s\u201d)\n9. **Descriptive Adverbs:**  Words like \u201ctall\u201d (\u201cver\u201d) seem to be modifiers that describe the nouns they are associated with.\n\n\n**Translations of the New Sentences**\n\nHere are the translations of the sentences provided, based on the rules we've established:\n\n1. **The house was found by the farmer.**\n   * *Itfak axitax oas vus iadok. (The house, object, was found, past tense, by the farmer, subject)*\n\n2. **Can the old man see the mountain?**\n   * *Soos ittik kap kalsolo ver ver kis zatafa? (Can it, question, the old man, subject, see, verb, the mountain, object?)*\n\n3. **She wrote her mother a letter.**\n   * *Anna adosikko bulko itlalna ren. (Anna, possession, subject, wrote, verb, her mother, object, a letter, object)*\n\n4. **The father made her go to the town.**\n   * *Alol it iakrimoqo Annazh oadilos. (The father, subject, made, verb, her, object, go, verb, to the town, object)*\n\n5. **The man opened the church.**\n   * *Yosmo it loktik Tik. (The man, subject, opened, verb, the church, object)*\n\n6. **The farmer lives in a small village near the river.**\n   * *Alol iakrimoqo axitax iaksimi tik oadilos rigumizh iaseki tik. (The farmer, possession, house, object, lives, verb, in, preposition, a small village, object, near, preposition, the river, object)*\n\n7. **The king\u2019s house is on the hill.**\n   * *Semmi axitax ik sak tik iatki. (The king\u2019s house, object, is, verb, on, preposition, the hill, object)*\n\n8. **The woman who lives near the church is a good friend.**\n    * *It axitax iaksimi tik  fimtik oadilos rigumizh iaseki Tik dos. (The woman, object, who lives, adjective, near, preposition, the church, object, is, verb, a good friend, object)*\n\n9. **The hills are cold in the winter, and the roads are long.**\n    * *Iatki sak Tik it keakelnico, sor falitix dafiko. (The hills, object, are, verb, cold, adjective, in, preposition, the winter, object, and, conjunction, the roads, object, are, verb, long, adjective)*\n\n10. **Her brother has a key, but she has the letter.**\n    * *Adosikko it yipok ko, sor Anna it lalna ren ko. (Her brother\u2019s, possessive, key, object, but, conjunction, Anna, subject, has, verb, the letter, object, possessive)*\n\n11. **On the first day, they came to the second town.**\n    * *Bemenmil iatake falmil, wiknamop imim sak dim. (On, preposition, the first day, object, they, subject, came, verb, to, preposition, the second town, object)*\n\n12. **He said that it was very cold.**\n    * *It rik Tik, ril it keakelnico nas. (He, subject, said, verb, that, conjunction, it, pronoun, was, verb, very cold, adjective)*\n\n13. **This is a good word, but that is not the name.**\n    * *It fak Tik dos, ril it bemenmi nas. (This, pronoun, is, verb, a good word, object, but, conjunction, that, pronoun, is, verb, not, adverb, the name, object)*\n\n14. **One can see the world from the mountain.**\n    * *Ittik fal tik sik oadilos ver ver iatki. (One, pronoun, can see, verb, the world, object, from, preposition, the mountain, object)*\n\n15. **The fourth morning was cold, and they left the town.**\n    * *It birmizh Tik Sak, ril it faximopo oadilos wiknamoph. (The fourth morning, object, was, verb, cold, adjective, and, conjunction, they, subject, left, verb, the town, object)*\n\n\n\n---\n\nWould you like me to:\n\n*   Refine the language rules further based on more examples?\n*   Translate more sentences?\n*   Explore the potential evolution of this language?",
+  "response": {
+    "id": "gen-1795813133-ZKkfixWeNjpbM8zEK6LO",
+    "object": "chat.completion",
+    "created": 1795813133,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let's break down this invented language and then tackle the translation tasks.\n\n**Language Rules (Based on the Parallel Text)**\n\nHere\u2019s what I\u2019ve observed and established for the invented language, \u201cXylos\u201d (let\u2019s call it that for now):\n\n1. **Word Order:** Subject-Object-Verb (SOV) is the dominant word order.  This is a key distinguishing feature.\n2. **Case Markers:** Nouns frequently have suffixes to indicate their role in the sentence (case). I\u2019ve observed the following:\n   * `-i`:  Likely indicates a subject.\n   * `-o`: Likely indicates an object.\n   * `-ko`: Likely indicates possession.\n3. **Verb Conjugation:**  Verbs appear to be largely invariable, likely relying on context and suffixes for tense or aspect. I haven't found consistent conjugation patterns based on the text.  \u201cIt\u201d seems to be the base form of the verb.\n4. **Adjectives:**  Adjectives usually follow the noun they modify.\n5. **Pluralization:**  Plurality seems to be indicated by repetition of the noun, or perhaps a suffix I haven't yet observed.\n6. **Particles:** \u201cTik\u201d seems to act as a general marker for \u201cis\u201d or \u201cwas\u201d, indicating a state of being.  \"Ril\" indicates a statement or assertion.\n7. **Prefixes:**  \u201cBemen\u201d (in the first sentence) seems to indicate a period of time (in this case, the first year).  \u201cIt\u201d is a very common prefix, potentially indicating \"this\", \"that\", \"the\", or \"it\" in a general sense.\n8. **Possession:**  Indicated using the suffix `-ko`. (e.g., `adosikko` \u2013 \u201chis brother\u2019s\u201d)\n9. **Descriptive Adverbs:**  Words like \u201ctall\u201d (\u201cver\u201d) seem to be modifiers that describe the nouns they are associated with.\n\n\n**Translations of the New Sentences**\n\nHere are the translations of the sentences provided, based on the rules we've established:\n\n1. **The house was found by the farmer.**\n   * *Itfak axitax oas vus iadok. (The house, object, was found, past tense, by the farmer, subject)*\n\n2. **Can the old man see the mountain?**\n   * *Soos ittik kap kalsolo ver ver kis zatafa? (Can it, question, the old man, subject, see, verb, the mountain, object?)*\n\n3. **She wrote her mother a letter.**\n   * *Anna adosikko bulko itlalna ren. (Anna, possession, subject, wrote, verb, her mother, object, a letter, object)*\n\n4. **The father made her go to the town.**\n   * *Alol it iakrimoqo Annazh oadilos. (The father, subject, made, verb, her, object, go, verb, to the town, object)*\n\n5. **The man opened the church.**\n   * *Yosmo it loktik Tik. (The man, subject, opened, verb, the church, object)*\n\n6. **The farmer lives in a small village near the river.**\n   * *Alol iakrimoqo axitax iaksimi tik oadilos rigumizh iaseki tik. (The farmer, possession, house, object, lives, verb, in, preposition, a small village, object, near, preposition, the river, object)*\n\n7. **The king\u2019s house is on the hill.**\n   * *Semmi axitax ik sak tik iatki. (The king\u2019s house, object, is, verb, on, preposition, the hill, object)*\n\n8. **The woman who lives near the church is a good friend.**\n    * *It axitax iaksimi tik  fimtik oadilos rigumizh iaseki Tik dos. (The woman, object, who lives, adjective, near, preposition, the church, object, is, verb, a good friend, object)*\n\n9. **The hills are cold in the winter, and the roads are long.**\n    * *Iatki sak Tik it keakelnico, sor falitix dafiko. (The hills, object, are, verb, cold, adjective, in, preposition, the winter, object, and, conjunction, the roads, object, are, verb, long, adjective)*\n\n10. **Her brother has a key, but she has the letter.**\n    * *Adosikko it yipok ko, sor Anna it lalna ren ko. (Her brother\u2019s, possessive, key, object, but, conjunction, Anna, subject, has, verb, the letter, object, possessive)*\n\n11. **On the first day, they came to the second town.**\n    * *Bemenmil iatake falmil, wiknamop imim sak dim. (On, preposition, the first day, object, they, subject, came, verb, to, preposition, the second town, object)*\n\n12. **He said that it was very cold.**\n    * *It rik Tik, ril it keakelnico nas. (He, subject, said, verb, that, conjunction, it, pronoun, was, verb, very cold, adjective)*\n\n13. **This is a good word, but that is not the name.**\n    * *It fak Tik dos, ril it bemenmi nas. (This, pronoun, is, verb, a good word, object, but, conjunction, that, pronoun, is, verb, not, adverb, the name, object)*\n\n14. **One can see the world from the mountain.**\n    * *Ittik fal tik sik oadilos ver ver iatki. (One, pronoun, can see, verb, the world, object, from, preposition, the mountain, object)*\n\n15. **The fourth morning was cold, and they left the town.**\n    * *It birmizh Tik Sak, ril it faximopo oadilos wiknamoph. (The fourth morning, object, was, verb, cold, adjective, and, conjunction, they, subject, left, verb, the town, object)*\n\n\n\n---\n\nWould you like me to:\n\n*   Refine the language rules further based on more examples?\n*   Translate more sentences?\n*   Explore the potential evolution of this language?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1207,
+      "completion_tokens": 1415,
+      "total_tokens": 2622,
+      "cost": 0.00020185,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020185,
+        "upstream_inference_prompt_cost": 6.035e-05,
+        "upstream_inference_completions_cost": 0.0001415
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

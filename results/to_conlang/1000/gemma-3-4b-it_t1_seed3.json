@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 1,
+  "seed": 3,
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4311,
+    "completion_tokens": 2187,
+    "total_tokens": 6498,
+    "cost": 0.000651375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000651375,
+      "upstream_inference_prompt_cost": 0.000323325,
+      "upstream_inference_completions_cost": 0.00032805
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.000651375,
+  "seconds": 57.7,
+  "date": "2026-11-27 14:04:22",
+  "reply": "Okay, here\u2019s a breakdown of the invented language, followed by the translations of the given sentences.\n\n**Language Rules (as inferred from the provided text)**\n\n*   **Word Order:** Subject-Object-Verb (SOV) is the dominant word order. Adjectives generally precede the noun they modify.\n*   **Case Marking (Implied):** While there aren\u2019t explicit case endings, word order and context seem to imply grammatical roles (subject, object).  Articles (like \"the\") are used but not consistently.\n*   **Verb Conjugation:**  There\u2019s no overt verb conjugation for tense. Tense is primarily indicated by temporal adverbs (e.g., \"morning,\" \"day,\" \"summer\"). The \"-mo\" suffix in \"wakmozh oatakamigis\" (gave) suggests a past tense.\n*   **Pronouns:** \u201cLouise\u201d and \"it\" are used as pronouns\n*   **Noun Formation:**  Suffixes are used to create nouns.  \u201c-mo\u201d seems to denote a person or thing.\n*   **Adjectives:** Adjectives generally precede the nouns they modify.\n*   **Possession:** Indicated with the preposition \u201ctik\u201d\n*   **Questions:** Questions are formed by adding \u201c? \u201c at the end of the sentence.\n*   **Particles:**  \"It\" (often used as a placeholder, similar to \"the\" or \u201cthis\u201d) is frequently used to introduce nouns or refer back to something.\n*   **Emotion/Emphasis:** \"kal\" (meaning \"but\") is often used to indicate a contrast or limitation.\n*   **\u201cvek\u201d** used to denote \u201cold\u201d\n\n\n**Translations of the Given Sentences**\n\nHere's the translation of each sentence, based on the inferred rules of the language:\n\n1.  The river is cold in the morning. - \u201cTismo vekmok tisen hak.\u201d (River cold morning is.)\n2.  The song was taught to the children by Maria. \u2013 \u201c Tasmi Maria zh bek fito.\u201d (Song Maria taught children to.)\n3.  Is the river deep? \u2013 \u201c Tismo fito hak? \u201d (River deep is?)\n4.  The woodsman made his mother a chair. \u2013 \u201c Tik nok tismo alol hiyur.\u201d (Mother his woodsman chair made.)\n5.  Louise played the dwarf a song. \u2013 \u201c Louise tasmi bekmo fito pal.\u201d (Louise song dwarf played.)\n6.  The king made the people learn the language. \u2013 \u201c Semmi falukmoe ixlok.\u201d (King people learn language made.)\n7.  The farmer burned the chair. - \u201c Xearommo hiyur vekpal.\u201d (Farmer chair burnt.)\n8.  The girl who lives in the village is shy. \u2013 \u201c Xeait ultsomhu \u201d (Village girl lives, shy is.)\n9.  The man that I know is the king's friend. \u2013 \u201c Xearommo mul silaziku\u201d (Man I know king\u2019s friend is.)\n10. Louise is a good girl. \u2013 \" Louise dolniko fito \" (Louise good girl is.)\n11. The dwarf lives in the mountain. \u2013 \u201c Bekmo telmiko tonk \u201d (Dwarf mountain in lives.)\n12. She is the third child. \u2013 \" Louise driko tel \u201d (Louise third child is.)\n13. The first summer was long. \u2013 \u201c Sesen kemiko ixluk\u201d (First summer long was.)\n14. The second day was cool. \u2013 \" Tisen gorok gol \u201d (Second day cool was.)\n15. The fourth morning was cold. \u2013 \" It sesen vekmok iamis \" (Fourth morning cold was.)\n16. This is a golden butterfly. \u2013 \u201c It veln fasol \u201d (This butterfly golden is.)\n17. That is the song of the king. \u2013 \u201c It semmi rosbi tik. \u201d (That song king\u2019s is.)\n18. One can trust the old widow. \u2013 \u201c Ris it kirqo bekmo \u201d (One it trust old widow.)\n19. One does not forget a good friend. \u2013 \u201c Ris it kirqo valtil \u201d (One it trust good friend.)\n20. He gave her a cup of rice. \u2013 \u201c Bekmo alol vemafal \u201d (He her cup rice gave.)\n21. The farmers go to the inn. \u2013 \u201c Xearommo vus pal \u201d (Farmers inn to go.)\n22. It is a small village near the river. \u2013 \u201c Tik lukmozh it nes tik lukmo \u201d (It village small river near is.)\n23. The tiger lay behind the rock. \u2013 \u201c Taklu muttik daklo.\u201d (Tiger rock behind lay.)\n24. The fish were taken from the river by the farmers. \u2013 \u201c Kazo xearommo tismoq soku.\u201d (Fish farmers river from took.)\n25. The wind was high over the hills. \u2013 \u201c Mubirsomi puros nis \u201d (Wind hills over high was.)\n26. Her mother's voice was low. \u2013 \u201c Alol vekmok akam vek \u201d (Mother her voice low was.)\n27. The widow's hands are old. \u2013 \u201c it vekmok axeatak tik \u201d (Widow\u2019s hands old are.)\n28. The dwarf\u2019s chair was made of iron. \u2013 \u201c Bekmoko hiyur hiyire \u201d (Dwarf\u2019s chair iron of made was.)\n29. The eyes of the tiger were golden. \u2013 \u201c Taklumok oalupo doltik \u201d (Tiger\u2019s eyes golden were.)\n30. She is the shy girl. \u2013 \" Louise oanalno fito tik\u201d (Louise shy girl is.)\n31. The man that I know is the king\u2019s friend. - \u201c Xearommo mul silaziku.\u201d (Farmer man king\u2019s friend is.)\n32. Louise came home from the forest. \u2013 \u201c Louise birmizh iatakale froo.\u201d (Louise forest from home came.)\n33. The hills are large. \u2013 \u201c puros besel \u201d (Hills large are.)\n34. The widow gave the child honey. \u2013 \u201c it avotenmirqo imile bel \u201d (Widow child honey gave.)\n35. Does the tiger want the fish? \u2013 \u201c Taklu kazo sal? \u201d (Tiger fish want?)\n36. Can the woodsman reach the top? \u2013 \" Xearommo laltenmiph rak? \u201d (Woodsman top reach?)\n37. The rice was burned by the child. \u2013 \u201c Alol vekpal fakz \u201d (Child rice burned.)\n38. The woman who taught the song is old. \u2013 \u201c Semmi koeza vekmok hik. \u201d (Woman who song taught old is.)\n39. The song that the girl learned is good. \u2013 \" Tasmi koeza dolniko tik.\u201d (Song that girl learned good is.)\n40. The man followed the river until the morning. \u2013 \u201c Xearommo tismo kut tillak. \u201d (Man river followed until morning.)\n41. The farmers trust her. \u2013 \u201c Xearommo it lotse.\u201d (Farmers her trust.)\n42. Each farmer has a field. \u2013 \u201c Xearommo lukmozh bemenmi \u201d (Farmer each has field.)\n43. The mine is deep, and the air in it is cold. \u2013 \u201c Gemlazh fito iamis. \u201d (Mine deep air is.)\n44. The tiger's mouth was large. \u2013 \" Taklumok mut lito \" (Tiger mouth was large.)\n45. The dwarf did not speak again. \u2013 \u201c Bekmo rit va.\u201d (Dwarf again speak did.)\n46. They took the rice home. \u2013 \u201c Xearommo vemafal tiltek \u201d (Farmers rice home took.)\n47. She will leave the village before the first light. \u2013 \" It nuri irfonm ko.\" (She village leave before light will.)\n48. The child raised her hand. \u2013 \u201c Rafik bel \u201d (Child hand raised.)\n49. Many people live in the valley. - \u201cFalukmoe tuxzolu.\u201d (People valley live.)\n50. The old man died in the summer. \u2013 \u201c Semmi vekmok kosi tulda.\u201d (Old man summer died.)\n51. The voice of the river was high. \u2013 \u201c Tismoco oafes kammo cik.\u201d (River voice high was.)\n52. The people forgot the old music, but the dwarf did not. \u2013 \u201cLukmoco semmi kislumi puvil, kal Bekmo tul.\u201d (People music old forgot, but dwarf did.)\n53. The marble chair was in the middle of the forest. - \"Gemla hiyur fissamo zasosolmizh\u201d (Marble chair forest middle was.)\n54. Louise's father is a woodsman. \u2013 \u201c Louise alol tik.\u201d (Louise father is woodsman.)\n55. He is a man of the people. \u2013 \u201c Bekmo falukmoe tik.\u201d (Dwarf people man is.)\n56. The cup was full of tea. \u2013 \" Suta fas teikpolo tik.\" (Cup tea full was.)\n57. The witch turned the man into a tiger. \u2013 \u201c Semmi bekmo taklu vasil.\u201d (Witch man tiger turned.)\n58. The king\u2019s song was played by the people. \u2013 \u201cSemmi rosbi koeza xearommo tul.\u201d (King\u2019s song people played.)\n59. Is this the road to the village? \u2013 \u201c Fitos kur tik? \u201d (Road this village to is?)\n60. The wind made the rock fall. \u2013 \u201c Mubirsomi mutmik lesli\u201d (Wind rock made fall.)\n\n---\n\nI tried to build a consistent system from the limited data. Feel free to refine or modify these rules based on your own interpretation and needs!  Let me know if you'd like me to elaborate on any aspect of the language.",
+  "response": {
+    "id": "gen-1795813404-D72nBVfLIHmzIH0jjGM3",
+    "object": "chat.completion",
+    "created": 1795813404,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "priority",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, here\u2019s a breakdown of the invented language, followed by the translations of the given sentences.\n\n**Language Rules (as inferred from the provided text)**\n\n*   **Word Order:** Subject-Object-Verb (SOV) is the dominant word order. Adjectives generally precede the noun they modify.\n*   **Case Marking (Implied):** While there aren\u2019t explicit case endings, word order and context seem to imply grammatical roles (subject, object).  Articles (like \"the\") are used but not consistently.\n*   **Verb Conjugation:**  There\u2019s no overt verb conjugation for tense. Tense is primarily indicated by temporal adverbs (e.g., \"morning,\" \"day,\" \"summer\"). The \"-mo\" suffix in \"wakmozh oatakamigis\" (gave) suggests a past tense.\n*   **Pronouns:** \u201cLouise\u201d and \"it\" are used as pronouns\n*   **Noun Formation:**  Suffixes are used to create nouns.  \u201c-mo\u201d seems to denote a person or thing.\n*   **Adjectives:** Adjectives generally precede the nouns they modify.\n*   **Possession:** Indicated with the preposition \u201ctik\u201d\n*   **Questions:** Questions are formed by adding \u201c? \u201c at the end of the sentence.\n*   **Particles:**  \"It\" (often used as a placeholder, similar to \"the\" or \u201cthis\u201d) is frequently used to introduce nouns or refer back to something.\n*   **Emotion/Emphasis:** \"kal\" (meaning \"but\") is often used to indicate a contrast or limitation.\n*   **\u201cvek\u201d** used to denote \u201cold\u201d\n\n\n**Translations of the Given Sentences**\n\nHere's the translation of each sentence, based on the inferred rules of the language:\n\n1.  The river is cold in the morning. - \u201cTismo vekmok tisen hak.\u201d (River cold morning is.)\n2.  The song was taught to the children by Maria. \u2013 \u201c Tasmi Maria zh bek fito.\u201d (Song Maria taught children to.)\n3.  Is the river deep? \u2013 \u201c Tismo fito hak? \u201d (River deep is?)\n4.  The woodsman made his mother a chair. \u2013 \u201c Tik nok tismo alol hiyur.\u201d (Mother his woodsman chair made.)\n5.  Louise played the dwarf a song. \u2013 \u201c Louise tasmi bekmo fito pal.\u201d (Louise song dwarf played.)\n6.  The king made the people learn the language. \u2013 \u201c Semmi falukmoe ixlok.\u201d (King people learn language made.)\n7.  The farmer burned the chair. - \u201c Xearommo hiyur vekpal.\u201d (Farmer chair burnt.)\n8.  The girl who lives in the village is shy. \u2013 \u201c Xeait ultsomhu \u201d (Village girl lives, shy is.)\n9.  The man that I know is the king's friend. \u2013 \u201c Xearommo mul silaziku\u201d (Man I know king\u2019s friend is.)\n10. Louise is a good girl. \u2013 \" Louise dolniko fito \" (Louise good girl is.)\n11. The dwarf lives in the mountain. \u2013 \u201c Bekmo telmiko tonk \u201d (Dwarf mountain in lives.)\n12. She is the third child. \u2013 \" Louise driko tel \u201d (Louise third child is.)\n13. The first summer was long. \u2013 \u201c Sesen kemiko ixluk\u201d (First summer long was.)\n14. The second day was cool. \u2013 \" Tisen gorok gol \u201d (Second day cool was.)\n15. The fourth morning was cold. \u2013 \" It sesen vekmok iamis \" (Fourth morning cold was.)\n16. This is a golden butterfly. \u2013 \u201c It veln fasol \u201d (This butterfly golden is.)\n17. That is the song of the king. \u2013 \u201c It semmi rosbi tik. \u201d (That song king\u2019s is.)\n18. One can trust the old widow. \u2013 \u201c Ris it kirqo bekmo \u201d (One it trust old widow.)\n19. One does not forget a good friend. \u2013 \u201c Ris it kirqo valtil \u201d (One it trust good friend.)\n20. He gave her a cup of rice. \u2013 \u201c Bekmo alol vemafal \u201d (He her cup rice gave.)\n21. The farmers go to the inn. \u2013 \u201c Xearommo vus pal \u201d (Farmers inn to go.)\n22. It is a small village near the river. \u2013 \u201c Tik lukmozh it nes tik lukmo \u201d (It village small river near is.)\n23. The tiger lay behind the rock. \u2013 \u201c Taklu muttik daklo.\u201d (Tiger rock behind lay.)\n24. The fish were taken from the river by the farmers. \u2013 \u201c Kazo xearommo tismoq soku.\u201d (Fish farmers river from took.)\n25. The wind was high over the hills. \u2013 \u201c Mubirsomi puros nis \u201d (Wind hills over high was.)\n26. Her mother's voice was low. \u2013 \u201c Alol vekmok akam vek \u201d (Mother her voice low was.)\n27. The widow's hands are old. \u2013 \u201c it vekmok axeatak tik \u201d (Widow\u2019s hands old are.)\n28. The dwarf\u2019s chair was made of iron. \u2013 \u201c Bekmoko hiyur hiyire \u201d (Dwarf\u2019s chair iron of made was.)\n29. The eyes of the tiger were golden. \u2013 \u201c Taklumok oalupo doltik \u201d (Tiger\u2019s eyes golden were.)\n30. She is the shy girl. \u2013 \" Louise oanalno fito tik\u201d (Louise shy girl is.)\n31. The man that I know is the king\u2019s friend. - \u201c Xearommo mul silaziku.\u201d (Farmer man king\u2019s friend is.)\n32. Louise came home from the forest. \u2013 \u201c Louise birmizh iatakale froo.\u201d (Louise forest from home came.)\n33. The hills are large. \u2013 \u201c puros besel \u201d (Hills large are.)\n34. The widow gave the child honey. \u2013 \u201c it avotenmirqo imile bel \u201d (Widow child honey gave.)\n35. Does the tiger want the fish? \u2013 \u201c Taklu kazo sal? \u201d (Tiger fish want?)\n36. Can the woodsman reach the top? \u2013 \" Xearommo laltenmiph rak? \u201d (Woodsman top reach?)\n37. The rice was burned by the child. \u2013 \u201c Alol vekpal fakz \u201d (Child rice burned.)\n38. The woman who taught the song is old. \u2013 \u201c Semmi koeza vekmok hik. \u201d (Woman who song taught old is.)\n39. The song that the girl learned is good. \u2013 \" Tasmi koeza dolniko tik.\u201d (Song that girl learned good is.)\n40. The man followed the river until the morning. \u2013 \u201c Xearommo tismo kut tillak. \u201d (Man river followed until morning.)\n41. The farmers trust her. \u2013 \u201c Xearommo it lotse.\u201d (Farmers her trust.)\n42. Each farmer has a field. \u2013 \u201c Xearommo lukmozh bemenmi \u201d (Farmer each has field.)\n43. The mine is deep, and the air in it is cold. \u2013 \u201c Gemlazh fito iamis. \u201d (Mine deep air is.)\n44. The tiger's mouth was large. \u2013 \" Taklumok mut lito \" (Tiger mouth was large.)\n45. The dwarf did not speak again. \u2013 \u201c Bekmo rit va.\u201d (Dwarf again speak did.)\n46. They took the rice home. \u2013 \u201c Xearommo vemafal tiltek \u201d (Farmers rice home took.)\n47. She will leave the village before the first light. \u2013 \" It nuri irfonm ko.\" (She village leave before light will.)\n48. The child raised her hand. \u2013 \u201c Rafik bel \u201d (Child hand raised.)\n49. Many people live in the valley. - \u201cFalukmoe tuxzolu.\u201d (People valley live.)\n50. The old man died in the summer. \u2013 \u201c Semmi vekmok kosi tulda.\u201d (Old man summer died.)\n51. The voice of the river was high. \u2013 \u201c Tismoco oafes kammo cik.\u201d (River voice high was.)\n52. The people forgot the old music, but the dwarf did not. \u2013 \u201cLukmoco semmi kislumi puvil, kal Bekmo tul.\u201d (People music old forgot, but dwarf did.)\n53. The marble chair was in the middle of the forest. - \"Gemla hiyur fissamo zasosolmizh\u201d (Marble chair forest middle was.)\n54. Louise's father is a woodsman. \u2013 \u201c Louise alol tik.\u201d (Louise father is woodsman.)\n55. He is a man of the people. \u2013 \u201c Bekmo falukmoe tik.\u201d (Dwarf people man is.)\n56. The cup was full of tea. \u2013 \" Suta fas teikpolo tik.\" (Cup tea full was.)\n57. The witch turned the man into a tiger. \u2013 \u201c Semmi bekmo taklu vasil.\u201d (Witch man tiger turned.)\n58. The king\u2019s song was played by the people. \u2013 \u201cSemmi rosbi koeza xearommo tul.\u201d (King\u2019s song people played.)\n59. Is this the road to the village? \u2013 \u201c Fitos kur tik? \u201d (Road this village to is?)\n60. The wind made the rock fall. \u2013 \u201c Mubirsomi mutmik lesli\u201d (Wind rock made fall.)\n\n---\n\nI tried to build a consistent system from the limited data. Feel free to refine or modify these rules based on your own interpretation and needs!  Let me know if you'd like me to elaborate on any aspect of the language.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4311,
+      "completion_tokens": 2187,
+      "total_tokens": 6498,
+      "cost": 0.000651375,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000651375,
+        "upstream_inference_prompt_cost": 0.000323325,
+        "upstream_inference_completions_cost": 0.00032805
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

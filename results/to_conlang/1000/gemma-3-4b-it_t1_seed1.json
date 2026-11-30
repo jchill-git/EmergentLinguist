@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 1,
+  "seed": 1,
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4311,
+    "completion_tokens": 2280,
+    "total_tokens": 6591,
+    "cost": 0.00044355,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00044355,
+      "upstream_inference_prompt_cost": 0.00021555,
+      "upstream_inference_completions_cost": 0.000228
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00044355,
+  "seconds": 62.1,
+  "date": "2026-11-27 14:04:16",
+  "reply": "Okay, let's break down the invented language based on the provided parallel text and then translate the sentences.\n\n**Rules of the Invented Language (Telmico)**\n\n1.  **Word Order:** Primarily Subject-Object-Verb (SOV).  However, it\u2019s flexible and contextually determined. Adjectives usually follow the noun they modify.\n2.  **Nouns:** Nouns don\u2019t have grammatical gender. Plurality is often indicated by adding \"-mo\" to the end of the word (e.g., *dwarfmo* - dwarves).\n3.  **Verbs:** Verbs are generally invariable, meaning they don\u2019t change form to indicate tense.  Time is indicated by adverbs or context.\n4.  **Pronouns:** \u201cLouise\u201d is always \u201cLouise\u201d, \u201cHe\u201d is \u201cit\u201d, \u201cShe\u201d is \u201cit\u201d.\n5.  **Particles:**  Particles like \u201ctik\u201d (used frequently, roughly translating to \u201cis\u201d, \u201care\u201d, \u201cwas\u201d, \u201cwere\u201d, or simply a statement of fact) are used to link clauses and provide context. \"kal\" means \"but\". \"sos\" is a question marker. \u201cfal\u201d indicates a negative (\u201cnot\u201d). \u201cvak\u201d indicates something is given or taken. \u201cmol\u201d means \u201cthen\u201d. \u201crak\u201d means \u201ccannot\u201d. \u201cir\u201d means \u201cgone\u201d or \u201cleft\u201d. \u201cmit\u201d means \u201cmade\u201d. \u201chil\u201d means \u201clooked at.\u201d \"ko\" means \"to\".\n6.  **Descriptive Words:** Adjectives (like \"old,\" \"cold,\" \"good\") generally follow the noun they describe.\n7.  **Locative Prepositions:** \"tel\" signifies \u201cof\u201d or \u201cfrom\u201d. \u201cir\u201d or \u201cvak\u201d indicates \u201cto\u201d or \u201cfor\u201d. \"tirsekemo\" means \"the life of.\" \"itqo\" is \u201chis/her\u201d\n8.  **Phrases:** Using \u201ctik\u201d after a noun or verb indicates that the word is being treated as a statement of fact.\n\n**Translations of the Sentences**\n\nHere\u2019s the translation of each sentence into Telmico, incorporating the rules outlined above. Note that some sentences can have multiple valid translations depending on nuances and emphasis, I've chosen what seems most appropriate.\n\n1.  The river is cold in the morning. \u2013 *Tismo murir kul sesen*. (River cold morning is.)\n2.  The song was taught to the children by Maria. \u2013 *Tasmi Maria zh rafal*. (Song Maria taught, was.)\n3.  Is the river deep? \u2013 *Tismo tivrit tik?* (River deep is?)\n4.  The woodsman made his mother a chair. \u2013 *Tiknowit tami dwarfmo*. (Woodsman chair made his mother.)\n5.  Louise played the dwarf a song. \u2013 *Louise tasmi dwarfmo vuf*. (Louise song dwarf played.)\n6.  The king made the people learn the language. \u2013 *Semmi lukmoco tikkesmil*. (King people learn language made.)\n7.  The farmer burned the chair. \u2013 *Xearommo tami vufir*. (Farmer chair burned.)\n8.  The girl who lives in the village is shy. \u2013 *Louise alolzh zul ihna*. (Louise village-in lives, shy is.)\n9.  The man that I know is the king\u2019s friend. \u2013 *It mesl folkos semmi nuna*. (Man I know king friend is.)\n10. Louise is a good girl. \u2013 *Louise yos po*. (Louise good is.)\n11. The dwarf lives in the mountain. \u2013 *Bekmo telmico* (Dwarf mountain-in lives)\n12. She is the third child. \u2013 *It dukmo daltik*. (She third child is)\n13. The first summer was long. \u2013 *Sesen daltik*. (Summer first long was.)\n14. The second day was cool. \u2013 *Datmi kullik*. (Day second cool was)\n15. The fourth morning was cold. \u2013 *Vem kulvir*. (Morning fourth cold was)\n16. This is a golden butterfly. \u2013 *Velni fas agapi*. (Butterfly this golden is.)\n17. That is the song of the king. \u2013 *Vus semmi rosbi*. (Song king that is.)\n18. One can trust the old widow. \u2013 *Ris it kirqo lotse*. (One it trust old widow can.)\n19. One does not forget a good friend. \u2013 *Ris it mosvak  yos folkos*. (One it not forget good friend does.)\n20. He gave her a cup of rice. \u2013 *It birmizh ko suta*. (He rice cup gave her.)\n21. The farmers go to the inn. \u2013 *Xearommo innmoph ik*. (Farmers inn to go.)\n22. It is a small village near the river. \u2013 *Lukmoco lul teltismo*. (Village small river near is.)\n23. The tiger lay behind the rock. \u2013 *Taklu mutik ila*. (Tiger rock behind lay.)\n24. The fish were taken from the river by the farmers. \u2013 *Retmelmo xearommo tikkesmil*. (Fish farmers by taken was.)\n25. The wind was high over the hills. \u2013 *Mubirsomi darit ihna*. (Wind hills over high was.)\n26. Her mother\u2019s voice was low. \u2013 *Sor avono akam lir*. (Her mother voice low was.)\n27. The widow's hands are old. \u2013 *Sor deniklum axeatak oalon*. (Widow hands old are.)\n28. The dwarf\u2019s chair was made of iron. \u2013 *Bekmo yuwizh tik tami il*. (Dwarf chair iron made was.)\n29. The eyes of the tiger were golden. \u2013 *Taklumo axeayisso oalupo*. (Tiger eyes golden were.)\n30. She is the man that I know. \u2013 *It fol moslou kes*. (She man I know is.)\n31. Louise played the dwarf a song. \u2013 *Louise tasmi dwarfmo vuf*. (Louise song dwarf played.)\n32. The people of the valley want music. - *lukmoco xearigu ziv*. (People valley want music.)\n33. The hills are large. \u2013 *Telmi mutdarit*. (Hills large are.)\n34. The widow gave the child honey. \u2013 *Sor deniklum mebeyo ko suta*. (Widow child honey gave.)\n35. Does the tiger want the fish? \u2013 *Taklumo it retmelmo vak tik?*. (Tiger fish want is?)\n36. Can the woodsman reach the top? \u2013 *Tiknowit laltenmiph lerik?*. (Woodsmen top reach can?)\n37. The rice was burned by the child. \u2013 *Birmizh rakga vufir*. (Rice child by burned was.)\n38. The woman who taught the song is old. \u2013 *Tasmi Mariazh oalon*. (Song Maria woman old is.)\n39. The song that the girl learned is good. \u2013 *Tasmi Louisezh yos*. (Song girl learned good is.)\n40. The farmer went to the river until the morning. \u2013 *Xearommo tismo sul sesen*. (Farmer river until morning went.)\n41. The farmers trust her. \u2013 *Xearommo Louiseit tikkesmil*. (Farmers her trust.)\n42. Each farmer has a field. \u2013 *Xearommo birmizh pek*. (Each farmer field has.)\n43. The mine is deep, and the air in it is cold. \u2013 *Gemlazh tivrit, sor gorosmi kul*. (Mine deep, but air it cold.)\n44. The tiger\u2019s mouth was large. \u2013 *Taklumo akam mutla*. (Tiger mouth large was.)\n45. The dwarf did not speak again. \u2013 *Bekmo it mosfal*. (Dwarf it not speak again.)\n46. They took the rice home. - *Birmizh vak itr*. (Rice took home.)\n47. She will leave the village before the first light. - *Louise ir pek fak doms*. (Louise leave village before light.)\n48. The child raised her hand. \u2013 *Datmi Louisezh bul*. (Child Louise hand raise.)\n49. Many people live in the valley. \u2013 *Lukmoco no babir*. (People many valley live.)\n50. The old man died in the summer. \u2013 *Aalon semmi wak*. (Old man summer died.)\n51. The voice of the river was high. \u2013 *Tismoco oafes mol*. (River voice high was.)\n52. The people forgot the old music, but the dwarf did not. \u2013 *Lukmoco semmi pik, kal bekmo vus*. (People old music forgot, but dwarf it.)\n53. The marble chair was in the middle of the forest. \u2013 *Yuwizh gemla birmizh lirkes*. (Chair marble forest middle was.)\n54. Louise\u2019s father is a woodsman. \u2013 *Louise Alol zh tiknowit*. (Louise father woodsman is.)\n55. He is a man of the people. \u2013 *It fol lukmoco*. (He people man is.)\n56. The cup was full of tea. \u2013 *Suta vus zana*. (Cup tea full was.)\n57. The witch turned the man into a tiger. \u2013 *Wakuko tukku tikneslil*. (Witch man tiger became.)\n58. The king\u2019s song was played by the people. \u2013 *Semmi tasmi xearigu vol*. (King song people played.)\n59. Is this the road to the village? \u2013 *Ris itir lukmoph?*. (Is this road village?)\n60. The wind made the rock fall. \u2013 *Mubirsomi mutmi yeski*. (Wind rock fall made.)\n\nI've aimed for natural-sounding Telmico while adhering to the established rules. This language is only based on the provided data, so further development and contextual analysis would be necessary to create a truly robust language system.  Let me know if you'd like me to elaborate on any aspect of the language or translate more sentences!",
+  "response": {
+    "id": "gen-1795813394-COkZNhcgq9E3gTJWS6jl",
+    "object": "chat.completion",
+    "created": 1795813394,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let's break down the invented language based on the provided parallel text and then translate the sentences.\n\n**Rules of the Invented Language (Telmico)**\n\n1.  **Word Order:** Primarily Subject-Object-Verb (SOV).  However, it\u2019s flexible and contextually determined. Adjectives usually follow the noun they modify.\n2.  **Nouns:** Nouns don\u2019t have grammatical gender. Plurality is often indicated by adding \"-mo\" to the end of the word (e.g., *dwarfmo* - dwarves).\n3.  **Verbs:** Verbs are generally invariable, meaning they don\u2019t change form to indicate tense.  Time is indicated by adverbs or context.\n4.  **Pronouns:** \u201cLouise\u201d is always \u201cLouise\u201d, \u201cHe\u201d is \u201cit\u201d, \u201cShe\u201d is \u201cit\u201d.\n5.  **Particles:**  Particles like \u201ctik\u201d (used frequently, roughly translating to \u201cis\u201d, \u201care\u201d, \u201cwas\u201d, \u201cwere\u201d, or simply a statement of fact) are used to link clauses and provide context. \"kal\" means \"but\". \"sos\" is a question marker. \u201cfal\u201d indicates a negative (\u201cnot\u201d). \u201cvak\u201d indicates something is given or taken. \u201cmol\u201d means \u201cthen\u201d. \u201crak\u201d means \u201ccannot\u201d. \u201cir\u201d means \u201cgone\u201d or \u201cleft\u201d. \u201cmit\u201d means \u201cmade\u201d. \u201chil\u201d means \u201clooked at.\u201d \"ko\" means \"to\".\n6.  **Descriptive Words:** Adjectives (like \"old,\" \"cold,\" \"good\") generally follow the noun they describe.\n7.  **Locative Prepositions:** \"tel\" signifies \u201cof\u201d or \u201cfrom\u201d. \u201cir\u201d or \u201cvak\u201d indicates \u201cto\u201d or \u201cfor\u201d. \"tirsekemo\" means \"the life of.\" \"itqo\" is \u201chis/her\u201d\n8.  **Phrases:** Using \u201ctik\u201d after a noun or verb indicates that the word is being treated as a statement of fact.\n\n**Translations of the Sentences**\n\nHere\u2019s the translation of each sentence into Telmico, incorporating the rules outlined above. Note that some sentences can have multiple valid translations depending on nuances and emphasis, I've chosen what seems most appropriate.\n\n1.  The river is cold in the morning. \u2013 *Tismo murir kul sesen*. (River cold morning is.)\n2.  The song was taught to the children by Maria. \u2013 *Tasmi Maria zh rafal*. (Song Maria taught, was.)\n3.  Is the river deep? \u2013 *Tismo tivrit tik?* (River deep is?)\n4.  The woodsman made his mother a chair. \u2013 *Tiknowit tami dwarfmo*. (Woodsman chair made his mother.)\n5.  Louise played the dwarf a song. \u2013 *Louise tasmi dwarfmo vuf*. (Louise song dwarf played.)\n6.  The king made the people learn the language. \u2013 *Semmi lukmoco tikkesmil*. (King people learn language made.)\n7.  The farmer burned the chair. \u2013 *Xearommo tami vufir*. (Farmer chair burned.)\n8.  The girl who lives in the village is shy. \u2013 *Louise alolzh zul ihna*. (Louise village-in lives, shy is.)\n9.  The man that I know is the king\u2019s friend. \u2013 *It mesl folkos semmi nuna*. (Man I know king friend is.)\n10. Louise is a good girl. \u2013 *Louise yos po*. (Louise good is.)\n11. The dwarf lives in the mountain. \u2013 *Bekmo telmico* (Dwarf mountain-in lives)\n12. She is the third child. \u2013 *It dukmo daltik*. (She third child is)\n13. The first summer was long. \u2013 *Sesen daltik*. (Summer first long was.)\n14. The second day was cool. \u2013 *Datmi kullik*. (Day second cool was)\n15. The fourth morning was cold. \u2013 *Vem kulvir*. (Morning fourth cold was)\n16. This is a golden butterfly. \u2013 *Velni fas agapi*. (Butterfly this golden is.)\n17. That is the song of the king. \u2013 *Vus semmi rosbi*. (Song king that is.)\n18. One can trust the old widow. \u2013 *Ris it kirqo lotse*. (One it trust old widow can.)\n19. One does not forget a good friend. \u2013 *Ris it mosvak  yos folkos*. (One it not forget good friend does.)\n20. He gave her a cup of rice. \u2013 *It birmizh ko suta*. (He rice cup gave her.)\n21. The farmers go to the inn. \u2013 *Xearommo innmoph ik*. (Farmers inn to go.)\n22. It is a small village near the river. \u2013 *Lukmoco lul teltismo*. (Village small river near is.)\n23. The tiger lay behind the rock. \u2013 *Taklu mutik ila*. (Tiger rock behind lay.)\n24. The fish were taken from the river by the farmers. \u2013 *Retmelmo xearommo tikkesmil*. (Fish farmers by taken was.)\n25. The wind was high over the hills. \u2013 *Mubirsomi darit ihna*. (Wind hills over high was.)\n26. Her mother\u2019s voice was low. \u2013 *Sor avono akam lir*. (Her mother voice low was.)\n27. The widow's hands are old. \u2013 *Sor deniklum axeatak oalon*. (Widow hands old are.)\n28. The dwarf\u2019s chair was made of iron. \u2013 *Bekmo yuwizh tik tami il*. (Dwarf chair iron made was.)\n29. The eyes of the tiger were golden. \u2013 *Taklumo axeayisso oalupo*. (Tiger eyes golden were.)\n30. She is the man that I know. \u2013 *It fol moslou kes*. (She man I know is.)\n31. Louise played the dwarf a song. \u2013 *Louise tasmi dwarfmo vuf*. (Louise song dwarf played.)\n32. The people of the valley want music. - *lukmoco xearigu ziv*. (People valley want music.)\n33. The hills are large. \u2013 *Telmi mutdarit*. (Hills large are.)\n34. The widow gave the child honey. \u2013 *Sor deniklum mebeyo ko suta*. (Widow child honey gave.)\n35. Does the tiger want the fish? \u2013 *Taklumo it retmelmo vak tik?*. (Tiger fish want is?)\n36. Can the woodsman reach the top? \u2013 *Tiknowit laltenmiph lerik?*. (Woodsmen top reach can?)\n37. The rice was burned by the child. \u2013 *Birmizh rakga vufir*. (Rice child by burned was.)\n38. The woman who taught the song is old. \u2013 *Tasmi Mariazh oalon*. (Song Maria woman old is.)\n39. The song that the girl learned is good. \u2013 *Tasmi Louisezh yos*. (Song girl learned good is.)\n40. The farmer went to the river until the morning. \u2013 *Xearommo tismo sul sesen*. (Farmer river until morning went.)\n41. The farmers trust her. \u2013 *Xearommo Louiseit tikkesmil*. (Farmers her trust.)\n42. Each farmer has a field. \u2013 *Xearommo birmizh pek*. (Each farmer field has.)\n43. The mine is deep, and the air in it is cold. \u2013 *Gemlazh tivrit, sor gorosmi kul*. (Mine deep, but air it cold.)\n44. The tiger\u2019s mouth was large. \u2013 *Taklumo akam mutla*. (Tiger mouth large was.)\n45. The dwarf did not speak again. \u2013 *Bekmo it mosfal*. (Dwarf it not speak again.)\n46. They took the rice home. - *Birmizh vak itr*. (Rice took home.)\n47. She will leave the village before the first light. - *Louise ir pek fak doms*. (Louise leave village before light.)\n48. The child raised her hand. \u2013 *Datmi Louisezh bul*. (Child Louise hand raise.)\n49. Many people live in the valley. \u2013 *Lukmoco no babir*. (People many valley live.)\n50. The old man died in the summer. \u2013 *Aalon semmi wak*. (Old man summer died.)\n51. The voice of the river was high. \u2013 *Tismoco oafes mol*. (River voice high was.)\n52. The people forgot the old music, but the dwarf did not. \u2013 *Lukmoco semmi pik, kal bekmo vus*. (People old music forgot, but dwarf it.)\n53. The marble chair was in the middle of the forest. \u2013 *Yuwizh gemla birmizh lirkes*. (Chair marble forest middle was.)\n54. Louise\u2019s father is a woodsman. \u2013 *Louise Alol zh tiknowit*. (Louise father woodsman is.)\n55. He is a man of the people. \u2013 *It fol lukmoco*. (He people man is.)\n56. The cup was full of tea. \u2013 *Suta vus zana*. (Cup tea full was.)\n57. The witch turned the man into a tiger. \u2013 *Wakuko tukku tikneslil*. (Witch man tiger became.)\n58. The king\u2019s song was played by the people. \u2013 *Semmi tasmi xearigu vol*. (King song people played.)\n59. Is this the road to the village? \u2013 *Ris itir lukmoph?*. (Is this road village?)\n60. The wind made the rock fall. \u2013 *Mubirsomi mutmi yeski*. (Wind rock fall made.)\n\nI've aimed for natural-sounding Telmico while adhering to the established rules. This language is only based on the provided data, so further development and contextual analysis would be necessary to create a truly robust language system.  Let me know if you'd like me to elaborate on any aspect of the language or translate more sentences!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4311,
+      "completion_tokens": 2280,
+      "total_tokens": 6591,
+      "cost": 0.00044355,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00044355,
+        "upstream_inference_prompt_cost": 0.00021555,
+        "upstream_inference_completions_cost": 0.000228
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

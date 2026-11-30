@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 2,
+  "thinking": "off",
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2171,
+    "completion_tokens": 507,
+    "total_tokens": 2678,
+    "cost": 0.001263675,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 2048,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.001263675,
+      "upstream_inference_prompt_cost": 0.000122925,
+      "upstream_inference_completions_cost": 0.00114075
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.001263675,
+  "seconds": 2.4,
+  "date": "2026-11-29 19:58:15",
+  "reply": "1. The girl was giving the woman tea.\n2. He took the key.\n3. The old woman knew the box.\n4. Did she ask the child?\n5. Did she see the river?\n6. The wizard helped the falcon.\n7. One man raised his hand.\n8. He was burned.\n9. Near the church, the old woman gave him a cup of water.\n10. The hills were high over the valley.\n11. The key opened it.\n12. That man was good.\n13. Some people could not trust the old man.\n14. One wizard saw the unicorn and could not help.\n15. He went back along the river on the third day.\n16. On the sixth day, he came with a fox.\n17. In the summer, the tall woman was near the island.\n18. It was a house of the wizard.\n19. The falconer\u2019s face was grey.\n20. On the fourth morning, she gave the girl tea.\n21. The island was small.\n22. The road and the valley were long.\n23. Now she is well, I hope.\n24. Around the key was a box.\n25. Her voice was shy, but he spoke to the wizard.\n26. When the falcon flew, the old woman became old.\n27. In the summer after the fire, the man left the house and went away.\n28. The key is in the girl\u2019s hand.\n29. The falcon flew over the hills, and the small island.\n30. His father looked at the summer.\n\nRules I worked out:\n- **Word order is generally subject\u2013object\u2013verb** or otherwise heavily postpositional compared with English; the verb often comes at the end.\n- **Possession** is marked by a suffix-like ending on the possessed noun: e.g. \u201cOlga\u2019s father,\u201d \u201cthe falcon\u2019s wings.\u201d\n- **Prepositions/postpositions** come after the noun they relate to, e.g. \u201cvalley in,\u201d \u201criver along,\u201d \u201cnear church.\u201d\n- **Questions** use the same word order as statements, with question intonation/punctuation only.\n- **Past tense / aspect** is often expressed by special verb endings or auxiliaries rather than separate English-style tense words.\n- **Negation** is indicated with a separate negative element before the verb or in the verb phrase.\n- **Articles** like \u201cthe/a\u201d are usually not explicitly marked the way English does.",
+  "response": {
+    "id": "gen-1796007493-DLZwhrBMae6YZFeokrBs",
+    "object": "chat.completion",
+    "created": 1796007493,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. The girl was giving the woman tea.\n2. He took the key.\n3. The old woman knew the box.\n4. Did she ask the child?\n5. Did she see the river?\n6. The wizard helped the falcon.\n7. One man raised his hand.\n8. He was burned.\n9. Near the church, the old woman gave him a cup of water.\n10. The hills were high over the valley.\n11. The key opened it.\n12. That man was good.\n13. Some people could not trust the old man.\n14. One wizard saw the unicorn and could not help.\n15. He went back along the river on the third day.\n16. On the sixth day, he came with a fox.\n17. In the summer, the tall woman was near the island.\n18. It was a house of the wizard.\n19. The falconer\u2019s face was grey.\n20. On the fourth morning, she gave the girl tea.\n21. The island was small.\n22. The road and the valley were long.\n23. Now she is well, I hope.\n24. Around the key was a box.\n25. Her voice was shy, but he spoke to the wizard.\n26. When the falcon flew, the old woman became old.\n27. In the summer after the fire, the man left the house and went away.\n28. The key is in the girl\u2019s hand.\n29. The falcon flew over the hills, and the small island.\n30. His father looked at the summer.\n\nRules I worked out:\n- **Word order is generally subject\u2013object\u2013verb** or otherwise heavily postpositional compared with English; the verb often comes at the end.\n- **Possession** is marked by a suffix-like ending on the possessed noun: e.g. \u201cOlga\u2019s father,\u201d \u201cthe falcon\u2019s wings.\u201d\n- **Prepositions/postpositions** come after the noun they relate to, e.g. \u201cvalley in,\u201d \u201criver along,\u201d \u201cnear church.\u201d\n- **Questions** use the same word order as statements, with question intonation/punctuation only.\n- **Past tense / aspect** is often expressed by special verb endings or auxiliaries rather than separate English-style tense words.\n- **Negation** is indicated with a separate negative element before the verb or in the verb phrase.\n- **Articles** like \u201cthe/a\u201d are usually not explicitly marked the way English does.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2171,
+      "completion_tokens": 507,
+      "total_tokens": 2678,
+      "cost": 0.001263675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 2048,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001263675,
+        "upstream_inference_prompt_cost": 0.000122925,
+        "upstream_inference_completions_cost": 0.00114075
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

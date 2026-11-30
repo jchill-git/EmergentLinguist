@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 4,
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1207,
+    "completion_tokens": 1077,
+    "total_tokens": 2284,
+    "cost": 0.00026888,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00026888,
+      "upstream_inference_prompt_cost": 9.656e-05,
+      "upstream_inference_completions_cost": 0.00017232
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00026888,
+  "seconds": 44.5,
+  "date": "2026-11-27 14:00:57",
+  "reply": "## Translations\n\nHere are the translations of the sentences into the invented language, based on the patterns observed in the provided text.\n\n1. The house was found by the farmer.\n   **Demqo kesar alol nis.** (Object-Verb-Agent structure seems common)\n\n2. Can the old man see the mountain?\n   **Soos tel yos kesar xeakelmi rapo?** (Using 'tel' for old, 'xeakelmi' for mountain)\n\n3. She wrote her mother a letter.\n   **Anna avonozh lalna ren itph.** (Subject - Verb - Object)\n\n4. The father made her go to the town.\n   **Alol it kek wiknamoph itph kosi.** (Using \"kek\" as \"made\" and \"kosi\" as \"to\")\n\n5. The man opened the church.\n   **Yos yal kesar.** (\"Yal\" must mean open, and church is 'kesar')\n\n6. The farmer lives in a small village near the river.\n   **Alol lukzh oadek tismo winhak rurdi.** (Reusing an early sentence groundwork)\n\n7. The king's house is on the hill.\n   **Demqo semmiqo xeakelmico.** (Possessive 'semmiqo' following the noun)\n\n8. The woman who lives near the church is a good friend.\n   **Bemen iaseki kesar munaro oalulos anuna.** ('Munaro' from 'oalulos anuna' meaning 'good friend')\n\n9. The hills are cold in the winter, and the roads are long.\n   **Xeakelmico iamis tik, sor datmiqo iafel.** (Parallel structure from earlier sentence) \n\n10. Her brother has a key, but she has the letter.\n    **Adosik lulqo ril, kal Anna lalna ril.** ('Ril' implying possession, can be used like 'has')\n\n11. On the first day, they came to the second town.\n    **Lalna iatakalale wiknamoph xeawormi vir.** (Adding 'xeawormi' for second)\n\n12. He said that it was very cold.\n    **It oamis rikim oanalno ril.** (Using established words for cold and 'it' as 'he')\n\n13. This is a good word, but that is not the name.\n    **It fak oalulos kas, kal it bem pakho.** ('Pakho' as 'name', based on context.)\n\n14. One can see the world from the mountain.\n    **Ris laro zatafa xeakelmico.** (Reusing known terms. 'Ris' implies someone can...)\n\n15. The fourth morning was cold, and they left the town.\n    **It birmizh iatakalale oamis, sor iatakareme wiknamoph.** (Using established terms for morning, cold and leaving the town)\n\n## Rules of the Language (Observations)\n\nBased on the parallel text, here's a breakdown of the language's rules:\n\n*   **Word Order:** Generally follows Subject-Object-Verb (SOV), but is flexible and often can be Object-Verb-Agent. Adjectives typically precede nouns.\n*   **Possession:** Possession is indicated by adding a suffix to the noun possessed. (e.g., *semmiqo* \u2013 the king's)\n*   **Articles:**  There don\u2019t appear to be direct equivalents for \u201ca\u201d or \u201cthe\u201d. Context is likely used to denote definiteness.\n*   **Tense:** Tense seems to be indicated by contextual words (like 'it' for past or present) rather than verb conjugation.\n*   **Question Formation:** Questions are formed by adding \u201c*soos*\u201d at the beginning of the sentence.\n*   **Negation:** Negation appears to be indicated by \"*kas*\" at the end of a sentence or clause.\n*   **Prepositions:** Prepositions like \u201cin,\u201d \u201cby,\u201d or \u201cnear\u201d seem to be built into the nouns or expressed through postpositions if any (based on available sentences).\n*   **Conjunctions:** \"*sor*\" is used for \"and.\" \"*kal*\" is used for \"but\".\n*   **Pronouns:** \"It\" is a versatile pronoun potentially meaning \"he\", \"she\", or \"it.\"\n*   **Plurality:**  Plurality isn't explicitly marked in the sentences provided. The language might rely on context.\n*   **Word Roots/Affixes:**  There's evidence of affixes being used to modify word meanings (e.g., *nidurimoqo* modifies *laro* [to see]).\n\n\n\n**Important Note:** This analysis is based on a *very* limited sample of text. More data would be needed to fully understand the grammar and vocabulary of this invented language. The translations are therefore educated guesses based on observed patterns.",
+  "response": {
+    "id": "gen-1795813212-NlFsI2AgDFJxfZ3ZLcFY",
+    "object": "chat.completion",
+    "created": 1795813212,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## Translations\n\nHere are the translations of the sentences into the invented language, based on the patterns observed in the provided text.\n\n1. The house was found by the farmer.\n   **Demqo kesar alol nis.** (Object-Verb-Agent structure seems common)\n\n2. Can the old man see the mountain?\n   **Soos tel yos kesar xeakelmi rapo?** (Using 'tel' for old, 'xeakelmi' for mountain)\n\n3. She wrote her mother a letter.\n   **Anna avonozh lalna ren itph.** (Subject - Verb - Object)\n\n4. The father made her go to the town.\n   **Alol it kek wiknamoph itph kosi.** (Using \"kek\" as \"made\" and \"kosi\" as \"to\")\n\n5. The man opened the church.\n   **Yos yal kesar.** (\"Yal\" must mean open, and church is 'kesar')\n\n6. The farmer lives in a small village near the river.\n   **Alol lukzh oadek tismo winhak rurdi.** (Reusing an early sentence groundwork)\n\n7. The king's house is on the hill.\n   **Demqo semmiqo xeakelmico.** (Possessive 'semmiqo' following the noun)\n\n8. The woman who lives near the church is a good friend.\n   **Bemen iaseki kesar munaro oalulos anuna.** ('Munaro' from 'oalulos anuna' meaning 'good friend')\n\n9. The hills are cold in the winter, and the roads are long.\n   **Xeakelmico iamis tik, sor datmiqo iafel.** (Parallel structure from earlier sentence) \n\n10. Her brother has a key, but she has the letter.\n    **Adosik lulqo ril, kal Anna lalna ril.** ('Ril' implying possession, can be used like 'has')\n\n11. On the first day, they came to the second town.\n    **Lalna iatakalale wiknamoph xeawormi vir.** (Adding 'xeawormi' for second)\n\n12. He said that it was very cold.\n    **It oamis rikim oanalno ril.** (Using established words for cold and 'it' as 'he')\n\n13. This is a good word, but that is not the name.\n    **It fak oalulos kas, kal it bem pakho.** ('Pakho' as 'name', based on context.)\n\n14. One can see the world from the mountain.\n    **Ris laro zatafa xeakelmico.** (Reusing known terms. 'Ris' implies someone can...)\n\n15. The fourth morning was cold, and they left the town.\n    **It birmizh iatakalale oamis, sor iatakareme wiknamoph.** (Using established terms for morning, cold and leaving the town)\n\n## Rules of the Language (Observations)\n\nBased on the parallel text, here's a breakdown of the language's rules:\n\n*   **Word Order:** Generally follows Subject-Object-Verb (SOV), but is flexible and often can be Object-Verb-Agent. Adjectives typically precede nouns.\n*   **Possession:** Possession is indicated by adding a suffix to the noun possessed. (e.g., *semmiqo* \u2013 the king's)\n*   **Articles:**  There don\u2019t appear to be direct equivalents for \u201ca\u201d or \u201cthe\u201d. Context is likely used to denote definiteness.\n*   **Tense:** Tense seems to be indicated by contextual words (like 'it' for past or present) rather than verb conjugation.\n*   **Question Formation:** Questions are formed by adding \u201c*soos*\u201d at the beginning of the sentence.\n*   **Negation:** Negation appears to be indicated by \"*kas*\" at the end of a sentence or clause.\n*   **Prepositions:** Prepositions like \u201cin,\u201d \u201cby,\u201d or \u201cnear\u201d seem to be built into the nouns or expressed through postpositions if any (based on available sentences).\n*   **Conjunctions:** \"*sor*\" is used for \"and.\" \"*kal*\" is used for \"but\".\n*   **Pronouns:** \"It\" is a versatile pronoun potentially meaning \"he\", \"she\", or \"it.\"\n*   **Plurality:**  Plurality isn't explicitly marked in the sentences provided. The language might rely on context.\n*   **Word Roots/Affixes:**  There's evidence of affixes being used to modify word meanings (e.g., *nidurimoqo* modifies *laro* [to see]).\n\n\n\n**Important Note:** This analysis is based on a *very* limited sample of text. More data would be needed to fully understand the grammar and vocabulary of this invented language. The translations are therefore educated guesses based on observed patterns.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1207,
+      "completion_tokens": 1077,
+      "total_tokens": 2284,
+      "cost": 0.00026888,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00026888,
+        "upstream_inference_prompt_cost": 9.656e-05,
+        "upstream_inference_completions_cost": 0.00017232
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

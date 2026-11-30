@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 1,
+  "seed": 1,
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2326,
+    "completion_tokens": 1162,
+    "total_tokens": 3488,
+    "cost": 0.0002325,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002325,
+      "upstream_inference_prompt_cost": 0.0001163,
+      "upstream_inference_completions_cost": 0.0001162
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0002325,
+  "seconds": 18.9,
+  "date": "2026-11-27 13:55:21",
+  "reply": "Okay, let's break down this invented language and then tackle the translation of those final sentences.\n\n**Language Rules (Inferred):**\n\nBased on the parallel text, here's what we can deduce about this language:\n\n*   **Word Order:**  It\u2019s predominantly Subject-Object-Verb (SOV).  This is very common in languages like Japanese, Korean, and Turkish.\n*   **Suffixes:**  Suffixes seem to heavily modify nouns and verbs. Examples: \"-qo,\" \"-zh,\" \"-mi,\" \"-tik,\" \"-smi,\" \"-ir\"\n*   **Particles/Prepositions:**  \"ni,\" \"al,\" \"soos\" act as prepositions or particles indicating location, questions, or speech acts. \u201calol\u201d suggests \u201cin\u201d or \u201con\u201d\n*   **Verbs:** Verbs often end in \"-tik\" which appears to denote the present or habitual tense.  The past tense is implied, though not explicitly shown.\n*   **Adjectives:** Adjectives generally precede the nouns they modify.\n*   **Possession:** Usually indicated by the noun following the possessed noun. (e.g. \u201cOlgaqo lalnaqo\u201d)\n*   **Emphasis/Question:**  \"Soos\" often introduces questions.\n*   **\"it\"**: This seems to be a general pronoun for \"it,\" \"he,\" or \"she\" depending on context.\n*   **\"fak\"**:  A conjunction meaning \"this\".\n\n\n**Translations of the Final Sentences:**\n\nHere's my attempt at translating the provided sentences into English, incorporating the inferred language rules:\n\n1.  **Hityami alolqo suta fas maweqo bhumos.** (She looked at the summer's beautiful light.)\n2.  **It itqo lalnaqo bhunanruk.** (It was written in her heart.)\n3.  **Bemenmi ialon sesmiqo fus.** (An old woman gave the box.)\n4.  **Soos rakgamo taklumoqo laro?** (Do you know the way?)\n5.  **Soos tismo oafel tik?** (Do you know where it went?)\n6.  **Melismi kummoqo ruk zana.** (The falcon knew its name.)\n7.  **Yosmo atakqo tesim.** (He raised his hand.)\n8.  **It lalnamoqo puros.** (He was the wizard.)\n9.  **Foyemo nis rurdi bemenmi yesirqo iadek ren.** (The church was near a forest where an old woman saw something.)\n10. **Liyimozh xeawormi retmelqo oazombos ren.** (The road showed a strange reflection.)\n11. **Fak udem tik.** (This is a key.)\n12. **Vus lamam oalulos tik kas.** (I hope it is well.)\n13. **Tikpo xeawor telmiqo laro roske kas.** (Some told that the wizard was on a high mountain.)\n14. **Ris innmoko kelmiqo iatakavola laro roske.** (The inn came to the island.)\n15. **It tismo kut birmizh iatakareme rar.** (It was at the end of the second day that it reached the inn.)\n16. **Xeait birmizh iatakamigis, innmoph vir.** (They came to the inn, and it was on the island.)\n17. **Hityami iatakalale iadilos tik.** (She arrived at the inn and saw something.)\n18. **It melismico reda tik.** (It was seen by the wizard.)\n19. **Rukmico xeapininmo oagiyar tik.** (His eyes were gray.)\n20. **It dokmozh xeaitqo sutaqo bhumos.** (It was covered in tears.)\n21. **Ununa kopakzh rurdi.** (The island is small.)\n22. **Taklumo sor tilladokmi fissamozh tik.** (The wolves howled in the valley.)\n23. **Vur it oabawa tik femleta.** (Now it is safe, I hope.)\n24. **Rakgamo lulgo sesqo iadek ren.** (The key opened the box.)\n25. **Akam oanalno tik, kal it xeawormiph har.** (Her voice was shy, but he opened his hand.)\n26. **Gatal wak vir, lelrimi ialon iageslan kazo.** (When it was dark, she saw a hidden path.)\n27. **Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar.** (The old woman came to the fire, and he showed her the valley.)\n28. **Lulmiqo ren hityami demmiqo fus.** (She left the inn and followed the river.)\n29. **Rukmi kar rigu, xeakelmi retu kum.** (The falcon flew over the farms.)\n30. **Alol hityamiqo yipok.** (Her father was near the church.)\n\n---\n\nLet me know if you'd like me to elaborate on any aspect of the language or if you have more sentences to translate!",
+  "response": {
+    "id": "gen-1795812903-cbkxsWBYoRuToJx70seN",
+    "object": "chat.completion",
+    "created": 1795812903,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let's break down this invented language and then tackle the translation of those final sentences.\n\n**Language Rules (Inferred):**\n\nBased on the parallel text, here's what we can deduce about this language:\n\n*   **Word Order:**  It\u2019s predominantly Subject-Object-Verb (SOV).  This is very common in languages like Japanese, Korean, and Turkish.\n*   **Suffixes:**  Suffixes seem to heavily modify nouns and verbs. Examples: \"-qo,\" \"-zh,\" \"-mi,\" \"-tik,\" \"-smi,\" \"-ir\"\n*   **Particles/Prepositions:**  \"ni,\" \"al,\" \"soos\" act as prepositions or particles indicating location, questions, or speech acts. \u201calol\u201d suggests \u201cin\u201d or \u201con\u201d\n*   **Verbs:** Verbs often end in \"-tik\" which appears to denote the present or habitual tense.  The past tense is implied, though not explicitly shown.\n*   **Adjectives:** Adjectives generally precede the nouns they modify.\n*   **Possession:** Usually indicated by the noun following the possessed noun. (e.g. \u201cOlgaqo lalnaqo\u201d)\n*   **Emphasis/Question:**  \"Soos\" often introduces questions.\n*   **\"it\"**: This seems to be a general pronoun for \"it,\" \"he,\" or \"she\" depending on context.\n*   **\"fak\"**:  A conjunction meaning \"this\".\n\n\n**Translations of the Final Sentences:**\n\nHere's my attempt at translating the provided sentences into English, incorporating the inferred language rules:\n\n1.  **Hityami alolqo suta fas maweqo bhumos.** (She looked at the summer's beautiful light.)\n2.  **It itqo lalnaqo bhunanruk.** (It was written in her heart.)\n3.  **Bemenmi ialon sesmiqo fus.** (An old woman gave the box.)\n4.  **Soos rakgamo taklumoqo laro?** (Do you know the way?)\n5.  **Soos tismo oafel tik?** (Do you know where it went?)\n6.  **Melismi kummoqo ruk zana.** (The falcon knew its name.)\n7.  **Yosmo atakqo tesim.** (He raised his hand.)\n8.  **It lalnamoqo puros.** (He was the wizard.)\n9.  **Foyemo nis rurdi bemenmi yesirqo iadek ren.** (The church was near a forest where an old woman saw something.)\n10. **Liyimozh xeawormi retmelqo oazombos ren.** (The road showed a strange reflection.)\n11. **Fak udem tik.** (This is a key.)\n12. **Vus lamam oalulos tik kas.** (I hope it is well.)\n13. **Tikpo xeawor telmiqo laro roske kas.** (Some told that the wizard was on a high mountain.)\n14. **Ris innmoko kelmiqo iatakavola laro roske.** (The inn came to the island.)\n15. **It tismo kut birmizh iatakareme rar.** (It was at the end of the second day that it reached the inn.)\n16. **Xeait birmizh iatakamigis, innmoph vir.** (They came to the inn, and it was on the island.)\n17. **Hityami iatakalale iadilos tik.** (She arrived at the inn and saw something.)\n18. **It melismico reda tik.** (It was seen by the wizard.)\n19. **Rukmico xeapininmo oagiyar tik.** (His eyes were gray.)\n20. **It dokmozh xeaitqo sutaqo bhumos.** (It was covered in tears.)\n21. **Ununa kopakzh rurdi.** (The island is small.)\n22. **Taklumo sor tilladokmi fissamozh tik.** (The wolves howled in the valley.)\n23. **Vur it oabawa tik femleta.** (Now it is safe, I hope.)\n24. **Rakgamo lulgo sesqo iadek ren.** (The key opened the box.)\n25. **Akam oanalno tik, kal it xeawormiph har.** (Her voice was shy, but he opened his hand.)\n26. **Gatal wak vir, lelrimi ialon iageslan kazo.** (When it was dark, she saw a hidden path.)\n27. **Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar.** (The old woman came to the fire, and he showed her the valley.)\n28. **Lulmiqo ren hityami demmiqo fus.** (She left the inn and followed the river.)\n29. **Rukmi kar rigu, xeakelmi retu kum.** (The falcon flew over the farms.)\n30. **Alol hityamiqo yipok.** (Her father was near the church.)\n\n---\n\nLet me know if you'd like me to elaborate on any aspect of the language or if you have more sentences to translate!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2326,
+      "completion_tokens": 1162,
+      "total_tokens": 3488,
+      "cost": 0.0002325,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002325,
+        "upstream_inference_prompt_cost": 0.0001163,
+        "upstream_inference_completions_cost": 0.0001162
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

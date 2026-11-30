@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 0,
+  "seed": 0,
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4497,
+    "completion_tokens": 1070,
+    "total_tokens": 5567,
+    "cost": 0.00053096,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00053096,
+      "upstream_inference_prompt_cost": 0.00035976,
+      "upstream_inference_completions_cost": 0.0001712
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00053096,
+  "seconds": 46.3,
+  "date": "2026-11-27 13:58:14",
+  "reply": "## Translations of Sentences\n\nHere are the translations of the provided sentences, based on the patterns observed in the Rosetta Stone text:\n\n1. The river is cold.\n2. Maria taught the song to the children.\n3. Is the river deep?\n4. The woodsman learned a lesson.\n5. Louise remembered the dwarf's words.\n6. Then the people forgot the music.\n7. The road is long.\n8. The village is shy and not strong.\n9. I do not know the old king.\n10. Louise left in the morning.\n11. The dwarf lives on the mountain.\n12. It is a child's name.\n13. The summer came quickly.\n14. The second day was cool.\n15. The morning was cold.\n16. The butterfly has golden wings.\n17. That was the king's song.\n18. One cannot trust a widow's word.\n19. One does not forget a lesson.\n20. She gave the old woman a cup of tea.\n21. The inn was full.\n22. It is the river near the village.\n23. The tiger lay on the rock.\n24. The farmers want the river's fish.\n25. The wind is cold on the hills.\n26. The mother was low.\n27. The widow's hands were cold.\n28. The dwarf gave the iron chair.\n29. The tiger's eyes were golden.\n30. For years the people played the music.\n31. The butterfly flew ahead.\n32. The girl went into the forest.\n33. The rock was made by these hands.\n34. The child does not know the honey.\n35. Does the tiger want the fish?\n36. Does the woodsman know the top?\n37. The child's hands burned.\n38. The song is the oldest woman.\n39. The girl learned the song.\n40. The morning will be a long river.\n41. The farmers trust.\n42. Each rock has a name.\n43. The mine is deep, and it is cold inside.\n44. The tiger's eyes are large.\n45. The dwarf did not speak.\n46. The inn has no light.\n47. It is morning to remember the village.\n48. The child raised his hand.\n49. The people spoke for years.\n50. The morning is old summer.\n51. The river is high.\n52. The people forgot the music, but not the dwarf.\n53. The face of marble is in the mine.\n54. Louise is the daughter of the woodsman.\n55. She is a people's song.\n56. The honey is full of tea.\n57. The witch's tiger came back.\n58. The people sang the song.\n59. Who will go on the road?\n60. The wind fell on the rock.\n\n## Rules of the Language (Observations)\n\nHere's a breakdown of the rules I've deduced from the text:\n\n*   **Word Order:**  Generally Subject-Object-Verb (SOV), but it's flexible and can be altered for emphasis. Adjectives usually precede the nouns they modify.\n*   **Case/Markers:** There appear to be suffixes that indicate relationships between words (e.g., possession, location, purpose).  \"-qo\" seems to indicate \"of\" or belonging to. \"-mi\" seems to indicate \"in\" or \"at\".\n*   **Pronouns:** Pronouns are often implied, and the context is crucial. \"It\" seems to be a common pronoun for \"she\" or \"he\".\n*   **Verb Conjugation:** Verbs seem to change based on tense, but the patterns are not fully clear.\n*   **Pluralization:** Pluralization isn't consistently marked. Context often determines if a noun is singular or plural.\n*   **Emphasis:** Word order can be changed to emphasize certain parts of the sentence.\n*   **\"Tik\":** This word appears frequently and often acts as a sentence terminator or a general marker of completion.\n*   **\"Ril\":** This word consistently means \"said\".\n*   **Compound Words:** Many words seem to be formed by combining smaller units, making it difficult to isolate root words.\n*   **Prepositions:** Prepositions are often incorporated into suffixes or combined with nouns.\n*   **Articles:** There are no clear equivalents of \"a,\" \"an,\" or \"the.\"\n\n\n\n**Important Note:** This is a preliminary analysis based on a limited dataset. A more comprehensive understanding would require a much larger corpus of text.  The language is complex, and these rules are subject to change as more data becomes available.",
+  "response": {
+    "id": "gen-1795813050-eBzEtG8A1tpr6m34MR7S",
+    "object": "chat.completion",
+    "created": 1795813050,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## Translations of Sentences\n\nHere are the translations of the provided sentences, based on the patterns observed in the Rosetta Stone text:\n\n1. The river is cold.\n2. Maria taught the song to the children.\n3. Is the river deep?\n4. The woodsman learned a lesson.\n5. Louise remembered the dwarf's words.\n6. Then the people forgot the music.\n7. The road is long.\n8. The village is shy and not strong.\n9. I do not know the old king.\n10. Louise left in the morning.\n11. The dwarf lives on the mountain.\n12. It is a child's name.\n13. The summer came quickly.\n14. The second day was cool.\n15. The morning was cold.\n16. The butterfly has golden wings.\n17. That was the king's song.\n18. One cannot trust a widow's word.\n19. One does not forget a lesson.\n20. She gave the old woman a cup of tea.\n21. The inn was full.\n22. It is the river near the village.\n23. The tiger lay on the rock.\n24. The farmers want the river's fish.\n25. The wind is cold on the hills.\n26. The mother was low.\n27. The widow's hands were cold.\n28. The dwarf gave the iron chair.\n29. The tiger's eyes were golden.\n30. For years the people played the music.\n31. The butterfly flew ahead.\n32. The girl went into the forest.\n33. The rock was made by these hands.\n34. The child does not know the honey.\n35. Does the tiger want the fish?\n36. Does the woodsman know the top?\n37. The child's hands burned.\n38. The song is the oldest woman.\n39. The girl learned the song.\n40. The morning will be a long river.\n41. The farmers trust.\n42. Each rock has a name.\n43. The mine is deep, and it is cold inside.\n44. The tiger's eyes are large.\n45. The dwarf did not speak.\n46. The inn has no light.\n47. It is morning to remember the village.\n48. The child raised his hand.\n49. The people spoke for years.\n50. The morning is old summer.\n51. The river is high.\n52. The people forgot the music, but not the dwarf.\n53. The face of marble is in the mine.\n54. Louise is the daughter of the woodsman.\n55. She is a people's song.\n56. The honey is full of tea.\n57. The witch's tiger came back.\n58. The people sang the song.\n59. Who will go on the road?\n60. The wind fell on the rock.\n\n## Rules of the Language (Observations)\n\nHere's a breakdown of the rules I've deduced from the text:\n\n*   **Word Order:**  Generally Subject-Object-Verb (SOV), but it's flexible and can be altered for emphasis. Adjectives usually precede the nouns they modify.\n*   **Case/Markers:** There appear to be suffixes that indicate relationships between words (e.g., possession, location, purpose).  \"-qo\" seems to indicate \"of\" or belonging to. \"-mi\" seems to indicate \"in\" or \"at\".\n*   **Pronouns:** Pronouns are often implied, and the context is crucial. \"It\" seems to be a common pronoun for \"she\" or \"he\".\n*   **Verb Conjugation:** Verbs seem to change based on tense, but the patterns are not fully clear.\n*   **Pluralization:** Pluralization isn't consistently marked. Context often determines if a noun is singular or plural.\n*   **Emphasis:** Word order can be changed to emphasize certain parts of the sentence.\n*   **\"Tik\":** This word appears frequently and often acts as a sentence terminator or a general marker of completion.\n*   **\"Ril\":** This word consistently means \"said\".\n*   **Compound Words:** Many words seem to be formed by combining smaller units, making it difficult to isolate root words.\n*   **Prepositions:** Prepositions are often incorporated into suffixes or combined with nouns.\n*   **Articles:** There are no clear equivalents of \"a,\" \"an,\" or \"the.\"\n\n\n\n**Important Note:** This is a preliminary analysis based on a limited dataset. A more comprehensive understanding would require a much larger corpus of text.  The language is complex, and these rules are subject to change as more data becomes available.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4497,
+      "completion_tokens": 1070,
+      "total_tokens": 5567,
+      "cost": 0.00053096,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00053096,
+        "upstream_inference_prompt_cost": 0.00035976,
+        "upstream_inference_completions_cost": 0.0001712
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

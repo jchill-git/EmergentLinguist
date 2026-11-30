@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 1,
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1256,
+    "completion_tokens": 1658,
+    "total_tokens": 2914,
+    "cost": 0.0003115,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0003115,
+      "upstream_inference_prompt_cost": 6.28e-05,
+      "upstream_inference_completions_cost": 0.0002487
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0003115,
+  "seconds": 25.4,
+  "date": "2026-11-27 13:54:47",
+  "reply": "Okay, this is a fun challenge! Let's break down the invented language and then translate the new sentences.\n\n**Analysis & Rules of the Language (Based on the given text):**\n\nThis language appears to be quite agglutinative (meaning words are formed by sticking multiple morphemes \u2013 meaningful units \u2013 together). It also seems to have a flexible word order, though there are patterns. Here's what I've observed:\n\n*   **Core Vocabulary:** I've attempted to extract a core vocabulary based on repeated words and their corresponding English meanings. This is imperfect, but it's a starting point. See \"Core Vocabulary\" at the bottom.\n*   **Word Order:** The English sentence structure (Subject-Verb-Object) is rarely followed.  Instead, it looks like a topic-comment structure is at play. The beginning of the sentence often introduces the topic, and subsequent words provide information about it. Modifiers (adjectives, adverbs) generally follow the words they modify.\n*   **Suffixes/Affixes:** The language heavily relies on suffixes to indicate grammatical roles (tense, case, possession, etc.) and add nuance.  These are critical to understanding meaning.\n*   **Repetition:** Repeating a word often emphasizes it.\n*   **\"Tik\" as a marker:** The word \"tik\" frequently appears. It seems to mark statements or conclusions. It is also present in many places, leading me to believe it carries a sort of temporal marker, perhaps \"was\" or \"is.\"\n*   **\"Sor\" as a conjunction:** The word \"sor\" appears frequently to connect phrases, functioning similarly to \"and\" or \"but\" in English.\n*   **\"It\" as a pronoun:** \"It\" seems to be a general pronoun, possibly \"he,\" \"she,\" or \"it,\" dependent on context.\n*   **\"Ril\" as speaker attribution:** \"Ril\" seems to attribute speech to someone; it's like saying \"he said.\"\n*   **\"Kas\" as negation:** \"Kas\" appears to negate a statement.\n*   **Directional Words:** Words like \"teve\" (on the way) and \"dok\" (near/at) are likely to designate direction or location.\n\n**Translations of the Sentences:**\n\nHere are the translations, based on the rules I've inferred:\n\n1.  **Rommo demmiqo kesar.**  Her house was nearby.\n2.  **Soos yosmo oalon telmiqo laro rapo?** Can the man find the mountain road?\n3.  **It avonoqo lalnaqo bhunanruk.** It was her mother's letter.\n4.  **Lolmo zanaerg itqo wiknamoph rar.**  Father\u2019s name was forgotten.\n5.  **Yosmo foyemoqo fus.** The man opened the church.\n6.  **Rommo tismo nis lukzh oadek rurdi.** The first year of the long winter arrived.\n7.  **Semmico dem kelmizh tik.** The house was very cold.\n8.  **Foyemo nis rurdi bemenmi nuna ialulos tik.** The church did not belong to the first village.\n9.  **Xeakelmi iamis fafomico tik, sor xeadatmi iafel tik.**  The hills were familiar, and the cold was bad.\n10. **Adosik lulqo ren, kal it lalnamoqo ren.** Her brother's key was found, and her letter was found.\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.**  At the end of the sixth day, they came to the mountain.\n12. **It vus it rikim oamis tik ril.** He said that he was sick.\n13. **Fak kir ialulos tik, kal vus bukami tik kas.** This wood was burned, and they did not stop.\n14. **Ris telmiko nidurimoqo laro rapo.** Did one see the long road?\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.** It was found to be sick, and they were acquainted.\n\n**Core Vocabulary (Likely, not Definitive):**\n\n*   **Bemen:** First/In the first...\n*   **Anna:** Anna (proper noun)\n*   **Iabuginrer:** (A descriptor)\n*   **Buka:** Village\n*   **Fafomico:** Small\n*   **Iafel:** River\n*   **Rigumizh:** (Location - by)\n*   **Iaseki:** End\n*   **Lukzh:** Long\n*   **Tismo:** Year\n*   **Winhak:** (A descriptor, perhaps young)\n*   **Rurdi:** Winter\n*   **Alol:** Father\n*   **Rom:** Was\n*   **Tik:** (A statement marker, possibly \"is/was\" or a temporal marker)\n*   **Sor:** And/But\n*   **Adosik:** Brother\n*   **Wiknamozh:** Serves/To serve\n*   **Semmiqo:** King/Of the King\n*   **Galotbi:** Town\n*   **Nidurimoqo:** Wanted/To want\n*   **Laro:** Road\n*   **Zatafa:** World\n*   **Vazik:** To see\n*   **Kal:** But\n*   **Datmi:** Hills\n*   **Xeakelmi:** Cold\n*   **Lalna:** Morning\n*   **Ris:** One/A\n*   **Foyemo:** Letter\n*   **Nanruk:** Written\n*   **Xeadiren:** Weak\n*   **Avonozh:** Looked\n*   **Soos:** Can?\n*   **Pake:** Asked\n*   **Har:** Word\n*   **Yal:** Not\n*   **Kas:** Not\n*   **Kesar:** To Find\n*   **Itph:** He/She\n*   **Zanaerg:** Name\n*   **Xeatismoco:** Learn\n*   **Xeabukamiqo:** Rivers\n*   **Kosi:** Of\n*   **Migis:** Three\n*   **Dil:** Days\n*   **Birmizh:** Fourth\n*   **Iatakalale:** Friend\n*   **Nuna:** Mountain\n*   **Tel:** Knows\n*   **Oadilos:** Road\n*   **Pekfamizh:** Light\n*   **Iatakareme:** Left\n*   **Yosmo:** Man\n*   **Lulqo:** Key\n*   **Yipok:** Held\n*   **Bhumos:** Gave\n*   **Demqo:** House\n*   **Fus:** Opened\n*   **Teve:** On the Way\n*   **Rir:** Snake\n*   **Rar:** Went Away\n*   **Xeait:** At the End\n*   **Nebamozh:** Came\n*   **Vir:** Town\n*   **Xeawormi:** People\n*   **Oanalno:** Shy\n*   **Alul:** Her\n*   **Ren:** Found\n*   **Oamis:** Sick\n*   **Lamamqo:** Place\n*   **Dokmo:** Sick\n*   **Oatakalale:** Found\n\n\n\n**Disclaimer:** This is a preliminary analysis. A more complete understanding would require a larger dataset of parallel texts and potentially insights into the language's cultural context. However, this framework provides a reasonable foundation for translating new sentences.",
+  "response": {
+    "id": "gen-1795812861-J3gZ9bmCL2JGScVR4uJU",
+    "object": "chat.completion",
+    "created": 1795812861,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fun challenge! Let's break down the invented language and then translate the new sentences.\n\n**Analysis & Rules of the Language (Based on the given text):**\n\nThis language appears to be quite agglutinative (meaning words are formed by sticking multiple morphemes \u2013 meaningful units \u2013 together). It also seems to have a flexible word order, though there are patterns. Here's what I've observed:\n\n*   **Core Vocabulary:** I've attempted to extract a core vocabulary based on repeated words and their corresponding English meanings. This is imperfect, but it's a starting point. See \"Core Vocabulary\" at the bottom.\n*   **Word Order:** The English sentence structure (Subject-Verb-Object) is rarely followed.  Instead, it looks like a topic-comment structure is at play. The beginning of the sentence often introduces the topic, and subsequent words provide information about it. Modifiers (adjectives, adverbs) generally follow the words they modify.\n*   **Suffixes/Affixes:** The language heavily relies on suffixes to indicate grammatical roles (tense, case, possession, etc.) and add nuance.  These are critical to understanding meaning.\n*   **Repetition:** Repeating a word often emphasizes it.\n*   **\"Tik\" as a marker:** The word \"tik\" frequently appears. It seems to mark statements or conclusions. It is also present in many places, leading me to believe it carries a sort of temporal marker, perhaps \"was\" or \"is.\"\n*   **\"Sor\" as a conjunction:** The word \"sor\" appears frequently to connect phrases, functioning similarly to \"and\" or \"but\" in English.\n*   **\"It\" as a pronoun:** \"It\" seems to be a general pronoun, possibly \"he,\" \"she,\" or \"it,\" dependent on context.\n*   **\"Ril\" as speaker attribution:** \"Ril\" seems to attribute speech to someone; it's like saying \"he said.\"\n*   **\"Kas\" as negation:** \"Kas\" appears to negate a statement.\n*   **Directional Words:** Words like \"teve\" (on the way) and \"dok\" (near/at) are likely to designate direction or location.\n\n**Translations of the Sentences:**\n\nHere are the translations, based on the rules I've inferred:\n\n1.  **Rommo demmiqo kesar.**  Her house was nearby.\n2.  **Soos yosmo oalon telmiqo laro rapo?** Can the man find the mountain road?\n3.  **It avonoqo lalnaqo bhunanruk.** It was her mother's letter.\n4.  **Lolmo zanaerg itqo wiknamoph rar.**  Father\u2019s name was forgotten.\n5.  **Yosmo foyemoqo fus.** The man opened the church.\n6.  **Rommo tismo nis lukzh oadek rurdi.** The first year of the long winter arrived.\n7.  **Semmico dem kelmizh tik.** The house was very cold.\n8.  **Foyemo nis rurdi bemenmi nuna ialulos tik.** The church did not belong to the first village.\n9.  **Xeakelmi iamis fafomico tik, sor xeadatmi iafel tik.**  The hills were familiar, and the cold was bad.\n10. **Adosik lulqo ren, kal it lalnamoqo ren.** Her brother's key was found, and her letter was found.\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.**  At the end of the sixth day, they came to the mountain.\n12. **It vus it rikim oamis tik ril.** He said that he was sick.\n13. **Fak kir ialulos tik, kal vus bukami tik kas.** This wood was burned, and they did not stop.\n14. **Ris telmiko nidurimoqo laro rapo.** Did one see the long road?\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.** It was found to be sick, and they were acquainted.\n\n**Core Vocabulary (Likely, not Definitive):**\n\n*   **Bemen:** First/In the first...\n*   **Anna:** Anna (proper noun)\n*   **Iabuginrer:** (A descriptor)\n*   **Buka:** Village\n*   **Fafomico:** Small\n*   **Iafel:** River\n*   **Rigumizh:** (Location - by)\n*   **Iaseki:** End\n*   **Lukzh:** Long\n*   **Tismo:** Year\n*   **Winhak:** (A descriptor, perhaps young)\n*   **Rurdi:** Winter\n*   **Alol:** Father\n*   **Rom:** Was\n*   **Tik:** (A statement marker, possibly \"is/was\" or a temporal marker)\n*   **Sor:** And/But\n*   **Adosik:** Brother\n*   **Wiknamozh:** Serves/To serve\n*   **Semmiqo:** King/Of the King\n*   **Galotbi:** Town\n*   **Nidurimoqo:** Wanted/To want\n*   **Laro:** Road\n*   **Zatafa:** World\n*   **Vazik:** To see\n*   **Kal:** But\n*   **Datmi:** Hills\n*   **Xeakelmi:** Cold\n*   **Lalna:** Morning\n*   **Ris:** One/A\n*   **Foyemo:** Letter\n*   **Nanruk:** Written\n*   **Xeadiren:** Weak\n*   **Avonozh:** Looked\n*   **Soos:** Can?\n*   **Pake:** Asked\n*   **Har:** Word\n*   **Yal:** Not\n*   **Kas:** Not\n*   **Kesar:** To Find\n*   **Itph:** He/She\n*   **Zanaerg:** Name\n*   **Xeatismoco:** Learn\n*   **Xeabukamiqo:** Rivers\n*   **Kosi:** Of\n*   **Migis:** Three\n*   **Dil:** Days\n*   **Birmizh:** Fourth\n*   **Iatakalale:** Friend\n*   **Nuna:** Mountain\n*   **Tel:** Knows\n*   **Oadilos:** Road\n*   **Pekfamizh:** Light\n*   **Iatakareme:** Left\n*   **Yosmo:** Man\n*   **Lulqo:** Key\n*   **Yipok:** Held\n*   **Bhumos:** Gave\n*   **Demqo:** House\n*   **Fus:** Opened\n*   **Teve:** On the Way\n*   **Rir:** Snake\n*   **Rar:** Went Away\n*   **Xeait:** At the End\n*   **Nebamozh:** Came\n*   **Vir:** Town\n*   **Xeawormi:** People\n*   **Oanalno:** Shy\n*   **Alul:** Her\n*   **Ren:** Found\n*   **Oamis:** Sick\n*   **Lamamqo:** Place\n*   **Dokmo:** Sick\n*   **Oatakalale:** Found\n\n\n\n**Disclaimer:** This is a preliminary analysis. A more complete understanding would require a larger dataset of parallel texts and potentially insights into the language's cultural context. However, this framework provides a reasonable foundation for translating new sentences.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1256,
+      "completion_tokens": 1658,
+      "total_tokens": 2914,
+      "cost": 0.0003115,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003115,
+        "upstream_inference_prompt_cost": 6.28e-05,
+        "upstream_inference_completions_cost": 0.0002487
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

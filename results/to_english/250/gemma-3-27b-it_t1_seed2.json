@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 2,
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1256,
+    "completion_tokens": 644,
+    "total_tokens": 1900,
+    "cost": 0.00020352,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00020352,
+      "upstream_inference_prompt_cost": 0.00010048,
+      "upstream_inference_completions_cost": 0.00010304
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00020352,
+  "seconds": 20.3,
+  "date": "2026-11-27 13:54:54",
+  "reply": "## Translations:\n\n1.  Her father has a place.\n2.  Can the man find the key to the world?\n3.  He looked at the letter found near her.\n4.  The road taught her brother to go away.\n5.  The man has a key.\n6.  Her father has a young woman by the river.\n7.  Some opened the cold road.\n8.  A letter was found near the woman in the first year.\n9.  The hills were cold and long, and the road was small.\n10. Her brother has a key, and he has a letter.\n11. At the end of the day, they came to the town.\n12. That he said he had a cold, he said.\n13. This key is good, but it is not strong.\n14. One who knows wants to see the world.\n15. In the morning, he found a cold, and they left.\n\n## Rules of the Language (based on the provided text):\n\n*   **Word Order:**  The language doesn't seem to follow a strict Subject-Verb-Object (SVO) order. Adjectives generally *follow* the nouns they modify. Prepositions seem integrated into the noun itself (e.g., \"bemen iabuginrer\" \u2013 \u201cIn the first year\u201d).  It's a fairly flexible word order but seems to lean towards Subject-Object-Verb.\n*   **Possession:** Possession is indicated by placing the possessor *before* the possessed noun (e.g., \u201cAlol rom\u201d \u2013 \u201cHer father\u201d).\n*   **Nouns:** Nouns appear to change based on function. (e.g. \"Oageslan\" can be \"weak\" as an adjective or part of a longer phrase).\n*   **Verbs:** Verbs don't seem to conjugate in a traditionally visible way.  Tense and aspect may be indicated by other words or prefixes/suffixes.\n*   **Articles:** \"It\" functions as a definite article (\"the\").  There doesn't seem to be an indefinite article (\"a/an\").\n*   **Conjunctions:** \"Sor\" appears to function as \"and.\"  \"Kal\" appears to function as \"but\".\n*   **Suffixes/Prefixes:** Frequent use of suffixes (\"-mo\", \"-zh\", \"-mi\", \"-qo\") and prefixes (\"ia-\", \"ya-\") suggest they alter the meaning or grammatical function of words. \n*   **Repetition:** The language seems to employ repetition for emphasis (e.g. \"It vus it rikim oamis tik ril\").\n*   **Lack of direct correspondence:** Words do not have a 1:1 relationship with English. A single word can have several meanings.\n\n\n\n**Important Note:**  With limited text, this analysis is heavily reliant on patterns observed and educated guesses. A larger corpus of text would be helpful for a more accurate understanding of the language's rules.",
+  "response": {
+    "id": "gen-1795812874-1wvBXnEBJJIUNhp1cjzN",
+    "object": "chat.completion",
+    "created": 1795812874,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## Translations:\n\n1.  Her father has a place.\n2.  Can the man find the key to the world?\n3.  He looked at the letter found near her.\n4.  The road taught her brother to go away.\n5.  The man has a key.\n6.  Her father has a young woman by the river.\n7.  Some opened the cold road.\n8.  A letter was found near the woman in the first year.\n9.  The hills were cold and long, and the road was small.\n10. Her brother has a key, and he has a letter.\n11. At the end of the day, they came to the town.\n12. That he said he had a cold, he said.\n13. This key is good, but it is not strong.\n14. One who knows wants to see the world.\n15. In the morning, he found a cold, and they left.\n\n## Rules of the Language (based on the provided text):\n\n*   **Word Order:**  The language doesn't seem to follow a strict Subject-Verb-Object (SVO) order. Adjectives generally *follow* the nouns they modify. Prepositions seem integrated into the noun itself (e.g., \"bemen iabuginrer\" \u2013 \u201cIn the first year\u201d).  It's a fairly flexible word order but seems to lean towards Subject-Object-Verb.\n*   **Possession:** Possession is indicated by placing the possessor *before* the possessed noun (e.g., \u201cAlol rom\u201d \u2013 \u201cHer father\u201d).\n*   **Nouns:** Nouns appear to change based on function. (e.g. \"Oageslan\" can be \"weak\" as an adjective or part of a longer phrase).\n*   **Verbs:** Verbs don't seem to conjugate in a traditionally visible way.  Tense and aspect may be indicated by other words or prefixes/suffixes.\n*   **Articles:** \"It\" functions as a definite article (\"the\").  There doesn't seem to be an indefinite article (\"a/an\").\n*   **Conjunctions:** \"Sor\" appears to function as \"and.\"  \"Kal\" appears to function as \"but\".\n*   **Suffixes/Prefixes:** Frequent use of suffixes (\"-mo\", \"-zh\", \"-mi\", \"-qo\") and prefixes (\"ia-\", \"ya-\") suggest they alter the meaning or grammatical function of words. \n*   **Repetition:** The language seems to employ repetition for emphasis (e.g. \"It vus it rikim oamis tik ril\").\n*   **Lack of direct correspondence:** Words do not have a 1:1 relationship with English. A single word can have several meanings.\n\n\n\n**Important Note:**  With limited text, this analysis is heavily reliant on patterns observed and educated guesses. A larger corpus of text would be helpful for a more accurate understanding of the language's rules.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1256,
+      "completion_tokens": 644,
+      "total_tokens": 1900,
+      "cost": 0.00020352,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020352,
+        "upstream_inference_prompt_cost": 0.00010048,
+        "upstream_inference_completions_cost": 0.00010304
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

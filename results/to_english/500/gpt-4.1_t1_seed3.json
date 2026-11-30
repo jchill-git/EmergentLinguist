@@ -1,0 +1,96 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "openai/gpt-4.1",
+  "temperature": 1,
+  "seed": 3,
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "openai/gpt-4.1",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "openai"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2172,
+    "completion_tokens": 1710,
+    "total_tokens": 3882,
+    "cost": 0.018024,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.018024,
+      "upstream_inference_prompt_cost": 0.004344,
+      "upstream_inference_completions_cost": 0.01368
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.018024,
+  "seconds": 9.3,
+  "date": "2026-11-27 13:56:16",
+  "reply": "Let's translate each sentence from the invented language into English according to the patterns in the story. Some words are new and will require inference, while most are present in the story.\n\n---\n\n**1. Hityami alolqo suta fas maweqo bhumos.**  \nSummer her father a cup of tea gave (the woman/who/old, etc.)  \nTranslation: **In the summer, her father gave her a cup of tea.**\n\n---\n\n**2. It itqo lalnaqo bhunanruk.**  \nShe her letter wrote  \nTranslation: **She wrote her a letter.**\n\n---\n\n**3. Bemenmi ialon sesmiqo fus.**  \nOld woman who box the key  \nTranslation: **The old woman had the key to the box.**  \n(\"ialon X\" = who X / that X; \"fus\" = key)\n\n---\n\n**4. Soos rakgamo taklumoqo laro?**  \nSoos = is/does (question), rakgamo = child, taklumoqo = tiger, laro = see  \nTranslation: **Did the child see a tiger?**\n\n---\n\n**5. Soos tismo oafel tik?**  \nSoos = is/does, tismo = river, oafel = wide, tik = (copula / adjective marker)  \nTranslation: **Is the river wide?**\n\n---\n\n**6. Melismi kummoqo ruk zana.**  \nWizard his morning make  \nTranslation: **The wizard made his morning.**  \n(unlikely idiomatic, maybe \"The wizard began his morning.\")\n\n---\n\n**7. Yosmo atakqo tesim.**  \nMan his hand raise  \nTranslation: **The man raised his hand.**\n\n---\n\n**8. It lalnamoqo puros.**  \nShe her hands burned  \nTranslation: **Her hands were burned.**\n\n---\n\n**9. Foyemo nis rurdi bemenmi yesirqo iadek ren.**  \nChurch near island old woman bread small gave  \nTranslation: **The old woman gave bread near the church on the island.**\n\n---\n\n**10. Liyimozh xeawormi retmelqo oazombos ren.**  \nValley many fish field gave  \nTranslation: **The valley gave many fish to the field.**\n(Or, \"Many fish were found in the valley's field.\"\u2014the subject-verb-object order is a little vague.)\n\n---\n\n**11. Fak udem tik.**  \nThis bird is  \nTranslation: **This is a bird.**\n\n---\n\n**12. Vus lamam oalulos tik kas.**  \nThat place man is not  \nTranslation: **That is not the place of the man.**\n\n---\n\n**13. Tikpo xeawor telmiqo laro roske kas.**  \nSome field house see can not  \nTranslation: **Some people could not see the house in the field.**\n\n---\n\n**14. Ris innmoko kelmiqo iatakavola laro roske.**  \nOne innkeeper bed the sixth day see can  \nTranslation: **One innkeeper could see the sixth bed.**\n\n---\n\n**15. It tismo kut birmizh iatakareme rar.**  \nShe river along second day go  \nTranslation: **She went along the river on the second day.**\n\n---\n\n**16. Xeait birmizh iatakamigis, innmoph vir.**  \nThey sixth day third, inn their  \nTranslation: **On the third of the sixth day, they reached the inn.**\n\n---\n\n**17. Hityami iatakalale iadilos tik.**  \nSummer fourth day chair is  \nTranslation: **On the fourth day of summer, the chair is here.**\n\n---\n\n**18. It melismico reda tik.**  \nShe wizard\u2019s chair is  \nTranslation: **It is the wizard's chair.**\n\n---\n\n**19. Rukmico xeapininmo oagiyar tik.**  \nMorning wing soot is  \nTranslation: **In the morning, the wing is soot-covered.**\n\n---\n\n**20. It dokmozh xeaitqo sutaqo bhumos.**  \nShe morning their father her gave  \nTranslation: **She gave their father a morning greeting.**  \n(\"bhumos\" = gave, \"sutaqo\" = her father, \"xeait\" = their)\n\n---\n\n**21. Ununa kopakzh rurdi.**  \nYear small island  \nTranslation: **A year on the small island.**  \n(\"Ununa\" = year)\n\n---\n\n**22. Taklumo sor tilladokmi fissamozh tik.**  \nTiger with unicorn valley is  \nTranslation: **The tiger is with the unicorn in the valley.**\n\n---\n\n**23. Vur it oabawa tik femleta.**  \nNow it well is, I hope  \nTranslation: **Now it is well, I hope.**\n\n---\n\n**24. Rakgamo lulgo sesqo iadek ren.**  \nChild box key small gave  \nTranslation: **The child gave (a) small key to the box.**\n\n---\n\n**25. Akam oanalno tik, kal it xeawormiph har.**  \nVoice shy is, but she speak did  \nTranslation: **Her voice was shy, but she spoke.**\n\n---\n\n**26. Gatal wak vir, lelrimi ialon iageslan kazo.**  \nWhen father their, falconer who falcon old  \nTranslation: **When their father, who was a falconer, (was) old**  \n(Possibly fragment: \"When their father, who was a falconer, grew old\")\n\n---\n\n**27. Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar.**  \nMany fire after year, friend with back go  \nTranslation: **Many years after the fire, she went back with a friend.**\n\n---\n\n**28. Lulmiqo ren hityami demmiqo fus.**  \nKey her summer house opens  \nTranslation: **Her key opens the summer house.**\n\n---\n\n**29. Rukmi kar rigu, xeakelmi retu kum.**  \nMorning every early, hill over fly  \nTranslation: **Every morning early, (he) flew over the hill.**\n\n---\n\n**30. Alol hityamiqo yipok.**  \nHer father\u2019s face held  \nTranslation: **She held her father's face.**\n\n---\n\n---\n\n### Rules of the Language (Inferred)\n\n- Sentences are SVO (subject-verb-object), but not strictly. Time/location phrases often come first.\n- Verbs appear in various forms with suffixes indicating tense/aspect or person, e.g. \"demmiqo\" (left/went out).\n- Possessive is often marked with \"-qo\" attached to the possessor, e.g. \"Olgaqo\" = Olga's, \"lalnaqo\" = her (3rd person \"lalna\", \"her\", plus \"qo\", possibly a marker).\n- Nouns do not inflect for number or case; they are invariable.\n- \"tik\" at the end marks \"to be\"/adjective state; \"kas\" is a negation, often \"not.\"\n- \"sor\" = \"and\" or \"with\", \"kal\" = \"but\", \"soos\" = question marker or \"is/does\".\n- \"ren\" = \"to\", \"bhumos\" = \"gave\", etc., with some verbs like \"har\" (\"speak\") showing up in different forms.\n- Adjectives follow nouns, e.g. \"kopakzh rurdi\" = \"small island\".\n- Past tense or perfect aspect is often marked with \"mizh\" as a suffix (e.g. \"birmizh\" = \"did not come back\"), but other forms exist (\"demmiqo\" = \"left\").\n- Names sometimes get \"qo\" attached when in the role of possessive or indirect object.\n\nThis language appears to be a mix between analytic and agglutinative features, with connections between words established primarily by position and particles/suffixes. Negation, questions, and copular constructions all have distinct forms. \n\nLet me know if you want revisions or have questions about specific sentences!",
+  "response": {
+    "id": "gen-1795812967-5eT6z8IjGev0BzSO6Mt7",
+    "object": "chat.completion",
+    "created": 1795812967,
+    "model": "openai/gpt-4.1",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Let's translate each sentence from the invented language into English according to the patterns in the story. Some words are new and will require inference, while most are present in the story.\n\n---\n\n**1. Hityami alolqo suta fas maweqo bhumos.**  \nSummer her father a cup of tea gave (the woman/who/old, etc.)  \nTranslation: **In the summer, her father gave her a cup of tea.**\n\n---\n\n**2. It itqo lalnaqo bhunanruk.**  \nShe her letter wrote  \nTranslation: **She wrote her a letter.**\n\n---\n\n**3. Bemenmi ialon sesmiqo fus.**  \nOld woman who box the key  \nTranslation: **The old woman had the key to the box.**  \n(\"ialon X\" = who X / that X; \"fus\" = key)\n\n---\n\n**4. Soos rakgamo taklumoqo laro?**  \nSoos = is/does (question), rakgamo = child, taklumoqo = tiger, laro = see  \nTranslation: **Did the child see a tiger?**\n\n---\n\n**5. Soos tismo oafel tik?**  \nSoos = is/does, tismo = river, oafel = wide, tik = (copula / adjective marker)  \nTranslation: **Is the river wide?**\n\n---\n\n**6. Melismi kummoqo ruk zana.**  \nWizard his morning make  \nTranslation: **The wizard made his morning.**  \n(unlikely idiomatic, maybe \"The wizard began his morning.\")\n\n---\n\n**7. Yosmo atakqo tesim.**  \nMan his hand raise  \nTranslation: **The man raised his hand.**\n\n---\n\n**8. It lalnamoqo puros.**  \nShe her hands burned  \nTranslation: **Her hands were burned.**\n\n---\n\n**9. Foyemo nis rurdi bemenmi yesirqo iadek ren.**  \nChurch near island old woman bread small gave  \nTranslation: **The old woman gave bread near the church on the island.**\n\n---\n\n**10. Liyimozh xeawormi retmelqo oazombos ren.**  \nValley many fish field gave  \nTranslation: **The valley gave many fish to the field.**\n(Or, \"Many fish were found in the valley's field.\"\u2014the subject-verb-object order is a little vague.)\n\n---\n\n**11. Fak udem tik.**  \nThis bird is  \nTranslation: **This is a bird.**\n\n---\n\n**12. Vus lamam oalulos tik kas.**  \nThat place man is not  \nTranslation: **That is not the place of the man.**\n\n---\n\n**13. Tikpo xeawor telmiqo laro roske kas.**  \nSome field house see can not  \nTranslation: **Some people could not see the house in the field.**\n\n---\n\n**14. Ris innmoko kelmiqo iatakavola laro roske.**  \nOne innkeeper bed the sixth day see can  \nTranslation: **One innkeeper could see the sixth bed.**\n\n---\n\n**15. It tismo kut birmizh iatakareme rar.**  \nShe river along second day go  \nTranslation: **She went along the river on the second day.**\n\n---\n\n**16. Xeait birmizh iatakamigis, innmoph vir.**  \nThey sixth day third, inn their  \nTranslation: **On the third of the sixth day, they reached the inn.**\n\n---\n\n**17. Hityami iatakalale iadilos tik.**  \nSummer fourth day chair is  \nTranslation: **On the fourth day of summer, the chair is here.**\n\n---\n\n**18. It melismico reda tik.**  \nShe wizard\u2019s chair is  \nTranslation: **It is the wizard's chair.**\n\n---\n\n**19. Rukmico xeapininmo oagiyar tik.**  \nMorning wing soot is  \nTranslation: **In the morning, the wing is soot-covered.**\n\n---\n\n**20. It dokmozh xeaitqo sutaqo bhumos.**  \nShe morning their father her gave  \nTranslation: **She gave their father a morning greeting.**  \n(\"bhumos\" = gave, \"sutaqo\" = her father, \"xeait\" = their)\n\n---\n\n**21. Ununa kopakzh rurdi.**  \nYear small island  \nTranslation: **A year on the small island.**  \n(\"Ununa\" = year)\n\n---\n\n**22. Taklumo sor tilladokmi fissamozh tik.**  \nTiger with unicorn valley is  \nTranslation: **The tiger is with the unicorn in the valley.**\n\n---\n\n**23. Vur it oabawa tik femleta.**  \nNow it well is, I hope  \nTranslation: **Now it is well, I hope.**\n\n---\n\n**24. Rakgamo lulgo sesqo iadek ren.**  \nChild box key small gave  \nTranslation: **The child gave (a) small key to the box.**\n\n---\n\n**25. Akam oanalno tik, kal it xeawormiph har.**  \nVoice shy is, but she speak did  \nTranslation: **Her voice was shy, but she spoke.**\n\n---\n\n**26. Gatal wak vir, lelrimi ialon iageslan kazo.**  \nWhen father their, falconer who falcon old  \nTranslation: **When their father, who was a falconer, (was) old**  \n(Possibly fragment: \"When their father, who was a falconer, grew old\")\n\n---\n\n**27. Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar.**  \nMany fire after year, friend with back go  \nTranslation: **Many years after the fire, she went back with a friend.**\n\n---\n\n**28. Lulmiqo ren hityami demmiqo fus.**  \nKey her summer house opens  \nTranslation: **Her key opens the summer house.**\n\n---\n\n**29. Rukmi kar rigu, xeakelmi retu kum.**  \nMorning every early, hill over fly  \nTranslation: **Every morning early, (he) flew over the hill.**\n\n---\n\n**30. Alol hityamiqo yipok.**  \nHer father\u2019s face held  \nTranslation: **She held her father's face.**\n\n---\n\n---\n\n### Rules of the Language (Inferred)\n\n- Sentences are SVO (subject-verb-object), but not strictly. Time/location phrases often come first.\n- Verbs appear in various forms with suffixes indicating tense/aspect or person, e.g. \"demmiqo\" (left/went out).\n- Possessive is often marked with \"-qo\" attached to the possessor, e.g. \"Olgaqo\" = Olga's, \"lalnaqo\" = her (3rd person \"lalna\", \"her\", plus \"qo\", possibly a marker).\n- Nouns do not inflect for number or case; they are invariable.\n- \"tik\" at the end marks \"to be\"/adjective state; \"kas\" is a negation, often \"not.\"\n- \"sor\" = \"and\" or \"with\", \"kal\" = \"but\", \"soos\" = question marker or \"is/does\".\n- \"ren\" = \"to\", \"bhumos\" = \"gave\", etc., with some verbs like \"har\" (\"speak\") showing up in different forms.\n- Adjectives follow nouns, e.g. \"kopakzh rurdi\" = \"small island\".\n- Past tense or perfect aspect is often marked with \"mizh\" as a suffix (e.g. \"birmizh\" = \"did not come back\"), but other forms exist (\"demmiqo\" = \"left\").\n- Names sometimes get \"qo\" attached when in the role of possessive or indirect object.\n\nThis language appears to be a mix between analytic and agglutinative features, with connections between words established primarily by position and particles/suffixes. Negation, questions, and copular constructions all have distinct forms. \n\nLet me know if you want revisions or have questions about specific sentences!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2172,
+      "completion_tokens": 1710,
+      "total_tokens": 3882,
+      "cost": 0.018024,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.018024,
+        "upstream_inference_prompt_cost": 0.004344,
+        "upstream_inference_completions_cost": 0.01368
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

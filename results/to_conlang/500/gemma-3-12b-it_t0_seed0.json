@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 0,
+  "seed": 0,
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2223,
+    "completion_tokens": 2449,
+    "total_tokens": 4672,
+    "cost": 0.0004785,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0004785,
+      "upstream_inference_prompt_cost": 0.00011115,
+      "upstream_inference_completions_cost": 0.00036735
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0004785,
+  "seconds": 43.6,
+  "date": "2026-11-27 14:02:08",
+  "reply": "Okay, this is a fun challenge! Here's my attempt at translating the sentences, followed by the rules I've inferred about the invented language.\n\n**Translations**\n\n1.  The girl gave her father a cup of tea. - *Olga alolzh suta fas bhumos.*\n2.  She wrote him a letter. - *It lalnaqo bhunanruk itqo ril.*\n3.  The box was opened by the old woman. - *Sesmi Liyimoqo ver bemen fus.*\n4.  Did the child see the tiger? - *Liyimoqo taklugo laro itqo dil?*\n5.  Is the river long? - *Telmiph iafel tik?*\n6.  The wizard made the falcon fly. - *Melismi rukmi kum vir.*\n7.  The man raised his hand. - *Yos atakqo tesim.*\n8.  She burned the letter. - *It lalnaqo bunsa.*\n9.  The woman who lives near the church has a small farm. - *Foyemo nis bemen iazombos liyimoph taklugo.*\n10. The people in the valley have many fish. - *Liyimoqo xeaworqo retmelqo xeawo.*\n11. This is my house. - *It demph kus.*\n12. That is not a good place. - *Vus demph oalulos kus yal.*\n13. Some people could not see the mountain. - *Xeaworqo kopakzh laro yal.*\n14. One could see the sixth hill from the inn. - *Ne bamozh xeakelmi kusmozh dokmozh.*\n15. He went along the river on the second day. - *It telmiph kut rar birmico iatakareme.*\n16. On the third day, they came to the inn. - *Birmizh iatakareme nebamozh vir.*\n17. The fourth girl was tall. - *Kazo dokmozh yos.*\n18. It is the wizard's mirror. - *It melismico yipok.*\n19. The wings of the falcon were grey. - *Axeapinin wilupolgo oagiyar tik.*\n20. He gave them tea in the morning. - *It suta fas itqo pekfamiph atakqo bhumos.*\n21. My friend lives on an island. - *Rosbi kopakzh vir.*\n22. The tiger and the unicorn were in the forest. - *Taklugo sor tilladokgo vir fissa.*\n23. I hope he is well. - *Lizos femleta.*\n24. The child has a small box with a key. - *Liyimoqo lulqo fakmozh sesmi kus.*\n25. Her voice was shy, but she spoke to the people. - *Akam oanalno tik, kal it xeaworqo har.*\n26. When summer came, the old falconer grew weak. - *Monlatmozh vir, ialon lelri iageslan.*\n27. After the fire, the people left the farm and went home. - *Monlatmozh vir, xeaworqo tata sor demmiqo rar.*\n28. The girl who had the key opened the house. - *Lulqo kus Olgaqo demmiqo fus.*\n29. Each year, the falcon flew over the hills. - *Kazo rukmi xeakelmi atakqo vir.*\n30. The girl was held by her father. - *Olga alolzh kus.*\n\n**Language Rules (Inferred)**\n\nThis is based on the provided text and is likely incomplete.\n\n1.  **Word Order:** The language appears to be Subject-Object-Verb (SOV) as a general tendency, but it's flexible. Adjectives generally follow the noun they modify.\n2.  **Case Marking:** There's evidence of case marking, likely through suffixes.  For example:\n    *   `-zh` seems to indicate possession or a close relationship (e.g., *Olga-zh* - Olga's/Olga's).\n    *   `-qo` seems to indicate \"to\" or \"for\" (e.g., *Olgaqo lalnaqo* - a letter to Olga).\n    *   `-mi` seems to indicate \"with\" or \"by\" (e.g., *sesmiqo* - with the box).\n3.  **Verb Conjugation:** Verbs don't seem to change based on person or number. Tense is likely indicated by adverbs or context.\n4.  **Adjectives:** Adjectives generally follow the noun they modify (e.g., *iafel telmiph* - long river).\n5.  **Prepositions/Postpositions:** The language seems to use postpositions (words that come *after* the noun they relate to) rather than prepositions.\n6.  **Negation:**  \"Yal\" seems to indicate negation (e.g., *yal kas* - did not happen).\n7.  **Emphasis/Focus:** Word order might be altered to emphasize certain elements.\n8.  **Vocabulary:**\n    *   *Olga* - Olga\n    *   *Hitya* - In\n    *   *buka* - summer\n    *   *monlatmo* - fire\n    *   *sesen* - after\n    *   *wakmozh* - lived\n    *   *alolgo* - father\n    *   *kopakzh* - island\n    *   *lelri* - falconer\n    *   *sor* - and\n    *   *aruk* - friend\n    *   *lotse* - trusted\n    *   *rukmi* - morning\n    *   *dok* - flew\n    *   *xeayesirmi* - farms\n    *   *retu* - day\n    *   *kum* - came back\n    *   *Juneco* - June\n    *   *iatakamigis* - did not come back\n    *   *bul* - looked\n    *   *Soos* - Is\n    *   *oanen* - dead\n    *   *ril* - said\n    *   *har* - speak\n    *   *Atul* - face\n    *   *oagiyar* - grey\n    *   *axeatak* - hands\n    *   *oamis* - cold\n    *   *kek* - then\n    *   *foyemo* - near\n    *   *nis* - church\n    *   *laro* - saw\n    *   *vus* - all\n    *   *ver* - I\n    *   *kusba* - know\n    *   *nihi* - stop\n    *   *tismoqo* - river\n    *   *tife* - mountain\n    *   *datmi* - road\n    *   *iafel* - long\n    *   *xeakelmi* - hills\n    *   *iafes* - high\n    *   *kut* - along\n    *   *xeanasmizh* - people\n    *   *xeaworqo* - fields\n    *   *iazombos* - many\n    *   *tikpo* - some\n    *   *melis* - wizard\n    *   *liyimoph* - valley\n    *   *taklugo* - tiger\n    *   *tilladokgo* - unicorn\n    *   *xeadiren* - others\n    *   *wensol* - criminal\n    *   *ris* - one\n    *   *rosbi* - man\n    *   *yosqo* - like\n    *   *roske* - trust\n    *   *kal* - but\n    *   *kalte* - went on\n    *   *nebamozh* - end\n    *   *iatakareme* - second day\n    *   *fissa* - inn\n    *   *lirot* - forest\n    *   *liyimoqo* - woman\n    *   *bemen* - knew\n    *   *ialon* - cup\n    *   *suta* - tea\n    *   *maweqo* - gave\n    *   *bhumos* - her\n    *   *lulqo* - letter\n    *   *fak* - key\n    *   *demph* - house\n    *   *sesmiqo* - box\n    *   *fus* - opens\n    *   *oatakalale* - fourth morning\n    *   *lizos* - no one\n    *   *whodo* - went\n    *   *viwa* - in\n    *   *yuwizh* - chair\n    *   *reda* - mirror\n    *   *lesli* - turned\n    *   *iageslan* - small\n    *   *tutzor* - weak\n    *   *wilupolgo* - wings\n    *   *bunsa* - covered\n    *   *gatal* - when\n    *   *dil* - behind\n    *   *yadakem* - voice\n    *   *oalulos* - good\n    *   *xeait* - back\n    *   *atakqo* - hand\n    *   *puros* - burned\n    *   *udemph* - came\n    *   *retmelqo* - fish\n    *   *lamamqo* - place\n    *   *nuri* - take\n    *   *puvil* - well\n    *   *femleta* - hope\n    *   *torwi* - helped\n    *   *pulbaco* - word\n    *   *kirqo* - gratitude\n    *   *tesim* - raised\n    *   *girke* - rose\n    *   *zanaerg* - follow\n    *   *pekfamiph* - light\n    *   *yipok* - mirror\n    *   *oalulos* - good\n    *   *vir* - is\n    *   *xeait* - back\n    *   *atakavola* - island\n    *   *axeayisso* - eyes\n    *   *xeayitpedol* - tears\n    *   *xearigumizh* - years\n    *   *kazo* - each\n    *   *lelri* - falconer\n    *   *kus* - held\n\n\n\n**Important Notes:**\n\n*   This is a preliminary analysis. More data would be needed to confirm these rules and uncover more complex grammatical features.\n*   The invented language might have irregularities and exceptions that aren't apparent from this limited sample.\n*   The translations are my best guesses based on the available information. There might be alternative, equally valid translations.\n\nLet me know if you'd like me to refine any of these translations or explore specific aspects of the language further!",
+  "response": {
+    "id": "gen-1795813285-LYZmLslUalFxARtXMLQX",
+    "object": "chat.completion",
+    "created": 1795813285,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fun challenge! Here's my attempt at translating the sentences, followed by the rules I've inferred about the invented language.\n\n**Translations**\n\n1.  The girl gave her father a cup of tea. - *Olga alolzh suta fas bhumos.*\n2.  She wrote him a letter. - *It lalnaqo bhunanruk itqo ril.*\n3.  The box was opened by the old woman. - *Sesmi Liyimoqo ver bemen fus.*\n4.  Did the child see the tiger? - *Liyimoqo taklugo laro itqo dil?*\n5.  Is the river long? - *Telmiph iafel tik?*\n6.  The wizard made the falcon fly. - *Melismi rukmi kum vir.*\n7.  The man raised his hand. - *Yos atakqo tesim.*\n8.  She burned the letter. - *It lalnaqo bunsa.*\n9.  The woman who lives near the church has a small farm. - *Foyemo nis bemen iazombos liyimoph taklugo.*\n10. The people in the valley have many fish. - *Liyimoqo xeaworqo retmelqo xeawo.*\n11. This is my house. - *It demph kus.*\n12. That is not a good place. - *Vus demph oalulos kus yal.*\n13. Some people could not see the mountain. - *Xeaworqo kopakzh laro yal.*\n14. One could see the sixth hill from the inn. - *Ne bamozh xeakelmi kusmozh dokmozh.*\n15. He went along the river on the second day. - *It telmiph kut rar birmico iatakareme.*\n16. On the third day, they came to the inn. - *Birmizh iatakareme nebamozh vir.*\n17. The fourth girl was tall. - *Kazo dokmozh yos.*\n18. It is the wizard's mirror. - *It melismico yipok.*\n19. The wings of the falcon were grey. - *Axeapinin wilupolgo oagiyar tik.*\n20. He gave them tea in the morning. - *It suta fas itqo pekfamiph atakqo bhumos.*\n21. My friend lives on an island. - *Rosbi kopakzh vir.*\n22. The tiger and the unicorn were in the forest. - *Taklugo sor tilladokgo vir fissa.*\n23. I hope he is well. - *Lizos femleta.*\n24. The child has a small box with a key. - *Liyimoqo lulqo fakmozh sesmi kus.*\n25. Her voice was shy, but she spoke to the people. - *Akam oanalno tik, kal it xeaworqo har.*\n26. When summer came, the old falconer grew weak. - *Monlatmozh vir, ialon lelri iageslan.*\n27. After the fire, the people left the farm and went home. - *Monlatmozh vir, xeaworqo tata sor demmiqo rar.*\n28. The girl who had the key opened the house. - *Lulqo kus Olgaqo demmiqo fus.*\n29. Each year, the falcon flew over the hills. - *Kazo rukmi xeakelmi atakqo vir.*\n30. The girl was held by her father. - *Olga alolzh kus.*\n\n**Language Rules (Inferred)**\n\nThis is based on the provided text and is likely incomplete.\n\n1.  **Word Order:** The language appears to be Subject-Object-Verb (SOV) as a general tendency, but it's flexible. Adjectives generally follow the noun they modify.\n2.  **Case Marking:** There's evidence of case marking, likely through suffixes.  For example:\n    *   `-zh` seems to indicate possession or a close relationship (e.g., *Olga-zh* - Olga's/Olga's).\n    *   `-qo` seems to indicate \"to\" or \"for\" (e.g., *Olgaqo lalnaqo* - a letter to Olga).\n    *   `-mi` seems to indicate \"with\" or \"by\" (e.g., *sesmiqo* - with the box).\n3.  **Verb Conjugation:** Verbs don't seem to change based on person or number. Tense is likely indicated by adverbs or context.\n4.  **Adjectives:** Adjectives generally follow the noun they modify (e.g., *iafel telmiph* - long river).\n5.  **Prepositions/Postpositions:** The language seems to use postpositions (words that come *after* the noun they relate to) rather than prepositions.\n6.  **Negation:**  \"Yal\" seems to indicate negation (e.g., *yal kas* - did not happen).\n7.  **Emphasis/Focus:** Word order might be altered to emphasize certain elements.\n8.  **Vocabulary:**\n    *   *Olga* - Olga\n    *   *Hitya* - In\n    *   *buka* - summer\n    *   *monlatmo* - fire\n    *   *sesen* - after\n    *   *wakmozh* - lived\n    *   *alolgo* - father\n    *   *kopakzh* - island\n    *   *lelri* - falconer\n    *   *sor* - and\n    *   *aruk* - friend\n    *   *lotse* - trusted\n    *   *rukmi* - morning\n    *   *dok* - flew\n    *   *xeayesirmi* - farms\n    *   *retu* - day\n    *   *kum* - came back\n    *   *Juneco* - June\n    *   *iatakamigis* - did not come back\n    *   *bul* - looked\n    *   *Soos* - Is\n    *   *oanen* - dead\n    *   *ril* - said\n    *   *har* - speak\n    *   *Atul* - face\n    *   *oagiyar* - grey\n    *   *axeatak* - hands\n    *   *oamis* - cold\n    *   *kek* - then\n    *   *foyemo* - near\n    *   *nis* - church\n    *   *laro* - saw\n    *   *vus* - all\n    *   *ver* - I\n    *   *kusba* - know\n    *   *nihi* - stop\n    *   *tismoqo* - river\n    *   *tife* - mountain\n    *   *datmi* - road\n    *   *iafel* - long\n    *   *xeakelmi* - hills\n    *   *iafes* - high\n    *   *kut* - along\n    *   *xeanasmizh* - people\n    *   *xeaworqo* - fields\n    *   *iazombos* - many\n    *   *tikpo* - some\n    *   *melis* - wizard\n    *   *liyimoph* - valley\n    *   *taklugo* - tiger\n    *   *tilladokgo* - unicorn\n    *   *xeadiren* - others\n    *   *wensol* - criminal\n    *   *ris* - one\n    *   *rosbi* - man\n    *   *yosqo* - like\n    *   *roske* - trust\n    *   *kal* - but\n    *   *kalte* - went on\n    *   *nebamozh* - end\n    *   *iatakareme* - second day\n    *   *fissa* - inn\n    *   *lirot* - forest\n    *   *liyimoqo* - woman\n    *   *bemen* - knew\n    *   *ialon* - cup\n    *   *suta* - tea\n    *   *maweqo* - gave\n    *   *bhumos* - her\n    *   *lulqo* - letter\n    *   *fak* - key\n    *   *demph* - house\n    *   *sesmiqo* - box\n    *   *fus* - opens\n    *   *oatakalale* - fourth morning\n    *   *lizos* - no one\n    *   *whodo* - went\n    *   *viwa* - in\n    *   *yuwizh* - chair\n    *   *reda* - mirror\n    *   *lesli* - turned\n    *   *iageslan* - small\n    *   *tutzor* - weak\n    *   *wilupolgo* - wings\n    *   *bunsa* - covered\n    *   *gatal* - when\n    *   *dil* - behind\n    *   *yadakem* - voice\n    *   *oalulos* - good\n    *   *xeait* - back\n    *   *atakqo* - hand\n    *   *puros* - burned\n    *   *udemph* - came\n    *   *retmelqo* - fish\n    *   *lamamqo* - place\n    *   *nuri* - take\n    *   *puvil* - well\n    *   *femleta* - hope\n    *   *torwi* - helped\n    *   *pulbaco* - word\n    *   *kirqo* - gratitude\n    *   *tesim* - raised\n    *   *girke* - rose\n    *   *zanaerg* - follow\n    *   *pekfamiph* - light\n    *   *yipok* - mirror\n    *   *oalulos* - good\n    *   *vir* - is\n    *   *xeait* - back\n    *   *atakavola* - island\n    *   *axeayisso* - eyes\n    *   *xeayitpedol* - tears\n    *   *xearigumizh* - years\n    *   *kazo* - each\n    *   *lelri* - falconer\n    *   *kus* - held\n\n\n\n**Important Notes:**\n\n*   This is a preliminary analysis. More data would be needed to confirm these rules and uncover more complex grammatical features.\n*   The invented language might have irregularities and exceptions that aren't apparent from this limited sample.\n*   The translations are my best guesses based on the available information. There might be alternative, equally valid translations.\n\nLet me know if you'd like me to refine any of these translations or explore specific aspects of the language further!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2223,
+      "completion_tokens": 2449,
+      "total_tokens": 4672,
+      "cost": 0.0004785,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004785,
+        "upstream_inference_prompt_cost": 0.00011115,
+        "upstream_inference_completions_cost": 0.00036735
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

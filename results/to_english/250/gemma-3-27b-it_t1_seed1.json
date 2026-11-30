@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 1,
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1256,
+    "completion_tokens": 553,
+    "total_tokens": 1809,
+    "cost": 0.00018896,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00018896,
+      "upstream_inference_prompt_cost": 0.00010048,
+      "upstream_inference_completions_cost": 8.848e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00018896,
+  "seconds": 16.7,
+  "date": "2026-11-27 13:54:49",
+  "reply": "## Translations:\n\n1. Her father has a cold.\n2. Can the man find a key for her?\n3. He looked at the letter carefully.\n4. The farmer made the king go away.\n5. The man has a house.\n6. Her father lived in a small village by the river.\n7. Some opened the door.\n8. A letter was found in the small village by the river.\n9. The hills were cold and the road was long.\n10. Her brother has a key, but he doesn't have a letter.\n11. At the end of the day, they came to the town. \n12. That he was ill, he said.\n13. This is a key, but it doesn\u2019t open anything.\n14. One wants to find a key.\n15. They found a friend on the morning, and they left together.\n\n## Rules of the Language (Observations):\n\n*   **Word Order:** Generally Subject-Object-Verb, but flexible enough with elements moved for emphasis or question formation. Modifiers usually *follow* the word they modify.\n*   **Possession:** Possession is indicated by adding suffixes, like \"-qo\" (e.g., \"adosikqo\" - her father, \"lalnaqo\" \u2013 of the letter).\n*   **Articles:** Seems to lack definite/indefinite articles (\"the,\" \"a\").\n*   **Verb Conjugation/Tense:** Tense seems to be implied by context. There are some suffixes that might indicate tense, but it's not consistently clear.  \"-mi\" sometimes indicates a state of being or the present tense.\n*   **Prepositions:** Uses postpositions (comes after the noun) or incorporates prepositions into words. \"iafel\" often indicates 'by' or 'near'.\n*   **Questions:** Questions are generally formed by changing intonation or using the word \"soos\" at the beginning of the sentence.\n*   **Negation:** \"Kas\" indicates negation/not.\n*   **Noun Modifiers:** Adjectives and descriptive phrases follow the noun they modify.\n* **Pronouns:** Pronouns seems to be uncommon or combined into suffixes such as \"-zh\".\n* **Compound Words:** The language appears to create new words by combining existing ones.\n\n**Important Note:** This analysis is based on a limited dataset and may not be complete or entirely accurate. More text would be needed for a truly comprehensive understanding of the language's grammar and vocabulary. The translations are the best interpretations I could provide given the available information.",
+  "response": {
+    "id": "gen-1795812873-D6izGEyFub1N9Fw6Zv6s",
+    "object": "chat.completion",
+    "created": 1795812873,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## Translations:\n\n1. Her father has a cold.\n2. Can the man find a key for her?\n3. He looked at the letter carefully.\n4. The farmer made the king go away.\n5. The man has a house.\n6. Her father lived in a small village by the river.\n7. Some opened the door.\n8. A letter was found in the small village by the river.\n9. The hills were cold and the road was long.\n10. Her brother has a key, but he doesn't have a letter.\n11. At the end of the day, they came to the town. \n12. That he was ill, he said.\n13. This is a key, but it doesn\u2019t open anything.\n14. One wants to find a key.\n15. They found a friend on the morning, and they left together.\n\n## Rules of the Language (Observations):\n\n*   **Word Order:** Generally Subject-Object-Verb, but flexible enough with elements moved for emphasis or question formation. Modifiers usually *follow* the word they modify.\n*   **Possession:** Possession is indicated by adding suffixes, like \"-qo\" (e.g., \"adosikqo\" - her father, \"lalnaqo\" \u2013 of the letter).\n*   **Articles:** Seems to lack definite/indefinite articles (\"the,\" \"a\").\n*   **Verb Conjugation/Tense:** Tense seems to be implied by context. There are some suffixes that might indicate tense, but it's not consistently clear.  \"-mi\" sometimes indicates a state of being or the present tense.\n*   **Prepositions:** Uses postpositions (comes after the noun) or incorporates prepositions into words. \"iafel\" often indicates 'by' or 'near'.\n*   **Questions:** Questions are generally formed by changing intonation or using the word \"soos\" at the beginning of the sentence.\n*   **Negation:** \"Kas\" indicates negation/not.\n*   **Noun Modifiers:** Adjectives and descriptive phrases follow the noun they modify.\n* **Pronouns:** Pronouns seems to be uncommon or combined into suffixes such as \"-zh\".\n* **Compound Words:** The language appears to create new words by combining existing ones.\n\n**Important Note:** This analysis is based on a limited dataset and may not be complete or entirely accurate. More text would be needed for a truly comprehensive understanding of the language's grammar and vocabulary. The translations are the best interpretations I could provide given the available information.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1256,
+      "completion_tokens": 553,
+      "total_tokens": 1809,
+      "cost": 0.00018896,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00018896,
+        "upstream_inference_prompt_cost": 0.00010048,
+        "upstream_inference_completions_cost": 8.848e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

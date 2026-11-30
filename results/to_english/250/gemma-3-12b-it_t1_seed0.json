@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 0,
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1256,
+    "completion_tokens": 974,
+    "total_tokens": 2230,
+    "cost": 0.0002089,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002089,
+      "upstream_inference_prompt_cost": 6.28e-05,
+      "upstream_inference_completions_cost": 0.0001461
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0002089,
+  "seconds": 16.0,
+  "date": "2026-11-27 13:54:21",
+  "reply": "Okay, let's tackle this Rosetta Stone challenge!\n\n**Translations**\n\n1.  Rommo demmiqo kesar. - *Her house was found.*\n2.  Soos yosmo oalon telmiqo laro rapo? - *Can the man find the path on the way?*\n3.  It avonoqo lalnaqo bhunanruk. - *It was written by her mother.*\n4.  Lolmo zanaerg itqo wiknamoph rar. - *The hills knew his name.*\n5.  Yosmo foyemoqo fus. - *The man opened the letter.*\n6.  Rommo tismo nis lukzh oadek rurdi. - *The first year was a long, cold winter.*\n7.  Semmico dem kelmizh tik. - *The house was very closed.*\n8.  Foyemo nis rurdi bemenmi nuna ialulos tik. - *The letter knows the first village.*\n9.  Xeakelmi iamis fafomico tik, sor xeadatmi iafel tik. - *The cold hills live, and the frozen land is.*\n10. Adosik lulqo ren, kal it lalnamoqo ren. - *His key was good, and his letter was good.*\n11. Xeait birmizh iaseki, wiknamoph oatakareme vir. - *At the end of the sixth day, they went on the road.*\n12. It vus it rikim oamis tik ril. - *He was good to her, he said.*\n13. Fak kir ialulos tik, kal vus bukami tik kas. - *This wood knows the path, and it was not burned.*\n14. Ris telmiko nidurimoqo laro rapo. - *Did the way want to go?*\n15. Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata. - *The second road knew, and they found their way.*\n\n**Language Rules (Inferred)**\n\nThis is based purely on the provided parallel text, and may not be exhaustive. There's a lot of nuance we're missing without deeper analysis, but here are some tentative rules:\n\n1.  **Word Order:** The invented language generally follows a Subject-Object-Verb (SOV) word order, but it's *flexible*. Adjectives and modifiers often appear *before* the nouns they modify. The placement of modifiers can convey emphasis.\n2.  **Case/Grammatical Function:** The word order seems to play a significant role in indicating grammatical function. Prepositions do not seem to exist. The language may use suffixes or particles to indicate case/relationship, though I haven't been able to firmly identify a system.\n3.  **Verbs:** Verb conjugation isn't immediately apparent, but the ending `tik` seems to mark a present tense or general statement of fact. `ril` likely marks a direct quote or reported speech (\"he said\").\n4.  **Nouns:** Nouns do not seem to be marked for number.\n5.  **Adjectives:** Adjectives precede the nouns they describe (e.g., \"long winter\" is \"lukzh oadek rurdi\").\n6.  **Possession:** Possession is often indicated by placing the possessor *before* the possessed (e.g., \"her brother's letter\" is \"adosik lulqo\" ).\n7.  **Question Formation:** Questions seem to be indicated by placing \"rapo\" at the end of the sentence.\n8.  **Emphasis/Intensifiers:** Words like \"oalulos\" (knows) and \"kelmizh\" (closed) may be used to emphasize a state or condition.\n9.  **Particles:** Words like \"sor\" and \"kal\" seem to function as conjunctions (\"and,\" \"but\").  The particle \"it\" appears to signify a pronoun.\n10. **Suffixes/Affixes:** There are several suffixes like \"qo,\" \"mi,\" and \"zh,\" that likely mark grammatical function or convey meaning, but their specific meanings are difficult to determine from the limited data.\n\n\n\n**Important Notes**\n\n*   This is an initial attempt and highly speculative. A much larger corpus of text would be needed for a more accurate analysis.\n*   The invented language likely contains idiomatic expressions that are hard to translate literally.\n*   The rules provided are a starting point and should be refined as more text becomes available.",
+  "response": {
+    "id": "gen-1795812846-YyRzpPG6YVP4bVfIcv1I",
+    "object": "chat.completion",
+    "created": 1795812846,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let's tackle this Rosetta Stone challenge!\n\n**Translations**\n\n1.  Rommo demmiqo kesar. - *Her house was found.*\n2.  Soos yosmo oalon telmiqo laro rapo? - *Can the man find the path on the way?*\n3.  It avonoqo lalnaqo bhunanruk. - *It was written by her mother.*\n4.  Lolmo zanaerg itqo wiknamoph rar. - *The hills knew his name.*\n5.  Yosmo foyemoqo fus. - *The man opened the letter.*\n6.  Rommo tismo nis lukzh oadek rurdi. - *The first year was a long, cold winter.*\n7.  Semmico dem kelmizh tik. - *The house was very closed.*\n8.  Foyemo nis rurdi bemenmi nuna ialulos tik. - *The letter knows the first village.*\n9.  Xeakelmi iamis fafomico tik, sor xeadatmi iafel tik. - *The cold hills live, and the frozen land is.*\n10. Adosik lulqo ren, kal it lalnamoqo ren. - *His key was good, and his letter was good.*\n11. Xeait birmizh iaseki, wiknamoph oatakareme vir. - *At the end of the sixth day, they went on the road.*\n12. It vus it rikim oamis tik ril. - *He was good to her, he said.*\n13. Fak kir ialulos tik, kal vus bukami tik kas. - *This wood knows the path, and it was not burned.*\n14. Ris telmiko nidurimoqo laro rapo. - *Did the way want to go?*\n15. Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata. - *The second road knew, and they found their way.*\n\n**Language Rules (Inferred)**\n\nThis is based purely on the provided parallel text, and may not be exhaustive. There's a lot of nuance we're missing without deeper analysis, but here are some tentative rules:\n\n1.  **Word Order:** The invented language generally follows a Subject-Object-Verb (SOV) word order, but it's *flexible*. Adjectives and modifiers often appear *before* the nouns they modify. The placement of modifiers can convey emphasis.\n2.  **Case/Grammatical Function:** The word order seems to play a significant role in indicating grammatical function. Prepositions do not seem to exist. The language may use suffixes or particles to indicate case/relationship, though I haven't been able to firmly identify a system.\n3.  **Verbs:** Verb conjugation isn't immediately apparent, but the ending `tik` seems to mark a present tense or general statement of fact. `ril` likely marks a direct quote or reported speech (\"he said\").\n4.  **Nouns:** Nouns do not seem to be marked for number.\n5.  **Adjectives:** Adjectives precede the nouns they describe (e.g., \"long winter\" is \"lukzh oadek rurdi\").\n6.  **Possession:** Possession is often indicated by placing the possessor *before* the possessed (e.g., \"her brother's letter\" is \"adosik lulqo\" ).\n7.  **Question Formation:** Questions seem to be indicated by placing \"rapo\" at the end of the sentence.\n8.  **Emphasis/Intensifiers:** Words like \"oalulos\" (knows) and \"kelmizh\" (closed) may be used to emphasize a state or condition.\n9.  **Particles:** Words like \"sor\" and \"kal\" seem to function as conjunctions (\"and,\" \"but\").  The particle \"it\" appears to signify a pronoun.\n10. **Suffixes/Affixes:** There are several suffixes like \"qo,\" \"mi,\" and \"zh,\" that likely mark grammatical function or convey meaning, but their specific meanings are difficult to determine from the limited data.\n\n\n\n**Important Notes**\n\n*   This is an initial attempt and highly speculative. A much larger corpus of text would be needed for a more accurate analysis.\n*   The invented language likely contains idiomatic expressions that are hard to translate literally.\n*   The rules provided are a starting point and should be refined as more text becomes available.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1256,
+      "completion_tokens": 974,
+      "total_tokens": 2230,
+      "cost": 0.0002089,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002089,
+        "upstream_inference_prompt_cost": 6.28e-05,
+        "upstream_inference_completions_cost": 0.0001461
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "qwen/qwen3.5-397b-a17b",
+  "temperature": 1,
+  "seed": 2,
+  "thinking": "off",
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "qwen/qwen3.5-397b-a17b",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "alibaba"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "enabled": false
+    }
+  },
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2319,
+    "completion_tokens": 2634,
+    "total_tokens": 4953,
+    "cost": 0.00706797,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00706797,
+      "upstream_inference_prompt_cost": 0.00090441,
+      "upstream_inference_completions_cost": 0.00616356
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00706797,
+  "seconds": 43.6,
+  "date": "2026-11-29 18:27:07",
+  "reply": "Based on the parallel text provided, here is the translation of the sentences into the invented language, followed by the deduced grammatical rules.\n\n### Translations\n\n1. Olga alolqo suta fas maweqo bhumos.\n2. It itqo lalnaqo bhunanruk.\n3. Sesmi liyimoqo fusa tik.\n4. Soos \" rakga tilladokgo laro kas? \"\n5. Soos \" tismo iafel tik? \"\n6. Melismi rukmigo kum zanaer.\n7. Yos atakqo tesim.\n8. It lalnami purali.\n9. Liyimo foyemo nis demmiqo xeayesirmi iadek tik.\n10. Xeaworqo liyimoph retmelqo manye fas tik.\n11. Vus vur fak demph tik.\n12. Vus vur lamam oalulos yal kas.\n13. Tikpo vus xeakelmi laro roske kas.\n14. Ris nebamozh birmiko iatakareme xeakelmi laro roske.\n15. It tismo kut birmico iatakabir rar.\n16. Birmizh iatakamigis, xeait nebamozh vir.\n17. Buka oadilos iatakane tesim tik.\n18. Vus vur melismico reda tik.\n19. Rukmigo axeapinin oagiyar tik.\n20. It dokmozh retmelqo maweqo bhumos.\n21. Nunami fak kopakmoph demmiqo tik.\n22. Tilladokgo sor ren rutwizh tik.\n23. Vur it puvil bawa tik, femleta.\n24. Rakga sesmi iadek lulmigo fas tik.\n25. Akam oanalno tik, kal it xeaworqo har.\n26. Monlatmozh vir, lelri oalulo iageslan tutzor.\n27. Monlatmozh tata, xeaworqo xeayesirmi demmiqo sor nuri dil rar.\n28. Buka lulmigo fas lirot fusa tik.\n29. Kazo rukmi xeakelmiph kum.\n30. Buka alolgo tesima tik.\n\n***\n\n### Deduced Rules of the Invented Language\n\n**1. Word Order & Sentence Structure**\n*   **Basic Order:** The default order is Subject-Verb-Object (SVO), similar to English (e.g., *Olga alolzh bul* = Olga father saw).\n*   **Adjectives:** Adjectives generally follow the noun they modify (e.g., *sesen wakmozh* = island small; *yel oadilos* = man tall).\n*   **Negation:** Negative sentences place `yal kas` after the verb or adjective (e.g., *har yal kas* = spoke not / did not speak; *iafel yal kas* = long not).\n*   **Questions:** Yes/No questions are formed by placing `Soos` at the beginning and ending with a question mark, keeping the statement word order (e.g., *Soos \" it oanen tik? \"* = Is it dead?).\n\n**2. Nouns and Pluralization**\n*   **Plurals:** Formed by adding prefixes, typically `xea-` for people/groups (e.g., *wor* -> *xeawor* = person/people; *elm* -> *xeakelm* = hill/hills) or sometimes internal changes/prefixes like `iata-` for time units (e.g., *birm* -> *bir* seems irregular, but *dok* -> *dokmozh* implies a different mechanism). Looking closer:\n    *   *rakga* (child) -> no plural seen, but *tikpo* (some) implies plurality contextually.\n    *   *xel* (farm) -> *xeayesirmi* (farms).\n    *   *elm* (hill) -> *xeakelmi* (hills).\n    *   *wor* (person) -> *xeaworqo* (people).\n    *   *aya* (eye) -> *axeayisso* (eyes - note the `axea-` prefix variation).\n    *   *ata* (hand) -> *axeatak* (hands).\n    *   *apin* (wing) -> *axeapinin* (wings).\n    *   *Rule:* Body parts and groups often take `axea-` or `xea-`. General nouns might use `iata-` or other prefixes depending on the root.\n*   **Possession:** Indicated by the suffix `-qo` attached to the possessor (e.g., *alolqo* = father's; *Olgaqo* = Olga's; *melismico* = wizard's [irregular stem change *melismi* -> *melismico* or perhaps *melismi* is the root]). Actually, looking at *melismico*, *lulmi* (key) -> *lulmigo* (genitive?), *rukmi* (falcon) -> *rukmigo*.\n    *   Correction: The genitive suffix seems to be **-qo** or **-go** depending on vowel harmony or specific noun class.\n    *   *alol* -> *alolqo*\n    *   *Olga* -> *Olgaqo*\n    *   *melismi* -> *melismico* (maybe *melismi* ends in 'i', so 'co'?) Or maybe the root is *melism*.\n    *   *lulmi* -> *lulmigo*\n    *   *rukmi* -> *rukmigo*\n    *   *tata* (house) -> *tata* (no change in \"left the house\", but \"wizard's house\" is *melismico demph*). Wait, *demph* means house? No, *tata* is house. *demph* appears in \"wizard's house\" (*melismico demph*). Perhaps *demph* is a specific type of dwelling or \"home\". Let's re-evaluate: *tata* = house/building. *demph* = home/residence? Or maybe *demph* is just \"house\" and *tata* is generic?\n    *   Re-reading: *nebamozh* (inn) -> *nebamozh*. *lirot* (forest).\n    *   Let's stick to the visible pattern: Possessor + **-qo/-go/-co**.\n\n**3. Verbs and Tense**\n*   **Tense:** The language appears to rely heavily on context or specific particles for tense, though many verbs look identical in past and present narrative.\n    *   *ril* = said/says.\n    *   *tik* = is/was (copula).\n    *   *vir* = came/comes back.\n    *   *kum* = flew/flies.\n    *   Specific past markers might be embedded in the verb stem or implied. However, \"did not come back\" uses *yal kas*.\n    *   Passive voice: \"was opened by\" -> *fusa tik* (opened was). The participle seems to be formed by changing the verb ending (e.g., *fus* (open) -> *fusa* (opened)).\n    *   *burned*: *puros* (adj/participle) from *pura* (burn)? *purali* (burned - transitive past?).\n    *   *raised*: *tesim* (raise/rose).\n    *   *made fly*: *zanaer* (make/caused).\n\n**4. Pronouns and Determiners**\n*   **Personal Pronouns:**\n    *   *It* = He/She/It (Gender neutral third person singular).\n    *   *Itqo* = Him/Her/It (Objective/Dative case marker? Or just \"to him/her\"). Actually, *itqo* functions as the indirect object marker or dative form (e.g., *gave her* = *itqo ... bhumos*).\n    *   *Vur* = That/This (Demonstrative). *Fak* = This.\n*   **Quantifiers:**\n    *   *Many* = *manye* or implied by context/plural.\n    *   *Some* = *tikpo*.\n    *   *Others* = *xeadiren*.\n    *   *One* (impersonal) = *Ris*.\n    *   *No one* = *lizos gilwis* (literally \"person none\"?).\n\n**5. Prepositions and Location**\n*   **On/In/At:** Often indicated by suffixes or specific postpositions.\n    *   *nis* = near.\n    *   *ph* = suffix indicating location/direction? *kopakph* (on the island), *tismoph* (to the river/along river), *rutwiqo* (of the forest/near forest?).\n    *   *kut* = along.\n    *   *mol* = to/back to.\n    *   *dok* = over/across.\n*   **Time:**\n    *   Days/Months use specific forms: *Juneco* (of June), *birmizh* (third day), *birmico* (end of second day?).\n    *   *Morning* = *dokmozh*.\n\n**6. Vocabulary Highlights (Deduced)**\n*   *Girl* = *buka*\n*   *Father* = *alol*\n*   *Cup of tea* = *suta fas maweqo bhumos* (phrase) or *suta* = cup, *mawe* = tea.\n*   *Letter* = *lalna* / *bhananruk* (writing?) -> *lalnami* (wrote).\n*   *Old woman* = *liyimoqo ver* (woman old).\n*   *Box* = *sesmi*.\n*   *Key* = *lulmi*.\n*   *Wizard* = *melismi*.\n*   *Tiger* = *tilladokgo*? No, *tilladokgo* might be \"with a tiger\". Root *tillado*.\n*   *Unicorn* = *ren*.\n*   *Forest* = *rutwi*.\n*   *Church* = *foyemo*.\n*   *Mirror* = *reda*.\n*   *Wings* = *axeapinin*.\n*   *Soot* = *bunsa*.\n*   *Grey* = *oagiyar*.\n*   *Shy* = *oanalno*.\n*   *Gratitude* = *pulbaco kirqo*.\n\n**7. Specific Grammar Points Observed in Translation Construction:**\n*   **Passive Voice:** Constructed using the past participle + *tik* (is/was). Agent introduced by context or omitted. (e.g., *Sesmi ... fusa tik* = The box was opened).\n*   **Causative:** \"Made X do Y\" uses a specific verb form like *zanaer* (from *zanaerg* in text? No, *zanaerg* was \"made it follow\"). Root *zanaer*.\n*   **\"Who\" clauses:** Relative clauses seem to precede the noun or use a participial form. *Liyimoqo ver bemen...* (Old woman who knew...). *Bemen* = knowing/knew.\n*   **Comparison/Identity:** \"A man who... is...\" structure uses *yos... yos... tik*.",
+  "response": {
+    "id": "gen-1796001984-07jTMLTZqattaXJCtFzn",
+    "object": "chat.completion",
+    "created": 1796001984,
+    "model": "qwen/qwen3.5-397b-a17b",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Based on the parallel text provided, here is the translation of the sentences into the invented language, followed by the deduced grammatical rules.\n\n### Translations\n\n1. Olga alolqo suta fas maweqo bhumos.\n2. It itqo lalnaqo bhunanruk.\n3. Sesmi liyimoqo fusa tik.\n4. Soos \" rakga tilladokgo laro kas? \"\n5. Soos \" tismo iafel tik? \"\n6. Melismi rukmigo kum zanaer.\n7. Yos atakqo tesim.\n8. It lalnami purali.\n9. Liyimo foyemo nis demmiqo xeayesirmi iadek tik.\n10. Xeaworqo liyimoph retmelqo manye fas tik.\n11. Vus vur fak demph tik.\n12. Vus vur lamam oalulos yal kas.\n13. Tikpo vus xeakelmi laro roske kas.\n14. Ris nebamozh birmiko iatakareme xeakelmi laro roske.\n15. It tismo kut birmico iatakabir rar.\n16. Birmizh iatakamigis, xeait nebamozh vir.\n17. Buka oadilos iatakane tesim tik.\n18. Vus vur melismico reda tik.\n19. Rukmigo axeapinin oagiyar tik.\n20. It dokmozh retmelqo maweqo bhumos.\n21. Nunami fak kopakmoph demmiqo tik.\n22. Tilladokgo sor ren rutwizh tik.\n23. Vur it puvil bawa tik, femleta.\n24. Rakga sesmi iadek lulmigo fas tik.\n25. Akam oanalno tik, kal it xeaworqo har.\n26. Monlatmozh vir, lelri oalulo iageslan tutzor.\n27. Monlatmozh tata, xeaworqo xeayesirmi demmiqo sor nuri dil rar.\n28. Buka lulmigo fas lirot fusa tik.\n29. Kazo rukmi xeakelmiph kum.\n30. Buka alolgo tesima tik.\n\n***\n\n### Deduced Rules of the Invented Language\n\n**1. Word Order & Sentence Structure**\n*   **Basic Order:** The default order is Subject-Verb-Object (SVO), similar to English (e.g., *Olga alolzh bul* = Olga father saw).\n*   **Adjectives:** Adjectives generally follow the noun they modify (e.g., *sesen wakmozh* = island small; *yel oadilos* = man tall).\n*   **Negation:** Negative sentences place `yal kas` after the verb or adjective (e.g., *har yal kas* = spoke not / did not speak; *iafel yal kas* = long not).\n*   **Questions:** Yes/No questions are formed by placing `Soos` at the beginning and ending with a question mark, keeping the statement word order (e.g., *Soos \" it oanen tik? \"* = Is it dead?).\n\n**2. Nouns and Pluralization**\n*   **Plurals:** Formed by adding prefixes, typically `xea-` for people/groups (e.g., *wor* -> *xeawor* = person/people; *elm* -> *xeakelm* = hill/hills) or sometimes internal changes/prefixes like `iata-` for time units (e.g., *birm* -> *bir* seems irregular, but *dok* -> *dokmozh* implies a different mechanism). Looking closer:\n    *   *rakga* (child) -> no plural seen, but *tikpo* (some) implies plurality contextually.\n    *   *xel* (farm) -> *xeayesirmi* (farms).\n    *   *elm* (hill) -> *xeakelmi* (hills).\n    *   *wor* (person) -> *xeaworqo* (people).\n    *   *aya* (eye) -> *axeayisso* (eyes - note the `axea-` prefix variation).\n    *   *ata* (hand) -> *axeatak* (hands).\n    *   *apin* (wing) -> *axeapinin* (wings).\n    *   *Rule:* Body parts and groups often take `axea-` or `xea-`. General nouns might use `iata-` or other prefixes depending on the root.\n*   **Possession:** Indicated by the suffix `-qo` attached to the possessor (e.g., *alolqo* = father's; *Olgaqo* = Olga's; *melismico* = wizard's [irregular stem change *melismi* -> *melismico* or perhaps *melismi* is the root]). Actually, looking at *melismico*, *lulmi* (key) -> *lulmigo* (genitive?), *rukmi* (falcon) -> *rukmigo*.\n    *   Correction: The genitive suffix seems to be **-qo** or **-go** depending on vowel harmony or specific noun class.\n    *   *alol* -> *alolqo*\n    *   *Olga* -> *Olgaqo*\n    *   *melismi* -> *melismico* (maybe *melismi* ends in 'i', so 'co'?) Or maybe the root is *melism*.\n    *   *lulmi* -> *lulmigo*\n    *   *rukmi* -> *rukmigo*\n    *   *tata* (house) -> *tata* (no change in \"left the house\", but \"wizard's house\" is *melismico demph*). Wait, *demph* means house? No, *tata* is house. *demph* appears in \"wizard's house\" (*melismico demph*). Perhaps *demph* is a specific type of dwelling or \"home\". Let's re-evaluate: *tata* = house/building. *demph* = home/residence? Or maybe *demph* is just \"house\" and *tata* is generic?\n    *   Re-reading: *nebamozh* (inn) -> *nebamozh*. *lirot* (forest).\n    *   Let's stick to the visible pattern: Possessor + **-qo/-go/-co**.\n\n**3. Verbs and Tense**\n*   **Tense:** The language appears to rely heavily on context or specific particles for tense, though many verbs look identical in past and present narrative.\n    *   *ril* = said/says.\n    *   *tik* = is/was (copula).\n    *   *vir* = came/comes back.\n    *   *kum* = flew/flies.\n    *   Specific past markers might be embedded in the verb stem or implied. However, \"did not come back\" uses *yal kas*.\n    *   Passive voice: \"was opened by\" -> *fusa tik* (opened was). The participle seems to be formed by changing the verb ending (e.g., *fus* (open) -> *fusa* (opened)).\n    *   *burned*: *puros* (adj/participle) from *pura* (burn)? *purali* (burned - transitive past?).\n    *   *raised*: *tesim* (raise/rose).\n    *   *made fly*: *zanaer* (make/caused).\n\n**4. Pronouns and Determiners**\n*   **Personal Pronouns:**\n    *   *It* = He/She/It (Gender neutral third person singular).\n    *   *Itqo* = Him/Her/It (Objective/Dative case marker? Or just \"to him/her\"). Actually, *itqo* functions as the indirect object marker or dative form (e.g., *gave her* = *itqo ... bhumos*).\n    *   *Vur* = That/This (Demonstrative). *Fak* = This.\n*   **Quantifiers:**\n    *   *Many* = *manye* or implied by context/plural.\n    *   *Some* = *tikpo*.\n    *   *Others* = *xeadiren*.\n    *   *One* (impersonal) = *Ris*.\n    *   *No one* = *lizos gilwis* (literally \"person none\"?).\n\n**5. Prepositions and Location**\n*   **On/In/At:** Often indicated by suffixes or specific postpositions.\n    *   *nis* = near.\n    *   *ph* = suffix indicating location/direction? *kopakph* (on the island), *tismoph* (to the river/along river), *rutwiqo* (of the forest/near forest?).\n    *   *kut* = along.\n    *   *mol* = to/back to.\n    *   *dok* = over/across.\n*   **Time:**\n    *   Days/Months use specific forms: *Juneco* (of June), *birmizh* (third day), *birmico* (end of second day?).\n    *   *Morning* = *dokmozh*.\n\n**6. Vocabulary Highlights (Deduced)**\n*   *Girl* = *buka*\n*   *Father* = *alol*\n*   *Cup of tea* = *suta fas maweqo bhumos* (phrase) or *suta* = cup, *mawe* = tea.\n*   *Letter* = *lalna* / *bhananruk* (writing?) -> *lalnami* (wrote).\n*   *Old woman* = *liyimoqo ver* (woman old).\n*   *Box* = *sesmi*.\n*   *Key* = *lulmi*.\n*   *Wizard* = *melismi*.\n*   *Tiger* = *tilladokgo*? No, *tilladokgo* might be \"with a tiger\". Root *tillado*.\n*   *Unicorn* = *ren*.\n*   *Forest* = *rutwi*.\n*   *Church* = *foyemo*.\n*   *Mirror* = *reda*.\n*   *Wings* = *axeapinin*.\n*   *Soot* = *bunsa*.\n*   *Grey* = *oagiyar*.\n*   *Shy* = *oanalno*.\n*   *Gratitude* = *pulbaco kirqo*.\n\n**7. Specific Grammar Points Observed in Translation Construction:**\n*   **Passive Voice:** Constructed using the past participle + *tik* (is/was). Agent introduced by context or omitted. (e.g., *Sesmi ... fusa tik* = The box was opened).\n*   **Causative:** \"Made X do Y\" uses a specific verb form like *zanaer* (from *zanaerg* in text? No, *zanaerg* was \"made it follow\"). Root *zanaer*.\n*   **\"Who\" clauses:** Relative clauses seem to precede the noun or use a participial form. *Liyimoqo ver bemen...* (Old woman who knew...). *Bemen* = knowing/knew.\n*   **Comparison/Identity:** \"A man who... is...\" structure uses *yos... yos... tik*.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2319,
+      "completion_tokens": 2634,
+      "total_tokens": 4953,
+      "cost": 0.00706797,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00706797,
+        "upstream_inference_prompt_cost": 0.00090441,
+        "upstream_inference_completions_cost": 0.00616356
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

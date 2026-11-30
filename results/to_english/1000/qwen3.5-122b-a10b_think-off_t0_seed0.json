@@ -1,0 +1,101 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "qwen/qwen3.5-122b-a10b",
+  "temperature": 0,
+  "seed": 0,
+  "thinking": "off",
+  "pilot": true,
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "qwen/qwen3.5-122b-a10b",
+    "temperature": 0,
+    "max_tokens": 64000,
+    "seed": 0,
+    "reasoning": {
+      "enabled": false
+    },
+    "provider": {
+      "order": [
+        "alibaba"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4643,
+    "completion_tokens": 2297,
+    "total_tokens": 6940,
+    "cost": 0.00598494,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00598494,
+      "upstream_inference_prompt_cost": 0.00120718,
+      "upstream_inference_completions_cost": 0.00477776
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00598494,
+  "seconds": 17.2,
+  "date": "2026-11-29 16:01:40",
+  "reply": "Here are the translations of the sentences from the invented language into English, followed by the grammatical rules deduced from the text.\n\n### Translations\n\n1.  **The river was cold at the village.**\n2.  **Maria taught the song to the children.**\n3.  **Is the river deep?**\n4.  **The third year was the king's chair.** (Note: *yuwi* = chair/throne based on context \"chair of iron\" earlier).\n5.  **Louise gave the dwarf the song.**\n6.  **Many years played the people's music.** (Or: The people's music was played for many years).\n7.  **The red suns were bright.** (*Rommo* likely relates to sun/light given *puros* is bright/burned in context of summer).\n8.  **The people near the mountain were shy.**\n9.  **I was the friend of the old man.**\n10. **The girl was a good woman.**\n11. **The dwarf lives near the mountain.**\n12. **The child lived in the village.**\n13. **The summer went on for a long time.**\n14. **The road went into the cool forest.**\n15. **The village was cold and small.**\n16. **A butterfly came out.**\n17. **That is the old man's song.**\n18. **One cannot trust the words of the widow.**\n19. **No one knows the old man's name.**\n20. **She gave her voice to the people's song.**\n21. **They went to the inn.**\n22. **It is the village near the river.**\n23. **The tiger lay behind the rock.**\n24. **The farmers took the fish from the river.**\n25. **The wind returned high over the hills.**\n26. **The kings became small.**\n27. **The widows' voices were old.**\n28. **The dwarfs' chairs were made of iron.**\n29. **The tigers' eyes were golden.**\n30. **The valley's music stopped.**\n31. **The butterfly flew along the road.**\n32. **The girl went into the forest.**\n33. **This rock was made by the hand.**\n34. **The child needs the honey of the road.**\n35. **Does the tiger want the fish?**\n36. **Will the third year reach the top?**\n37. **The child raised the people's hands.**\n38. **The song of the old woman was spoken.**\n39. **The girl learned the old song.**\n40. **He will take the river until the end.**\n41. **The farmers trusted him.**\n42. **Each day has a new beginning.** (*Nasqo* implies new/start based on \"first light\" context).\n43. **The mine was deep, and its air was cold.**\n44. **The tigers opened their mouths.**\n45. **The dwarf did not move.**\n46. **They went to the place of the hands.** (Referring to the mine/rock area).\n47. **She left at the first light of the morning of the people.**\n48. **The child raised his hand.**\n49. **The valley's music was near the people.**\n50. **He was an old man in the summer.**\n51. **The rivers were high and deep.**\n52. **The people remembered the old music, but he was not there.**\n53. **The marble chair was in the middle of the forest.**\n54. **Louise had three years.**\n55. **She was with the people.**\n56. **The cup was full of tea.**\n57. **Some said the tiger wanted the honey.**\n58. **The people played the old songs.**\n59. **Who is the person near the road?**\n60. **The wind was the cause of the falling rock.**\n\n---\n\n### Rules of the Language\n\nBased on the parallel text, here are the deduced grammatical rules:\n\n**1. Word Order:**\nThe basic sentence structure is **Subject + Verb + Object** (SVO), similar to English.\n*   *Example:* `Louise` (S) `bul` (V) `alolzh` (O - her father).\n*   However, adjectives and possessives often follow the noun they modify.\n    *   *Noun + Adjective:* `lukmoqo` (river's) `dil` (deep) -> \"the river's deep\" (meaning the river is deep).\n    *   *Noun + Possessor:* `tismo` (river) `nis` (near) `lukmoph` (village) -> \"the river near the village\".\n\n**2. Nouns and Plurals:**\n*   **Pluralization:** Plurals are formed by adding **-ph** or **-co** (sometimes **-mi**) to the root noun.\n    *   *Singular:* `bekmo` (dwarf), `taklu` (tiger), `verit` (butterfly).\n    *   *Plural:* `bekmoco` (dwarfs), `taklumoco` (tigers), `xeawormiph` (people/men).\n*   **Possession:** The possessor takes the suffix **-qo** (or sometimes just attached directly if ending in a vowel sound, but mostly `-qo`).\n    *   *Example:* `alolzh` (her father) -> `alol` (father) + `zh` (her? actually `alolzh` seems to be \"her father\", perhaps `zh` is a specific pronoun suffix, while `qo` is general genitive). Let's re-examine: `tismoqo` (of the river), `lukmoco` (of the people/village).\n    *   Correction on Pronouns: `alolzh` = \"her father\". `itqo` = \"her/his\" (possessive). `it` = she/he.\n    *   Pattern: `Noun` + `qo` = \"of the [Noun]\".\n\n**3. Verbs and Tense:**\n*   **Tense Markers:**\n    *   **Past:** Often indicated by context or specific verbs like `oafel` (went), `oanen` (were dead), `oagaka` (was lower). There isn't a single universal suffix for past tense visible in every verb, but many past actions use roots starting with `oa-` or `o-`.\n    *   **Present/Future:** `ril` (said/says), `vir` (lives/is), `rakga` (can/cannot).\n    *   **Negation:** `yal kas` means \"not\" or \"no\". It usually follows the verb or the phrase being negated.\n        *   *Example:* `yos oalulos tik` (he was good) vs `yal kas` (not).\n        *   *Example:* `vur ver yal kas` (I do not know).\n*   **Copula (To Be):** The verb \"to be\" is often omitted or implied by the adjective/noun following the subject, or uses `tik` (is/was) at the end of the clause.\n    *   *Example:* `Alol nowarla tik` (Her father was woodsman). `tik` acts as the copula \"was/is\".\n\n**4. Adjectives and Modifiers:**\n*   Adjectives generally follow the noun.\n    *   *Example:* `lukmoqo` (river) `dil` (deep).\n    *   *Example:* `tal` (old) `ronlagarmizh` (side? no, `gemla` is mine, `oalon` is old). `Gemla oalon` (Old mine).\n*   Comparative/Superlative: Not explicitly marked with suffixes in this short text, but context implies it (e.g., `oagaka` = lower/smaller).\n\n**5. Prepositions and Locatives:**\n*   Prepositions seem to be separate words or suffixes indicating location/direction.\n    *   `rar` = to/towards (direction).\n    *   `vir` = in/at/on (location).\n    *   `fas` = with.\n    *   `nem` / `nuri` = home/back.\n    *   `dok` = at/in (specifically \"at the village\" -> `dokmozh`).\n\n**6. Specific Vocabulary Roots Identified:**\n*   `tismo`: River\n*   `bekmo`: Dwarf\n*   `lukmo`: Village\n*   `telmico`: Mountain\n*   `xearommo`: Farmers\n*   `retmelmo`: Fish\n*   `xeawormi`: People\n*   `tasmi`: Song/Music\n*   `mut`: Rock\n*   `fissamo`: Forest\n*   `datmi`: Road/Day (Context dependent: `datmi birmizh` = On the second day; `datmi` also used for road).\n*   `ril`: Said/Say\n*   `vir`: Lives/Is\n*   `tik`: Is/Was (Copula marker)\n*   `yal kas`: No/Not\n*   `it`: She/He (Third person singular pronoun)\n*   `vur`: Know\n*   `oafel`: Went\n*   `oalon`: Old\n*   `iamis`: Cold\n*   `oapilfor`: Deep\n*   `oageslan`: Weak/Shy (Context: `oageslan` = weak for farmers, `shy` for Louise. Likely \"timid/weak\").\n*   `kosi`: Learn\n*   `bhupalan`: Teach\n*   `yeski`: Fell\n*   `zanaerg`: Make/Do (causative)\n\n**7. Sentence Structure Nuances:**\n*   Questions often start with `Soos` (Is/Does/Will).\n*   Quotes are introduced by `ril` (said) or placed before `ril`.\n*   Time phrases often come at the start: `Xearommo` (Each morning/summer), `Datmi birmizh` (On the second day).",
+  "response": {
+    "id": "gen-1795993283-P7MvmT7ZIAGGKvNkH5zz",
+    "object": "chat.completion",
+    "created": 1795993283,
+    "model": "qwen/qwen3.5-122b-a10b",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Here are the translations of the sentences from the invented language into English, followed by the grammatical rules deduced from the text.\n\n### Translations\n\n1.  **The river was cold at the village.**\n2.  **Maria taught the song to the children.**\n3.  **Is the river deep?**\n4.  **The third year was the king's chair.** (Note: *yuwi* = chair/throne based on context \"chair of iron\" earlier).\n5.  **Louise gave the dwarf the song.**\n6.  **Many years played the people's music.** (Or: The people's music was played for many years).\n7.  **The red suns were bright.** (*Rommo* likely relates to sun/light given *puros* is bright/burned in context of summer).\n8.  **The people near the mountain were shy.**\n9.  **I was the friend of the old man.**\n10. **The girl was a good woman.**\n11. **The dwarf lives near the mountain.**\n12. **The child lived in the village.**\n13. **The summer went on for a long time.**\n14. **The road went into the cool forest.**\n15. **The village was cold and small.**\n16. **A butterfly came out.**\n17. **That is the old man's song.**\n18. **One cannot trust the words of the widow.**\n19. **No one knows the old man's name.**\n20. **She gave her voice to the people's song.**\n21. **They went to the inn.**\n22. **It is the village near the river.**\n23. **The tiger lay behind the rock.**\n24. **The farmers took the fish from the river.**\n25. **The wind returned high over the hills.**\n26. **The kings became small.**\n27. **The widows' voices were old.**\n28. **The dwarfs' chairs were made of iron.**\n29. **The tigers' eyes were golden.**\n30. **The valley's music stopped.**\n31. **The butterfly flew along the road.**\n32. **The girl went into the forest.**\n33. **This rock was made by the hand.**\n34. **The child needs the honey of the road.**\n35. **Does the tiger want the fish?**\n36. **Will the third year reach the top?**\n37. **The child raised the people's hands.**\n38. **The song of the old woman was spoken.**\n39. **The girl learned the old song.**\n40. **He will take the river until the end.**\n41. **The farmers trusted him.**\n42. **Each day has a new beginning.** (*Nasqo* implies new/start based on \"first light\" context).\n43. **The mine was deep, and its air was cold.**\n44. **The tigers opened their mouths.**\n45. **The dwarf did not move.**\n46. **They went to the place of the hands.** (Referring to the mine/rock area).\n47. **She left at the first light of the morning of the people.**\n48. **The child raised his hand.**\n49. **The valley's music was near the people.**\n50. **He was an old man in the summer.**\n51. **The rivers were high and deep.**\n52. **The people remembered the old music, but he was not there.**\n53. **The marble chair was in the middle of the forest.**\n54. **Louise had three years.**\n55. **She was with the people.**\n56. **The cup was full of tea.**\n57. **Some said the tiger wanted the honey.**\n58. **The people played the old songs.**\n59. **Who is the person near the road?**\n60. **The wind was the cause of the falling rock.**\n\n---\n\n### Rules of the Language\n\nBased on the parallel text, here are the deduced grammatical rules:\n\n**1. Word Order:**\nThe basic sentence structure is **Subject + Verb + Object** (SVO), similar to English.\n*   *Example:* `Louise` (S) `bul` (V) `alolzh` (O - her father).\n*   However, adjectives and possessives often follow the noun they modify.\n    *   *Noun + Adjective:* `lukmoqo` (river's) `dil` (deep) -> \"the river's deep\" (meaning the river is deep).\n    *   *Noun + Possessor:* `tismo` (river) `nis` (near) `lukmoph` (village) -> \"the river near the village\".\n\n**2. Nouns and Plurals:**\n*   **Pluralization:** Plurals are formed by adding **-ph** or **-co** (sometimes **-mi**) to the root noun.\n    *   *Singular:* `bekmo` (dwarf), `taklu` (tiger), `verit` (butterfly).\n    *   *Plural:* `bekmoco` (dwarfs), `taklumoco` (tigers), `xeawormiph` (people/men).\n*   **Possession:** The possessor takes the suffix **-qo** (or sometimes just attached directly if ending in a vowel sound, but mostly `-qo`).\n    *   *Example:* `alolzh` (her father) -> `alol` (father) + `zh` (her? actually `alolzh` seems to be \"her father\", perhaps `zh` is a specific pronoun suffix, while `qo` is general genitive). Let's re-examine: `tismoqo` (of the river), `lukmoco` (of the people/village).\n    *   Correction on Pronouns: `alolzh` = \"her father\". `itqo` = \"her/his\" (possessive). `it` = she/he.\n    *   Pattern: `Noun` + `qo` = \"of the [Noun]\".\n\n**3. Verbs and Tense:**\n*   **Tense Markers:**\n    *   **Past:** Often indicated by context or specific verbs like `oafel` (went), `oanen` (were dead), `oagaka` (was lower). There isn't a single universal suffix for past tense visible in every verb, but many past actions use roots starting with `oa-` or `o-`.\n    *   **Present/Future:** `ril` (said/says), `vir` (lives/is), `rakga` (can/cannot).\n    *   **Negation:** `yal kas` means \"not\" or \"no\". It usually follows the verb or the phrase being negated.\n        *   *Example:* `yos oalulos tik` (he was good) vs `yal kas` (not).\n        *   *Example:* `vur ver yal kas` (I do not know).\n*   **Copula (To Be):** The verb \"to be\" is often omitted or implied by the adjective/noun following the subject, or uses `tik` (is/was) at the end of the clause.\n    *   *Example:* `Alol nowarla tik` (Her father was woodsman). `tik` acts as the copula \"was/is\".\n\n**4. Adjectives and Modifiers:**\n*   Adjectives generally follow the noun.\n    *   *Example:* `lukmoqo` (river) `dil` (deep).\n    *   *Example:* `tal` (old) `ronlagarmizh` (side? no, `gemla` is mine, `oalon` is old). `Gemla oalon` (Old mine).\n*   Comparative/Superlative: Not explicitly marked with suffixes in this short text, but context implies it (e.g., `oagaka` = lower/smaller).\n\n**5. Prepositions and Locatives:**\n*   Prepositions seem to be separate words or suffixes indicating location/direction.\n    *   `rar` = to/towards (direction).\n    *   `vir` = in/at/on (location).\n    *   `fas` = with.\n    *   `nem` / `nuri` = home/back.\n    *   `dok` = at/in (specifically \"at the village\" -> `dokmozh`).\n\n**6. Specific Vocabulary Roots Identified:**\n*   `tismo`: River\n*   `bekmo`: Dwarf\n*   `lukmo`: Village\n*   `telmico`: Mountain\n*   `xearommo`: Farmers\n*   `retmelmo`: Fish\n*   `xeawormi`: People\n*   `tasmi`: Song/Music\n*   `mut`: Rock\n*   `fissamo`: Forest\n*   `datmi`: Road/Day (Context dependent: `datmi birmizh` = On the second day; `datmi` also used for road).\n*   `ril`: Said/Say\n*   `vir`: Lives/Is\n*   `tik`: Is/Was (Copula marker)\n*   `yal kas`: No/Not\n*   `it`: She/He (Third person singular pronoun)\n*   `vur`: Know\n*   `oafel`: Went\n*   `oalon`: Old\n*   `iamis`: Cold\n*   `oapilfor`: Deep\n*   `oageslan`: Weak/Shy (Context: `oageslan` = weak for farmers, `shy` for Louise. Likely \"timid/weak\").\n*   `kosi`: Learn\n*   `bhupalan`: Teach\n*   `yeski`: Fell\n*   `zanaerg`: Make/Do (causative)\n\n**7. Sentence Structure Nuances:**\n*   Questions often start with `Soos` (Is/Does/Will).\n*   Quotes are introduced by `ril` (said) or placed before `ril`.\n*   Time phrases often come at the start: `Xearommo` (Each morning/summer), `Datmi birmizh` (On the second day).",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4643,
+      "completion_tokens": 2297,
+      "total_tokens": 6940,
+      "cost": 0.00598494,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00598494,
+        "upstream_inference_prompt_cost": 0.00120718,
+        "upstream_inference_completions_cost": 0.00477776
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

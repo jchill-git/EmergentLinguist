@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "openai/gpt-5.4",
+  "temperature": "default",
+  "seed": 3,
+  "thinking": "off",
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "openai/gpt-5.4",
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 1.5,
+        "completion": 9
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3986,
+    "completion_tokens": 1116,
+    "total_tokens": 5102,
+    "cost": 0.0090325,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 3840,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0090325,
+      "upstream_inference_prompt_cost": 0.0006625,
+      "upstream_inference_completions_cost": 0.00837
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0090325,
+  "seconds": 10.9,
+  "date": "2026-11-29 20:24:19",
+  "reply": "1. Tismo dokmizh iamis tik.\n\n2. Tasmiqo Maria xearakgamoph bhupalan.\n\n3. Soos tismo iapilfor tik?\n\n4. Nowarla avonoqo peditiqo zana.\n\n5. Louise bekmoph tasmiqo tusbon.\n\n6. Semmi xeawormiph kidoryaqo kosi.\n\n7. Xearomo peditiqo puros.\n\n8. Hitya lukmozh buka oanalno tik.\n\n9. Wormi vur ver semmico nuna tik.\n\n10. Louise yos hitya tik.\n\n11. Bekmo telmizh buka.\n\n12. It semmi rakga tik.\n\n13. Wakmo iaseki iafel tik.\n\n14. Birmi iatakareme ialanhil tik.\n\n15. Dokmo iatakalale iamis tik.\n\n16. Konik verit oalupo tik.\n\n17. Vus semmico tasmi tik.\n\n18. Ris deniklum ialonqo lotse rapo.\n\n19. Ris yos nunaqo balhe rapo kas.\n\n20. It itph suta avotenmirqo bhumos.\n\n21. Xeait innmoph rar.\n\n22. It lukmo oadek tismo nis tik.\n\n23. Taklu mutmi dinva tutzor.\n\n24. Retmelmo tismo fas xearommogo dil.\n\n25. Mubirsomi xeakelmi retu iafes tik.\n\n26. Avonoco kam oagaka tik.\n\n27. Deniklumo axeatak oalon tik.\n\n28. Bekmoco pediti yuwi fas zana tik.\n\n29. Taklumo axeayisso oalupo tik.\n\n30. Liyimoco xeawormi kislumiqo vazik.\n\n31. Veritmo datmi kut kum.\n\n32. Hitya fissamo fas nuri vir.\n\n33. Konik xeakelmi oadugara tik.\n\n34. Deniklum rakgaqo mebeyoqo bhumos.\n\n35. Soos taklu retmelqo vazik?\n\n36. Soos nowarla laltenmiqo lirot rapo?\n\n37. Avotenmir rakgago puros tik.\n\n38. Wormi tasmiqo bhupalan oalon tik.\n\n39. Tasmi hitya rosbi kosi yos tik.\n\n40. Wormi tismoqo tife konumsen dokmo.\n\n41. Xearommo itqo lotse.\n\n42. Kar xearomo xeanasmiqo tik.\n\n43. Gemla iapilfor tik, sor gorosmi itzh iamis tik.\n\n44. Taklumo abonla oadugara tik.\n\n45. Bekmo kum har yal kas.\n\n46. Xeait avotenmirqo nuri dil.\n\n47. It lukmoqo pekfamoco mirde tata ritsa.\n\n48. Rakga atakqo tesim.\n\n49. Liyimizh xeawormi xeabir buka.\n\n50. Wormi oalon wakmizh rohon.\n\n51. Tismoco kammo iafes tik.\n\n52. Xeawormi kislumiqo ialon balhe ren, kal bekmo itqo balhe ren yal kas.\n\n53. Pediti dolamfik fissamoco zasosolmizh tik.\n\n54. Louiseco alol nowarla tik.\n\n55. It xeawormico wormi tik.\n\n56. Suta maweqo oabisa tik.\n\n57. Toksige wormiqo taklu lirle.\n\n58. Semmico tasmi xeawormigo tusbon tik.\n\n59. Soos fak lukmoph datmi tik?\n\n60. Mubirsomi mutmiqo yeski zana.\n\nRules worked out:\n- Basic order is usually Subject\u2013Object\u2013Verb for actions: \u201cLouise the song played\u201d = Louise tasmiqo tusbon.\n- \u201ctik\u201d marks \u201cis/was\u201d; questions often use \u201cSoos\u201d.\n- Adjectives usually follow the noun: tismo iamis = river cold; deniklum ialon = old widow.\n- Possession often uses **-co** on the possessor: semmico tasmi = king\u2019s song, Louiseco alol = Louise\u2019s father.\n- Direct objects often take **-qo**.\n- Movement/location words:\n  - **vir** = come\n  - **rar** = go\n  - **buka** = live\n  - **nuri vir** = come home\n  - **kut** = along\n  - **nis** = near\n  - **dinva** = behind\n  - **zasosol** = middle\n  - **retu** = over\n  - **fas** = from/out of, also \u201cmade of\u201d in some contexts\n- Negation uses **yal kas** after the verb phrase.\n- \u201cCan\u201d is **rapo**; \u201cwant\u201d is **vazik**; \u201cknow\u201d is **ver**; \u201ctrust\u201d is **lotse**.\n- Ordinals are fixed forms: iaseki first, iatakareme second, iatakamigis third, iatakalale fourth.\n- Relative clauses follow the noun: \u201cgirl who lives in the village\u201d = hitya lukmozh buka.\n- Passive/affected expressions can use **go** \u201cby\u201d: xearommogo dil = taken by the farmers.",
+  "response": {
+    "id": "gen-1796009049-XRiXRia0pK60gBBMNIg1",
+    "object": "chat.completion",
+    "created": 1796009049,
+    "model": "openai/gpt-5.4",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Tismo dokmizh iamis tik.\n\n2. Tasmiqo Maria xearakgamoph bhupalan.\n\n3. Soos tismo iapilfor tik?\n\n4. Nowarla avonoqo peditiqo zana.\n\n5. Louise bekmoph tasmiqo tusbon.\n\n6. Semmi xeawormiph kidoryaqo kosi.\n\n7. Xearomo peditiqo puros.\n\n8. Hitya lukmozh buka oanalno tik.\n\n9. Wormi vur ver semmico nuna tik.\n\n10. Louise yos hitya tik.\n\n11. Bekmo telmizh buka.\n\n12. It semmi rakga tik.\n\n13. Wakmo iaseki iafel tik.\n\n14. Birmi iatakareme ialanhil tik.\n\n15. Dokmo iatakalale iamis tik.\n\n16. Konik verit oalupo tik.\n\n17. Vus semmico tasmi tik.\n\n18. Ris deniklum ialonqo lotse rapo.\n\n19. Ris yos nunaqo balhe rapo kas.\n\n20. It itph suta avotenmirqo bhumos.\n\n21. Xeait innmoph rar.\n\n22. It lukmo oadek tismo nis tik.\n\n23. Taklu mutmi dinva tutzor.\n\n24. Retmelmo tismo fas xearommogo dil.\n\n25. Mubirsomi xeakelmi retu iafes tik.\n\n26. Avonoco kam oagaka tik.\n\n27. Deniklumo axeatak oalon tik.\n\n28. Bekmoco pediti yuwi fas zana tik.\n\n29. Taklumo axeayisso oalupo tik.\n\n30. Liyimoco xeawormi kislumiqo vazik.\n\n31. Veritmo datmi kut kum.\n\n32. Hitya fissamo fas nuri vir.\n\n33. Konik xeakelmi oadugara tik.\n\n34. Deniklum rakgaqo mebeyoqo bhumos.\n\n35. Soos taklu retmelqo vazik?\n\n36. Soos nowarla laltenmiqo lirot rapo?\n\n37. Avotenmir rakgago puros tik.\n\n38. Wormi tasmiqo bhupalan oalon tik.\n\n39. Tasmi hitya rosbi kosi yos tik.\n\n40. Wormi tismoqo tife konumsen dokmo.\n\n41. Xearommo itqo lotse.\n\n42. Kar xearomo xeanasmiqo tik.\n\n43. Gemla iapilfor tik, sor gorosmi itzh iamis tik.\n\n44. Taklumo abonla oadugara tik.\n\n45. Bekmo kum har yal kas.\n\n46. Xeait avotenmirqo nuri dil.\n\n47. It lukmoqo pekfamoco mirde tata ritsa.\n\n48. Rakga atakqo tesim.\n\n49. Liyimizh xeawormi xeabir buka.\n\n50. Wormi oalon wakmizh rohon.\n\n51. Tismoco kammo iafes tik.\n\n52. Xeawormi kislumiqo ialon balhe ren, kal bekmo itqo balhe ren yal kas.\n\n53. Pediti dolamfik fissamoco zasosolmizh tik.\n\n54. Louiseco alol nowarla tik.\n\n55. It xeawormico wormi tik.\n\n56. Suta maweqo oabisa tik.\n\n57. Toksige wormiqo taklu lirle.\n\n58. Semmico tasmi xeawormigo tusbon tik.\n\n59. Soos fak lukmoph datmi tik?\n\n60. Mubirsomi mutmiqo yeski zana.\n\nRules worked out:\n- Basic order is usually Subject\u2013Object\u2013Verb for actions: \u201cLouise the song played\u201d = Louise tasmiqo tusbon.\n- \u201ctik\u201d marks \u201cis/was\u201d; questions often use \u201cSoos\u201d.\n- Adjectives usually follow the noun: tismo iamis = river cold; deniklum ialon = old widow.\n- Possession often uses **-co** on the possessor: semmico tasmi = king\u2019s song, Louiseco alol = Louise\u2019s father.\n- Direct objects often take **-qo**.\n- Movement/location words:\n  - **vir** = come\n  - **rar** = go\n  - **buka** = live\n  - **nuri vir** = come home\n  - **kut** = along\n  - **nis** = near\n  - **dinva** = behind\n  - **zasosol** = middle\n  - **retu** = over\n  - **fas** = from/out of, also \u201cmade of\u201d in some contexts\n- Negation uses **yal kas** after the verb phrase.\n- \u201cCan\u201d is **rapo**; \u201cwant\u201d is **vazik**; \u201cknow\u201d is **ver**; \u201ctrust\u201d is **lotse**.\n- Ordinals are fixed forms: iaseki first, iatakareme second, iatakamigis third, iatakalale fourth.\n- Relative clauses follow the noun: \u201cgirl who lives in the village\u201d = hitya lukmozh buka.\n- Passive/affected expressions can use **go** \u201cby\u201d: xearommogo dil = taken by the farmers.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3986,
+      "completion_tokens": 1116,
+      "total_tokens": 5102,
+      "cost": 0.0090325,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 3840,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0090325,
+        "upstream_inference_prompt_cost": 0.0006625,
+        "upstream_inference_completions_cost": 0.00837
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "qwen/qwen3.5-397b-a17b",
+  "temperature": 0,
+  "seed": 0,
+  "thinking": "off",
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "qwen/qwen3.5-397b-a17b",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "alibaba"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "enabled": false
+    }
+  },
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4643,
+    "completion_tokens": 2003,
+    "total_tokens": 6646,
+    "cost": 0.00649779,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00649779,
+      "upstream_inference_prompt_cost": 0.00181077,
+      "upstream_inference_completions_cost": 0.00468702
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00649779,
+  "seconds": 33.0,
+  "date": "2026-11-29 17:07:18",
+  "reply": "Here are the translations of the sentences from the invented language into English, followed by the grammatical rules deduced from the text.\n\n### Translations\n\n1. The river was cold at morning.\n2. Maria taught the song to the children.\n3. Is the river deep?\n4. The woodsman sat on a chair for three days.\n5. Louise played the dwarf's song by the river.\n6. Then the people sang the old words.\n7. The sun burned the hills.\n8. A girl near the village was shy.\n9. I do not know that he was the king's friend.\n10. The girl was good.\n11. The dwarf lived on the mountain.\n12. A child lived in the village after [it happened].\n13. The summer went away long ago.\n14. The road went into the cool air.\n15. The morning reached the cold [place/time].\n16. This butterfly is golden.\n17. He did not give the song.\n18. One cannot trust the widow's word.\n19. One did not forget the friend's name.\n20. She gave her rice and honey.\n21. They went to the inn.\n22. She was small, from the village near the river.\n23. The tiger lay behind the great rock.\n24. Each morning they took the fish from the river.\n25. The high wind flew over the hills.\n26. The mother's voice was low.\n27. The widow's hands were old.\n28. The dwarf sat on an iron chair for a day.\n29. The tiger's eyes were golden.\n30. The people of the valley liked the king.\n31. The butterfly flew along the road.\n32. The girl came home to the forest.\n33. This hand is large.\n34. The widow gave honey to the child.\n35. Does the tiger like the fish?\n36. Can the woodsman reach the top of the mountain?\n37. The child burned with fire.\n38. Teaching the song is the oldest woman's [task/role]. (Or: To teach the song is what the oldest woman does.)\n39. The girl learned the old song.\n40. The name remained until the river flowed.\n41. Each morning they trusted her.\n42. Every year the sun takes it.\n43. The mine was deep, and its air was high.\n44. The tiger's mouth was large.\n45. The dwarf did not speak ahead [beforehand].\n46. They took her rice to go.\n47. She left at first light before the village.\n48. The child raised his hand.\n49. The people died in the years of the king.\n50. The name was the summer of the old mountain.\n51. From it came the high voice.\n52. The people forgot the old music, but the dwarf did not.\n53. A marble chair was in the middle of the forest.\n54. Louise was the father's daughter.\n55. She knew the people.\n56. The cup was full of tea.\n57. The witch turned the tiger's eyes away.\n58. The people played the king's song.\n59. Is this road long?\n60. The wind made the rock fall.\n\n***\n\n### Language Rules Deduced\n\nBased on the parallel text, here are the structural rules of the invented language:\n\n**1. Word Order**\n*   **Basic Structure:** Subject - Object - Verb (SOV).\n    *   *Example:* \"Louise alolzh bul\" (Louise her-father looked) = \"Louise looked at her father.\"\n    *   *Example:* \"Tismo lukmoqo ... bhumos\" (The river fish ... gave) = \"The river gave fish.\"\n*   **Adjectives:** Adjectives generally follow the noun they modify.\n    *   *Example:* \"nowarla tik\" (father dead) = \"dead father\" (or \"father was dead\").\n    *   *Example:* \"tasmico xeakirmiqo\" (song old-words) = \"old words of the song.\"\n*   **Prepositions/Postpositions:** Location and direction markers usually follow the noun (acting as postpositions).\n    *   *Example:* \"telmizh rurdi\" (mountain-on lived) = \"lived on the mountain.\"\n    *   *Example:* \"tismo nis\" (river near) = \"near the river.\"\n\n**2. Noun Cases and Suffixes**\nThe language uses suffixes to indicate grammatical relationships rather than prepositions alone:\n*   **-mo / -moco:** Definite article or subject marker (often translates to \"The\"). Sometimes indicates possession when attached to the possessor.\n    *   *Example:* \"Tismo\" (The river), \"Bekmo\" (The dwarf).\n*   **-qo:** Genitive/Possessive marker (\"of\" or \"'s\").\n    *   *Example:* \"lukmoqo\" (of the fish / fish's), \"alolqo\" (her father's / of her father).\n*   **-zh / -mizh:** Locative case (\"in\", \"on\", \"at\").\n    *   *Example:* \"telmizh\" (on the mountain), \"rurdi\" (lived -> implies location context), \"gemlamizh\" (in the mine).\n*   **-ph:** Directional/Dative case (\"to\", \"into\", \"towards\").\n    *   *Example:* \"innmoph\" (to the inn), \"xeawormiph\" (to the people).\n*   **-ko:** Ablative/Source case (\"from\", \"out of\").\n    *   *Example:* \"tismoko\" (from the river), \"fissamoko\" (from the forest).\n*   **-mi:** Plural marker or adjectival derivation (context dependent, often creates \"people of\" or pluralizes).\n    *   *Example:* \"Xeawormi\" (The people), \"Xearommo\" (Each morning/Farmers - context suggests specific group).\n\n**3. Verbs and Tense**\n*   **Verb Position:** The verb comes at the very end of the clause.\n*   **Tense/Aspect:** Tense seems to be indicated by specific particles or context within the verb phrase, or perhaps the verb root itself changes slightly, but often relies on time words (e.g., \"semmi\" for past events, \"kar\" for habitual/future).\n    *   *tik:* Appears frequently as a copula (\"was/is\") or a marker of state/existence.\n    *   *ril:* Said/says (speech marker).\n    *   *kas:* Negation marker (\"not\"). It usually precedes the verb or adjective it negates.\n        *   *Example:* \"yal kas\" (not know), \"vazik yal kas\" (did not want this).\n\n**4. Pronouns**\n*   **It:** He/She/It (Gender neutral third person singular). Context determines gender.\n*   **Vus:** They/Them (Third person plural).\n*   **Soos:** Question particle or \"Does/Is it that...?\" used to start yes/no questions.\n*   **Ris:** Indefinite pronoun \"One\" (as in \"One cannot...\").\n\n**5. Specific Vocabulary Patterns**\n*   **Compound Words:** Many concepts are formed by combining roots.\n    *   *Example:* \"Dwarfmo\" (Mountain-Dwarf? No, \"Telmico Dwarfmo\" = Dwarf of the Mountain. Actually \"Telmi\" = Mountain, \"Dwarf\" = Dwarf).\n    *   *Example:* \"Nowarla\" (Father-Dead? No, \"Alol\" = Father, \"nowarla\" seems to be a specific word or \"Alol nowarla\" = Father [was] dead).\n*   **Numbers:**\n    *   *Sesen:* Third.\n    *   *Zanaerg:* Three days / For three days.\n    *   *Vem:* Day / Time period.\n    *   *Kar:* Each / Every.\n\n**6. Negation**\n*   The word **kas** serves as the primary negator. It often appears after the verb or adjective being negated, sometimes paired with **yal** (know/want) or **vus** (is/are).\n    *   *Structure:* [Subject] [Object] [Verb] [Negation].\n    *   *Example:* \"It vur ver yal kas\" = I not know (I do not know).\n\n**7. Questions**\n*   Yes/No questions often begin with **Soos**.\n*   Wh- questions seem to use specific question words or rely on intonation/context, though \"fak\" appears in \"Who is this girl?\" (\"It fak hitya...\"). \"Fak\" likely means \"Who\".",
+  "response": {
+    "id": "gen-1795997206-2gxdZJ4AeG5fQ7wbC00s",
+    "object": "chat.completion",
+    "created": 1795997206,
+    "model": "qwen/qwen3.5-397b-a17b",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Here are the translations of the sentences from the invented language into English, followed by the grammatical rules deduced from the text.\n\n### Translations\n\n1. The river was cold at morning.\n2. Maria taught the song to the children.\n3. Is the river deep?\n4. The woodsman sat on a chair for three days.\n5. Louise played the dwarf's song by the river.\n6. Then the people sang the old words.\n7. The sun burned the hills.\n8. A girl near the village was shy.\n9. I do not know that he was the king's friend.\n10. The girl was good.\n11. The dwarf lived on the mountain.\n12. A child lived in the village after [it happened].\n13. The summer went away long ago.\n14. The road went into the cool air.\n15. The morning reached the cold [place/time].\n16. This butterfly is golden.\n17. He did not give the song.\n18. One cannot trust the widow's word.\n19. One did not forget the friend's name.\n20. She gave her rice and honey.\n21. They went to the inn.\n22. She was small, from the village near the river.\n23. The tiger lay behind the great rock.\n24. Each morning they took the fish from the river.\n25. The high wind flew over the hills.\n26. The mother's voice was low.\n27. The widow's hands were old.\n28. The dwarf sat on an iron chair for a day.\n29. The tiger's eyes were golden.\n30. The people of the valley liked the king.\n31. The butterfly flew along the road.\n32. The girl came home to the forest.\n33. This hand is large.\n34. The widow gave honey to the child.\n35. Does the tiger like the fish?\n36. Can the woodsman reach the top of the mountain?\n37. The child burned with fire.\n38. Teaching the song is the oldest woman's [task/role]. (Or: To teach the song is what the oldest woman does.)\n39. The girl learned the old song.\n40. The name remained until the river flowed.\n41. Each morning they trusted her.\n42. Every year the sun takes it.\n43. The mine was deep, and its air was high.\n44. The tiger's mouth was large.\n45. The dwarf did not speak ahead [beforehand].\n46. They took her rice to go.\n47. She left at first light before the village.\n48. The child raised his hand.\n49. The people died in the years of the king.\n50. The name was the summer of the old mountain.\n51. From it came the high voice.\n52. The people forgot the old music, but the dwarf did not.\n53. A marble chair was in the middle of the forest.\n54. Louise was the father's daughter.\n55. She knew the people.\n56. The cup was full of tea.\n57. The witch turned the tiger's eyes away.\n58. The people played the king's song.\n59. Is this road long?\n60. The wind made the rock fall.\n\n***\n\n### Language Rules Deduced\n\nBased on the parallel text, here are the structural rules of the invented language:\n\n**1. Word Order**\n*   **Basic Structure:** Subject - Object - Verb (SOV).\n    *   *Example:* \"Louise alolzh bul\" (Louise her-father looked) = \"Louise looked at her father.\"\n    *   *Example:* \"Tismo lukmoqo ... bhumos\" (The river fish ... gave) = \"The river gave fish.\"\n*   **Adjectives:** Adjectives generally follow the noun they modify.\n    *   *Example:* \"nowarla tik\" (father dead) = \"dead father\" (or \"father was dead\").\n    *   *Example:* \"tasmico xeakirmiqo\" (song old-words) = \"old words of the song.\"\n*   **Prepositions/Postpositions:** Location and direction markers usually follow the noun (acting as postpositions).\n    *   *Example:* \"telmizh rurdi\" (mountain-on lived) = \"lived on the mountain.\"\n    *   *Example:* \"tismo nis\" (river near) = \"near the river.\"\n\n**2. Noun Cases and Suffixes**\nThe language uses suffixes to indicate grammatical relationships rather than prepositions alone:\n*   **-mo / -moco:** Definite article or subject marker (often translates to \"The\"). Sometimes indicates possession when attached to the possessor.\n    *   *Example:* \"Tismo\" (The river), \"Bekmo\" (The dwarf).\n*   **-qo:** Genitive/Possessive marker (\"of\" or \"'s\").\n    *   *Example:* \"lukmoqo\" (of the fish / fish's), \"alolqo\" (her father's / of her father).\n*   **-zh / -mizh:** Locative case (\"in\", \"on\", \"at\").\n    *   *Example:* \"telmizh\" (on the mountain), \"rurdi\" (lived -> implies location context), \"gemlamizh\" (in the mine).\n*   **-ph:** Directional/Dative case (\"to\", \"into\", \"towards\").\n    *   *Example:* \"innmoph\" (to the inn), \"xeawormiph\" (to the people).\n*   **-ko:** Ablative/Source case (\"from\", \"out of\").\n    *   *Example:* \"tismoko\" (from the river), \"fissamoko\" (from the forest).\n*   **-mi:** Plural marker or adjectival derivation (context dependent, often creates \"people of\" or pluralizes).\n    *   *Example:* \"Xeawormi\" (The people), \"Xearommo\" (Each morning/Farmers - context suggests specific group).\n\n**3. Verbs and Tense**\n*   **Verb Position:** The verb comes at the very end of the clause.\n*   **Tense/Aspect:** Tense seems to be indicated by specific particles or context within the verb phrase, or perhaps the verb root itself changes slightly, but often relies on time words (e.g., \"semmi\" for past events, \"kar\" for habitual/future).\n    *   *tik:* Appears frequently as a copula (\"was/is\") or a marker of state/existence.\n    *   *ril:* Said/says (speech marker).\n    *   *kas:* Negation marker (\"not\"). It usually precedes the verb or adjective it negates.\n        *   *Example:* \"yal kas\" (not know), \"vazik yal kas\" (did not want this).\n\n**4. Pronouns**\n*   **It:** He/She/It (Gender neutral third person singular). Context determines gender.\n*   **Vus:** They/Them (Third person plural).\n*   **Soos:** Question particle or \"Does/Is it that...?\" used to start yes/no questions.\n*   **Ris:** Indefinite pronoun \"One\" (as in \"One cannot...\").\n\n**5. Specific Vocabulary Patterns**\n*   **Compound Words:** Many concepts are formed by combining roots.\n    *   *Example:* \"Dwarfmo\" (Mountain-Dwarf? No, \"Telmico Dwarfmo\" = Dwarf of the Mountain. Actually \"Telmi\" = Mountain, \"Dwarf\" = Dwarf).\n    *   *Example:* \"Nowarla\" (Father-Dead? No, \"Alol\" = Father, \"nowarla\" seems to be a specific word or \"Alol nowarla\" = Father [was] dead).\n*   **Numbers:**\n    *   *Sesen:* Third.\n    *   *Zanaerg:* Three days / For three days.\n    *   *Vem:* Day / Time period.\n    *   *Kar:* Each / Every.\n\n**6. Negation**\n*   The word **kas** serves as the primary negator. It often appears after the verb or adjective being negated, sometimes paired with **yal** (know/want) or **vus** (is/are).\n    *   *Structure:* [Subject] [Object] [Verb] [Negation].\n    *   *Example:* \"It vur ver yal kas\" = I not know (I do not know).\n\n**7. Questions**\n*   Yes/No questions often begin with **Soos**.\n*   Wh- questions seem to use specific question words or rely on intonation/context, though \"fak\" appears in \"Who is this girl?\" (\"It fak hitya...\"). \"Fak\" likely means \"Who\".",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4643,
+      "completion_tokens": 2003,
+      "total_tokens": 6646,
+      "cost": 0.00649779,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00649779,
+        "upstream_inference_prompt_cost": 0.00181077,
+        "upstream_inference_completions_cost": 0.00468702
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

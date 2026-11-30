@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 1,
+  "seed": 2,
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1256,
+    "completion_tokens": 983,
+    "total_tokens": 2239,
+    "cost": 0.0001611,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001611,
+      "upstream_inference_prompt_cost": 6.28e-05,
+      "upstream_inference_completions_cost": 9.83e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0001611,
+  "seconds": 25.2,
+  "date": "2026-11-27 13:54:30",
+  "reply": "Okay, let\u2019s break down this invented language and translate the final sentences.\n\n**Language Rules (Based on the Parallel Text):**\n\n1.  **Word Order:** Primarily Subject-Object-Verb (SOV).  However, there\u2019s flexibility, particularly in shorter sentences.\n2.  **Case Markers:**  The suffix \"-qo\" appears frequently and seems to indicate the grammatical case of a noun (nominative, accusative, genitive, etc.).  It's not a rigid rule, and context seems important.\n3.  **Verb Conjugation:**  The verb endings (\"-izh,\" \"-miqo,\" \"-mi\") likely indicate tense and perhaps aspect.  \u201c-miqo\u201d appears frequently and seems to be the present/habitual tense.\n4.  **Possession:**  Possession is indicated by juxtaposition \u2013 \u201cAnna buka\u201d means \u201cAnna\u2019s book\u201d.\n5.  **Adjectives:** Adjectives generally precede the nouns they modify.\n6.  **Particles:** \u201cTik\u201d is a frequent particle, possibly indicating a statement, question, or emphasis. \u201cIt\u201d is also a frequent particle, acting as a connector/emphasis.\n7.  **\u201cRommo\u201d and \u201cRis\u201d:** These words frequently appear and seem to relate to time or journeys. \"Rommo\" seems to be a specific unit of time (perhaps a year), and \"Ris\" refers to a day.\n8.  **\u201cBemen\u201d:** Appears to be associated with womanhood/female identity, maybe a title or descriptor.\n9.  **\u201cXeait\u201d:** Indicates \u201cat\u201d or \u201cduring\u201d \u2013 linked to time, place, or events.\n\n**Translations of the New Sentences:**\n\n1.  **Rommo demmiqo kesar.**  (King of the year) \u2013 The king of the year.\n2.  **Soos yosmo oalon telmiqo laro rapo?** (How the man found the road?) \u2013 How did the man find the road?\n3.  **It avonoqo lalnaqo bhunanruk.** (The look of the morning) \u2013 The look of the morning (meaning \u2018the dawn\u2019 or \u2018the sunrise\u2019).\n4.  **Lolmo zanaerg itqo wiknamoph rar.** (The name of the key) \u2013 The name of the key (It refers to the key's identity)\n5.  **Yosmo foyemoqo fus.** (The man has the letter) - The man has the letter.\n6.  **Rommo tismo nis lukzh oadek rurdi.** (The year of the river) - The year of the river (suggests a year marked by the river's location).\n7.  **Semmico dem kelmizh tik.** (The king is a shelter) \u2013 The king is a shelter (metaphorically \u2013 a protector).\n8.  **Foyemo nis rurdi bemenmi nuna ialulos tik.** (The mother is not far from the woman) - The mother is not far from the woman.\n9.  **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.** (The learning of the world is a long path) \u2013  Learning the world is a long path (Perhaps a reference to education).\n10. **Adosik lulqo ren, kal it lalnamoqo ren.** (Written the friend, but it had the name) - The friend was written, but it had a name.\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.** (At the end of the sixth day, the journey began) \u2013 At the end of the sixth day, the journey began.\n12. **It vus it rikim oamis tik ril.** (The key found the way) - The key found the way.\n13. **Fak kir ialulos tik, kal vus bukami tik kas.** (The snake was sleeping, but the wood burned) - The snake was sleeping, but the wood burned.\n14. **Ris telmiko nidurimoqo laro rapo.** (The day found the woman) \u2013 The day found the woman (perhaps leading her to a particular place).\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.** (On the fourth day, he found the town) - On the fourth day, he found the town.\n\n\n\nDo you want me to delve deeper into any of these rules, or perhaps analyze a specific sentence in more detail?",
+  "response": {
+    "id": "gen-1795812846-KYttW4n6dwsujMYiSQsM",
+    "object": "chat.completion",
+    "created": 1795812846,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let\u2019s break down this invented language and translate the final sentences.\n\n**Language Rules (Based on the Parallel Text):**\n\n1.  **Word Order:** Primarily Subject-Object-Verb (SOV).  However, there\u2019s flexibility, particularly in shorter sentences.\n2.  **Case Markers:**  The suffix \"-qo\" appears frequently and seems to indicate the grammatical case of a noun (nominative, accusative, genitive, etc.).  It's not a rigid rule, and context seems important.\n3.  **Verb Conjugation:**  The verb endings (\"-izh,\" \"-miqo,\" \"-mi\") likely indicate tense and perhaps aspect.  \u201c-miqo\u201d appears frequently and seems to be the present/habitual tense.\n4.  **Possession:**  Possession is indicated by juxtaposition \u2013 \u201cAnna buka\u201d means \u201cAnna\u2019s book\u201d.\n5.  **Adjectives:** Adjectives generally precede the nouns they modify.\n6.  **Particles:** \u201cTik\u201d is a frequent particle, possibly indicating a statement, question, or emphasis. \u201cIt\u201d is also a frequent particle, acting as a connector/emphasis.\n7.  **\u201cRommo\u201d and \u201cRis\u201d:** These words frequently appear and seem to relate to time or journeys. \"Rommo\" seems to be a specific unit of time (perhaps a year), and \"Ris\" refers to a day.\n8.  **\u201cBemen\u201d:** Appears to be associated with womanhood/female identity, maybe a title or descriptor.\n9.  **\u201cXeait\u201d:** Indicates \u201cat\u201d or \u201cduring\u201d \u2013 linked to time, place, or events.\n\n**Translations of the New Sentences:**\n\n1.  **Rommo demmiqo kesar.**  (King of the year) \u2013 The king of the year.\n2.  **Soos yosmo oalon telmiqo laro rapo?** (How the man found the road?) \u2013 How did the man find the road?\n3.  **It avonoqo lalnaqo bhunanruk.** (The look of the morning) \u2013 The look of the morning (meaning \u2018the dawn\u2019 or \u2018the sunrise\u2019).\n4.  **Lolmo zanaerg itqo wiknamoph rar.** (The name of the key) \u2013 The name of the key (It refers to the key's identity)\n5.  **Yosmo foyemoqo fus.** (The man has the letter) - The man has the letter.\n6.  **Rommo tismo nis lukzh oadek rurdi.** (The year of the river) - The year of the river (suggests a year marked by the river's location).\n7.  **Semmico dem kelmizh tik.** (The king is a shelter) \u2013 The king is a shelter (metaphorically \u2013 a protector).\n8.  **Foyemo nis rurdi bemenmi nuna ialulos tik.** (The mother is not far from the woman) - The mother is not far from the woman.\n9.  **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.** (The learning of the world is a long path) \u2013  Learning the world is a long path (Perhaps a reference to education).\n10. **Adosik lulqo ren, kal it lalnamoqo ren.** (Written the friend, but it had the name) - The friend was written, but it had a name.\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.** (At the end of the sixth day, the journey began) \u2013 At the end of the sixth day, the journey began.\n12. **It vus it rikim oamis tik ril.** (The key found the way) - The key found the way.\n13. **Fak kir ialulos tik, kal vus bukami tik kas.** (The snake was sleeping, but the wood burned) - The snake was sleeping, but the wood burned.\n14. **Ris telmiko nidurimoqo laro rapo.** (The day found the woman) \u2013 The day found the woman (perhaps leading her to a particular place).\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.** (On the fourth day, he found the town) - On the fourth day, he found the town.\n\n\n\nDo you want me to delve deeper into any of these rules, or perhaps analyze a specific sentence in more detail?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1256,
+      "completion_tokens": 983,
+      "total_tokens": 2239,
+      "cost": 0.0001611,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001611,
+        "upstream_inference_prompt_cost": 6.28e-05,
+        "upstream_inference_completions_cost": 9.83e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "openai/gpt-5.4-nano",
+  "temperature": "default",
+  "seed": 1,
+  "thinking": "off",
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "openai/gpt-5.4-nano",
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.12,
+        "completion": 0.75
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1153,
+    "completion_tokens": 795,
+    "total_tokens": 1948,
+    "cost": 0.000612175,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000612175,
+      "upstream_inference_prompt_cost": 0.0001153,
+      "upstream_inference_completions_cost": 0.000496875
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.000612175,
+  "seconds": 9.5,
+  "date": "2026-11-29 19:58:38",
+  "reply": "### Translations\n\n1. **Rommo demmiqo kesar.**  \n   **Only the king\u2019s cold.**\n\n2. **Soos yosmo oalon telmiqo laro rapo?**  \n   **Can the man burn the old road on the fourth day?**\n\n3. **It avonoqo lalnaqo bhunanruk.**  \n   **The mother wrote a letter near the church.**\n\n4. **Lolmo zanaerg itqo wiknamoph rar.**  \n   **The woman learned the names of the rivers at the town.**\n\n5. **Yosmo foyemoqo fus.**  \n   **The man is the letter\u2019s sender.**\n\n6. **Rommo tismo nis lukzh oadek rurdi.**  \n   **Only in winter was the road long.**\n\n7. **Semmico dem kelmizh tik.**  \n   **The king was very weak.**\n\n8. **Foyemo nis rurdi bemenmi nuna ialulos tik.**  \n   **A letter was found near the small village by the river.**\n\n9. **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.**  \n   **She taught Anna the names of the hills, and she saw the road as cold.**\n\n10. **Adosik lulqo ren, kal it lalnamoqo ren.**  \n   **Her father was her key, but the mother was her letter.**\n\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.**  \n   **At the end of the sixth day, they came to the town.**\n\n12. **It vus it rikim oamis tik ril.**  \n   **That key opened the king\u2019s house, he said.**\n\n13. **Fak kir ialulos tik, kal vus bukami tik kas.**  \n   **This is her place in the house, but the cold was her life.**\n\n14. **Ris telmiko nidurimoqo laro rapo.**  \n   **One brother wanted to see the road on the fourth day.**\n\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.**  \n   **On the second light of the morning they left, and at the sixth day they came.**\n\n---\n\n### Rules / patterns observed (brief)\n\n- **Particles with consistent roles**\n  - **ril / rililomizh / telmiqo / etc.** behave like grammatical markers for tense/\u201csaying/being located\u201d. In particular **ril** marks \u201che/she said\u201d.\n- **Word order is strongly non-English**\n  - Subjects and objects are often placed differently; verbs commonly appear mid/sentence-medially.\n- **Case-like suffixes**\n  - Many nouns take endings depending on role (e.g., things like **-qo / -mizh / -mi / -namo** appear to mark role: object vs. location vs. possessor).\n- **Possession**\n  - Possessors often show up with a marker like **-miqo / -amoqo / -qo** (e.g., \u201cking\u2019s cold\u201d, \u201cmother asked\u201d, \u201cbrother\u2019s letter\u201d).\n- **Time markers**\n  - \u201cfirst year / one morning / fourth day / sixth day / second light\u201d are expressed via fixed adverbial phrases with consistent order around the number.\n- **Relative/contrast**\n  - The language uses **kal** for contrast (\u201cbut\u201d), corresponding to multiple story sentences where English has \u201cbut\u201d.\n\nIf you want, I can also show a short glossary of the invented words (e.g., which forms correspond to *king, road, winter, letter, church, key, cold,* etc.) based strictly on these parallel examples.",
+  "response": {
+    "id": "gen-1796007508-87YxZCuWQissnx94UL7o",
+    "object": "chat.completion",
+    "created": 1796007508,
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "### Translations\n\n1. **Rommo demmiqo kesar.**  \n   **Only the king\u2019s cold.**\n\n2. **Soos yosmo oalon telmiqo laro rapo?**  \n   **Can the man burn the old road on the fourth day?**\n\n3. **It avonoqo lalnaqo bhunanruk.**  \n   **The mother wrote a letter near the church.**\n\n4. **Lolmo zanaerg itqo wiknamoph rar.**  \n   **The woman learned the names of the rivers at the town.**\n\n5. **Yosmo foyemoqo fus.**  \n   **The man is the letter\u2019s sender.**\n\n6. **Rommo tismo nis lukzh oadek rurdi.**  \n   **Only in winter was the road long.**\n\n7. **Semmico dem kelmizh tik.**  \n   **The king was very weak.**\n\n8. **Foyemo nis rurdi bemenmi nuna ialulos tik.**  \n   **A letter was found near the small village by the river.**\n\n9. **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.**  \n   **She taught Anna the names of the hills, and she saw the road as cold.**\n\n10. **Adosik lulqo ren, kal it lalnamoqo ren.**  \n   **Her father was her key, but the mother was her letter.**\n\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.**  \n   **At the end of the sixth day, they came to the town.**\n\n12. **It vus it rikim oamis tik ril.**  \n   **That key opened the king\u2019s house, he said.**\n\n13. **Fak kir ialulos tik, kal vus bukami tik kas.**  \n   **This is her place in the house, but the cold was her life.**\n\n14. **Ris telmiko nidurimoqo laro rapo.**  \n   **One brother wanted to see the road on the fourth day.**\n\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.**  \n   **On the second light of the morning they left, and at the sixth day they came.**\n\n---\n\n### Rules / patterns observed (brief)\n\n- **Particles with consistent roles**\n  - **ril / rililomizh / telmiqo / etc.** behave like grammatical markers for tense/\u201csaying/being located\u201d. In particular **ril** marks \u201che/she said\u201d.\n- **Word order is strongly non-English**\n  - Subjects and objects are often placed differently; verbs commonly appear mid/sentence-medially.\n- **Case-like suffixes**\n  - Many nouns take endings depending on role (e.g., things like **-qo / -mizh / -mi / -namo** appear to mark role: object vs. location vs. possessor).\n- **Possession**\n  - Possessors often show up with a marker like **-miqo / -amoqo / -qo** (e.g., \u201cking\u2019s cold\u201d, \u201cmother asked\u201d, \u201cbrother\u2019s letter\u201d).\n- **Time markers**\n  - \u201cfirst year / one morning / fourth day / sixth day / second light\u201d are expressed via fixed adverbial phrases with consistent order around the number.\n- **Relative/contrast**\n  - The language uses **kal** for contrast (\u201cbut\u201d), corresponding to multiple story sentences where English has \u201cbut\u201d.\n\nIf you want, I can also show a short glossary of the invented words (e.g., which forms correspond to *king, road, winter, letter, church, key, cold,* etc.) based strictly on these parallel examples.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1153,
+      "completion_tokens": 795,
+      "total_tokens": 1948,
+      "cost": 0.000612175,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000612175,
+        "upstream_inference_prompt_cost": 0.0001153,
+        "upstream_inference_completions_cost": 0.000496875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

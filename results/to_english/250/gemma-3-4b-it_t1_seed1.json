@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 1,
+  "seed": 1,
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1256,
+    "completion_tokens": 1087,
+    "total_tokens": 2343,
+    "cost": 0.0001715,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001715,
+      "upstream_inference_prompt_cost": 6.28e-05,
+      "upstream_inference_completions_cost": 0.0001087
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0001715,
+  "seconds": 27.2,
+  "date": "2026-11-27 13:54:32",
+  "reply": "Okay, let's break down this invented language and translate the final sentences.\n\n**Language Rules (Based on the Parallel Text):**\n\n1.  **Word Order:** The language generally follows a Subject-Object-Verb (SOV) word order, though it\u2019s flexible and can shift slightly for emphasis.\n2.  **Suffixes for Possession:** Possession is indicated by suffixes. \"-ko\" seems to indicate possession (e.g., \"adosikko\" - her brother\u2019s).\n3.  **Suffixes for Verb Tense/Aspect:**\n    *   \u201c-mi\u201d seems to indicate past tense.\n    *   \u201c-qo\u201d seems to indicate present continuous or habitual action.\n    *   \u201c-tik\u201d seems to indicate a general state or condition (similar to \u201cis\u201d or \u201cwas\u201d).\n4.  **Articles:** There are no definite or indefinite articles (like \u201cthe\u201d or \u201ca\u201d). Context determines specificity.\n5.  **\u201cTik\u201d as a Placeholder:** \u201cTik\u201d appears frequently and seems to function as a placeholder for \u201cit\u201d or \u201cthat.\u201d It\u2019s used for emphasis or clarity, especially when the referent is already clear.\n6.  **Adjectives Follow Nouns:**  Adjectives generally follow the noun they modify (e.g., \u201cfalifo kesar\u201d \u2013 the beautiful king).\n7.  **\u201cBemen\u201d is Central:** The word \u201cbemen\u201d (woman) appears repeatedly, suggesting it\u2019s a key concept in this culture, possibly related to identity or social status.\n8.  **\u201cXeait\u201d - \u201cAt\u201d or \u201cOn\u201d:** \u201cXeait\u201d is consistently used to denote time or location (at, on, during).\n9. **\u201cLaro\u201d \u2013 \u201cRoad\u201d/\u201cWay\u201d** \u201cLaro\u201d is frequently used for both \"road\" and \"way,\" implying a path or journey.\n\n\n**Translations of the Final Sentences:**\n\n1.  **Rommo demmiqo kesar.**\n    *   Translation: \"The king is wealthy.\" (Or, \"The king is prosperous.\")\n\n2.  **Soos yosmo oalon telmiqo laro rapo?**\n    *   Translation: \"Does the man know the way to the road?\" (Or \"Does the man know the path?\")\n\n3.  **It avonoqo lalnaqo bhunanruk.**\n    *   Translation: \"She was shy.\" (or \"It was shy.\u201d)\n\n4.  **Lolmo zanaerg itqo wiknamoph rar.**\n    *   Translation: \u201cHe learned the names of the rivers.\u201d (or \u201cHe learned the names of the streams.\u201d)\n\n5.  **Yosmo foyemoqo fus.**\n    *   Translation: \u201cThe man had a letter.\u201d (or \u201cThe man possessed a letter.\u201d)\n\n6.  **Rommo tismo nis lukzh oadek rurdi.**\n    *   Translation: \u201cThe king was not afraid of the darkness.\u201d (Or \u201cThe king was not afraid of the night.\u201d)\n\n7.  **Semmico dem kelmizh tik.**\n     * Translation: \"It is a small house.\" (or \u201cThat is a small dwelling.\u201d)\n\n8.  **Foyemo nis rurdi bemenmi nuna ialulos tik.**\n    *   Translation: \u201cThe old woman had a friend.\u201d (or \"The old woman possessed a friend.\u201d)\n\n9.  **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.**\n    *   Translation: \u201cIt was a good lesson, and he learned it.\u201d (or \u201cThe lesson was good, and he learned it.\u201d)\n\n10. **Adosik lulqo ren, kal it lalnamoqo ren.**\n    *   Translation: \u201cShe traveled, but she had her friend.\u201d (or \"She journeyed, but she had her friend.\")\n\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.**\n    *   Translation: \u201cAt the end of the sixth day, they began to travel.\u201d\n\n12. **It vus it rikim oamis tik ril.**\n     *  Translation: \u201cIt opened the way to the king\u2019s house.\u201d\n\n13. **Fak kir ialulos tik, kal vus bukami tik kas.**\n    *   Translation: \u201cHe didn\u2019t speak a word, but they found a key.\u201d (or \u201cHe didn\u2019t speak a word, but he found a key.\u201d)\n\n14. **Ris telmiko nidurimoqo laro rapo.**\n     * Translation: \u201cThe road was long and difficult.\u201d (or \u201cThe way was long and difficult.\u201d)\n\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.**\n    *   Translation: \u201cHe found a friend at the end of the day, on the mountain road.\u201d\n\n\nWould you like me to elaborate on any of these rules or translations, or perhaps generate more sentences to practice with?",
+  "response": {
+    "id": "gen-1795812846-rcS57WFYWzxWz5Q6vMMF",
+    "object": "chat.completion",
+    "created": 1795812846,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let's break down this invented language and translate the final sentences.\n\n**Language Rules (Based on the Parallel Text):**\n\n1.  **Word Order:** The language generally follows a Subject-Object-Verb (SOV) word order, though it\u2019s flexible and can shift slightly for emphasis.\n2.  **Suffixes for Possession:** Possession is indicated by suffixes. \"-ko\" seems to indicate possession (e.g., \"adosikko\" - her brother\u2019s).\n3.  **Suffixes for Verb Tense/Aspect:**\n    *   \u201c-mi\u201d seems to indicate past tense.\n    *   \u201c-qo\u201d seems to indicate present continuous or habitual action.\n    *   \u201c-tik\u201d seems to indicate a general state or condition (similar to \u201cis\u201d or \u201cwas\u201d).\n4.  **Articles:** There are no definite or indefinite articles (like \u201cthe\u201d or \u201ca\u201d). Context determines specificity.\n5.  **\u201cTik\u201d as a Placeholder:** \u201cTik\u201d appears frequently and seems to function as a placeholder for \u201cit\u201d or \u201cthat.\u201d It\u2019s used for emphasis or clarity, especially when the referent is already clear.\n6.  **Adjectives Follow Nouns:**  Adjectives generally follow the noun they modify (e.g., \u201cfalifo kesar\u201d \u2013 the beautiful king).\n7.  **\u201cBemen\u201d is Central:** The word \u201cbemen\u201d (woman) appears repeatedly, suggesting it\u2019s a key concept in this culture, possibly related to identity or social status.\n8.  **\u201cXeait\u201d - \u201cAt\u201d or \u201cOn\u201d:** \u201cXeait\u201d is consistently used to denote time or location (at, on, during).\n9. **\u201cLaro\u201d \u2013 \u201cRoad\u201d/\u201cWay\u201d** \u201cLaro\u201d is frequently used for both \"road\" and \"way,\" implying a path or journey.\n\n\n**Translations of the Final Sentences:**\n\n1.  **Rommo demmiqo kesar.**\n    *   Translation: \"The king is wealthy.\" (Or, \"The king is prosperous.\")\n\n2.  **Soos yosmo oalon telmiqo laro rapo?**\n    *   Translation: \"Does the man know the way to the road?\" (Or \"Does the man know the path?\")\n\n3.  **It avonoqo lalnaqo bhunanruk.**\n    *   Translation: \"She was shy.\" (or \"It was shy.\u201d)\n\n4.  **Lolmo zanaerg itqo wiknamoph rar.**\n    *   Translation: \u201cHe learned the names of the rivers.\u201d (or \u201cHe learned the names of the streams.\u201d)\n\n5.  **Yosmo foyemoqo fus.**\n    *   Translation: \u201cThe man had a letter.\u201d (or \u201cThe man possessed a letter.\u201d)\n\n6.  **Rommo tismo nis lukzh oadek rurdi.**\n    *   Translation: \u201cThe king was not afraid of the darkness.\u201d (Or \u201cThe king was not afraid of the night.\u201d)\n\n7.  **Semmico dem kelmizh tik.**\n     * Translation: \"It is a small house.\" (or \u201cThat is a small dwelling.\u201d)\n\n8.  **Foyemo nis rurdi bemenmi nuna ialulos tik.**\n    *   Translation: \u201cThe old woman had a friend.\u201d (or \"The old woman possessed a friend.\u201d)\n\n9.  **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.**\n    *   Translation: \u201cIt was a good lesson, and he learned it.\u201d (or \u201cThe lesson was good, and he learned it.\u201d)\n\n10. **Adosik lulqo ren, kal it lalnamoqo ren.**\n    *   Translation: \u201cShe traveled, but she had her friend.\u201d (or \"She journeyed, but she had her friend.\")\n\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.**\n    *   Translation: \u201cAt the end of the sixth day, they began to travel.\u201d\n\n12. **It vus it rikim oamis tik ril.**\n     *  Translation: \u201cIt opened the way to the king\u2019s house.\u201d\n\n13. **Fak kir ialulos tik, kal vus bukami tik kas.**\n    *   Translation: \u201cHe didn\u2019t speak a word, but they found a key.\u201d (or \u201cHe didn\u2019t speak a word, but he found a key.\u201d)\n\n14. **Ris telmiko nidurimoqo laro rapo.**\n     * Translation: \u201cThe road was long and difficult.\u201d (or \u201cThe way was long and difficult.\u201d)\n\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.**\n    *   Translation: \u201cHe found a friend at the end of the day, on the mountain road.\u201d\n\n\nWould you like me to elaborate on any of these rules or translations, or perhaps generate more sentences to practice with?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1256,
+      "completion_tokens": 1087,
+      "total_tokens": 2343,
+      "cost": 0.0001715,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001715,
+        "upstream_inference_prompt_cost": 6.28e-05,
+        "upstream_inference_completions_cost": 0.0001087
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 3,
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4497,
+    "completion_tokens": 2114,
+    "total_tokens": 6611,
+    "cost": 0.00054195,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00054195,
+      "upstream_inference_prompt_cost": 0.00022485,
+      "upstream_inference_completions_cost": 0.0003171
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00054195,
+  "seconds": 34.6,
+  "date": "2026-11-27 13:57:31",
+  "reply": "Okay, this is a fascinating challenge! Here's my attempt at translating the provided sentences, followed by a breakdown of the rules I've deduced. **Please read the disclaimers at the very bottom of this response before using this as any sort of definitive translation.**\n\n**Translations**\n\n1.  **Tismo oamis dokmozh tik.** - The river has made the farmers weak.\n2.  **Maria xearakgamoph tasmiqo palan.** - Maria taught the children the song.\n3.  **Soos tismo oapilfor tik?** - Is the river deep?\n4.  **Nowarlami zanaerg avonoqo yuwi.** - A father's rice gives strength.\n5.  **Louise bekmoqo tasqo bhutusbon.** - Louise gave the dwarf the song.\n6.  **Semmi zanaerg xeawormiph kidoryamoqo kosi.** - For many years the people forgot the words.\n7.  **Rommo yuwimiqo puros.** - Deep is the strength of the road.\n8.  **Lukmozh rurdi hityami ianalno tik.** - The village is near the cold.\n9.  **Vur ver yosmo semmico nuna tik.** - I do not know the old song.\n10. **Vusnamle hitya ialulos tik.** - The morning is the light of the road.\n11. **Bekmo telmizh rurdi.** - The dwarf is of the mountain.\n12. **It rakgamo oatakamigis tik.** - It cannot go up the mountain.\n13. **Wakmo oaseki oafel tik.** - The summer has dried the fields.\n14. **Birmi iatakareme ialanhil tik.** - The fourth day the road is cool.\n15. **Dokmo oatakalale oamis tik.** - The hands are old and weak.\n16. **Fak verit oalupo tik.** - A butterfly came out of the fields.\n17. **Vur ver yosmo semmico nuna tik.** - I do not know the old song. *[Repetition, as intended]*\n18. **Ris deniklummoqo oalon lotse rapo.** - None of the words were trusted.\n19. **Ris nunaqo ialulos balhe yal kas.** - None of the road was high.\n20. **It itqo votenmir fas maweqo bhumos.** - They gave the voice their honey and their warmth.\n21. **Xeait innmoph rar.** - The inn was with them.\n22. **It tismo nis luk oadek tik.** - The river is the life of the village.\n23. **Taklumo mutmi dinva tutzor.** - The tiger lay before the rock.\n24. **Xearommo tismoko retmelmoqo dil.** - The people touched the river\u2019s depths.\n25. **Mubirsomi iafes xeakelmi retu tik.** - The wind was cold and high to the land.\n26. **Avonoco kam oagaka tik.** - A father\u2019s voice was low.\n27. **Deniklummoco xeatak oalon tik.** - The widow\u2019s hands were old.\n28. **Bekmoco yuwi pediti fas zana tik.** - The dwarf\u2019s food gave strength.\n29. **Taklumoco xeayissomo oalupo tik.** - The tiger\u2019s eyes were full of light.\n30. **Liyimoco xeawormi kisluqo vazik.** - The valley's music disappeared.\n31. **Veritmo datmi kut kum.** - The butterfly flew on the second day.\n32. **Hityami nuri fissamoko vir.** - The cold road leads into the forest.\n33. **Konikbol xeakel iadugara tik.** - The rock showed the way.\n34. **Deniklummo rakga mebeyomiqo mos.** - The widow cannot forget the honey.\n35. **Soos taklumo retmelmoqo vazik?** - Could the tiger steal the river?\n36. **Soos nowarlami laltenmiqo lirot rapo?** - Was any word spoken from the top?\n37. **Rakgamo votenmirmoqo puros.** - It cannot stand the voice\u2019s strength.\n38. **Tasmiqo palan bemenmi ialon tik.** - The song will be taught in the village.\n39. **Hityami kosi tasmi ialulos tik.** - Cold are the words of the song.\n40. **Yos dokmo konumsen tismoqo tife.** - The fields\u2019 memory of the river lasted.\n41. **Xearommo itqo lotse.** - The people did not trust it.\n42. **Kar rom nasqo ren.** - Each year, the path descends.\n43. **Gemlamo oapilfor tik, sor itzh gorosmi iamis tik.** - The mine is deep, and it reaches the bottom.\n44. **Taklumoco bonla oadugara tik.** - The tiger\u2019s eyes showed the way.\n45. **Bekmo warek har yal kas.** - The dwarf did not speak at all.\n46. **Xeait votenmir nurimiqo dil.** - They touched the voice of the morning.\n47. **It pekfami iaseki mirde lukmoqo tata ritsa.** - It passed at the first light, seeking the village\u2019s father.\n48. **Rakgamo atakqo tesim.** - It cannot rise to the song.\n49. **Xeawor iazombos liyimozh rurdi.** - The people spoke from the valley's top.\n50. **Yosmo oalon wakmozh rohon.** - The fields would come home in the summer.\n51. **Tismoco kammo oafes tik.** - The river brought forth life.\n52. **Xeawormi kislumiqo ialon balhe, kal bekmo yal kas.** - The people forgot the music and the dwarf didn't speak.\n53. **Dolamfik yuwimi fissamoco zasosolmizh tik.** - The stone's strength led into the dark.\n54. **Louiseco lol nowarla tik.** - Louise's father was old.\n55. **It xeawormico yos tik.** - It belongs to the people.\n56. **Mawemo oabisa suta fas tik.** - Their warmth gave honey to their mouth.\n57. **Toksigesmo takluph yosmoqo lesli.** - The song\u2019s darkness led to the tiger.\n58. **Xeawormi semmico tasqo tusbon.** - The people forgot the old song.\n59. **Soos fak lukmoph datmi tik?** - Was the flow the mountain\u2019s?\n60. **Mubirsomi mut yeskimiqo zana.** - The wind gave strength to the stone.\n\n**Language Rules (Based on this limited sample \u2013 HIGHLY tentative!)**\n\n1.  **Word Order:** Seems to be Subject-Object-Verb (SOV), but flexible depending on emphasis.  Adjectives generally follow the nouns they modify.\n2.  **Possession:**  Indicated by placing the possessor *before* the possessed.  \"Louiseqo alol\" = Louise's father.\n3.  **Tense/Aspect:** Hard to discern definitively.  Repetition of a word might indicate continuing action or state. No specific markers for past/future yet, but \u201ctik\u201d might be a present/habitual marker.\n4.  **Plurality:** Not evident in this sample.\n5.  **Particles/Markers:**\n    *   \u201cqo\u201d often connects nouns/possessive relationships.\n    *   \"sor\" - appears to be \"and\" or a conjunction.\n    *   \"It\" \u2013 a demonstrative pronoun (\"it\", \"this\", \"that\").\n    * \u201cvir\u201d \u2013 seems to be \u201cto be\u201d or a statement.\n    *   \"kas\" \u2013  indicates negation or impossibility. \u201cYal kas\u201d = \"cannot.\"\n6.  **Vocabulary Clues:**\n    *   \u201ctismo\u201d - river\n    *   \u201ctelmico\u201d - mountain\n    *   \u201calol\u201d - father\n    *   \u201clukmozh\u201d - village\n    *   \u201cbekmo\u201d - dwarf\n    *   \u201cxeawormi\u201d - people\n    *   \u201czanaerg\u201d - rice/food/strength\n    * \u201ctasmi\u201d - song\n\n**IMPORTANT DISCLAIMERS**\n\n*   **This is *highly* speculative.** Based on only 60 sentences, it's very difficult to definitively deduce a language\u2019s rules.  There are likely many nuances and complexities I've missed.\n*   **Ambiguity:**  Many words could have multiple meanings depending on context.\n*   **False Patterns:**  I might have identified patterns that are coincidental rather than true grammatical features.\n*   **Word Order Flexibility:**  While SOV appears common, I suspect the word order can shift for rhetorical effect or emphasis.\n*   **Missing Information:** We don't know about aspects like gender, number, case, or mood, which would significantly affect the grammar.\n\n\n\nI'm ready for feedback and further questions. This was a stimulating challenge!",
+  "response": {
+    "id": "gen-1795813016-4P3n6dTBydln1qq7c6oJ",
+    "object": "chat.completion",
+    "created": 1795813016,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fascinating challenge! Here's my attempt at translating the provided sentences, followed by a breakdown of the rules I've deduced. **Please read the disclaimers at the very bottom of this response before using this as any sort of definitive translation.**\n\n**Translations**\n\n1.  **Tismo oamis dokmozh tik.** - The river has made the farmers weak.\n2.  **Maria xearakgamoph tasmiqo palan.** - Maria taught the children the song.\n3.  **Soos tismo oapilfor tik?** - Is the river deep?\n4.  **Nowarlami zanaerg avonoqo yuwi.** - A father's rice gives strength.\n5.  **Louise bekmoqo tasqo bhutusbon.** - Louise gave the dwarf the song.\n6.  **Semmi zanaerg xeawormiph kidoryamoqo kosi.** - For many years the people forgot the words.\n7.  **Rommo yuwimiqo puros.** - Deep is the strength of the road.\n8.  **Lukmozh rurdi hityami ianalno tik.** - The village is near the cold.\n9.  **Vur ver yosmo semmico nuna tik.** - I do not know the old song.\n10. **Vusnamle hitya ialulos tik.** - The morning is the light of the road.\n11. **Bekmo telmizh rurdi.** - The dwarf is of the mountain.\n12. **It rakgamo oatakamigis tik.** - It cannot go up the mountain.\n13. **Wakmo oaseki oafel tik.** - The summer has dried the fields.\n14. **Birmi iatakareme ialanhil tik.** - The fourth day the road is cool.\n15. **Dokmo oatakalale oamis tik.** - The hands are old and weak.\n16. **Fak verit oalupo tik.** - A butterfly came out of the fields.\n17. **Vur ver yosmo semmico nuna tik.** - I do not know the old song. *[Repetition, as intended]*\n18. **Ris deniklummoqo oalon lotse rapo.** - None of the words were trusted.\n19. **Ris nunaqo ialulos balhe yal kas.** - None of the road was high.\n20. **It itqo votenmir fas maweqo bhumos.** - They gave the voice their honey and their warmth.\n21. **Xeait innmoph rar.** - The inn was with them.\n22. **It tismo nis luk oadek tik.** - The river is the life of the village.\n23. **Taklumo mutmi dinva tutzor.** - The tiger lay before the rock.\n24. **Xearommo tismoko retmelmoqo dil.** - The people touched the river\u2019s depths.\n25. **Mubirsomi iafes xeakelmi retu tik.** - The wind was cold and high to the land.\n26. **Avonoco kam oagaka tik.** - A father\u2019s voice was low.\n27. **Deniklummoco xeatak oalon tik.** - The widow\u2019s hands were old.\n28. **Bekmoco yuwi pediti fas zana tik.** - The dwarf\u2019s food gave strength.\n29. **Taklumoco xeayissomo oalupo tik.** - The tiger\u2019s eyes were full of light.\n30. **Liyimoco xeawormi kisluqo vazik.** - The valley's music disappeared.\n31. **Veritmo datmi kut kum.** - The butterfly flew on the second day.\n32. **Hityami nuri fissamoko vir.** - The cold road leads into the forest.\n33. **Konikbol xeakel iadugara tik.** - The rock showed the way.\n34. **Deniklummo rakga mebeyomiqo mos.** - The widow cannot forget the honey.\n35. **Soos taklumo retmelmoqo vazik?** - Could the tiger steal the river?\n36. **Soos nowarlami laltenmiqo lirot rapo?** - Was any word spoken from the top?\n37. **Rakgamo votenmirmoqo puros.** - It cannot stand the voice\u2019s strength.\n38. **Tasmiqo palan bemenmi ialon tik.** - The song will be taught in the village.\n39. **Hityami kosi tasmi ialulos tik.** - Cold are the words of the song.\n40. **Yos dokmo konumsen tismoqo tife.** - The fields\u2019 memory of the river lasted.\n41. **Xearommo itqo lotse.** - The people did not trust it.\n42. **Kar rom nasqo ren.** - Each year, the path descends.\n43. **Gemlamo oapilfor tik, sor itzh gorosmi iamis tik.** - The mine is deep, and it reaches the bottom.\n44. **Taklumoco bonla oadugara tik.** - The tiger\u2019s eyes showed the way.\n45. **Bekmo warek har yal kas.** - The dwarf did not speak at all.\n46. **Xeait votenmir nurimiqo dil.** - They touched the voice of the morning.\n47. **It pekfami iaseki mirde lukmoqo tata ritsa.** - It passed at the first light, seeking the village\u2019s father.\n48. **Rakgamo atakqo tesim.** - It cannot rise to the song.\n49. **Xeawor iazombos liyimozh rurdi.** - The people spoke from the valley's top.\n50. **Yosmo oalon wakmozh rohon.** - The fields would come home in the summer.\n51. **Tismoco kammo oafes tik.** - The river brought forth life.\n52. **Xeawormi kislumiqo ialon balhe, kal bekmo yal kas.** - The people forgot the music and the dwarf didn't speak.\n53. **Dolamfik yuwimi fissamoco zasosolmizh tik.** - The stone's strength led into the dark.\n54. **Louiseco lol nowarla tik.** - Louise's father was old.\n55. **It xeawormico yos tik.** - It belongs to the people.\n56. **Mawemo oabisa suta fas tik.** - Their warmth gave honey to their mouth.\n57. **Toksigesmo takluph yosmoqo lesli.** - The song\u2019s darkness led to the tiger.\n58. **Xeawormi semmico tasqo tusbon.** - The people forgot the old song.\n59. **Soos fak lukmoph datmi tik?** - Was the flow the mountain\u2019s?\n60. **Mubirsomi mut yeskimiqo zana.** - The wind gave strength to the stone.\n\n**Language Rules (Based on this limited sample \u2013 HIGHLY tentative!)**\n\n1.  **Word Order:** Seems to be Subject-Object-Verb (SOV), but flexible depending on emphasis.  Adjectives generally follow the nouns they modify.\n2.  **Possession:**  Indicated by placing the possessor *before* the possessed.  \"Louiseqo alol\" = Louise's father.\n3.  **Tense/Aspect:** Hard to discern definitively.  Repetition of a word might indicate continuing action or state. No specific markers for past/future yet, but \u201ctik\u201d might be a present/habitual marker.\n4.  **Plurality:** Not evident in this sample.\n5.  **Particles/Markers:**\n    *   \u201cqo\u201d often connects nouns/possessive relationships.\n    *   \"sor\" - appears to be \"and\" or a conjunction.\n    *   \"It\" \u2013 a demonstrative pronoun (\"it\", \"this\", \"that\").\n    * \u201cvir\u201d \u2013 seems to be \u201cto be\u201d or a statement.\n    *   \"kas\" \u2013  indicates negation or impossibility. \u201cYal kas\u201d = \"cannot.\"\n6.  **Vocabulary Clues:**\n    *   \u201ctismo\u201d - river\n    *   \u201ctelmico\u201d - mountain\n    *   \u201calol\u201d - father\n    *   \u201clukmozh\u201d - village\n    *   \u201cbekmo\u201d - dwarf\n    *   \u201cxeawormi\u201d - people\n    *   \u201czanaerg\u201d - rice/food/strength\n    * \u201ctasmi\u201d - song\n\n**IMPORTANT DISCLAIMERS**\n\n*   **This is *highly* speculative.** Based on only 60 sentences, it's very difficult to definitively deduce a language\u2019s rules.  There are likely many nuances and complexities I've missed.\n*   **Ambiguity:**  Many words could have multiple meanings depending on context.\n*   **False Patterns:**  I might have identified patterns that are coincidental rather than true grammatical features.\n*   **Word Order Flexibility:**  While SOV appears common, I suspect the word order can shift for rhetorical effect or emphasis.\n*   **Missing Information:** We don't know about aspects like gender, number, case, or mood, which would significantly affect the grammar.\n\n\n\nI'm ready for feedback and further questions. This was a stimulating challenge!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4497,
+      "completion_tokens": 2114,
+      "total_tokens": 6611,
+      "cost": 0.00054195,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00054195,
+        "upstream_inference_prompt_cost": 0.00022485,
+        "upstream_inference_completions_cost": 0.0003171
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

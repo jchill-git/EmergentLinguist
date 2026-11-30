@@ -1,0 +1,100 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "qwen/qwen3.5-397b-a17b",
+  "temperature": 1,
+  "seed": 4,
+  "thinking": "off",
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "qwen/qwen3.5-397b-a17b",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "alibaba"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "enabled": false
+    }
+  },
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4643,
+    "completion_tokens": 1917,
+    "total_tokens": 6560,
+    "cost": 0.00629655,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00629655,
+      "upstream_inference_prompt_cost": 0.00181077,
+      "upstream_inference_completions_cost": 0.00448578
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00629655,
+  "seconds": 31.8,
+  "date": "2026-11-29 17:11:49",
+  "reply": "### Translations\n\n1. The river was cold in the morning.\n2. Maria taught the song to the children.\n3. Was the forest deep?\n4. The woodsman sat on a chair of iron for three days.\n5. Louise played the dwarf's song by the river.\n6. Then the people sang the old words.\n7. The sun burned the hills of stone.\n8. A girl near the village was shy.\n9. I do not know that he was the king's friend.\n10. The girl was a good person.\n11. The dwarf lives on the mountain.\n12. A child lived after the summer.\n13. The heat of the summer went on for a long time.\n14. The road into the forest was cool.\n15. The morning at the top was cold.\n16. No butterfly was golden.\n17. It was not the king's song.\n18. One cannot trust a word of the widow.\n19. One did not forget the friend's path.\n20. She gave her rice and honey for the road.\n21. They went to the inn.\n22. He was small, from the village near the river.\n23. The tiger lay behind the rock.\n24. Each morning the farmers took the fish from the river.\n25. The wind blew over the high hills.\n26. The voice of the woodsman was low.\n27. The widow's hands were old.\n28. The dwarf sat on a chair of iron for one day.\n29. The tiger's eyes were golden.\n30. The people of the valley liked the king.\n31. The butterfly flew along the road.\n32. The girl came home into the forest.\n33. This hand is large.\n34. The widow gave honey to the child.\n35. Does the tiger like the fish?\n36. Can the woodsman reach the top of the mountain?\n37. The child burned with fever.\n38. Teaching the song is the work of the oldest woman.\n39. The girl learned the song on the path.\n40. A person waited until the river ran.\n41. Each morning they trusted him.\n42. Every year the sun takes the heat.\n43. The mine was deep, and its air was high (thin).\n44. The tiger's mouth was large.\n45. The dwarf did not speak before.\n46. They took her rice for the journey.\n47. She left early in front of the house before the light of morning.\n48. The child raised his hand.\n49. The people died in the valley years ago.\n50. The person was dead in the heat of summer.\n51. From it, the voice was high.\n52. The people remembered the old music, but the dwarf did not.\n53. A face of marble was in the middle of the forest.\n54. Louise was the daughter of the woodsman.\n55. She knew the people.\n56. The cup was full of tea.\n57. The witch turned away from the tiger's heat.\n58. The people played the king's song.\n59. Is there a path to the village?\n60. The wind made the rocks fall.\n\n***\n\n### Language Rules Deduced\n\n**1. Word Order (SOV/SVO Hybrid & Modifiers)**\n*   **Basic Sentence Structure:** Generally Subject-Verb-Object or Subject-Link Verb-Adjective (e.g., *Tismo oamis... tik* = River cold... was).\n*   **Noun Phrases:** Adjectives generally follow the noun they modify (e.g., *tismo lukmo* = river big / *rakgamo oatakamigis* = child after-summer). However, demonstratives like *vus* (this/that) and numbers often precede the noun.\n*   **Prepositional Phrases:** Postpositions are used instead of prepositions. The noun comes first, followed by the relational word (e.g., *telmizh rurdi* = mountain-near; *tismoph vir* = river-to; *datmico birmizh* = road-on fourth).\n\n**2. Grammar & Morphology**\n*   **Copula:** The word **tik** functions as \"was\" or \"is\" (past/present state of being).\n*   **Negation:** **kas** means \"not\" or \"no\" and appears at the end of the negative clause (e.g., *yal kas* = no/did not).\n*   **Questions:** Questions are often formed by starting with **Soos** (\"Does/Is/Will\") or simply by context/question mark, sometimes using *fak* for \"who/what\" in specific contexts, though *fak* also means \"want\".\n*   **Plurality:** Plurality is often indicated by context or specific suffixes like **-mi** (e.g., *xearommo* = farmer, *xearommi* = farmers; *avono* = mother, *avonomi* seems implied or contextually plural, though *nowarlami* = woodsmen). *-mi* is a very common plural marker for animate nouns.\n*   **Possession:** Indicated by the suffix **-qo** attached to the possessor (e.g., *alolzh* -> *alol* (father) + *zh*? Actually, *alolzh* appears to be \"her father\" where *-zh* might be a possessive pronoun suffix, while *-qo* is used for \"of the\" in noun-noun compounds like *tismoqo* (of the river)).\n    *   Correction on Possession: *-zh* seems to indicate \"her/his\" (3rd singular possessive) attached to the noun (e.g., *alolzh* = her father, *xeatakzh* = their hands). *-qo* indicates genitive \"of\" (e.g., *bekmoqo* = of the dwarf).\n\n**3. Vocabulary Highlights**\n*   **Nouns:** *tismo* (river), *telmi* (mountain), *lukmo* (village), *hitya* (girl), *rakga* (child), *bekmo* (dwarf), *kislu* (king), *avono* (mother), *nowarla* (woodsman), *xearommo* (farmer), *retmelmo* (fish), *taklumo* (tiger), *veritmo* (butterfly), *fissamo* (forest), *mut* (rock), *gemla* (mine), *yuwi* (chair), *pediti* (iron).\n*   **Verbs:** *tik* (is/was), *ril* (said), *bul* (looked), *rar* (went), *vir* (came), *tasmi* (play/sing/give song), *palan* (teach), *tusbon* (play instrument/music), *pekfam* (leave), *nuri* (return/go home), *balhe* (forget), *kisi* (stop/die - context dependent), *rohon* (die - specifically for kings/important figures?).\n*   **Adjectives:** *oamis* (cold), *oafes* (high), *oapilfor* (deep), *oadek* (small), *oadugara* (large/big), *oalon* (old), *oageslan* (weak), *oanalno* (shy), *oabisa* (full), *ialon* (old/ancient - sometimes distinct from *oalon*?), *ialulos* (good).\n*   **Time/Numbers:** *semmi* (third), *birmi* (fourth), *zanaerg* (three), *kar* (each/every), *liyi* (many/years), *dokmo* (morning), *wakmo* (summer/heat).\n\n**4. Specific Syntactic Features**\n*   **\"To be\" constructions:** Noun/Adj + *tik*.\n*   **\"Have/With\":** Often constructed as \"X was near Y\" or \"Y was to X\" rather than a direct verb \"to have\".\n*   **Relative Clauses:** Often formed by placing the descriptive phrase after the noun, sometimes linked with *sor* (and/but) or just juxtaposition.\n*   **Conjunctions:** *sor* (and/but), *kal* (but/yet), *kek* (then).",
+  "response": {
+    "id": "gen-1795997478-33ytnK7My46zB9bJl8ya",
+    "object": "chat.completion",
+    "created": 1795997478,
+    "model": "qwen/qwen3.5-397b-a17b",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "### Translations\n\n1. The river was cold in the morning.\n2. Maria taught the song to the children.\n3. Was the forest deep?\n4. The woodsman sat on a chair of iron for three days.\n5. Louise played the dwarf's song by the river.\n6. Then the people sang the old words.\n7. The sun burned the hills of stone.\n8. A girl near the village was shy.\n9. I do not know that he was the king's friend.\n10. The girl was a good person.\n11. The dwarf lives on the mountain.\n12. A child lived after the summer.\n13. The heat of the summer went on for a long time.\n14. The road into the forest was cool.\n15. The morning at the top was cold.\n16. No butterfly was golden.\n17. It was not the king's song.\n18. One cannot trust a word of the widow.\n19. One did not forget the friend's path.\n20. She gave her rice and honey for the road.\n21. They went to the inn.\n22. He was small, from the village near the river.\n23. The tiger lay behind the rock.\n24. Each morning the farmers took the fish from the river.\n25. The wind blew over the high hills.\n26. The voice of the woodsman was low.\n27. The widow's hands were old.\n28. The dwarf sat on a chair of iron for one day.\n29. The tiger's eyes were golden.\n30. The people of the valley liked the king.\n31. The butterfly flew along the road.\n32. The girl came home into the forest.\n33. This hand is large.\n34. The widow gave honey to the child.\n35. Does the tiger like the fish?\n36. Can the woodsman reach the top of the mountain?\n37. The child burned with fever.\n38. Teaching the song is the work of the oldest woman.\n39. The girl learned the song on the path.\n40. A person waited until the river ran.\n41. Each morning they trusted him.\n42. Every year the sun takes the heat.\n43. The mine was deep, and its air was high (thin).\n44. The tiger's mouth was large.\n45. The dwarf did not speak before.\n46. They took her rice for the journey.\n47. She left early in front of the house before the light of morning.\n48. The child raised his hand.\n49. The people died in the valley years ago.\n50. The person was dead in the heat of summer.\n51. From it, the voice was high.\n52. The people remembered the old music, but the dwarf did not.\n53. A face of marble was in the middle of the forest.\n54. Louise was the daughter of the woodsman.\n55. She knew the people.\n56. The cup was full of tea.\n57. The witch turned away from the tiger's heat.\n58. The people played the king's song.\n59. Is there a path to the village?\n60. The wind made the rocks fall.\n\n***\n\n### Language Rules Deduced\n\n**1. Word Order (SOV/SVO Hybrid & Modifiers)**\n*   **Basic Sentence Structure:** Generally Subject-Verb-Object or Subject-Link Verb-Adjective (e.g., *Tismo oamis... tik* = River cold... was).\n*   **Noun Phrases:** Adjectives generally follow the noun they modify (e.g., *tismo lukmo* = river big / *rakgamo oatakamigis* = child after-summer). However, demonstratives like *vus* (this/that) and numbers often precede the noun.\n*   **Prepositional Phrases:** Postpositions are used instead of prepositions. The noun comes first, followed by the relational word (e.g., *telmizh rurdi* = mountain-near; *tismoph vir* = river-to; *datmico birmizh* = road-on fourth).\n\n**2. Grammar & Morphology**\n*   **Copula:** The word **tik** functions as \"was\" or \"is\" (past/present state of being).\n*   **Negation:** **kas** means \"not\" or \"no\" and appears at the end of the negative clause (e.g., *yal kas* = no/did not).\n*   **Questions:** Questions are often formed by starting with **Soos** (\"Does/Is/Will\") or simply by context/question mark, sometimes using *fak* for \"who/what\" in specific contexts, though *fak* also means \"want\".\n*   **Plurality:** Plurality is often indicated by context or specific suffixes like **-mi** (e.g., *xearommo* = farmer, *xearommi* = farmers; *avono* = mother, *avonomi* seems implied or contextually plural, though *nowarlami* = woodsmen). *-mi* is a very common plural marker for animate nouns.\n*   **Possession:** Indicated by the suffix **-qo** attached to the possessor (e.g., *alolzh* -> *alol* (father) + *zh*? Actually, *alolzh* appears to be \"her father\" where *-zh* might be a possessive pronoun suffix, while *-qo* is used for \"of the\" in noun-noun compounds like *tismoqo* (of the river)).\n    *   Correction on Possession: *-zh* seems to indicate \"her/his\" (3rd singular possessive) attached to the noun (e.g., *alolzh* = her father, *xeatakzh* = their hands). *-qo* indicates genitive \"of\" (e.g., *bekmoqo* = of the dwarf).\n\n**3. Vocabulary Highlights**\n*   **Nouns:** *tismo* (river), *telmi* (mountain), *lukmo* (village), *hitya* (girl), *rakga* (child), *bekmo* (dwarf), *kislu* (king), *avono* (mother), *nowarla* (woodsman), *xearommo* (farmer), *retmelmo* (fish), *taklumo* (tiger), *veritmo* (butterfly), *fissamo* (forest), *mut* (rock), *gemla* (mine), *yuwi* (chair), *pediti* (iron).\n*   **Verbs:** *tik* (is/was), *ril* (said), *bul* (looked), *rar* (went), *vir* (came), *tasmi* (play/sing/give song), *palan* (teach), *tusbon* (play instrument/music), *pekfam* (leave), *nuri* (return/go home), *balhe* (forget), *kisi* (stop/die - context dependent), *rohon* (die - specifically for kings/important figures?).\n*   **Adjectives:** *oamis* (cold), *oafes* (high), *oapilfor* (deep), *oadek* (small), *oadugara* (large/big), *oalon* (old), *oageslan* (weak), *oanalno* (shy), *oabisa* (full), *ialon* (old/ancient - sometimes distinct from *oalon*?), *ialulos* (good).\n*   **Time/Numbers:** *semmi* (third), *birmi* (fourth), *zanaerg* (three), *kar* (each/every), *liyi* (many/years), *dokmo* (morning), *wakmo* (summer/heat).\n\n**4. Specific Syntactic Features**\n*   **\"To be\" constructions:** Noun/Adj + *tik*.\n*   **\"Have/With\":** Often constructed as \"X was near Y\" or \"Y was to X\" rather than a direct verb \"to have\".\n*   **Relative Clauses:** Often formed by placing the descriptive phrase after the noun, sometimes linked with *sor* (and/but) or just juxtaposition.\n*   **Conjunctions:** *sor* (and/but), *kal* (but/yet), *kek* (then).",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4643,
+      "completion_tokens": 1917,
+      "total_tokens": 6560,
+      "cost": 0.00629655,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00629655,
+        "upstream_inference_prompt_cost": 0.00181077,
+        "upstream_inference_completions_cost": 0.00448578
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

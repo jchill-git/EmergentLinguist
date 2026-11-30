@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "openai/gpt-5.4",
+  "temperature": "default",
+  "seed": 2,
+  "thinking": "off",
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "openai/gpt-5.4",
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 1.5,
+        "completion": 9
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2075,
+    "completion_tokens": 832,
+    "total_tokens": 2907,
+    "cost": 0.00667375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00667375,
+      "upstream_inference_prompt_cost": 0.00043375,
+      "upstream_inference_completions_cost": 0.00624
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00667375,
+  "seconds": 12.6,
+  "date": "2026-11-29 20:20:42",
+  "reply": "1. Hitya alolqo maweqo bhumos.  \n2. It itqo lalnaqo bhunanruk.  \n3. Sesmi ialonmo bhufus.  \n4. Rakga tilladokqo laro tik?  \n5. Tismo iafel tik?  \n6. Melismi rukmiqo zanaekum.  \n7. Yos atakqo tesim.  \n8. It lalnaqo puros.  \n9. Ialon foyemo nis lirle datmeqo iadek mol.  \n10. Xeaworqo liyimoph retmelmizh mol.  \n11. It vur udem tik.  \n12. Vus yos oalulos lamam yal tik.  \n13. Tikpo xeaworqo tifeqo laro roske kas.  \n14. Ris lirotko xeakelmo iatakavolaqo laro roske tik.  \n15. It birmico tismo kut rar.  \n16. Xeait birmizh iatakamigis, lirotph vir.  \n17. Hityamo oatakalale oadilos tik.  \n18. It melismico redamo tik.  \n19. Rukmico xeapinin oagiyar tik.  \n20. It dokmozh xeaitqo bhumos.  \n21. Nunami vur kopakzh lirle.  \n22. Tilladok sor taklugo rutwizh tik.  \n23. Femleta it puvil tik.  \n24. Rakga lulgo iadek sesmi mol.  \n25. Akam oanalno tik, kal it xeaworqoph har.  \n26. Monlatmo vir, lelri ialon iageslan kazo.  \n27. Monlatmo sesen, xeaworqo datmeqo tata sor nuri rar.  \n28. Hitya lulmi mol demmiqo fus.  \n29. Xearigumi rukmi xeakelmi retu kum.  \n30. Hitya alolgo buyipok tik.  \n\nRules worked out:\n- Basic statement order is usually Subject\u2013Object\u2013Verb or Subject\u2013Complement\u2013tik for \u201cis/was.\u201d\n- `tik` marks a stative/copular meaning: \u201cis/was.\u201d\n- `kas` marks negation, usually after the verb phrase.\n- `sor` = \u201cand\u201d, `kal` = \u201cbut\u201d, `saku` = \u201cso\u201d.\n- `vir` = \u201ccame\u201d, `rar` = \u201cwent\u201d, `laro` = \u201csaw\u201d, `ril` = \u201csaid\u201d, `har` = \u201cspoke\u201d.\n- `bhumos` = \u201cgave\u201d; recipient often takes `-qo`.\n- `fus` = \u201copened\u201d; with passive-like sense, object can take `bhu-` prefix: `bhufus` \u201cwas opened.\u201d\n- `tesim` = \u201craised\u201d, `puros` = \u201cburned\u201d, `lesli` = \u201cturned\u201d, `kum` = \u201cflew\u201d.\n- Possession often uses `mol / molmizh` = \u201chas/had.\u201d\n- `-qo` often marks object/goal/dative; also used in \u201cto/near/toward\u201d constructions.\n- `-zh` often means \u201cin/on/at.\u201d\n- `-ph` often marks direction \u201cto/toward.\u201d\n- `-go` means \u201cwith.\u201d\n- `-mi` often forms concrete nouns like road/hill/key and also appears in possessed forms.\n- Ordinals use `iata-` forms: second `iatakareme`, third `iatakamigis`, fourth `oatakalale`, sixth `iatakavola`.\n- `ris` = \u201cone,\u201d `tikpo` = \u201csome,\u201d `xeait` = \u201cthey,\u201d `xeaworqo` = \u201cpeople.\u201d\n- Adjectives usually follow the noun: `yos oadilos` = \u201cman tall,\u201d `lamam oalulos` = \u201cplace good.\u201d\n",
+  "response": {
+    "id": "gen-1796008830-OQ9IJRtt8jr9BcG6Ysn0",
+    "object": "chat.completion",
+    "created": 1796008830,
+    "model": "openai/gpt-5.4",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Hitya alolqo maweqo bhumos.  \n2. It itqo lalnaqo bhunanruk.  \n3. Sesmi ialonmo bhufus.  \n4. Rakga tilladokqo laro tik?  \n5. Tismo iafel tik?  \n6. Melismi rukmiqo zanaekum.  \n7. Yos atakqo tesim.  \n8. It lalnaqo puros.  \n9. Ialon foyemo nis lirle datmeqo iadek mol.  \n10. Xeaworqo liyimoph retmelmizh mol.  \n11. It vur udem tik.  \n12. Vus yos oalulos lamam yal tik.  \n13. Tikpo xeaworqo tifeqo laro roske kas.  \n14. Ris lirotko xeakelmo iatakavolaqo laro roske tik.  \n15. It birmico tismo kut rar.  \n16. Xeait birmizh iatakamigis, lirotph vir.  \n17. Hityamo oatakalale oadilos tik.  \n18. It melismico redamo tik.  \n19. Rukmico xeapinin oagiyar tik.  \n20. It dokmozh xeaitqo bhumos.  \n21. Nunami vur kopakzh lirle.  \n22. Tilladok sor taklugo rutwizh tik.  \n23. Femleta it puvil tik.  \n24. Rakga lulgo iadek sesmi mol.  \n25. Akam oanalno tik, kal it xeaworqoph har.  \n26. Monlatmo vir, lelri ialon iageslan kazo.  \n27. Monlatmo sesen, xeaworqo datmeqo tata sor nuri rar.  \n28. Hitya lulmi mol demmiqo fus.  \n29. Xearigumi rukmi xeakelmi retu kum.  \n30. Hitya alolgo buyipok tik.  \n\nRules worked out:\n- Basic statement order is usually Subject\u2013Object\u2013Verb or Subject\u2013Complement\u2013tik for \u201cis/was.\u201d\n- `tik` marks a stative/copular meaning: \u201cis/was.\u201d\n- `kas` marks negation, usually after the verb phrase.\n- `sor` = \u201cand\u201d, `kal` = \u201cbut\u201d, `saku` = \u201cso\u201d.\n- `vir` = \u201ccame\u201d, `rar` = \u201cwent\u201d, `laro` = \u201csaw\u201d, `ril` = \u201csaid\u201d, `har` = \u201cspoke\u201d.\n- `bhumos` = \u201cgave\u201d; recipient often takes `-qo`.\n- `fus` = \u201copened\u201d; with passive-like sense, object can take `bhu-` prefix: `bhufus` \u201cwas opened.\u201d\n- `tesim` = \u201craised\u201d, `puros` = \u201cburned\u201d, `lesli` = \u201cturned\u201d, `kum` = \u201cflew\u201d.\n- Possession often uses `mol / molmizh` = \u201chas/had.\u201d\n- `-qo` often marks object/goal/dative; also used in \u201cto/near/toward\u201d constructions.\n- `-zh` often means \u201cin/on/at.\u201d\n- `-ph` often marks direction \u201cto/toward.\u201d\n- `-go` means \u201cwith.\u201d\n- `-mi` often forms concrete nouns like road/hill/key and also appears in possessed forms.\n- Ordinals use `iata-` forms: second `iatakareme`, third `iatakamigis`, fourth `oatakalale`, sixth `iatakavola`.\n- `ris` = \u201cone,\u201d `tikpo` = \u201csome,\u201d `xeait` = \u201cthey,\u201d `xeaworqo` = \u201cpeople.\u201d\n- Adjectives usually follow the noun: `yos oadilos` = \u201cman tall,\u201d `lamam oalulos` = \u201cplace good.\u201d\n",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2075,
+      "completion_tokens": 832,
+      "total_tokens": 2907,
+      "cost": 0.00667375,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00667375,
+        "upstream_inference_prompt_cost": 0.00043375,
+        "upstream_inference_completions_cost": 0.00624
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

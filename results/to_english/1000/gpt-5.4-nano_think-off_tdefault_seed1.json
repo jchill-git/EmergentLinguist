@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "openai/gpt-5.4-nano",
+  "temperature": "default",
+  "seed": 1,
+  "thinking": "off",
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "openai/gpt-5.4-nano",
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.12,
+        "completion": 0.75
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4170,
+    "completion_tokens": 1061,
+    "total_tokens": 5231,
+    "cost": 0.001080125,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.001080125,
+      "upstream_inference_prompt_cost": 0.000417,
+      "upstream_inference_completions_cost": 0.000663125
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.001080125,
+  "seconds": 20.5,
+  "date": "2026-11-29 20:09:36",
+  "reply": "1. **The river said goodbye?**  \n2. **Maria taught the children of the village.**  \n3. **Does the river run into the deep?**  \n4. **Fourthly, make the honey.**  \n5. **Louise has carried the dwarf\u2019s iron chair?**  \n6. **Then make the people learn the old song.**  \n7. **The cave held the big chair.**  \n8. **A mine voice came from the river.**  \n9. **That day she was like the king\u2019s friend.**  \n10. **The first summer\u2019s talk was held.**  \n11. **The dwarf did not go to the river.**  \n12. **He cannot trust the word of it.**  \n13. **The hand raised low.**  \n14. **On the second day, the road went into a forest.**  \n15. **He opened his small face to the marble.**  \n16. **But the butterfly flew along.**  \n17. **Then the river was shy and weak.**  \n18. **He spoke the words into the mine like a light.**  \n19. **One cannot give the song back.**  \n20. **The rock was there until the song was given.**  \n21. **The butterfly did not speak.**  \n22. **Louise looked at it with her.**  \n23. **The wind was cold and high.**  \n24. **The people became the valley\u2019s song.**  \n25. **The hill\u2019s old voice came back.**  \n26. **And the river did not stop.**  \n27. **Each year they played the old music for the king.**  \n28. **No one spoke.**  \n29. **No one trusted the river.**  \n30. **The dwarf told the children to play by the river.**  \n31. **Come home, he said.**  \n32. **Teach the song to the children.**  \n33. **Make them play it by the river each summer.**  \n34. **And I will take it no more.**  \n35. **Louise went along the river to the village.**  \n36. **On the fourth day the road she came home.**  \n37. **Her father was with them at the river.**  \n38. **He opened his hands and she ran to him.**  \n39. **That summer the fields grew and the fish came back.**  \n40. **Maria taught the song to the children and Louise played it by the river.**  \n41. **In the years that followed, it became the song of the valley.**  \n42. **Each year, on the first day of summer, they came to the river.**  \n43. **The river did not stop.**  \n44. **The old king died.**  \n45. **Many words were spoken.**  \n46. **At last Maria spoke to the people.**  \n47. **She was the oldest woman in the village.**  \n48. **They trusted her.**  \n49. **The top of the mountain was cold.**  \n50. **The tiger lay on the road.**  \n51. **The tiger looked at her.**  \n52. **She was shy.**  \n53. **She opened her mouth and gave the tiger the first words of the song.**  \n54. **The tiger turned its eyes away.**  \n55. **The butterfly came back to her hand.**  \n56. **She reached the top.**  \n57. **An old mine was in the side of the mountain.**  \n58. **From it came the voice of the river.**  \n59. **Louise went in.**  \n60. **A dwarf was on a chair of iron.**\n\n---\n\n## Rules learned (brief)\n- **Sentence structure** is mostly **verb-medial with objects marked by position/particles** (e.g., time phrases appear early; subjects often come before/near the verb).\n- **Tense/polarity** are not shown by a simple English-like auxiliary; instead the **main verb form** carries tense/aspect.\n- **Postpositions/particles** (e.g., elements like *-qo, -mo, -mi*) mark **roles** such as \u201cto/from/with/of\u201d or **definite/target/locative** meanings.\n- **Numbers/ordinal time**: *Datmi* (second day), *Vusnamle* (first light/first day), *Wakmo* (summer), *Gemla* (old), *Vur*/*Vus* often interact with \u201cthen/that\u201d.\n- **Questions** can be signaled by **intonation/punctuation** rather than word order changes (seen in the invented quotes with ?).\n- **Compound nouns** and **semantic roots**: recurring roots map to story roles (e.g., *lukm-* mountain/river-side content; *tismo* river; *bekm-* dwarf; *tasmi* song).",
+  "response": {
+    "id": "gen-1796008157-7G8YRzo8qy1xFNq9zRtd",
+    "object": "chat.completion",
+    "created": 1796008157,
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. **The river said goodbye?**  \n2. **Maria taught the children of the village.**  \n3. **Does the river run into the deep?**  \n4. **Fourthly, make the honey.**  \n5. **Louise has carried the dwarf\u2019s iron chair?**  \n6. **Then make the people learn the old song.**  \n7. **The cave held the big chair.**  \n8. **A mine voice came from the river.**  \n9. **That day she was like the king\u2019s friend.**  \n10. **The first summer\u2019s talk was held.**  \n11. **The dwarf did not go to the river.**  \n12. **He cannot trust the word of it.**  \n13. **The hand raised low.**  \n14. **On the second day, the road went into a forest.**  \n15. **He opened his small face to the marble.**  \n16. **But the butterfly flew along.**  \n17. **Then the river was shy and weak.**  \n18. **He spoke the words into the mine like a light.**  \n19. **One cannot give the song back.**  \n20. **The rock was there until the song was given.**  \n21. **The butterfly did not speak.**  \n22. **Louise looked at it with her.**  \n23. **The wind was cold and high.**  \n24. **The people became the valley\u2019s song.**  \n25. **The hill\u2019s old voice came back.**  \n26. **And the river did not stop.**  \n27. **Each year they played the old music for the king.**  \n28. **No one spoke.**  \n29. **No one trusted the river.**  \n30. **The dwarf told the children to play by the river.**  \n31. **Come home, he said.**  \n32. **Teach the song to the children.**  \n33. **Make them play it by the river each summer.**  \n34. **And I will take it no more.**  \n35. **Louise went along the river to the village.**  \n36. **On the fourth day the road she came home.**  \n37. **Her father was with them at the river.**  \n38. **He opened his hands and she ran to him.**  \n39. **That summer the fields grew and the fish came back.**  \n40. **Maria taught the song to the children and Louise played it by the river.**  \n41. **In the years that followed, it became the song of the valley.**  \n42. **Each year, on the first day of summer, they came to the river.**  \n43. **The river did not stop.**  \n44. **The old king died.**  \n45. **Many words were spoken.**  \n46. **At last Maria spoke to the people.**  \n47. **She was the oldest woman in the village.**  \n48. **They trusted her.**  \n49. **The top of the mountain was cold.**  \n50. **The tiger lay on the road.**  \n51. **The tiger looked at her.**  \n52. **She was shy.**  \n53. **She opened her mouth and gave the tiger the first words of the song.**  \n54. **The tiger turned its eyes away.**  \n55. **The butterfly came back to her hand.**  \n56. **She reached the top.**  \n57. **An old mine was in the side of the mountain.**  \n58. **From it came the voice of the river.**  \n59. **Louise went in.**  \n60. **A dwarf was on a chair of iron.**\n\n---\n\n## Rules learned (brief)\n- **Sentence structure** is mostly **verb-medial with objects marked by position/particles** (e.g., time phrases appear early; subjects often come before/near the verb).\n- **Tense/polarity** are not shown by a simple English-like auxiliary; instead the **main verb form** carries tense/aspect.\n- **Postpositions/particles** (e.g., elements like *-qo, -mo, -mi*) mark **roles** such as \u201cto/from/with/of\u201d or **definite/target/locative** meanings.\n- **Numbers/ordinal time**: *Datmi* (second day), *Vusnamle* (first light/first day), *Wakmo* (summer), *Gemla* (old), *Vur*/*Vus* often interact with \u201cthen/that\u201d.\n- **Questions** can be signaled by **intonation/punctuation** rather than word order changes (seen in the invented quotes with ?).\n- **Compound nouns** and **semantic roots**: recurring roots map to story roles (e.g., *lukm-* mountain/river-side content; *tismo* river; *bekm-* dwarf; *tasmi* song).",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4170,
+      "completion_tokens": 1061,
+      "total_tokens": 5231,
+      "cost": 0.001080125,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001080125,
+        "upstream_inference_prompt_cost": 0.000417,
+        "upstream_inference_completions_cost": 0.000663125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

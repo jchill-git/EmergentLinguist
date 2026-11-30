@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 1,
+  "seed": 0,
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2326,
+    "completion_tokens": 2386,
+    "total_tokens": 4712,
+    "cost": 0.0003549,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0003549,
+      "upstream_inference_prompt_cost": 0.0001163,
+      "upstream_inference_completions_cost": 0.0002386
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0003549,
+  "seconds": 37.1,
+  "date": "2026-11-27 13:55:37",
+  "reply": "Okay, let's break down this invented language and translate the final sentences.\n\n**Language Rules (Based on the Provided Text)**\n\nHere\u2019s a preliminary set of rules we can deduce from the parallel text:\n\n*   **Word Order:** Primarily Subject-Object-Verb (SOV), but with flexibility, especially for emphasis. Adjectives typically precede the nouns they modify.\n*   **Case Markers:** The \u201cqo\u201d suffix seems to indicate a case marking. It appears most frequently on nouns.\n    *   \u201c-qo\u201d seems to indicate the *direct object*.\n    *   \u201c-mi\u201d seems to indicate *location or direction* (e.g., \u201calolqo\u201d \u2013 \u201cin the summer\u201d).\n    *   \u201c-z\u201d seems to indicate possession (e.g. \u201cHityami\u201d \u2013 Olga).\n*   **Verbs:** Verbs seem to be relatively stable in form, with suffixes indicating tense (though the suffix isn\u2019t consistently used \u2013 the context seems to imply present or habitual).\n*   **Particles/Adverbs:** \u201cTik\u201d frequently appears and seems to function as an adverb of affirmation, existence, or a general connective.\n*   **Pronouns:** \u201cIt\u201d is a common pronoun, possibly referring to \u201che,\u201d \u201cshe,\u201d or \u201cit.\u201d  The context determines the specific meaning.\n*   **Contractions:** \u201cHityami\u201d appears to be a contraction for \u201cHityami.\u201d\n*   **\u201cFal\u201d and \u201cTor\u201d**: These appear to be words indicating \u201cfly\u201d and \u201creturn,\u201d respectively.\n*   **Repetition:** Repetition of words or phrases is used for emphasis.\n\n**Translations of the Final Sentences**\n\nNow, let's translate the sentences you provided:\n\n1.  **Hityami alolqo suta fas maweqo bhumos.**\n    *   Translation: Olga looked at the summer (or \"in the summer\").\n    *   Breakdown: \u201cHityami\u201d (Olga), \u201calolqo\u201d (in the summer), \u201csuta\u201d (looked), \u201cfas\u201d (at), \u201cmaweqo\u201d (summer), \"bhumos\" (a small).\n\n2.  **It itqo lalnaqo bhunanruk.**\n    *   Translation:  He was a falconer.\n    *   Breakdown: \u201cIt\u201d (He), \u201citqo\u201d (falconer), \u201clalnaqo\u201d (was).\n\n3.  **Bemenmi ialon sesmiqo fus.**\n    *   Translation: An old woman gave a cup of tea.\n    *   Breakdown: \u201cBemenmi\u201d (old woman), \u201cialon\u201d (a), \u201csesmiqo\u201d (tea), \u201cfus\u201d (gave).\n\n4.  **Soos rakgamo taklumoqo laro?**\n    *   Translation:  Is this a way/road?\n    *   Breakdown: \u201cSoos\u201d (Is), \u201crakgamo\u201d (this), \u201ctaklumoqo\u201d (way/road), \u201claro?\u201d (question marker).\n\n5.  **Soos tismo oafel tik?**\n    *   Translation: Is this the place?\n    *   Breakdown: \"Soos\" (Is), \u201ctismo\u201d (place), \"oafel\" (it), \u201ctik?\u201d (question marker).\n\n6.  **Melismi kummoqo ruk zana.**\n    *   Translation: In the box lay the falcon.\n    *   Breakdown: \u201cMelismi\u201d (in the box), \u201ckummoqo\u201d (falcon), \u201cruk\u201d (lay).\n\n7.  **Yosmo atakqo tesim.**\n     *Translation: He raised his hand.\n     *Breakdown: \u201cYosmo\u201d (He), \u201catakqo\u201d (hand), \"tesim\" (raised).\n\n8.  **It lalnamoqo puros.**\n     *Translation: His hands were burned.\n     *Breakdown: \u201cIt\u201d (His), \u201clalnamoqo\u201d (hands), \"puros\" (were burned).\n\n9.  **Foyemo nis rurdi bemenmi yesirqo iadek ren.**\n    *   Translation:  No one knew that an old woman had seen it.\n    *   Breakdown: \u201cFoyemo\u201d (near), \u201cnis\u201d (that), \u201crurdi\u201d (saw), \u201cbemenmi\u201d (old woman), \u201cyesirqo\u201d (had), \u201ciadek\u201d (knew), \u201cren.\u201d (it).\n\n10. **Liyimozh xeawormi retmelqo oazombos ren.**\n     *Translation: The road was long, and it stretched into the valley.\n     *Breakdown: \u201cLiyimozh\u201d (The road), \u201cxeawormi\u201d (stretched), \"retmelqo\" (long), \"oazombos\" (into the valley), \"ren.\" (it).\n\n11. **Fak udem tik.**\n     *Translation:  A key is needed.\n     *Breakdown: \u201cFak\u201d (key), \u201cudem\u201d (needed), \u201ctik.\u201d (is).\n\n12. **Vus lamam oalulos tik kas.**\n     *Translation:  I hoped it would be well.\n     *Breakdown: \u201cVus\u201d (I), \u201clamam\u201d (hoped), \u201coalulos\u201d (it would be well), \u201ctik kas.\u201d (stated).\n\n13. **Tikpo xeawor telmiqo laro roske kas.**\n    *   Translation:  Some said that a wizard had come to the island.\n    *   Breakdown: \u201cTikpo\u201d (Some), \u201cxeawor\u201d (wizard), \u201ctelmiqo\u201d (had come), \u201claro\u201d (to the island), \u201croske kas.\u201d (stated).\n\n14. **Ris innmoko kelmiqo iatakavola laro roske.**\n     *Translation: One could not trust a wizard to the island.\n     *Breakdown: \u201cRis\u201d (One), \u201cinnmoko\u201d (wizard), \u201ckelmiqo\u201d (could not), \"iatakavola\u201d (to the island), \u201claro\u201d (stated).\n\n15. **It tismo kut birmizh iatakareme rar.**\n    *   Translation:  The house was at the end of the second day.\n    *   Breakdown: \u201cIt\u201d (The house), \u201ctismo\u201d (end), \"kut\u201d (second day), \u201cbirmizh\u201d (at), \"iatakareme\" (was), \u201crar.\u201d (stated).\n\n16. **Xeait birmizh iatakamigis, innmoph vir.**\n     *Translation: On the sixth day, they came to the island.\n     *Breakdown: \"Xeait\u201d (On), \u201cbirmizh\u201d (sixth day), \u201ciatakamigis\u201d (they came), \u201cinnmoph\u201d (to the island), \u201cvir.\u201d (stated).\n\n17. **Hityami iatakalale iadilos tik.**\n     *Translation: Olga reached the house.\n     *Breakdown: \u201cHityami\u201d (Olga), \u201ciatakalale\u201d (reached), \u201ciadilos\u201d (the house), \u201ctik.\u201d (stated).\n\n18. **It melismico reda tik.**\n     *Translation:  It was seen by a child.\n     *Breakdown: \u201cIt\u201d (It), \u201cmelismico\u201d (child), \u201creda\u201d (was seen), \u201ctik.\u201d (stated).\n\n19. **Rukmico xeapininmo oagiyar tik.**\n     *Translation: His face was grey.\n     *Breakdown: \u201cRukmico\u201d (his face), \u201cxeapininmo\u201d (was grey), \u201coagiyar\u201d (stated).\n\n20. **It dokmozh xeaitqo sutaqo bhumos.**\n     *Translation: She was looking at the valley.\n     *Breakdown: \u201cIt\u201d (She), \u201cdokmozh\u201d (looking at), \u201cxeaitqo\u201d (the valley), \u201csutaqo\u201d (observed), \u201cbhumos\u201d (stated).\n\n21. **Ununa kopakzh rurdi.**\n     *Translation: Some brought fire.\n     *Breakdown: \u201cUnuna\u201d (Some), \u201ckopakzh\u201d (fire), \u201crurdi\u201d (brought).\n\n22. **Taklumo sor tilladokmi fissamozh tik.**\n     *Translation: A wizard had come to the valley with a tiger and a unicorn.\n     *Breakdown: \u201cTaklumo\u201d (wizard), \u201csor\u201d (with), \u201ctilladokmi\u201d (tiger and unicorn), \u201cfissamozh\u201d (came), \u201ctik.\u201d (stated).\n\n23. **Vus it oabawa tik femleta.**\n     *Translation:  I hope it will be well.\n     *Breakdown: \u201cVus\u201d (I), \u201cit\u201d (it), \u201coabawa\u201d (well), \u201ctik.\u201d (stated), \u201cfemleta\u201d (I hope).\n\n24. **Rakgamo lulgo sesqo iadek ren.**\n    *   Translation:  This key opens the box.\n    *   Breakdown: \u201cRakgamo\u201d (This), \u201clulgo\u201d (key), \u201csesqo\u201d (opens), \u201ciadek\u201d (the box), \u201cren.\u201d (stated).\n\n25. **Akam oanalno tik, kal it xeawormiph har.**\n    *   Translation:  Her voice was shy, but he opened his hand.\n    *   Breakdown: \u201cAkam\u201d (Her), \u201coanalno\u201d (voice was), \u201ckal\u201d (but), \u201cit\u201d (he), \u201cxeawormiph\u201d (hand opened), \u201char.\u201d (stated).\n\n26. **Gatal wak vir, lelrimi ialon iageslan kazo.**\n     *Translation:  When the valley was old, she reached the forest.\n     *Breakdown: \"Gatal\" (when), \"wak\" (valley), \"vir\u201d (was old), \"lelrimi\u201d (she reached), \u201cialon\u201d (forest), \"iageslan\u201d (reached), \u201ckazo\u201d (stated).\n\n27. **Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar.**\n     *Translation: In the years that followed, the falcon grew old, and Olga became a falconer.\n     *Breakdown: \u201cXeawormi\u201d (Falcon), \u201cmonlatmo\u201d (years), \u201csesen\u201d (followed), \u201cyesirmiqo\u201d (Olga), \u201ctata\u201d (became), \u201csor\u201d (and), \u201cnuri\u201d (falconer), \u201crar.\u201d (stated).\n\nI've done my best to interpret the language based on the provided examples.  Further context or more sentences would help refine these rules and translations!",
+  "response": {
+    "id": "gen-1795812900-ijmSuqCYtIEXQG5YlXuT",
+    "object": "chat.completion",
+    "created": 1795812900,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let's break down this invented language and translate the final sentences.\n\n**Language Rules (Based on the Provided Text)**\n\nHere\u2019s a preliminary set of rules we can deduce from the parallel text:\n\n*   **Word Order:** Primarily Subject-Object-Verb (SOV), but with flexibility, especially for emphasis. Adjectives typically precede the nouns they modify.\n*   **Case Markers:** The \u201cqo\u201d suffix seems to indicate a case marking. It appears most frequently on nouns.\n    *   \u201c-qo\u201d seems to indicate the *direct object*.\n    *   \u201c-mi\u201d seems to indicate *location or direction* (e.g., \u201calolqo\u201d \u2013 \u201cin the summer\u201d).\n    *   \u201c-z\u201d seems to indicate possession (e.g. \u201cHityami\u201d \u2013 Olga).\n*   **Verbs:** Verbs seem to be relatively stable in form, with suffixes indicating tense (though the suffix isn\u2019t consistently used \u2013 the context seems to imply present or habitual).\n*   **Particles/Adverbs:** \u201cTik\u201d frequently appears and seems to function as an adverb of affirmation, existence, or a general connective.\n*   **Pronouns:** \u201cIt\u201d is a common pronoun, possibly referring to \u201che,\u201d \u201cshe,\u201d or \u201cit.\u201d  The context determines the specific meaning.\n*   **Contractions:** \u201cHityami\u201d appears to be a contraction for \u201cHityami.\u201d\n*   **\u201cFal\u201d and \u201cTor\u201d**: These appear to be words indicating \u201cfly\u201d and \u201creturn,\u201d respectively.\n*   **Repetition:** Repetition of words or phrases is used for emphasis.\n\n**Translations of the Final Sentences**\n\nNow, let's translate the sentences you provided:\n\n1.  **Hityami alolqo suta fas maweqo bhumos.**\n    *   Translation: Olga looked at the summer (or \"in the summer\").\n    *   Breakdown: \u201cHityami\u201d (Olga), \u201calolqo\u201d (in the summer), \u201csuta\u201d (looked), \u201cfas\u201d (at), \u201cmaweqo\u201d (summer), \"bhumos\" (a small).\n\n2.  **It itqo lalnaqo bhunanruk.**\n    *   Translation:  He was a falconer.\n    *   Breakdown: \u201cIt\u201d (He), \u201citqo\u201d (falconer), \u201clalnaqo\u201d (was).\n\n3.  **Bemenmi ialon sesmiqo fus.**\n    *   Translation: An old woman gave a cup of tea.\n    *   Breakdown: \u201cBemenmi\u201d (old woman), \u201cialon\u201d (a), \u201csesmiqo\u201d (tea), \u201cfus\u201d (gave).\n\n4.  **Soos rakgamo taklumoqo laro?**\n    *   Translation:  Is this a way/road?\n    *   Breakdown: \u201cSoos\u201d (Is), \u201crakgamo\u201d (this), \u201ctaklumoqo\u201d (way/road), \u201claro?\u201d (question marker).\n\n5.  **Soos tismo oafel tik?**\n    *   Translation: Is this the place?\n    *   Breakdown: \"Soos\" (Is), \u201ctismo\u201d (place), \"oafel\" (it), \u201ctik?\u201d (question marker).\n\n6.  **Melismi kummoqo ruk zana.**\n    *   Translation: In the box lay the falcon.\n    *   Breakdown: \u201cMelismi\u201d (in the box), \u201ckummoqo\u201d (falcon), \u201cruk\u201d (lay).\n\n7.  **Yosmo atakqo tesim.**\n     *Translation: He raised his hand.\n     *Breakdown: \u201cYosmo\u201d (He), \u201catakqo\u201d (hand), \"tesim\" (raised).\n\n8.  **It lalnamoqo puros.**\n     *Translation: His hands were burned.\n     *Breakdown: \u201cIt\u201d (His), \u201clalnamoqo\u201d (hands), \"puros\" (were burned).\n\n9.  **Foyemo nis rurdi bemenmi yesirqo iadek ren.**\n    *   Translation:  No one knew that an old woman had seen it.\n    *   Breakdown: \u201cFoyemo\u201d (near), \u201cnis\u201d (that), \u201crurdi\u201d (saw), \u201cbemenmi\u201d (old woman), \u201cyesirqo\u201d (had), \u201ciadek\u201d (knew), \u201cren.\u201d (it).\n\n10. **Liyimozh xeawormi retmelqo oazombos ren.**\n     *Translation: The road was long, and it stretched into the valley.\n     *Breakdown: \u201cLiyimozh\u201d (The road), \u201cxeawormi\u201d (stretched), \"retmelqo\" (long), \"oazombos\" (into the valley), \"ren.\" (it).\n\n11. **Fak udem tik.**\n     *Translation:  A key is needed.\n     *Breakdown: \u201cFak\u201d (key), \u201cudem\u201d (needed), \u201ctik.\u201d (is).\n\n12. **Vus lamam oalulos tik kas.**\n     *Translation:  I hoped it would be well.\n     *Breakdown: \u201cVus\u201d (I), \u201clamam\u201d (hoped), \u201coalulos\u201d (it would be well), \u201ctik kas.\u201d (stated).\n\n13. **Tikpo xeawor telmiqo laro roske kas.**\n    *   Translation:  Some said that a wizard had come to the island.\n    *   Breakdown: \u201cTikpo\u201d (Some), \u201cxeawor\u201d (wizard), \u201ctelmiqo\u201d (had come), \u201claro\u201d (to the island), \u201croske kas.\u201d (stated).\n\n14. **Ris innmoko kelmiqo iatakavola laro roske.**\n     *Translation: One could not trust a wizard to the island.\n     *Breakdown: \u201cRis\u201d (One), \u201cinnmoko\u201d (wizard), \u201ckelmiqo\u201d (could not), \"iatakavola\u201d (to the island), \u201claro\u201d (stated).\n\n15. **It tismo kut birmizh iatakareme rar.**\n    *   Translation:  The house was at the end of the second day.\n    *   Breakdown: \u201cIt\u201d (The house), \u201ctismo\u201d (end), \"kut\u201d (second day), \u201cbirmizh\u201d (at), \"iatakareme\" (was), \u201crar.\u201d (stated).\n\n16. **Xeait birmizh iatakamigis, innmoph vir.**\n     *Translation: On the sixth day, they came to the island.\n     *Breakdown: \"Xeait\u201d (On), \u201cbirmizh\u201d (sixth day), \u201ciatakamigis\u201d (they came), \u201cinnmoph\u201d (to the island), \u201cvir.\u201d (stated).\n\n17. **Hityami iatakalale iadilos tik.**\n     *Translation: Olga reached the house.\n     *Breakdown: \u201cHityami\u201d (Olga), \u201ciatakalale\u201d (reached), \u201ciadilos\u201d (the house), \u201ctik.\u201d (stated).\n\n18. **It melismico reda tik.**\n     *Translation:  It was seen by a child.\n     *Breakdown: \u201cIt\u201d (It), \u201cmelismico\u201d (child), \u201creda\u201d (was seen), \u201ctik.\u201d (stated).\n\n19. **Rukmico xeapininmo oagiyar tik.**\n     *Translation: His face was grey.\n     *Breakdown: \u201cRukmico\u201d (his face), \u201cxeapininmo\u201d (was grey), \u201coagiyar\u201d (stated).\n\n20. **It dokmozh xeaitqo sutaqo bhumos.**\n     *Translation: She was looking at the valley.\n     *Breakdown: \u201cIt\u201d (She), \u201cdokmozh\u201d (looking at), \u201cxeaitqo\u201d (the valley), \u201csutaqo\u201d (observed), \u201cbhumos\u201d (stated).\n\n21. **Ununa kopakzh rurdi.**\n     *Translation: Some brought fire.\n     *Breakdown: \u201cUnuna\u201d (Some), \u201ckopakzh\u201d (fire), \u201crurdi\u201d (brought).\n\n22. **Taklumo sor tilladokmi fissamozh tik.**\n     *Translation: A wizard had come to the valley with a tiger and a unicorn.\n     *Breakdown: \u201cTaklumo\u201d (wizard), \u201csor\u201d (with), \u201ctilladokmi\u201d (tiger and unicorn), \u201cfissamozh\u201d (came), \u201ctik.\u201d (stated).\n\n23. **Vus it oabawa tik femleta.**\n     *Translation:  I hope it will be well.\n     *Breakdown: \u201cVus\u201d (I), \u201cit\u201d (it), \u201coabawa\u201d (well), \u201ctik.\u201d (stated), \u201cfemleta\u201d (I hope).\n\n24. **Rakgamo lulgo sesqo iadek ren.**\n    *   Translation:  This key opens the box.\n    *   Breakdown: \u201cRakgamo\u201d (This), \u201clulgo\u201d (key), \u201csesqo\u201d (opens), \u201ciadek\u201d (the box), \u201cren.\u201d (stated).\n\n25. **Akam oanalno tik, kal it xeawormiph har.**\n    *   Translation:  Her voice was shy, but he opened his hand.\n    *   Breakdown: \u201cAkam\u201d (Her), \u201coanalno\u201d (voice was), \u201ckal\u201d (but), \u201cit\u201d (he), \u201cxeawormiph\u201d (hand opened), \u201char.\u201d (stated).\n\n26. **Gatal wak vir, lelrimi ialon iageslan kazo.**\n     *Translation:  When the valley was old, she reached the forest.\n     *Breakdown: \"Gatal\" (when), \"wak\" (valley), \"vir\u201d (was old), \"lelrimi\u201d (she reached), \u201cialon\u201d (forest), \"iageslan\u201d (reached), \u201ckazo\u201d (stated).\n\n27. **Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar.**\n     *Translation: In the years that followed, the falcon grew old, and Olga became a falconer.\n     *Breakdown: \u201cXeawormi\u201d (Falcon), \u201cmonlatmo\u201d (years), \u201csesen\u201d (followed), \u201cyesirmiqo\u201d (Olga), \u201ctata\u201d (became), \u201csor\u201d (and), \u201cnuri\u201d (falconer), \u201crar.\u201d (stated).\n\nI've done my best to interpret the language based on the provided examples.  Further context or more sentences would help refine these rules and translations!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2326,
+      "completion_tokens": 2386,
+      "total_tokens": 4712,
+      "cost": 0.0003549,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003549,
+        "upstream_inference_prompt_cost": 0.0001163,
+        "upstream_inference_completions_cost": 0.0002386
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

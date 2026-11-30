@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "openai/gpt-5.4-nano",
+  "temperature": "default",
+  "seed": 0,
+  "thinking": "off",
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "openai/gpt-5.4-nano",
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.12,
+        "completion": 0.75
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1113,
+    "completion_tokens": 591,
+    "total_tokens": 1704,
+    "cost": 0.000480675,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000480675,
+      "upstream_inference_prompt_cost": 0.0001113,
+      "upstream_inference_completions_cost": 0.000369375
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.000480675,
+  "seconds": 11.4,
+  "date": "2026-11-29 20:13:09",
+  "reply": "1. **Bhumis demmizh lamamqo, sor alol iatnasis tik.**  \n\n2. **Soos it xaevomosh datmiqo, sor xeakelmi?**  \n\n3. **Sor adosik itqo avonozh iasemi tik.**  \n\n4. **Alol it kek demmizh lamamqo pekfamizh wiknamozh tik.**  \n\n5. **Yosmo vus lul semmico kesa, foyemo tik.**  \n\n6. **Alol bemen miabuginrer rurdi lukzh oadek tismo.**  \n\n7. **Semmi demmizh fus xeakelmi iatakel.**  \n\n8. **Bemenmi foyem iaseki iyi, yosmo oalulos ren sor kosi.**  \n\n9. **Xeakelmico datmiqo iafel tik kal datmi iafel tik, sor xeakelmico iamis tik.**  \n\n10. **Adosikco alul, yosmo itph yekim iataken, sor adosikco lalna ren.**  \n\n11. **Xeait fakmizh iatakavola nebamozh birmico.**  \n\n12. **Ril oamis it rikim, kal datmi ianen.**  \n\n13. **It fak oalulos yal, ril, kal it kas fomis xeakelmi.**  \n\n14. **Soos it xeawormi den zirvaza, sor xeakelmi.**  \n\n15. **Lalna birmico dok datmi, sor xeait birmico wiknamoph vir.**  \n\n\n## Rules I inferred (brief)\n- **Basic clause order:** the language often places a \u201ctopic/subject-like\u201d element early, then a time/setting phrase, then verbal/material predicate, with lots of **postpositions/particles** that mark roles (e.g., who gives/finds vs where).\n- **Particles for tense/aspect:** endings like **-mizh / -miqo / -mo** appear to attach to verbs or verb phrases to mark event timing/infinitival-like complements.\n- **Case/role marking via particles:** roles such as *by/near/from/to* are handled by small particles (e.g., equivalents of \u201cnear\u201d and \u201cin/at\u201d), rather than English-like prepositions directly mapping to words.\n- **Determinants/adjectives:** adjectives commonly follow or are embedded with the noun phrase (e.g., \u201cgood friend\u201d pattern repeats with *oalulos/kosi* structures).\n- **Questions:** \u201cCan \u2026 ?\u201d uses a fixed **Soos \u2026 ?** pattern.\n- **Negation:** \u201cnot dead / did not \u2026\u201d uses a dedicated negative particle (seen as **kas** in the examples).",
+  "response": {
+    "id": "gen-1796008377-b9YENaEOzJP4eHbeT19F",
+    "object": "chat.completion",
+    "created": 1796008377,
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. **Bhumis demmizh lamamqo, sor alol iatnasis tik.**  \n\n2. **Soos it xaevomosh datmiqo, sor xeakelmi?**  \n\n3. **Sor adosik itqo avonozh iasemi tik.**  \n\n4. **Alol it kek demmizh lamamqo pekfamizh wiknamozh tik.**  \n\n5. **Yosmo vus lul semmico kesa, foyemo tik.**  \n\n6. **Alol bemen miabuginrer rurdi lukzh oadek tismo.**  \n\n7. **Semmi demmizh fus xeakelmi iatakel.**  \n\n8. **Bemenmi foyem iaseki iyi, yosmo oalulos ren sor kosi.**  \n\n9. **Xeakelmico datmiqo iafel tik kal datmi iafel tik, sor xeakelmico iamis tik.**  \n\n10. **Adosikco alul, yosmo itph yekim iataken, sor adosikco lalna ren.**  \n\n11. **Xeait fakmizh iatakavola nebamozh birmico.**  \n\n12. **Ril oamis it rikim, kal datmi ianen.**  \n\n13. **It fak oalulos yal, ril, kal it kas fomis xeakelmi.**  \n\n14. **Soos it xeawormi den zirvaza, sor xeakelmi.**  \n\n15. **Lalna birmico dok datmi, sor xeait birmico wiknamoph vir.**  \n\n\n## Rules I inferred (brief)\n- **Basic clause order:** the language often places a \u201ctopic/subject-like\u201d element early, then a time/setting phrase, then verbal/material predicate, with lots of **postpositions/particles** that mark roles (e.g., who gives/finds vs where).\n- **Particles for tense/aspect:** endings like **-mizh / -miqo / -mo** appear to attach to verbs or verb phrases to mark event timing/infinitival-like complements.\n- **Case/role marking via particles:** roles such as *by/near/from/to* are handled by small particles (e.g., equivalents of \u201cnear\u201d and \u201cin/at\u201d), rather than English-like prepositions directly mapping to words.\n- **Determinants/adjectives:** adjectives commonly follow or are embedded with the noun phrase (e.g., \u201cgood friend\u201d pattern repeats with *oalulos/kosi* structures).\n- **Questions:** \u201cCan \u2026 ?\u201d uses a fixed **Soos \u2026 ?** pattern.\n- **Negation:** \u201cnot dead / did not \u2026\u201d uses a dedicated negative particle (seen as **kas** in the examples).",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1113,
+      "completion_tokens": 591,
+      "total_tokens": 1704,
+      "cost": 0.000480675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000480675,
+        "upstream_inference_prompt_cost": 0.0001113,
+        "upstream_inference_completions_cost": 0.000369375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

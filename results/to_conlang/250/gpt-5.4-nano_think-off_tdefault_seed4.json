@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "openai/gpt-5.4-nano",
+  "temperature": "default",
+  "seed": 4,
+  "thinking": "off",
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "openai/gpt-5.4-nano",
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.12,
+        "completion": 0.75
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1113,
+    "completion_tokens": 687,
+    "total_tokens": 1800,
+    "cost": 0.000540675,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000540675,
+      "upstream_inference_prompt_cost": 0.0001113,
+      "upstream_inference_completions_cost": 0.000429375
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.000540675,
+  "seconds": 10.1,
+  "date": "2026-11-29 20:13:48",
+  "reply": "1. **Lukzh rom tik, oadek semmico demmizh nis.**\n\n2. **Soos ris baran tik kesar ver?**\n\n3. **Avonozh itqo rar lalna bul.**\n\n4. **Rom tik kekz itph makiqo wiknamoph.**\n\n5. **Yosmo lul semmiko foyemo.**\n\n6. **Rom tik buka fafomico iafel lukzh oadek tismo winhak rurdi.**\n\n7. **Semmico demmizh tik xeakelmico iafel.**\n\n8. **Bemen tik foyemo nise, kal it oalulos yosmo friend.**\n\n9. **Xeakeli vazik iafel tik, kal datmizh zatafa.**\n\n10. **Adosikco tik lulqo yipok, kal it anunaqo lalna ren.**\n\n11. **Xeait dokmizh itatakalale iatakavola nebamozh pekfamizh.**\n\n12. **Ril tik ianen: it rikim iafel vazik.**\n\n13. **It fak oalulos yal, kal kas tik iaseki.**\n\n14. **Saas it fafozh laro zatafa vazik, it anunoqo ver yos oadilos kesar.**\n\n15. **Xeait birmico verabim vazik, sor xeait wiknamoph pekfamizh iatakareme.**\n\n---\n\n## Rules I inferred from the parallel text\n\n1. **Basic sentence order:** Often **subject \u2192 time/setting \u2192 predicate \u2192 objects**, with flexibility, but many sentences place the subject early.\n2. **Relative clauses:** The pattern **\u201cX who/that \u2026\u201d** appears as a clause inserted near the noun (e.g., \u201ca tall man who knew\u2026\u201d).\n3. **Negation:** Uses a distinct preverbal/verb-adjacent negator (seen in \u201cHer father did not speak\u2026\u201d and \u201cThe king was not dead\u201d).\n4. **\u201cTo be\u201d / identification:** \u201cThis is \u2026\u201d uses a copular structure like **It + (noun phrase) + tik**.\n5. **Location prepositions/postpositions:** \u201cNear/by/in/on the hill/in the town\u201d are expressed with special particles embedded in the noun phrase (e.g., \u201cnear the church\u201d, \u201cin the town\u201d, \u201cby the river\u201d).\n6. **Questions:** \u201cCan \u2026 ?\u201d uses a question particle/prefix like **Soos \u2026 ?**.\n7. **Possession:** Possessors are attached with a construction like **\u201cking\u2019s house\u201d** = **Semmi\u2026 demmizh** style (king + house marker).\n8. **Time expressions:** \u201cOn the first day / fourth morning / at the end of the sixth day\u201d use fixed slot markers (e.g., **Xeait \u2026** / **Lalna \u2026**).\n9. **Directional verbs:** \u201cThey left / came\u201d use consistent motion verbs; \u201cgo to the town\u201d and \u201ccame to the town\u201d share a town reference structure.\n\n*(If you want, I can refine the lexicon and grammar more precisely\u2014some of the generated translations above are necessarily approximate because we only have the training pairs and not the full morphological details.)*",
+  "response": {
+    "id": "gen-1796008418-MSIQlkb8UADBJnbXdpGR",
+    "object": "chat.completion",
+    "created": 1796008418,
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. **Lukzh rom tik, oadek semmico demmizh nis.**\n\n2. **Soos ris baran tik kesar ver?**\n\n3. **Avonozh itqo rar lalna bul.**\n\n4. **Rom tik kekz itph makiqo wiknamoph.**\n\n5. **Yosmo lul semmiko foyemo.**\n\n6. **Rom tik buka fafomico iafel lukzh oadek tismo winhak rurdi.**\n\n7. **Semmico demmizh tik xeakelmico iafel.**\n\n8. **Bemen tik foyemo nise, kal it oalulos yosmo friend.**\n\n9. **Xeakeli vazik iafel tik, kal datmizh zatafa.**\n\n10. **Adosikco tik lulqo yipok, kal it anunaqo lalna ren.**\n\n11. **Xeait dokmizh itatakalale iatakavola nebamozh pekfamizh.**\n\n12. **Ril tik ianen: it rikim iafel vazik.**\n\n13. **It fak oalulos yal, kal kas tik iaseki.**\n\n14. **Saas it fafozh laro zatafa vazik, it anunoqo ver yos oadilos kesar.**\n\n15. **Xeait birmico verabim vazik, sor xeait wiknamoph pekfamizh iatakareme.**\n\n---\n\n## Rules I inferred from the parallel text\n\n1. **Basic sentence order:** Often **subject \u2192 time/setting \u2192 predicate \u2192 objects**, with flexibility, but many sentences place the subject early.\n2. **Relative clauses:** The pattern **\u201cX who/that \u2026\u201d** appears as a clause inserted near the noun (e.g., \u201ca tall man who knew\u2026\u201d).\n3. **Negation:** Uses a distinct preverbal/verb-adjacent negator (seen in \u201cHer father did not speak\u2026\u201d and \u201cThe king was not dead\u201d).\n4. **\u201cTo be\u201d / identification:** \u201cThis is \u2026\u201d uses a copular structure like **It + (noun phrase) + tik**.\n5. **Location prepositions/postpositions:** \u201cNear/by/in/on the hill/in the town\u201d are expressed with special particles embedded in the noun phrase (e.g., \u201cnear the church\u201d, \u201cin the town\u201d, \u201cby the river\u201d).\n6. **Questions:** \u201cCan \u2026 ?\u201d uses a question particle/prefix like **Soos \u2026 ?**.\n7. **Possession:** Possessors are attached with a construction like **\u201cking\u2019s house\u201d** = **Semmi\u2026 demmizh** style (king + house marker).\n8. **Time expressions:** \u201cOn the first day / fourth morning / at the end of the sixth day\u201d use fixed slot markers (e.g., **Xeait \u2026** / **Lalna \u2026**).\n9. **Directional verbs:** \u201cThey left / came\u201d use consistent motion verbs; \u201cgo to the town\u201d and \u201ccame to the town\u201d share a town reference structure.\n\n*(If you want, I can refine the lexicon and grammar more precisely\u2014some of the generated translations above are necessarily approximate because we only have the training pairs and not the full morphological details.)*",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1113,
+      "completion_tokens": 687,
+      "total_tokens": 1800,
+      "cost": 0.000540675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000540675,
+        "upstream_inference_prompt_cost": 0.0001113,
+        "upstream_inference_completions_cost": 0.000429375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

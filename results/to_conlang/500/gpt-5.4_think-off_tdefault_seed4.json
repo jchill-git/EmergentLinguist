@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "openai/gpt-5.4",
+  "temperature": "default",
+  "seed": 4,
+  "thinking": "off",
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "openai/gpt-5.4",
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 1.5,
+        "completion": 9
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2075,
+    "completion_tokens": 803,
+    "total_tokens": 2878,
+    "cost": 0.00645625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00645625,
+      "upstream_inference_prompt_cost": 0.00043375,
+      "upstream_inference_completions_cost": 0.0060225
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00645625,
+  "seconds": 11.8,
+  "date": "2026-11-29 20:20:47",
+  "reply": "1. Hitya alolqo maweqo bhumos.  \n2. It itqo lalnaqo bhunanruk.  \n3. Sesmi ialon bahal fus.  \n4. Rakga tilladokqo laro tik?  \n5. Tismo iafel tik?  \n6. Melismi rukmiqo kum zanaerg.  \n7. Yos atakqo tesim.  \n8. It lalnaqo puros.  \n9. Ialon foyemo nis lirle taklu iadek molmizh ren.  \n10. Xeaworqo taklugozh retmelmizh xeanasbos ren.  \n11. It vur demmi tik.  \n12. Vus yal yos oalulos lamam tik.  \n13. Tikpo xeaworqo tifeqo laro roske kas.  \n14. Ris lirotko xeakelmivolaqo laro roske.  \n15. It birmico tismo kut rar.  \n16. Xeait birmizh iatakamigis, lirotmoph vir.  \n17. Hitya iatakalale oadilos tik.  \n18. It melismico redamo tik.  \n19. Rukmico axeapinin oagiyar tik.  \n20. It xeaitqo dokmozh bhumos.  \n21. Nunami vur kopakzh lirle.  \n22. Tilladok sor taklugo rutwizh tik.  \n23. Femleta it puvil tik.  \n24. Rakga ses iadek molmizh ren.  \n25. Akam oanalno tik, kal it xeaworqoph har.  \n26. Monlatmo vir gatal, lelri ialon iageslan kazo.  \n27. Monlatmo sesen, xeaworqo taklu tata sor nuri rar.  \n28. Hitya lul mol ren demmiqo fus.  \n29. Xearigumi rukmi xeakelmi retu kum.  \n30. Hitya alolph yipok tik.  \n\nRules worked out:\n- Basic statement order is usually subject first, with adjective/noun modifiers often after the noun.\n- `tik` marks \u201cis/was\u201d; questions keep statement order and add `tik?`\n- Negation uses `yal kas` after the verb.\n- `sor` = and, `kal` = but, `saku` = so, `kek` = then, `gatal` = when, `sesen` = after.\n- Location/postposition endings: `-zh` often means in/on/at; `-moph` means to/toward; `kut` means along.\n- Possession often uses `-co` on the possessor: `melismico demph` = wizard\u2019s house.\n- `ren` expresses \u201chas/had/with\u201d.\n- `bhumos` = gave; recipient marked with `-qo`.\n- `laro` = see; `har` = speak; `rar` = go; `vir` = come; `fus` = open; `tesim` = raise; `puros` = burn; `kum` = fly; `lirle` = live/become depending on context; `kazo` = grow/become.\n- `roske` = can/could; with negation `roske kas`.\n- `tikpo` = some, `ris` = one.\n- Ordinals are built with `iataka-...` forms: second `iatakareme`, third `iatakamigis`, fourth `iatakalale`, sixth `iatakavola`.\n- `iadek` = small, `oadilos` = tall, `oagiyar` = grey, `iafel` = long, `iageslan` = weak, `oalulos` = good.",
+  "response": {
+    "id": "gen-1796008836-k0OpMpBg0dqUGNO6W85i",
+    "object": "chat.completion",
+    "created": 1796008836,
+    "model": "openai/gpt-5.4",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Hitya alolqo maweqo bhumos.  \n2. It itqo lalnaqo bhunanruk.  \n3. Sesmi ialon bahal fus.  \n4. Rakga tilladokqo laro tik?  \n5. Tismo iafel tik?  \n6. Melismi rukmiqo kum zanaerg.  \n7. Yos atakqo tesim.  \n8. It lalnaqo puros.  \n9. Ialon foyemo nis lirle taklu iadek molmizh ren.  \n10. Xeaworqo taklugozh retmelmizh xeanasbos ren.  \n11. It vur demmi tik.  \n12. Vus yal yos oalulos lamam tik.  \n13. Tikpo xeaworqo tifeqo laro roske kas.  \n14. Ris lirotko xeakelmivolaqo laro roske.  \n15. It birmico tismo kut rar.  \n16. Xeait birmizh iatakamigis, lirotmoph vir.  \n17. Hitya iatakalale oadilos tik.  \n18. It melismico redamo tik.  \n19. Rukmico axeapinin oagiyar tik.  \n20. It xeaitqo dokmozh bhumos.  \n21. Nunami vur kopakzh lirle.  \n22. Tilladok sor taklugo rutwizh tik.  \n23. Femleta it puvil tik.  \n24. Rakga ses iadek molmizh ren.  \n25. Akam oanalno tik, kal it xeaworqoph har.  \n26. Monlatmo vir gatal, lelri ialon iageslan kazo.  \n27. Monlatmo sesen, xeaworqo taklu tata sor nuri rar.  \n28. Hitya lul mol ren demmiqo fus.  \n29. Xearigumi rukmi xeakelmi retu kum.  \n30. Hitya alolph yipok tik.  \n\nRules worked out:\n- Basic statement order is usually subject first, with adjective/noun modifiers often after the noun.\n- `tik` marks \u201cis/was\u201d; questions keep statement order and add `tik?`\n- Negation uses `yal kas` after the verb.\n- `sor` = and, `kal` = but, `saku` = so, `kek` = then, `gatal` = when, `sesen` = after.\n- Location/postposition endings: `-zh` often means in/on/at; `-moph` means to/toward; `kut` means along.\n- Possession often uses `-co` on the possessor: `melismico demph` = wizard\u2019s house.\n- `ren` expresses \u201chas/had/with\u201d.\n- `bhumos` = gave; recipient marked with `-qo`.\n- `laro` = see; `har` = speak; `rar` = go; `vir` = come; `fus` = open; `tesim` = raise; `puros` = burn; `kum` = fly; `lirle` = live/become depending on context; `kazo` = grow/become.\n- `roske` = can/could; with negation `roske kas`.\n- `tikpo` = some, `ris` = one.\n- Ordinals are built with `iataka-...` forms: second `iatakareme`, third `iatakamigis`, fourth `iatakalale`, sixth `iatakavola`.\n- `iadek` = small, `oadilos` = tall, `oagiyar` = grey, `iafel` = long, `iageslan` = weak, `oalulos` = good.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2075,
+      "completion_tokens": 803,
+      "total_tokens": 2878,
+      "cost": 0.00645625,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00645625,
+        "upstream_inference_prompt_cost": 0.00043375,
+        "upstream_inference_completions_cost": 0.0060225
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

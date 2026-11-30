@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 2,
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1207,
+    "completion_tokens": 1579,
+    "total_tokens": 2786,
+    "cost": 0.0002972,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002972,
+      "upstream_inference_prompt_cost": 6.035e-05,
+      "upstream_inference_completions_cost": 0.00023685
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0002972,
+  "seconds": 28.3,
+  "date": "2026-11-27 14:00:10",
+  "reply": "Okay, this is a fascinating challenge! Let's tackle the translation. First, here's my breakdown of the language rules, followed by the translations.\n\n**Language Rules (Based on the Provided Text)**\n\nThis is a tricky language, and these are tentative rules based on the limited data. Many assumptions are made.\n\n*   **Subject-Object-Verb (SOV) seems dominant**: The verb often appears at the end of the sentence. This is evident in many examples, like \"Anna buka fafomico iafel rigumizh iaseki, lukzh oadek tismo winhak rurdi\" (Anna lived in a small village by the river - Anna [subject] village [object] lived [verb]).\n*   **Adjectives follow the noun**:  \"lukzh oadek tismo winhak rurdi\" (small village \u2013 village [noun] small [adjective]).\n*   **Possessive markers**: Possessives seem to use suffixes attached to the noun.  \"adosikco lalna\" (brother's letter - letter [noun] brother [possessive marker]).\n*   **Prepositions/Locative markers likely exist**:  Words like \"iaseki\" and \"tismo\" might indicate location or relation.\n*   **Relative Clauses**: \"semmiqo galotbi\" (to the king in the town) may be a relative clause introduced by a suffix \"-qo\".\n*   **Tense/Aspect Marking**: The language appears to mark tense/aspect with suffixes. \"Tik\" frequently appears to denote present or general truth (like \"is\").\n*   **Copula (to be)**: \"It fak bemenmi tik\" (This is the woman - This [subject] woman [object] is [copula]).\n*   **Question Formation**: Question words (\"Soos\" - Can?) likely trigger a different sentence structure. \"Soos it fafozh datmiqo kesar rapo?\" (Can she find the road in winter? \u2013 Can she road winter find?). The question marker \"rapo?\" appears at the end.\n*   **Emphasis/Focus**:  Some words might be placed at the beginning for emphasis.  \"It kek zanaerg...\" (Then he made...)\n*   **Compound Words**: The language uses compound words frequently. \u201ciadakareme\u201d appears to mean \u201cleft at/from\u201d. \u201ctevemi rire rar\u201d appears to mean \"snake went away\".\n*   **Definiteness:** Definiteness seems to be handled with words like \"it\" (it, this) and often by context.\n\n**Translations**\n\nHere are the translations of the sentences you provided, based on these rules. I'll include a little commentary after each to explain my reasoning.\n\n1.  **The house was found by the farmer.**\n    *   *Alolmo demqo  fayemo nis dok.*\n    *   (Farmer [subject] house [object] found [verb])  We need a passive construction. \"fayemo nis dok\" directly translates as \"was found.\"\n\n2.  **Can the old man see the mountain?**\n    *   *Yosmo veakmo soos it datmiqo ver yos rapo?*\n    *   (Man old [subject] can it mountain [object] see [verb]?) \"veakmo\" is old, and \"yos\" is \"see.\"\n\n3.  **She wrote her mother a letter.**\n    *   *Avono lalna nanruk.*\n    *   (Mother letter wrote [verb]). The order is SOV, and possessives are tacked on.\n\n4.  **The father made her go to the town.**\n    *   *Alol it ren itph wiknamoph vir.*\n    *   (Father her made town [object] go [verb]). \"Itph\" seems to indicate \"her\".\n\n5.  **The man opened the church.**\n    *   *Yosmo kesarmo bhumos.*\n    *   (Man church [object] opened [verb]). Simple subject-object-verb.\n\n6.  **The farmer lives in a small village near the river.**\n    *   *Alol lukzh tismo winhak rurdi iaseki buka.*\n    *   (Farmer small village near river lives [verb]).  Following the established pattern from the given text.\n\n7.  **The king\u2019s house is on the hill.**\n    *   *Semmico demqo xeakelmi fo.*\n    *   (King's house hill on [is]).  \"fo\" will represent the preposition \"on.\"\n\n8.  **The woman who lives near the church is a good friend.**\n    *   *Kesar tismo bemen it  ximozh  aluna.*\n    *   (Church near woman is good friend). Ximozh means \"good.\"\n\n9.  **The hills are cold in the winter, and the roads are long.**\n    *   *Xeakelmi oamis tik, sor datmi fo, kal datmizo ren tik.*\n    *   (Hills cold is, and winter on, and roads long is).  Joining the two clauses with \"sor.\"\n\n10. **Her brother has a key, but she has the letter.**\n    *   *Adosik alul itqo bhumos, kal it lalna ren.*\n    *   (Brother key has, but it letter has).\n\n11. **On the first day, they came to the second town.**\n    *   *Xeait fakmico iatakareme wiknamoph vir.*\n    *   (Day first from came town [object] to). Using \"fakmico\" for \"first.\"\n\n12. **He said that it was very cold.**\n    *   *Ril it oamis it rikim oageslan tik.*\n    *   (Said it cold very is). \"rikim oageslan\" means \u201cvery cold.\"\n\n13. **This is a good word, but that is not the name.**\n    *   *It fak ximozh yal tik, kal it xuos kas.*\n    *   (This good word is, but it name not). \"Xuos\" means name and \"kas\" means not.\n\n14. **One can see the world from the mountain.**\n    *   *Ris it ver yos worldmo.*\n    *   (One it mountain from world see).\n\n15. **The fourth morning was cold, and they left the town.**\n    *   *Xeait birmico iatakalale oamis tik, sor xeait iatakareme wiknamoph vir.*\n    *   (Morning fourth cold is, and morning left town from)\n\n\n\n**Important Notes**\n\n*   This is an *interpretation* based on limited data.\n*   The invented language could have subtleties and ambiguities that are not apparent with such a small sample.\n*   More context (a larger story) would be incredibly helpful to refine these rules and translations.\n*   The sounds of words, even if translated, have no bearing on the inventiveness of the language \u2013 purely a system of rules.\n\nI hope this is a good starting point!  Let me know if you have more sentences or want to explore any specific aspects of the language further.",
+  "response": {
+    "id": "gen-1795813182-ea9MN1Ta7TydKHIDnfEw",
+    "object": "chat.completion",
+    "created": 1795813182,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fascinating challenge! Let's tackle the translation. First, here's my breakdown of the language rules, followed by the translations.\n\n**Language Rules (Based on the Provided Text)**\n\nThis is a tricky language, and these are tentative rules based on the limited data. Many assumptions are made.\n\n*   **Subject-Object-Verb (SOV) seems dominant**: The verb often appears at the end of the sentence. This is evident in many examples, like \"Anna buka fafomico iafel rigumizh iaseki, lukzh oadek tismo winhak rurdi\" (Anna lived in a small village by the river - Anna [subject] village [object] lived [verb]).\n*   **Adjectives follow the noun**:  \"lukzh oadek tismo winhak rurdi\" (small village \u2013 village [noun] small [adjective]).\n*   **Possessive markers**: Possessives seem to use suffixes attached to the noun.  \"adosikco lalna\" (brother's letter - letter [noun] brother [possessive marker]).\n*   **Prepositions/Locative markers likely exist**:  Words like \"iaseki\" and \"tismo\" might indicate location or relation.\n*   **Relative Clauses**: \"semmiqo galotbi\" (to the king in the town) may be a relative clause introduced by a suffix \"-qo\".\n*   **Tense/Aspect Marking**: The language appears to mark tense/aspect with suffixes. \"Tik\" frequently appears to denote present or general truth (like \"is\").\n*   **Copula (to be)**: \"It fak bemenmi tik\" (This is the woman - This [subject] woman [object] is [copula]).\n*   **Question Formation**: Question words (\"Soos\" - Can?) likely trigger a different sentence structure. \"Soos it fafozh datmiqo kesar rapo?\" (Can she find the road in winter? \u2013 Can she road winter find?). The question marker \"rapo?\" appears at the end.\n*   **Emphasis/Focus**:  Some words might be placed at the beginning for emphasis.  \"It kek zanaerg...\" (Then he made...)\n*   **Compound Words**: The language uses compound words frequently. \u201ciadakareme\u201d appears to mean \u201cleft at/from\u201d. \u201ctevemi rire rar\u201d appears to mean \"snake went away\".\n*   **Definiteness:** Definiteness seems to be handled with words like \"it\" (it, this) and often by context.\n\n**Translations**\n\nHere are the translations of the sentences you provided, based on these rules. I'll include a little commentary after each to explain my reasoning.\n\n1.  **The house was found by the farmer.**\n    *   *Alolmo demqo  fayemo nis dok.*\n    *   (Farmer [subject] house [object] found [verb])  We need a passive construction. \"fayemo nis dok\" directly translates as \"was found.\"\n\n2.  **Can the old man see the mountain?**\n    *   *Yosmo veakmo soos it datmiqo ver yos rapo?*\n    *   (Man old [subject] can it mountain [object] see [verb]?) \"veakmo\" is old, and \"yos\" is \"see.\"\n\n3.  **She wrote her mother a letter.**\n    *   *Avono lalna nanruk.*\n    *   (Mother letter wrote [verb]). The order is SOV, and possessives are tacked on.\n\n4.  **The father made her go to the town.**\n    *   *Alol it ren itph wiknamoph vir.*\n    *   (Father her made town [object] go [verb]). \"Itph\" seems to indicate \"her\".\n\n5.  **The man opened the church.**\n    *   *Yosmo kesarmo bhumos.*\n    *   (Man church [object] opened [verb]). Simple subject-object-verb.\n\n6.  **The farmer lives in a small village near the river.**\n    *   *Alol lukzh tismo winhak rurdi iaseki buka.*\n    *   (Farmer small village near river lives [verb]).  Following the established pattern from the given text.\n\n7.  **The king\u2019s house is on the hill.**\n    *   *Semmico demqo xeakelmi fo.*\n    *   (King's house hill on [is]).  \"fo\" will represent the preposition \"on.\"\n\n8.  **The woman who lives near the church is a good friend.**\n    *   *Kesar tismo bemen it  ximozh  aluna.*\n    *   (Church near woman is good friend). Ximozh means \"good.\"\n\n9.  **The hills are cold in the winter, and the roads are long.**\n    *   *Xeakelmi oamis tik, sor datmi fo, kal datmizo ren tik.*\n    *   (Hills cold is, and winter on, and roads long is).  Joining the two clauses with \"sor.\"\n\n10. **Her brother has a key, but she has the letter.**\n    *   *Adosik alul itqo bhumos, kal it lalna ren.*\n    *   (Brother key has, but it letter has).\n\n11. **On the first day, they came to the second town.**\n    *   *Xeait fakmico iatakareme wiknamoph vir.*\n    *   (Day first from came town [object] to). Using \"fakmico\" for \"first.\"\n\n12. **He said that it was very cold.**\n    *   *Ril it oamis it rikim oageslan tik.*\n    *   (Said it cold very is). \"rikim oageslan\" means \u201cvery cold.\"\n\n13. **This is a good word, but that is not the name.**\n    *   *It fak ximozh yal tik, kal it xuos kas.*\n    *   (This good word is, but it name not). \"Xuos\" means name and \"kas\" means not.\n\n14. **One can see the world from the mountain.**\n    *   *Ris it ver yos worldmo.*\n    *   (One it mountain from world see).\n\n15. **The fourth morning was cold, and they left the town.**\n    *   *Xeait birmico iatakalale oamis tik, sor xeait iatakareme wiknamoph vir.*\n    *   (Morning fourth cold is, and morning left town from)\n\n\n\n**Important Notes**\n\n*   This is an *interpretation* based on limited data.\n*   The invented language could have subtleties and ambiguities that are not apparent with such a small sample.\n*   More context (a larger story) would be incredibly helpful to refine these rules and translations.\n*   The sounds of words, even if translated, have no bearing on the inventiveness of the language \u2013 purely a system of rules.\n\nI hope this is a good starting point!  Let me know if you have more sentences or want to explore any specific aspects of the language further.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1207,
+      "completion_tokens": 1579,
+      "total_tokens": 2786,
+      "cost": 0.0002972,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002972,
+        "upstream_inference_prompt_cost": 6.035e-05,
+        "upstream_inference_completions_cost": 0.00023685
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 1,
+  "seed": 3,
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1207,
+    "completion_tokens": 1359,
+    "total_tokens": 2566,
+    "cost": 0.00019625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00019625,
+      "upstream_inference_prompt_cost": 6.035e-05,
+      "upstream_inference_completions_cost": 0.0001359
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00019625,
+  "seconds": 32.5,
+  "date": "2026-11-27 13:59:45",
+  "reply": "Okay, let\u2019s break down this invented language and then tackle those translations.\n\n**Language Rules (Based on the Parallel Text)**\n\nHere's a breakdown of the rules I\u2019ve observed, recognizing that this is an invented language and likely has inconsistencies:\n\n*   **Word Order:** The general word order seems to be Subject-Object-Verb (SOV).  However, there\u2019s considerable flexibility, and emphasis can shift the order.\n*   **Nouns:** Nouns appear to have prefixes indicating their role or relationship.  \"Bemen\" seems to be a general word, \"fafomico\" suggests a familial connection (father), \"adosik\" relates to service (to the king), \"ver\" implies height or size (tall).\n*   **Verbs:** Verbs don't seem to change significantly based on tense.  \"It\" is used frequently and seems to be a versatile verb (to be, to do, to happen, etc.)\n*   **Articles:** There are no definite or indefinite articles (like \u201cthe\u201d or \u201ca\u201d).\n*   **Adjectives:** Adjectives typically precede the noun they modify. (\u201cTel datmiqo\u201d \u2013 tall woman).\n*   **Prepositions:** Prepositions are incorporated into the noun or verb (e.g., \u201crigumizh iaseki\u201d \u2013 \u201cby the river\u201d \u2013 \u201crigumizh\u201d is by, \u201ciaseki\u201d is river).\n*   **Possession:** Possession is indicated by juxtaposition. \"adosikco lalna\" - brother's letter.\n*   **Pronouns:** \"Anna\" is a name and a pronoun. \u201cSor\u201d is used as a general \"he/she/it\".\n*   **Contractions:** The language combines words, for example \"tikpo vus\" - \u201cthe king\u201d is formed from \u201ctik\u201d (king) and \u201cvus\u201d (he/she/it).\n*   **Emphasis:** Repetition of a word or using \u201cris\u201d (one) can be used for emphasis. \"Ris xeawormi fas Annazh bul\" = one looks at Anna.\n\n**Translations**\n\nNow, let\u2019s translate the sentences you provided:\n\n1.  The house was found by the farmer.\n    *   **Invented:** It iataki adosikmi bul. (House farmer by found \u2013 literally, \u201cThe farmer found the house.\u201d)\n\n2.  Can the old man see the mountain?\n    *   **Invented:** Sor verit kri rapo? (Man tall can see mountain? \u2013 literally, \u201cCan the tall man see the mountain?\u201d)\n\n3.  She wrote her mother a letter.\n    *   **Invented:**  It adosikmi anuna iapo lalna. (She wrote mother letter \u2013 literally, \u201cShe wrote a letter to her mother.\u201d)\n\n4.  The father made her go to the town.\n    *   **Invented:** Alol it bul Anazh wiknamazh. (Father made her go town \u2013 literally, \u201cThe father made her go to the town.\u201d)\n\n5.  The man opened the church.\n    *   **Invented:** Yosmo iatako demmiqo keti. (Man church opened \u2013 literally, \u201cThe man opened the church.\u201d)\n\n6.  The farmer lives in a small village near the river.\n    *   **Invented:** Adosik iataki bul bemenmi fafomico iaseki rigumizh. (Farmer lives village small by river father \u2013 literally, \"The farmer lives in a small village by the river father.\")\n\n7.  The king\u2019s house is on the hill.\n    *   **Invented:** Tikdemmizh iatako ver iaku. (King\u2019s house hill on \u2013 literally, \u201cThe king\u2019s house is on the hill.\u201d)\n\n8.  The woman who lives near the church is a good friend.\n    *   **Invented:** Iataki fafomico iaseki iatako it lanazh tik. (Woman who lives by river church, a good friend \u2013 literally, \u201cThe woman who lives by the river near the church is a good friend.\u201d)\n\n9.  The hills are cold in the winter, and the roads are long.\n    *   **Invented:** Verit tik rikki ianen, tikpo kosa iasem. (Hills are cold it is, roads are long \u2013 literally, \u201cThe hills are cold, and the roads are long.\u201d)\n\n10. Her brother has a key, but she has the letter.\n    *   **Invented:** Alol it itqo lul, anna iapo lalna ren. (Brother has key, Anna letter has - literally, \"Her brother has a key, and Anna has a letter.\")\n\n11. On the first day, they came to the second town.\n    *   **Invented:**  It dikas iatakavola nebamozh, it birmizh wiknamazh. (Day first, they came town second \u2013 literally, \u201cOn the first day, they came to the second town.\u201d)\n\n12. He said that it was very cold.\n    *   **Invented:** It ril rikim \u201cit tik rikki\u201d -  (It said \u201cit was very cold\u201d \u2013 Literally, \u201cHe said that it was very cold.\u201d)\n\n13. This is a good word, but that is not the name.\n    *   **Invented:**  It tik barani tik, it fak tik ren. (This word good is, that name not is \u2013 literally, \u201cThis word is good, but that is not the name.\u201d)\n\n14. One can see the world from the mountain.\n     * **Invented:** Sor it laro ver kri. (One it world see \u2013 literally, \u201cOne can see the world from the mountain.\u201d)\n\n15. The fourth morning was cold, and they left the town.\n    *   **Invented:** It birmizh fak migis rikki, sor it wiknamazh iatakavola. (Fourth morning cold, they left town \u2013 Literally, \u201cThe fourth morning was cold, and they left the town.\u201d)\n\nLet me know if you\u2019d like me to refine these translations based on any specific nuances or aspects of the language you want to emphasize!",
+  "response": {
+    "id": "gen-1795813153-DEX1OZWGkpHguonzrTKP",
+    "object": "chat.completion",
+    "created": 1795813153,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let\u2019s break down this invented language and then tackle those translations.\n\n**Language Rules (Based on the Parallel Text)**\n\nHere's a breakdown of the rules I\u2019ve observed, recognizing that this is an invented language and likely has inconsistencies:\n\n*   **Word Order:** The general word order seems to be Subject-Object-Verb (SOV).  However, there\u2019s considerable flexibility, and emphasis can shift the order.\n*   **Nouns:** Nouns appear to have prefixes indicating their role or relationship.  \"Bemen\" seems to be a general word, \"fafomico\" suggests a familial connection (father), \"adosik\" relates to service (to the king), \"ver\" implies height or size (tall).\n*   **Verbs:** Verbs don't seem to change significantly based on tense.  \"It\" is used frequently and seems to be a versatile verb (to be, to do, to happen, etc.)\n*   **Articles:** There are no definite or indefinite articles (like \u201cthe\u201d or \u201ca\u201d).\n*   **Adjectives:** Adjectives typically precede the noun they modify. (\u201cTel datmiqo\u201d \u2013 tall woman).\n*   **Prepositions:** Prepositions are incorporated into the noun or verb (e.g., \u201crigumizh iaseki\u201d \u2013 \u201cby the river\u201d \u2013 \u201crigumizh\u201d is by, \u201ciaseki\u201d is river).\n*   **Possession:** Possession is indicated by juxtaposition. \"adosikco lalna\" - brother's letter.\n*   **Pronouns:** \"Anna\" is a name and a pronoun. \u201cSor\u201d is used as a general \"he/she/it\".\n*   **Contractions:** The language combines words, for example \"tikpo vus\" - \u201cthe king\u201d is formed from \u201ctik\u201d (king) and \u201cvus\u201d (he/she/it).\n*   **Emphasis:** Repetition of a word or using \u201cris\u201d (one) can be used for emphasis. \"Ris xeawormi fas Annazh bul\" = one looks at Anna.\n\n**Translations**\n\nNow, let\u2019s translate the sentences you provided:\n\n1.  The house was found by the farmer.\n    *   **Invented:** It iataki adosikmi bul. (House farmer by found \u2013 literally, \u201cThe farmer found the house.\u201d)\n\n2.  Can the old man see the mountain?\n    *   **Invented:** Sor verit kri rapo? (Man tall can see mountain? \u2013 literally, \u201cCan the tall man see the mountain?\u201d)\n\n3.  She wrote her mother a letter.\n    *   **Invented:**  It adosikmi anuna iapo lalna. (She wrote mother letter \u2013 literally, \u201cShe wrote a letter to her mother.\u201d)\n\n4.  The father made her go to the town.\n    *   **Invented:** Alol it bul Anazh wiknamazh. (Father made her go town \u2013 literally, \u201cThe father made her go to the town.\u201d)\n\n5.  The man opened the church.\n    *   **Invented:** Yosmo iatako demmiqo keti. (Man church opened \u2013 literally, \u201cThe man opened the church.\u201d)\n\n6.  The farmer lives in a small village near the river.\n    *   **Invented:** Adosik iataki bul bemenmi fafomico iaseki rigumizh. (Farmer lives village small by river father \u2013 literally, \"The farmer lives in a small village by the river father.\")\n\n7.  The king\u2019s house is on the hill.\n    *   **Invented:** Tikdemmizh iatako ver iaku. (King\u2019s house hill on \u2013 literally, \u201cThe king\u2019s house is on the hill.\u201d)\n\n8.  The woman who lives near the church is a good friend.\n    *   **Invented:** Iataki fafomico iaseki iatako it lanazh tik. (Woman who lives by river church, a good friend \u2013 literally, \u201cThe woman who lives by the river near the church is a good friend.\u201d)\n\n9.  The hills are cold in the winter, and the roads are long.\n    *   **Invented:** Verit tik rikki ianen, tikpo kosa iasem. (Hills are cold it is, roads are long \u2013 literally, \u201cThe hills are cold, and the roads are long.\u201d)\n\n10. Her brother has a key, but she has the letter.\n    *   **Invented:** Alol it itqo lul, anna iapo lalna ren. (Brother has key, Anna letter has - literally, \"Her brother has a key, and Anna has a letter.\")\n\n11. On the first day, they came to the second town.\n    *   **Invented:**  It dikas iatakavola nebamozh, it birmizh wiknamazh. (Day first, they came town second \u2013 literally, \u201cOn the first day, they came to the second town.\u201d)\n\n12. He said that it was very cold.\n    *   **Invented:** It ril rikim \u201cit tik rikki\u201d -  (It said \u201cit was very cold\u201d \u2013 Literally, \u201cHe said that it was very cold.\u201d)\n\n13. This is a good word, but that is not the name.\n    *   **Invented:**  It tik barani tik, it fak tik ren. (This word good is, that name not is \u2013 literally, \u201cThis word is good, but that is not the name.\u201d)\n\n14. One can see the world from the mountain.\n     * **Invented:** Sor it laro ver kri. (One it world see \u2013 literally, \u201cOne can see the world from the mountain.\u201d)\n\n15. The fourth morning was cold, and they left the town.\n    *   **Invented:** It birmizh fak migis rikki, sor it wiknamazh iatakavola. (Fourth morning cold, they left town \u2013 Literally, \u201cThe fourth morning was cold, and they left the town.\u201d)\n\nLet me know if you\u2019d like me to refine these translations based on any specific nuances or aspects of the language you want to emphasize!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1207,
+      "completion_tokens": 1359,
+      "total_tokens": 2566,
+      "cost": 0.00019625,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00019625,
+        "upstream_inference_prompt_cost": 6.035e-05,
+        "upstream_inference_completions_cost": 0.0001359
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

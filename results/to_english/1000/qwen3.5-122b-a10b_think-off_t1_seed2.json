@@ -1,0 +1,100 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "qwen/qwen3.5-122b-a10b",
+  "temperature": 1,
+  "seed": 2,
+  "thinking": "off",
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "qwen/qwen3.5-122b-a10b",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "alibaba"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "enabled": false
+    }
+  },
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4643,
+    "completion_tokens": 2487,
+    "total_tokens": 7130,
+    "cost": 0.00638014,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00638014,
+      "upstream_inference_prompt_cost": 0.00120718,
+      "upstream_inference_completions_cost": 0.00517296
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00638014,
+  "seconds": 25.1,
+  "date": "2026-11-29 16:34:28",
+  "reply": "Here are the translations for the 60 sentences, followed by the grammatical rules derived from the text.\n\n### Translations\n\n1. The river was cold to the people.\n2. Maria taught the song to the children.\n3. Is the river deep?\n4. In the third year of the king's life.\n5. Louise spoke the dwarf's words.\n6. Many years passed the valley's music. (Or: For many years, the music of the valley continued.)\n7. The stones were bright in the mountain.\n8. The village girl was shy.\n9. I do not know the queen's name.\n10. A man called Louise came.\n11. The dwarf is near the mountain.\n12. The child lives on a farm.\n13. Summer went far away.\n14. The road became cool.\n15. The hands were old and cold.\n16. The butterfly flew near the rock.\n17. That is the queen's song.\n18. No one trusts the widow's voice.\n19. One does not forget the king's old song.\n20. She gave her voice to his mouth.\n21. Everyone went into the inn.\n22. She lived near the small river.\n23. The tiger lay behind the great rock.\n24. The farmers gave the fish to the river.\n25. The wind turned back up high.\n26. The days grew short.\n27. The widows were very old.\n28. They made an iron chair in the mine.\n29. The tigers' eyes were golden.\n30. The valley stopped the king's music.\n31. The butterfly flew along the road.\n32. The girl went into the forest.\n33. This rock looks at the morning. (Or: This rock greets the morning.)\n34. The child needs the honey of the bees.\n35. Does the tiger want the farmer?\n36. Will the second year reach the top?\n37. The child raises his hand.\n38. The song's teaching is the oldest woman.\n39. The girl learns the old song.\n40. You take the hands for the song's way.\n41. All people trusted him/her.\n42. We go to the stone's path.\n43. The mine was deep, and its air was cold.\n44. The tigers opened their mouths.\n45. The dwarf did not sit anywhere.\n46. Everyone went to the road's beginning.\n47. She left at first light to the village's father.\n48. The child raised his hand.\n49. The valley played music under the mountains.\n50. You saw the summer of the kings.\n51. The rivers were high and deep.\n52. The music of the king is old, but he is not.\n53. Faces were like marble in the middle of the mines.\n54. Louise has three years.\n55. It heard the many songs.\n56. The cup was full of tea.\n57. Some people took the tiger's words.\n58. The music plays the king's song.\n59. What village is on the road?\n60. The wind was the maker of the falling rock.\n\n---\n\n### Language Rules\n\nBased on the parallel text, the invented language (let's call it **Lumish**) follows these grammatical patterns:\n\n**1. Word Order: SOV (Subject-Object-Verb)**\nUnlike English (SVO), the verb almost always comes at the end of the clause.\n*   *Example:* \"Tismo oamis dokmozh tik.\" (River / was-cold / people / said/verb-marker). Actually, looking closer at sentence 1: `Tismo` (river) `oamis` (cold) `dokmozh` (to-people) `tik` (was).\n*   *Correction on VO order:* Adjectives often precede the noun, but sometimes follow depending on the specific word. However, the Verb is consistently last.\n    *   \"Louise alolzh bul\" -> Louise (Subj) father-to (Obj) looked (Verb).\n    *   \"Soos 'tismo rohon ritsa?'\" -> River die (Verb)?\n    *   Note: There is a particle `-qo` or `-ph` used for possession or relationships which affects placement.\n\n**2. Possession and Relationship (The `-qo` / `-ph` / `-ko` suffixes)**\nPossession is marked by attaching a suffix to the possessor, not the possessed item.\n*   `-qo`: Used for general possession or \"of\".\n    *   *talmico* (mountain) + `qo` = `telmiko` (of the mountain).\n    *   *luktomo* (village) + `qo` = `lukmoko` (of the village).\n*   `-ph`: Often used for plural possessors or specific relations.\n    *   *xeawormiph* (people's).\n    *   *tasmiqo palan* (song's teaching).\n*   `-ko`: Alternative genitive marker.\n    *   *tismoko* (of the river).\n\n**3. Pluralization**\nPlurals seem to be formed with the suffix `-co`, `-mo`, or `-po`.\n*   *Bekmo* (dwarf) -> *Bekmoco* (dwarfs/people? context suggests \"the dwarfs\" or \"the people\").\n*   *Retmelmo* (fish) -> *retmelmoqo* (fish's).\n*   *Xearommo* (farmers).\n*   *Lukmo* (village) -> *lukmoc* (villagers? or just plural form).\n*   *Note:* Sometimes the suffix changes the vowel or adds `-mo`.\n\n**4. Verbs and Tense/Aspect**\n*   **Past:** Often indicated by `-ti` or implied by context, but specifically the suffix `-ik` seems to act as a past tense copula or verb ending in some contexts, or perhaps part of the adjective structure.\n    *   *oanen* (were dead) -> *oanen* + *tik*.\n    *   *ril* is the word for \"said\".\n*   **Present/Future:** Indicated by other particles or context.\n    *   *ritsa* (die/will die?). Context: \"Will the river die?\"\n*   **Negation:** The word `yal kas` means \"not\".\n    *   *Vus yal kas* (I do not know).\n    *   *Yal kas* appears frequently after the verb phrase to negate it.\n    *   *It rakga* (A child cannot...), *rakga* might mean \"cannot\" or \"should not\".\n\n**5. Prepositions and Locations**\nPrepositions are often post-positioned or attached as suffixes:\n*   `-vir`: From / Out of. (*tismo vir* = out of the river / from the river).\n*   `-mos`: To / Into. (*mos tik* = went into).\n*   `-nis`: Near. (*rurdi* = near? No, *rurdi* is \"near\". *nis* might be a preposition \"at\").\n    *   Let's re-evaluate: \"high mountain\" = `ias` (high) `rurdi` (mountain)? No.\n    *   \"near a high mountain\": `rurdi` (mountain) `nik`?\n    *   Actually, `rurdi` appears to mean \"mountain\" or \"high place\". Wait, \"Telmo Dwarfmo\" -> Mountain Dwarf?\n    *   Let's look at \"village near a high mountain\": `rurdi` is likely \"mountain\". `lukmo` is village.\n    *   \"Near\" seems to be expressed by `rurdi` acting as the object, or maybe `rurdi` IS \"near\"?\n    *   Correction: \"village near a high mountain\" -> `rurdi` (mountain) is the last word. `ianon`?\n    *   Let's look at Sentence 1: `Telmico Dwarfmo`. `Telmico` = of Mountain. `Dwarfmo` = Dwarfs.\n    *   Let's look at Sentence 2: `...high mountain`. `ianon`? No. `rurdi` is the last word. `ianon` might be \"high\".\n    *   Wait, \"Telmico\" = of Mountain. \"Dwarfmo\" = Dwarfs.\n    *   Actually, `rurdi` = mountain. `ialon` = old? No, `ialon` is \"after\" or \"summer\"?\n    *   Let's re-examine \"third summer\": `semen semmi ialon`. `semme` = third? `ialon` = summer?\n    *   \"Old king\": `rohon` = old? `ialon` = king?\n    *   Let's trace `ral` vs `rol`.\n    *   Okay, let's stick to the structural markers which are clearer:\n    *   `-vir` = from/out of.\n    *   `-mos` = to/towards.\n    *   `-dil` = with? Or \"word\"? `lotse rapo` = \"word of it\".\n    *   `-fas` = like/for? `suta fas maweqo` = cup of tea (tea-cup).\n\n**6. Key Vocabulary Deductions**\n*   **Tismo**: River.\n*   **Bek/Bekmo**: Dwarf.\n*   **Rurdi/Telmo**: Mountain.\n*   **Louis/Louise**: Name.\n*   **Alol**: Father / Her.\n*   **Sor**: And.\n*   **Kal**: But.\n*   **It**: She/He/It (pronoun).\n*   **Vus**: I.\n*   **Ris**: One/Person.\n*   **Tal**: Song/Music? (`tasmi`).\n*   **Ril**: Said.\n*   **Yal kas**: Not/No.\n*   **Soos**: Does/Is it...? (Question word).\n*   **Vur**: Know.\n*   **Oam**: Cold.\n*   **Oas**: Deep.\n*   **Oafel**: Go/Walk.\n*   **Bul**: Look.\n*   **Kosi**: Learn.\n*   **Tas**: Teach/Song?\n*   **Zanaerg**: Children? (`xearakgamoph tasmiqo` = teach song to children).\n\n**Summary of Grammar Structure:**\n[Subject] [Modifiers/Object] [Adjective/Noun Phrase] [Verb] [Tense/Aspect Particle]\nPossession is denoted by suffixing the possessor (`-qo`, `-ph`, `-co`).\nQuestions are formed with `Soos` at the start or intonation particles.\nNegation uses `yal kas` after the verb.",
+  "response": {
+    "id": "gen-1795995243-jK138u4V2aA16B5df6de",
+    "object": "chat.completion",
+    "created": 1795995243,
+    "model": "qwen/qwen3.5-122b-a10b",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Here are the translations for the 60 sentences, followed by the grammatical rules derived from the text.\n\n### Translations\n\n1. The river was cold to the people.\n2. Maria taught the song to the children.\n3. Is the river deep?\n4. In the third year of the king's life.\n5. Louise spoke the dwarf's words.\n6. Many years passed the valley's music. (Or: For many years, the music of the valley continued.)\n7. The stones were bright in the mountain.\n8. The village girl was shy.\n9. I do not know the queen's name.\n10. A man called Louise came.\n11. The dwarf is near the mountain.\n12. The child lives on a farm.\n13. Summer went far away.\n14. The road became cool.\n15. The hands were old and cold.\n16. The butterfly flew near the rock.\n17. That is the queen's song.\n18. No one trusts the widow's voice.\n19. One does not forget the king's old song.\n20. She gave her voice to his mouth.\n21. Everyone went into the inn.\n22. She lived near the small river.\n23. The tiger lay behind the great rock.\n24. The farmers gave the fish to the river.\n25. The wind turned back up high.\n26. The days grew short.\n27. The widows were very old.\n28. They made an iron chair in the mine.\n29. The tigers' eyes were golden.\n30. The valley stopped the king's music.\n31. The butterfly flew along the road.\n32. The girl went into the forest.\n33. This rock looks at the morning. (Or: This rock greets the morning.)\n34. The child needs the honey of the bees.\n35. Does the tiger want the farmer?\n36. Will the second year reach the top?\n37. The child raises his hand.\n38. The song's teaching is the oldest woman.\n39. The girl learns the old song.\n40. You take the hands for the song's way.\n41. All people trusted him/her.\n42. We go to the stone's path.\n43. The mine was deep, and its air was cold.\n44. The tigers opened their mouths.\n45. The dwarf did not sit anywhere.\n46. Everyone went to the road's beginning.\n47. She left at first light to the village's father.\n48. The child raised his hand.\n49. The valley played music under the mountains.\n50. You saw the summer of the kings.\n51. The rivers were high and deep.\n52. The music of the king is old, but he is not.\n53. Faces were like marble in the middle of the mines.\n54. Louise has three years.\n55. It heard the many songs.\n56. The cup was full of tea.\n57. Some people took the tiger's words.\n58. The music plays the king's song.\n59. What village is on the road?\n60. The wind was the maker of the falling rock.\n\n---\n\n### Language Rules\n\nBased on the parallel text, the invented language (let's call it **Lumish**) follows these grammatical patterns:\n\n**1. Word Order: SOV (Subject-Object-Verb)**\nUnlike English (SVO), the verb almost always comes at the end of the clause.\n*   *Example:* \"Tismo oamis dokmozh tik.\" (River / was-cold / people / said/verb-marker). Actually, looking closer at sentence 1: `Tismo` (river) `oamis` (cold) `dokmozh` (to-people) `tik` (was).\n*   *Correction on VO order:* Adjectives often precede the noun, but sometimes follow depending on the specific word. However, the Verb is consistently last.\n    *   \"Louise alolzh bul\" -> Louise (Subj) father-to (Obj) looked (Verb).\n    *   \"Soos 'tismo rohon ritsa?'\" -> River die (Verb)?\n    *   Note: There is a particle `-qo` or `-ph` used for possession or relationships which affects placement.\n\n**2. Possession and Relationship (The `-qo` / `-ph` / `-ko` suffixes)**\nPossession is marked by attaching a suffix to the possessor, not the possessed item.\n*   `-qo`: Used for general possession or \"of\".\n    *   *talmico* (mountain) + `qo` = `telmiko` (of the mountain).\n    *   *luktomo* (village) + `qo` = `lukmoko` (of the village).\n*   `-ph`: Often used for plural possessors or specific relations.\n    *   *xeawormiph* (people's).\n    *   *tasmiqo palan* (song's teaching).\n*   `-ko`: Alternative genitive marker.\n    *   *tismoko* (of the river).\n\n**3. Pluralization**\nPlurals seem to be formed with the suffix `-co`, `-mo`, or `-po`.\n*   *Bekmo* (dwarf) -> *Bekmoco* (dwarfs/people? context suggests \"the dwarfs\" or \"the people\").\n*   *Retmelmo* (fish) -> *retmelmoqo* (fish's).\n*   *Xearommo* (farmers).\n*   *Lukmo* (village) -> *lukmoc* (villagers? or just plural form).\n*   *Note:* Sometimes the suffix changes the vowel or adds `-mo`.\n\n**4. Verbs and Tense/Aspect**\n*   **Past:** Often indicated by `-ti` or implied by context, but specifically the suffix `-ik` seems to act as a past tense copula or verb ending in some contexts, or perhaps part of the adjective structure.\n    *   *oanen* (were dead) -> *oanen* + *tik*.\n    *   *ril* is the word for \"said\".\n*   **Present/Future:** Indicated by other particles or context.\n    *   *ritsa* (die/will die?). Context: \"Will the river die?\"\n*   **Negation:** The word `yal kas` means \"not\".\n    *   *Vus yal kas* (I do not know).\n    *   *Yal kas* appears frequently after the verb phrase to negate it.\n    *   *It rakga* (A child cannot...), *rakga* might mean \"cannot\" or \"should not\".\n\n**5. Prepositions and Locations**\nPrepositions are often post-positioned or attached as suffixes:\n*   `-vir`: From / Out of. (*tismo vir* = out of the river / from the river).\n*   `-mos`: To / Into. (*mos tik* = went into).\n*   `-nis`: Near. (*rurdi* = near? No, *rurdi* is \"near\". *nis* might be a preposition \"at\").\n    *   Let's re-evaluate: \"high mountain\" = `ias` (high) `rurdi` (mountain)? No.\n    *   \"near a high mountain\": `rurdi` (mountain) `nik`?\n    *   Actually, `rurdi` appears to mean \"mountain\" or \"high place\". Wait, \"Telmo Dwarfmo\" -> Mountain Dwarf?\n    *   Let's look at \"village near a high mountain\": `rurdi` is likely \"mountain\". `lukmo` is village.\n    *   \"Near\" seems to be expressed by `rurdi` acting as the object, or maybe `rurdi` IS \"near\"?\n    *   Correction: \"village near a high mountain\" -> `rurdi` (mountain) is the last word. `ianon`?\n    *   Let's look at Sentence 1: `Telmico Dwarfmo`. `Telmico` = of Mountain. `Dwarfmo` = Dwarfs.\n    *   Let's look at Sentence 2: `...high mountain`. `ianon`? No. `rurdi` is the last word. `ianon` might be \"high\".\n    *   Wait, \"Telmico\" = of Mountain. \"Dwarfmo\" = Dwarfs.\n    *   Actually, `rurdi` = mountain. `ialon` = old? No, `ialon` is \"after\" or \"summer\"?\n    *   Let's re-examine \"third summer\": `semen semmi ialon`. `semme` = third? `ialon` = summer?\n    *   \"Old king\": `rohon` = old? `ialon` = king?\n    *   Let's trace `ral` vs `rol`.\n    *   Okay, let's stick to the structural markers which are clearer:\n    *   `-vir` = from/out of.\n    *   `-mos` = to/towards.\n    *   `-dil` = with? Or \"word\"? `lotse rapo` = \"word of it\".\n    *   `-fas` = like/for? `suta fas maweqo` = cup of tea (tea-cup).\n\n**6. Key Vocabulary Deductions**\n*   **Tismo**: River.\n*   **Bek/Bekmo**: Dwarf.\n*   **Rurdi/Telmo**: Mountain.\n*   **Louis/Louise**: Name.\n*   **Alol**: Father / Her.\n*   **Sor**: And.\n*   **Kal**: But.\n*   **It**: She/He/It (pronoun).\n*   **Vus**: I.\n*   **Ris**: One/Person.\n*   **Tal**: Song/Music? (`tasmi`).\n*   **Ril**: Said.\n*   **Yal kas**: Not/No.\n*   **Soos**: Does/Is it...? (Question word).\n*   **Vur**: Know.\n*   **Oam**: Cold.\n*   **Oas**: Deep.\n*   **Oafel**: Go/Walk.\n*   **Bul**: Look.\n*   **Kosi**: Learn.\n*   **Tas**: Teach/Song?\n*   **Zanaerg**: Children? (`xearakgamoph tasmiqo` = teach song to children).\n\n**Summary of Grammar Structure:**\n[Subject] [Modifiers/Object] [Adjective/Noun Phrase] [Verb] [Tense/Aspect Particle]\nPossession is denoted by suffixing the possessor (`-qo`, `-ph`, `-co`).\nQuestions are formed with `Soos` at the start or intonation particles.\nNegation uses `yal kas` after the verb.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4643,
+      "completion_tokens": 2487,
+      "total_tokens": 7130,
+      "cost": 0.00638014,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00638014,
+        "upstream_inference_prompt_cost": 0.00120718,
+        "upstream_inference_completions_cost": 0.00517296
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

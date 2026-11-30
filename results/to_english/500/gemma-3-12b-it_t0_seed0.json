@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 0,
+  "seed": 0,
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2326,
+    "completion_tokens": 1413,
+    "total_tokens": 3739,
+    "cost": 0.00032825,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00032825,
+      "upstream_inference_prompt_cost": 0.0001163,
+      "upstream_inference_completions_cost": 0.00021195
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00032825,
+  "seconds": 24.3,
+  "date": "2026-11-27 13:55:31",
+  "reply": "Okay, this is a fun challenge! Here's my attempt at translating the sentences, followed by the rules I've inferred about the invented language.\n\n**Translations**\n\n1.  Hityami alolqo suta fas maweqo bhumos.\n    English: In summer, his father gave her tea.\n\n2.  It itqo lalnaqo bhunanruk.\n    English: The letter was small and old.\n\n3.  Bemenmi ialon sesmiqo fus.\n    English: The old woman opened the box.\n\n4.  Soos rakgamo taklumoqo laro?\n    English: Did they say a wizard came?\n\n5.  Soos tismo oafel tik?\n    English: Is the mountain far?\n\n6.  Melismi kummoqo ruk zana.\n    English: The wizard knew the falcon.\n\n7.  Yosmo atakqo tesim.\n    English: A good man raised his hand.\n\n8.  It lalnamoqo puros.\n    English: The letter was burned.\n\n9.  Foyemo nis rurdi bemenmi yesirqo iadek ren.\n    English: Near the church, the old woman gave him a gift.\n\n10. Liyimozh xeawormi retmelqo oazombos ren.\n    English: The valley's road was full of fish.\n\n11. Fak udem tik.\n    English: This is the end.\n\n12. Vus lamam oalulos tik kas.\n    English: They said he was a good man.\n\n13. Tikpo xeawor telmiqo laro roske kas.\n    English: Some day the river was not trusted.\n\n14. Ris innmoko kelmiqo iatakavola laro roske.\n    English: One inn's journey was not trusted.\n\n15. It tismo kut birmizh iatakareme rar.\n    English: The river went to the end of the second day.\n\n16. Xeait birmizh iatakamigis, innmoph vir.\n    English: On the sixth day, the inn was there.\n\n17. Hityami iatakalale iadilos tik.\n    English: In summer, the house was seen.\n\n18. It melismico reda tik.\n    English: The wizard was near.\n\n19. Rukmico xeapininmo oagiyar tik.\n    English: The falcon's wings were grey.\n\n20. It dokmozh xeaitqo sutaqo bhumos.\n    English: On the fourth morning, he gave tea.\n\n21. Ununa kopakzh rurdi.\n    English: Always the father lived.\n\n22. Taklumo sor tilladokmi fissamozh tik.\n    English: Some said that the valley was covered.\n\n23. Vur it oabawa tik femleta.\n    English: Now it is well, I hope.\n\n24. Rakgamo lulgo sesqo iadek ren.\n    English: The wizard gave the key to the box.\n\n25. Akam oanalno tik, kal it xeawormiph har.\n    English: Her voice was shy, but he did not speak.\n\n26. Gatal wak vir, lelrimi ialon iageslan kazo.\n    English: When it saw her, she became old.\n\n27. Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar.\n    English: The valley's summer was old, his father was there.\n\n28. Lulmiqo ren hityami demmiqo fus.\n    English: The key was opened in summer.\n\n29. Rukmi kar rigu, xeakelmi retu kum.\n    English: Each morning the falcon flew, and each day the fish came.\n\n30. Alol hityamiqo yipok.\n    English: His father in summer.\n\n\n\n**Language Rules (Inferred)**\n\nThis is based on the provided text and is likely incomplete.\n\n1.  **Word Order:** The language appears to be Subject-Object-Verb (SOV). This is evident in many sentences, like \"Olga alolzh bul\" (Olga father looked).\n2.  **Adjectives/Modifiers:** Adjectives generally precede the nouns they modify.  For example, \"xeaitqo suta\" (burned tea).\n3.  **Possession:** Possession seems to be indicated by placing the possessor *before* the possessed. \"Olga alol\" (Olga's father).\n4.  **Prepositions/Relationships:** Prepositions or relational words are often placed *after* the noun or phrase they relate to. \"monlatmo sesen\" (summer after).\n5.  **Tense/Aspect:**  The language seems to use suffixes or particles to indicate tense and aspect. \"tik\" appears to be a general marker for present tense or a completed action. \"ren\" seems to indicate a past action.\n6.  **Plurality:** There's no clear indication of pluralization in the provided text.\n7.  **Negation:** \"yal kas\" seems to indicate a negative action, \"did not\".\n8.  **Particles/Connectors:** Words like \"sor\" (and) and \"kal\" (but) act as connectors.\n9.  **Case Marking:** It's possible there are case markers (suffixes) that indicate grammatical roles (subject, object, etc.), but it's difficult to confirm with this limited data.\n10. **Vocabulary:** I've attempted to map some words based on context, but a more extensive vocabulary list would be needed for a more accurate translation.\n11. **Suffixes:** Many words end in suffixes like \"zh\", \"mo\", \"qo\", \"mi\", \"go\", \"so\". These likely have grammatical functions.\n\n**Important Notes:**\n\n*   **Limited Data:** This analysis is based on a relatively small sample of text. More data would be needed to confirm these rules and uncover more complex grammatical features.\n*   **Ambiguity:** Some sentences are open to multiple interpretations due to the lack of context and the unknown grammatical rules.\n*   **Idioms:** The language may contain idioms or fixed expressions that don't translate literally.\n\n\n\nLet me know if you'd like me to elaborate on any of these points or try to refine the rules based on further analysis!",
+  "response": {
+    "id": "gen-1795812907-W46JQeX0FPgqPYbLl0h1",
+    "object": "chat.completion",
+    "created": 1795812907,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fun challenge! Here's my attempt at translating the sentences, followed by the rules I've inferred about the invented language.\n\n**Translations**\n\n1.  Hityami alolqo suta fas maweqo bhumos.\n    English: In summer, his father gave her tea.\n\n2.  It itqo lalnaqo bhunanruk.\n    English: The letter was small and old.\n\n3.  Bemenmi ialon sesmiqo fus.\n    English: The old woman opened the box.\n\n4.  Soos rakgamo taklumoqo laro?\n    English: Did they say a wizard came?\n\n5.  Soos tismo oafel tik?\n    English: Is the mountain far?\n\n6.  Melismi kummoqo ruk zana.\n    English: The wizard knew the falcon.\n\n7.  Yosmo atakqo tesim.\n    English: A good man raised his hand.\n\n8.  It lalnamoqo puros.\n    English: The letter was burned.\n\n9.  Foyemo nis rurdi bemenmi yesirqo iadek ren.\n    English: Near the church, the old woman gave him a gift.\n\n10. Liyimozh xeawormi retmelqo oazombos ren.\n    English: The valley's road was full of fish.\n\n11. Fak udem tik.\n    English: This is the end.\n\n12. Vus lamam oalulos tik kas.\n    English: They said he was a good man.\n\n13. Tikpo xeawor telmiqo laro roske kas.\n    English: Some day the river was not trusted.\n\n14. Ris innmoko kelmiqo iatakavola laro roske.\n    English: One inn's journey was not trusted.\n\n15. It tismo kut birmizh iatakareme rar.\n    English: The river went to the end of the second day.\n\n16. Xeait birmizh iatakamigis, innmoph vir.\n    English: On the sixth day, the inn was there.\n\n17. Hityami iatakalale iadilos tik.\n    English: In summer, the house was seen.\n\n18. It melismico reda tik.\n    English: The wizard was near.\n\n19. Rukmico xeapininmo oagiyar tik.\n    English: The falcon's wings were grey.\n\n20. It dokmozh xeaitqo sutaqo bhumos.\n    English: On the fourth morning, he gave tea.\n\n21. Ununa kopakzh rurdi.\n    English: Always the father lived.\n\n22. Taklumo sor tilladokmi fissamozh tik.\n    English: Some said that the valley was covered.\n\n23. Vur it oabawa tik femleta.\n    English: Now it is well, I hope.\n\n24. Rakgamo lulgo sesqo iadek ren.\n    English: The wizard gave the key to the box.\n\n25. Akam oanalno tik, kal it xeawormiph har.\n    English: Her voice was shy, but he did not speak.\n\n26. Gatal wak vir, lelrimi ialon iageslan kazo.\n    English: When it saw her, she became old.\n\n27. Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar.\n    English: The valley's summer was old, his father was there.\n\n28. Lulmiqo ren hityami demmiqo fus.\n    English: The key was opened in summer.\n\n29. Rukmi kar rigu, xeakelmi retu kum.\n    English: Each morning the falcon flew, and each day the fish came.\n\n30. Alol hityamiqo yipok.\n    English: His father in summer.\n\n\n\n**Language Rules (Inferred)**\n\nThis is based on the provided text and is likely incomplete.\n\n1.  **Word Order:** The language appears to be Subject-Object-Verb (SOV). This is evident in many sentences, like \"Olga alolzh bul\" (Olga father looked).\n2.  **Adjectives/Modifiers:** Adjectives generally precede the nouns they modify.  For example, \"xeaitqo suta\" (burned tea).\n3.  **Possession:** Possession seems to be indicated by placing the possessor *before* the possessed. \"Olga alol\" (Olga's father).\n4.  **Prepositions/Relationships:** Prepositions or relational words are often placed *after* the noun or phrase they relate to. \"monlatmo sesen\" (summer after).\n5.  **Tense/Aspect:**  The language seems to use suffixes or particles to indicate tense and aspect. \"tik\" appears to be a general marker for present tense or a completed action. \"ren\" seems to indicate a past action.\n6.  **Plurality:** There's no clear indication of pluralization in the provided text.\n7.  **Negation:** \"yal kas\" seems to indicate a negative action, \"did not\".\n8.  **Particles/Connectors:** Words like \"sor\" (and) and \"kal\" (but) act as connectors.\n9.  **Case Marking:** It's possible there are case markers (suffixes) that indicate grammatical roles (subject, object, etc.), but it's difficult to confirm with this limited data.\n10. **Vocabulary:** I've attempted to map some words based on context, but a more extensive vocabulary list would be needed for a more accurate translation.\n11. **Suffixes:** Many words end in suffixes like \"zh\", \"mo\", \"qo\", \"mi\", \"go\", \"so\". These likely have grammatical functions.\n\n**Important Notes:**\n\n*   **Limited Data:** This analysis is based on a relatively small sample of text. More data would be needed to confirm these rules and uncover more complex grammatical features.\n*   **Ambiguity:** Some sentences are open to multiple interpretations due to the lack of context and the unknown grammatical rules.\n*   **Idioms:** The language may contain idioms or fixed expressions that don't translate literally.\n\n\n\nLet me know if you'd like me to elaborate on any of these points or try to refine the rules based on further analysis!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2326,
+      "completion_tokens": 1413,
+      "total_tokens": 3739,
+      "cost": 0.00032825,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00032825,
+        "upstream_inference_prompt_cost": 0.0001163,
+        "upstream_inference_completions_cost": 0.00021195
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

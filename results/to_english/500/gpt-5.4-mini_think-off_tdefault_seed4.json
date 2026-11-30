@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 4,
+  "thinking": "off",
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2171,
+    "completion_tokens": 671,
+    "total_tokens": 2842,
+    "cost": 0.001632675,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 2048,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.001632675,
+      "upstream_inference_prompt_cost": 0.000122925,
+      "upstream_inference_completions_cost": 0.00150975
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.001632675,
+  "seconds": 2.8,
+  "date": "2026-11-29 19:58:20",
+  "reply": "1. An old woman gave her a cup of tea.  \n2. His father\u2019s letter.  \n3. The old woman knew the box.  \n4. Did the child see the woman?  \n5. Is the river long?  \n6. The wizard helped the falcon.  \n7. The man raised his hand.  \n8. He was burned.  \n9. Near the church, a boy found a small key.  \n10. The valley had many hills.  \n11. The key opened the house.  \n12. That place is the house, they said.  \n13. Some people could not speak.  \n14. One could not trust the wizard there.  \n15. She went back to the river on the third day.  \n16. On the sixth day, he came back home.  \n17. In summer, the girl became tall.  \n18. She saw the house.  \n19. The falcon\u2019s wings were grey.  \n20. She gave the father\u2019s tea.  \n21. The island was small.  \n22. The road and the valley were long.  \n23. Now it is well, I hope.  \n24. The child knew the key in the box.  \n25. Her voice was shy, but she spoke of the river.  \n26. When the falcon returned, the girl became old.  \n27. After the fire, the old woman took the house, and he left.  \n28. The key of the house came from the girl.  \n29. The falcon flew, and the hills were high.  \n30. The father looked at the summer.\n\nRules worked out:\n- `alol` = father; `alolqo` = father\u2019s.\n- `bhumos` = a cup of tea; `maweqo` = gave.\n- `bemenmi` = old woman; `ialon` = valley; `sesmiqo` = box\u2019s / of the box.\n- Question sentences often use `Soos ... ?`\n- `rakga` = child; `taklumoqo` = saw / noticed.\n- `tismo` = river; `oafel` = long.\n- `melismi` = wizard; `kummoqo` = helped.\n- `zan a` / `zana` = hand? actually `atak` = hand, `zana` here means raised/lifted.\n- `lalnaqo` = letter\u2019s / of the letter; `puros` = burned.\n- `foyemo nis` = near the church.\n- `rurdi` = island; `yesir` = small; `iadek` = key.\n- `lamam` = place / box slot; `oalulos` = good.\n- `xeawor` = hills; `telmi` = valley.\n- `innmoko` = could not; `kelmi` = trust.\n- `birmizh iatakamigis` = on the third day; `iatakareme` = second day; `iatakavola` = sixth day.\n- Word order is generally subject\u2013object\u2013verb, with modifiers before the noun they modify.\n- Possession uses `-qo` on the possessor.\n",
+  "response": {
+    "id": "gen-1796007498-9LQJ6zclQjEgAb040zMv",
+    "object": "chat.completion",
+    "created": 1796007498,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. An old woman gave her a cup of tea.  \n2. His father\u2019s letter.  \n3. The old woman knew the box.  \n4. Did the child see the woman?  \n5. Is the river long?  \n6. The wizard helped the falcon.  \n7. The man raised his hand.  \n8. He was burned.  \n9. Near the church, a boy found a small key.  \n10. The valley had many hills.  \n11. The key opened the house.  \n12. That place is the house, they said.  \n13. Some people could not speak.  \n14. One could not trust the wizard there.  \n15. She went back to the river on the third day.  \n16. On the sixth day, he came back home.  \n17. In summer, the girl became tall.  \n18. She saw the house.  \n19. The falcon\u2019s wings were grey.  \n20. She gave the father\u2019s tea.  \n21. The island was small.  \n22. The road and the valley were long.  \n23. Now it is well, I hope.  \n24. The child knew the key in the box.  \n25. Her voice was shy, but she spoke of the river.  \n26. When the falcon returned, the girl became old.  \n27. After the fire, the old woman took the house, and he left.  \n28. The key of the house came from the girl.  \n29. The falcon flew, and the hills were high.  \n30. The father looked at the summer.\n\nRules worked out:\n- `alol` = father; `alolqo` = father\u2019s.\n- `bhumos` = a cup of tea; `maweqo` = gave.\n- `bemenmi` = old woman; `ialon` = valley; `sesmiqo` = box\u2019s / of the box.\n- Question sentences often use `Soos ... ?`\n- `rakga` = child; `taklumoqo` = saw / noticed.\n- `tismo` = river; `oafel` = long.\n- `melismi` = wizard; `kummoqo` = helped.\n- `zan a` / `zana` = hand? actually `atak` = hand, `zana` here means raised/lifted.\n- `lalnaqo` = letter\u2019s / of the letter; `puros` = burned.\n- `foyemo nis` = near the church.\n- `rurdi` = island; `yesir` = small; `iadek` = key.\n- `lamam` = place / box slot; `oalulos` = good.\n- `xeawor` = hills; `telmi` = valley.\n- `innmoko` = could not; `kelmi` = trust.\n- `birmizh iatakamigis` = on the third day; `iatakareme` = second day; `iatakavola` = sixth day.\n- Word order is generally subject\u2013object\u2013verb, with modifiers before the noun they modify.\n- Possession uses `-qo` on the possessor.\n",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2171,
+      "completion_tokens": 671,
+      "total_tokens": 2842,
+      "cost": 0.001632675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 2048,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001632675,
+        "upstream_inference_prompt_cost": 0.000122925,
+        "upstream_inference_completions_cost": 0.00150975
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

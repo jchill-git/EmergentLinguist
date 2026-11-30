@@ -1,0 +1,96 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "openai/gpt-4.1",
+  "temperature": 0,
+  "seed": 0,
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "openai/gpt-4.1",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "openai"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1114,
+    "completion_tokens": 1574,
+    "total_tokens": 2688,
+    "cost": 0.01482,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01482,
+      "upstream_inference_prompt_cost": 0.002228,
+      "upstream_inference_completions_cost": 0.012592
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.01482,
+  "seconds": 9.3,
+  "date": "2026-11-27 14:00:24",
+  "reply": "Let's analyze the parallel text and extract vocabulary, grammar, and structure, then translate the sentences.\n\n---\n\n### Vocabulary and Grammar Extraction\n\n#### Nouns\n- house: dem\n- farmer: rom\n- man: yos\n- woman: bemen\n- king: semmi\n- brother: adosik\n- mother: avono\n- father: alol\n- friend: anuna\n- letter: lalna\n- key: yipok\n- road: datmi\n- hill: xeakel\n- mountain: oadil\n- church: kesar\n- village: tismo\n- river: rurdi\n- world: laro\n- wood: ialon\n- snake: tev\n- day: birmi\n- morning: dok\n- light: pekfamizh\n- place: lamam\n- name: kosi\n- word: kas\n- people: xeawormi\n\n#### Adjectives\n- old: yirilatmi\n- small: lukzh\n- long: iafel\n- cold: iamis\n- good: oalul\n- tall: ver\n- shy: oanalno\n- weak: oageslan\n- dead: ianen\n- first: iabuginrer\n- second: iatakareme\n- third: xeabirqo\n- fourth: iatakalale\n- sixth: iatakavola\n\n#### Pronouns\n- her: itph (object), bul (possessive), it (subject, she/he/it)\n- his/her (possessive): -co (suffix, e.g., adosikco = her brother's)\n- they: xeait\n- one: ris\n- that: it\n- this: fak\n\n#### Verbs\n- live: rigumizh\n- serve: semmiqo\n- want: nidurimoqo\n- see: laro\n- find: fafozh\n- look at: avonozh\n- ask: pake\n- speak: kirqo\n- make: kek\n- learn: zanaerg\n- know: oadilos\n- write: nanruk\n- give: bhumos\n- open: lul\n- burn: yirilatmiqo\n- go: nebamozh\n- come: vir\n- leave: tata\n- have: ren\n- be: tik\n- say: vus\n- lay: tutzor\n- take: migis\n\n#### Prepositions\n- by/near: nis\n- in: puros\n- on: rililomizh (on the way), but \"on the hill\" is not directly given\n- to: vir (come to), nebamozh (go to)\n- from: not directly given, but \"at\" is \"dok\" (morning), \"birmico\" (day)\n\n#### Conjunctions\n- and: sor\n- but: kal\n\n#### Other\n- not: kas\n- very: rikim\n- can: soos\n- who: tel\n- of: -co (possessive suffix)\n- the: often omitted, or \"tik\" (copula/definite marker)\n- a: often omitted\n\n#### Word Order\n- SVO (subject-verb-object), but sometimes VSO or OSV for emphasis.\n- Adjectives follow nouns (e.g., \"datmi iafel\" = \"road long\")\n- Possessive: noun + -co (e.g., adosikco = her brother's)\n- Questions: verb first, subject after (e.g., \"Soos it fafozh...?\" = \"Can she find...?\")\n\n---\n\n## Translations\n\n### 1. The house was found by the farmer.\n**Dem fafozh rom tik.**\n\n### 2. Can the old man see the mountain?\n**Soos yos yirilatmi laro oadil rapo?**\n\n### 3. She wrote her mother a letter.\n**It nanruk avonoqo lalna.**\n\n### 4. The father made her go to the town.\n**Alol kek itph nebamozh wiknamozh.**\n\n### 5. The man opened the church.\n**Yosmo lulqo kesar.**\n\n### 6. The farmer lives in a small village near the river.\n**Rom rigumizh tismo lukzh nis rurdi.**\n\n### 7. The king's house is on the hill.\n**Semmico demqo ril xeakel.**\n\n### 8. The woman who lives near the church is a good friend.\n**Bemen tel rigumizh nis kesar tik anuna oalul.**\n\n### 9. The hills are cold in the winter, and the roads are long.\n**Xeakelmi iamis tik kesar rapo, sor datmimi iafel tik.**\n\n### 10. Her brother has a key, but she has the letter.\n**Adosik ren yipok, kal it ren lalna.**\n\n### 11. On the first day, they came to the second town.\n**Xeait birmizh iabuginrer nebamozh wiknamozh iatakareme.**\n\n### 12. He said that it was very cold.\n**It vus it rikim iamis tik ril.**\n\n### 13. This is a good word, but that is not the name.\n**Fak tik kas oalul, kal it tik kas kosi.**\n\n### 14. One can see the world from the mountain.\n**Ris soos laro laro puros oadil.**\n\n### 15. The fourth morning was cold, and they left the town.\n**Dok iatakalale iamis tik, sor xeait tata wiknamozh.**\n\n---\n\n## Rules of the Invented Language\n\n1. **Word Order:** Generally SVO, but sometimes VSO or OSV for emphasis or in questions.\n2. **Adjectives:** Follow the noun they modify.\n3. **Possessive:** Add \"-co\" to the noun (e.g., adosikco = her brother's).\n4. **Definite/Indefinite Articles:** Usually omitted.\n5. **Copula (\"is/was\"):** \"tik\" is used for \"is/was\" (present/past not always distinguished).\n6. **Questions:** Begin with the verb or modal (e.g., \"Soos\" for \"can\").\n7. **Conjunctions:** \"sor\" for \"and\", \"kal\" for \"but\".\n8. **Negation:** \"kas\" after the verb.\n9. **Prepositions:** \"nis\" for \"near\", \"puros\" for \"in/from\", \"ril\" for \"on\".\n10. **Relative Clauses:** Use \"tel\" for \"who/that\".\n11. **Plural:** Add \"-mi\" for plural (e.g., xeakelmi = hills, datmimi = roads).\n12. **Tense:** Not always marked; context or time words (e.g., \"birmizh\" = day) indicate time.\n13. **Pronouns:** \"it\" for he/she/it, \"itph\" for her (object), \"bul\" for her (possessive).\n14. **\"To\" and \"from\":** \"vir\" for \"to\", \"puros\" for \"in/from\".\n15. **\"By\" (agent in passive):** Agent follows verb, no special marker.\n\nLet me know if you want explanations for any specific translation!",
+  "response": {
+    "id": "gen-1795813215-YdZz9PVIWG7DPLzehI6X",
+    "object": "chat.completion",
+    "created": 1795813215,
+    "model": "openai/gpt-4.1",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Let's analyze the parallel text and extract vocabulary, grammar, and structure, then translate the sentences.\n\n---\n\n### Vocabulary and Grammar Extraction\n\n#### Nouns\n- house: dem\n- farmer: rom\n- man: yos\n- woman: bemen\n- king: semmi\n- brother: adosik\n- mother: avono\n- father: alol\n- friend: anuna\n- letter: lalna\n- key: yipok\n- road: datmi\n- hill: xeakel\n- mountain: oadil\n- church: kesar\n- village: tismo\n- river: rurdi\n- world: laro\n- wood: ialon\n- snake: tev\n- day: birmi\n- morning: dok\n- light: pekfamizh\n- place: lamam\n- name: kosi\n- word: kas\n- people: xeawormi\n\n#### Adjectives\n- old: yirilatmi\n- small: lukzh\n- long: iafel\n- cold: iamis\n- good: oalul\n- tall: ver\n- shy: oanalno\n- weak: oageslan\n- dead: ianen\n- first: iabuginrer\n- second: iatakareme\n- third: xeabirqo\n- fourth: iatakalale\n- sixth: iatakavola\n\n#### Pronouns\n- her: itph (object), bul (possessive), it (subject, she/he/it)\n- his/her (possessive): -co (suffix, e.g., adosikco = her brother's)\n- they: xeait\n- one: ris\n- that: it\n- this: fak\n\n#### Verbs\n- live: rigumizh\n- serve: semmiqo\n- want: nidurimoqo\n- see: laro\n- find: fafozh\n- look at: avonozh\n- ask: pake\n- speak: kirqo\n- make: kek\n- learn: zanaerg\n- know: oadilos\n- write: nanruk\n- give: bhumos\n- open: lul\n- burn: yirilatmiqo\n- go: nebamozh\n- come: vir\n- leave: tata\n- have: ren\n- be: tik\n- say: vus\n- lay: tutzor\n- take: migis\n\n#### Prepositions\n- by/near: nis\n- in: puros\n- on: rililomizh (on the way), but \"on the hill\" is not directly given\n- to: vir (come to), nebamozh (go to)\n- from: not directly given, but \"at\" is \"dok\" (morning), \"birmico\" (day)\n\n#### Conjunctions\n- and: sor\n- but: kal\n\n#### Other\n- not: kas\n- very: rikim\n- can: soos\n- who: tel\n- of: -co (possessive suffix)\n- the: often omitted, or \"tik\" (copula/definite marker)\n- a: often omitted\n\n#### Word Order\n- SVO (subject-verb-object), but sometimes VSO or OSV for emphasis.\n- Adjectives follow nouns (e.g., \"datmi iafel\" = \"road long\")\n- Possessive: noun + -co (e.g., adosikco = her brother's)\n- Questions: verb first, subject after (e.g., \"Soos it fafozh...?\" = \"Can she find...?\")\n\n---\n\n## Translations\n\n### 1. The house was found by the farmer.\n**Dem fafozh rom tik.**\n\n### 2. Can the old man see the mountain?\n**Soos yos yirilatmi laro oadil rapo?**\n\n### 3. She wrote her mother a letter.\n**It nanruk avonoqo lalna.**\n\n### 4. The father made her go to the town.\n**Alol kek itph nebamozh wiknamozh.**\n\n### 5. The man opened the church.\n**Yosmo lulqo kesar.**\n\n### 6. The farmer lives in a small village near the river.\n**Rom rigumizh tismo lukzh nis rurdi.**\n\n### 7. The king's house is on the hill.\n**Semmico demqo ril xeakel.**\n\n### 8. The woman who lives near the church is a good friend.\n**Bemen tel rigumizh nis kesar tik anuna oalul.**\n\n### 9. The hills are cold in the winter, and the roads are long.\n**Xeakelmi iamis tik kesar rapo, sor datmimi iafel tik.**\n\n### 10. Her brother has a key, but she has the letter.\n**Adosik ren yipok, kal it ren lalna.**\n\n### 11. On the first day, they came to the second town.\n**Xeait birmizh iabuginrer nebamozh wiknamozh iatakareme.**\n\n### 12. He said that it was very cold.\n**It vus it rikim iamis tik ril.**\n\n### 13. This is a good word, but that is not the name.\n**Fak tik kas oalul, kal it tik kas kosi.**\n\n### 14. One can see the world from the mountain.\n**Ris soos laro laro puros oadil.**\n\n### 15. The fourth morning was cold, and they left the town.\n**Dok iatakalale iamis tik, sor xeait tata wiknamozh.**\n\n---\n\n## Rules of the Invented Language\n\n1. **Word Order:** Generally SVO, but sometimes VSO or OSV for emphasis or in questions.\n2. **Adjectives:** Follow the noun they modify.\n3. **Possessive:** Add \"-co\" to the noun (e.g., adosikco = her brother's).\n4. **Definite/Indefinite Articles:** Usually omitted.\n5. **Copula (\"is/was\"):** \"tik\" is used for \"is/was\" (present/past not always distinguished).\n6. **Questions:** Begin with the verb or modal (e.g., \"Soos\" for \"can\").\n7. **Conjunctions:** \"sor\" for \"and\", \"kal\" for \"but\".\n8. **Negation:** \"kas\" after the verb.\n9. **Prepositions:** \"nis\" for \"near\", \"puros\" for \"in/from\", \"ril\" for \"on\".\n10. **Relative Clauses:** Use \"tel\" for \"who/that\".\n11. **Plural:** Add \"-mi\" for plural (e.g., xeakelmi = hills, datmimi = roads).\n12. **Tense:** Not always marked; context or time words (e.g., \"birmizh\" = day) indicate time.\n13. **Pronouns:** \"it\" for he/she/it, \"itph\" for her (object), \"bul\" for her (possessive).\n14. **\"To\" and \"from\":** \"vir\" for \"to\", \"puros\" for \"in/from\".\n15. **\"By\" (agent in passive):** Agent follows verb, no special marker.\n\nLet me know if you want explanations for any specific translation!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1114,
+      "completion_tokens": 1574,
+      "total_tokens": 2688,
+      "cost": 0.01482,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.01482,
+        "upstream_inference_prompt_cost": 0.002228,
+        "upstream_inference_completions_cost": 0.012592
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

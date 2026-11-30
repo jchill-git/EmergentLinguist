@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 1,
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4497,
+    "completion_tokens": 1954,
+    "total_tokens": 6451,
+    "cost": 0.00051795,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00051795,
+      "upstream_inference_prompt_cost": 0.00022485,
+      "upstream_inference_completions_cost": 0.0002931
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00051795,
+  "seconds": 32.6,
+  "date": "2026-11-27 13:57:27",
+  "reply": "Okay, this is a fun challenge! Here are the translations for the sentences you provided, based on the rules I've worked out from the provided text.  After the translations, I'll list the rules I\u2019ve deduced. This is a complex language and these are my best guesses - there may be ambiguities and alternative interpretations.\n\n**Translations**\n\n1.  Tismo oamis dokmozh tik. - The river burned the hands.\n2.  Maria xearakgamoph tasmiqo palan. - Maria taught the children's song.\n3.  Soos tismo oapilfor tik? - Does the river flow deep?\n4.  Nowarlami zanaerg avonoqo yuwi. - The father gave rice to the woodsman.\n5.  Louise bekmoqo tasqo bhutusbon. - Louise saw the dwarf's song.\n6.  Semmi zanaerg xeawormiph kidoryamoqo kosi. - Many years the people remembered the words.\n7.  Rommo yuwimiqo puros. - The river became dark.\n8.  Lukmozh rurdi hityami ianalno tik. - The village was cold, but she knew.\n9.  Vur ver yosmo semmico nuna tik. - I do not know the old song.\n10. Vusnamle hitya ialulos tik. - The morning was a good beginning.\n11. Bekmo telmizh rurdi. - The dwarf is the mountain.\n12. It rakgamo oatakamigis tik. - It was impossible to go up.\n13. Wakmo oaseki oafel tik. - The summer dried the fields.\n14. Birmi iatakareme ialanhil tik. - On the road, the air was cool.\n15. Dokmo oatakalale oamis tik. - The hands became old.\n16. Fak verit oalupo tik. - A butterfly was in the fields.\n17. Vur ver yosmo semmico nuna tik. - I do not know the old song. (Repetition - confirms this meaning)\n18. Ris deniklummoqo oalon lotse rapo. - One will speak to the people at last.\n19. Ris nunaqo ialulos balhe yal kas. - One will let the river flow.\n20. It itqo votenmir fas maweqo bhumos. - She gave her voice rice and honey.\n21. Xeait innmoph rar. - There was an inn.\n22. It tismo nis luk oadek tik. - The river is the life of the village.\n23. Taklumo mutmi dinva tutzor. - The tiger lay behind the rock.\n24. Xearommo tismoko retmelmoqo dil. - The people forgot the river's fish.\n25. Mubirsomi iafes xeakelmi retu tik. - The wind was cold and high.\n26. Avonoco kam oagaka tik. - The father's voice was low.\n27. Deniklummoco xeatak oalon tik. - The people\u2019s hands were old.\n28. Bekmoco yuwi pediti fas zana tik. - The dwarf gave the honey to the road.\n29. Taklumoco xeayissomo oalupo tik. - The tiger\u2019s eyes were in the fields.\n30. Liyimoco xeawormi kisluqo vazik. - The valley\u2019s music was quiet.\n31. Veritmo datmi kut kum. - The butterfly flew ahead of her.\n32. Hityami nuri fissamoko vir. - The cold road went into the forest.\n33. Konikbol xeakel iadugara tik. - The rock was big and golden.\n34. Deniklummo rakga mebeyomiqo mos. - The people cannot trust the road.\n35. Soos taklumo retmelmoqo vazik? - Does the tiger have the river?\n36. Soos nowarlami laltenmiqo lirot rapo? - Will the father reach the top?\n37. Rakgamo votenmirmoqo puros. - It will be impossible for them to speak.\n38. Tasmiqo palan bemenmi ialon tik. - The song taught the oldest woman.\n39. Hityami kosi tasmi ialulos tik. - The cold made her remember the song.\n40. Yos dokmo konumsen tismoqo tife. - It was the river of the past.\n41. Xearommo itqo lotse. - The people spoke at last.\n42. Kar rom nasqo ren. - Each day the river flowed.\n43. Gemlamo oapilfor tik, sor itzh gorosmi iamis tik. - The mine flowed deep, and the words came out.\n44. Taklumoco bonla oadugara tik. - The tiger\u2019s eyes were large.\n45. Bekmo warek har yal kas. - The dwarf did not speak at once.\n46. Xeait votenmir nurimiqo dil. - The people forgot the song.\n47. It pekfami iaseki mirde lukmoqo tata ritsa. - It would be good to bring her home.\n48. Rakgamo atakqo tesim. - It is impossible to raise a hand.\n49. Xeawor iazombos liyimozh rurdi. - The people remembered the valley.\n50. Yosmo oalon wakmozh rohon. - It was like a new summer.\n51. Tismoco kammo oafes tik. - The river was high.\n52. Xeawormi kislumiqo ialon balhe, kal bekmo yal kas. - The people played the song quietly, but the dwarf did not move.\n53. Dolamfik yuwimi fissamoco zasosolmizh tik. - The rock's water became frozen.\n54. Louiseco lol nowarla tik. - Louise's father looked at her.\n55. It xeawormico yos tik. - It was like the people.\n56. Mawemo oabisa suta fas tik. - She gave the people a cup of tea.\n57. Toksigesmo takluph yosmoqo lesli. - They were like the tiger\u2019s eyes.\n58. Xeawormi semmico tasqo tusbon. - The people remembered the old song.\n59. Soos fak lukmoph datmi tik? - Does the dwarf become old?\n60. Mubirsomi mut yeskimiqo zana. - The wind made the rock freeze.\n\n\n\n**Rules of the Language**\n\nThis is based solely on the text provided, so the full grammar is undoubtedly far more complex, but I've identified some recurring patterns:\n\n1.  **Basic Word Order:** Seems to follow a Subject-Object-Verb (SOV) order, though flexibility exists.  Adjectives generally precede nouns.\n2.  **Suffixes/Inflections:** A heavy reliance on suffixes and inflections to indicate grammatical functions (tense, possession, agent, etc.). This is the most significant challenge.\n3.  **\"Tik\" as a Habitual/General Truth Marker:** The suffix \"tik\" appears frequently and often seems to indicate a general truth, a recurring action, or a habitual state.  It could also be a future tense marker in some contexts.\n4.  **\"Mo\" & \"Mi\" for Possession/Relationship:** \u201cMo\u201d or \"Mi\" combined with a noun indicates possession or a relationship.\n5.  **\u201cSoos\u201d - Question Marker:** \u201cSoos\u201d seems to be a question word, translating to \"Does...\" or \"Is...?\"\n6.  **\"Rakga\" for Impossibility/Negation:** \"Rakga\" often signifies impossibility or a negative statement.\n7.  **\"Vur\" - Pronoun / Subject marker** \u201cVur\u201d often precedes the verb, functioning as a pronoun (I/me).\n8. **Repetition of words for Emphasis:** Words are often repeated to strengthen the meaning or draw attention to them.\n9. **Absence of Articles:** Seems like there are no definite or indefinite articles (\"the\", \"a\", \"an\").\n10. **\"Oalon\" - indicates \"old\"** Often used to describe items or objects.\n\n**Caveats**\n\n*   This is a limited analysis based on a relatively short sample of text.\n*   The context heavily influences the meaning of suffixes.  A single suffix could have multiple meanings.\n*   Word order can be flexible, possibly reflecting emphasis.\n\n\n\nLet me know if you'd like me to elaborate on any of these rules or attempt further analysis!",
+  "response": {
+    "id": "gen-1795813015-5kziTMPIlbIByBSp2fZw",
+    "object": "chat.completion",
+    "created": 1795813015,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fun challenge! Here are the translations for the sentences you provided, based on the rules I've worked out from the provided text.  After the translations, I'll list the rules I\u2019ve deduced. This is a complex language and these are my best guesses - there may be ambiguities and alternative interpretations.\n\n**Translations**\n\n1.  Tismo oamis dokmozh tik. - The river burned the hands.\n2.  Maria xearakgamoph tasmiqo palan. - Maria taught the children's song.\n3.  Soos tismo oapilfor tik? - Does the river flow deep?\n4.  Nowarlami zanaerg avonoqo yuwi. - The father gave rice to the woodsman.\n5.  Louise bekmoqo tasqo bhutusbon. - Louise saw the dwarf's song.\n6.  Semmi zanaerg xeawormiph kidoryamoqo kosi. - Many years the people remembered the words.\n7.  Rommo yuwimiqo puros. - The river became dark.\n8.  Lukmozh rurdi hityami ianalno tik. - The village was cold, but she knew.\n9.  Vur ver yosmo semmico nuna tik. - I do not know the old song.\n10. Vusnamle hitya ialulos tik. - The morning was a good beginning.\n11. Bekmo telmizh rurdi. - The dwarf is the mountain.\n12. It rakgamo oatakamigis tik. - It was impossible to go up.\n13. Wakmo oaseki oafel tik. - The summer dried the fields.\n14. Birmi iatakareme ialanhil tik. - On the road, the air was cool.\n15. Dokmo oatakalale oamis tik. - The hands became old.\n16. Fak verit oalupo tik. - A butterfly was in the fields.\n17. Vur ver yosmo semmico nuna tik. - I do not know the old song. (Repetition - confirms this meaning)\n18. Ris deniklummoqo oalon lotse rapo. - One will speak to the people at last.\n19. Ris nunaqo ialulos balhe yal kas. - One will let the river flow.\n20. It itqo votenmir fas maweqo bhumos. - She gave her voice rice and honey.\n21. Xeait innmoph rar. - There was an inn.\n22. It tismo nis luk oadek tik. - The river is the life of the village.\n23. Taklumo mutmi dinva tutzor. - The tiger lay behind the rock.\n24. Xearommo tismoko retmelmoqo dil. - The people forgot the river's fish.\n25. Mubirsomi iafes xeakelmi retu tik. - The wind was cold and high.\n26. Avonoco kam oagaka tik. - The father's voice was low.\n27. Deniklummoco xeatak oalon tik. - The people\u2019s hands were old.\n28. Bekmoco yuwi pediti fas zana tik. - The dwarf gave the honey to the road.\n29. Taklumoco xeayissomo oalupo tik. - The tiger\u2019s eyes were in the fields.\n30. Liyimoco xeawormi kisluqo vazik. - The valley\u2019s music was quiet.\n31. Veritmo datmi kut kum. - The butterfly flew ahead of her.\n32. Hityami nuri fissamoko vir. - The cold road went into the forest.\n33. Konikbol xeakel iadugara tik. - The rock was big and golden.\n34. Deniklummo rakga mebeyomiqo mos. - The people cannot trust the road.\n35. Soos taklumo retmelmoqo vazik? - Does the tiger have the river?\n36. Soos nowarlami laltenmiqo lirot rapo? - Will the father reach the top?\n37. Rakgamo votenmirmoqo puros. - It will be impossible for them to speak.\n38. Tasmiqo palan bemenmi ialon tik. - The song taught the oldest woman.\n39. Hityami kosi tasmi ialulos tik. - The cold made her remember the song.\n40. Yos dokmo konumsen tismoqo tife. - It was the river of the past.\n41. Xearommo itqo lotse. - The people spoke at last.\n42. Kar rom nasqo ren. - Each day the river flowed.\n43. Gemlamo oapilfor tik, sor itzh gorosmi iamis tik. - The mine flowed deep, and the words came out.\n44. Taklumoco bonla oadugara tik. - The tiger\u2019s eyes were large.\n45. Bekmo warek har yal kas. - The dwarf did not speak at once.\n46. Xeait votenmir nurimiqo dil. - The people forgot the song.\n47. It pekfami iaseki mirde lukmoqo tata ritsa. - It would be good to bring her home.\n48. Rakgamo atakqo tesim. - It is impossible to raise a hand.\n49. Xeawor iazombos liyimozh rurdi. - The people remembered the valley.\n50. Yosmo oalon wakmozh rohon. - It was like a new summer.\n51. Tismoco kammo oafes tik. - The river was high.\n52. Xeawormi kislumiqo ialon balhe, kal bekmo yal kas. - The people played the song quietly, but the dwarf did not move.\n53. Dolamfik yuwimi fissamoco zasosolmizh tik. - The rock's water became frozen.\n54. Louiseco lol nowarla tik. - Louise's father looked at her.\n55. It xeawormico yos tik. - It was like the people.\n56. Mawemo oabisa suta fas tik. - She gave the people a cup of tea.\n57. Toksigesmo takluph yosmoqo lesli. - They were like the tiger\u2019s eyes.\n58. Xeawormi semmico tasqo tusbon. - The people remembered the old song.\n59. Soos fak lukmoph datmi tik? - Does the dwarf become old?\n60. Mubirsomi mut yeskimiqo zana. - The wind made the rock freeze.\n\n\n\n**Rules of the Language**\n\nThis is based solely on the text provided, so the full grammar is undoubtedly far more complex, but I've identified some recurring patterns:\n\n1.  **Basic Word Order:** Seems to follow a Subject-Object-Verb (SOV) order, though flexibility exists.  Adjectives generally precede nouns.\n2.  **Suffixes/Inflections:** A heavy reliance on suffixes and inflections to indicate grammatical functions (tense, possession, agent, etc.). This is the most significant challenge.\n3.  **\"Tik\" as a Habitual/General Truth Marker:** The suffix \"tik\" appears frequently and often seems to indicate a general truth, a recurring action, or a habitual state.  It could also be a future tense marker in some contexts.\n4.  **\"Mo\" & \"Mi\" for Possession/Relationship:** \u201cMo\u201d or \"Mi\" combined with a noun indicates possession or a relationship.\n5.  **\u201cSoos\u201d - Question Marker:** \u201cSoos\u201d seems to be a question word, translating to \"Does...\" or \"Is...?\"\n6.  **\"Rakga\" for Impossibility/Negation:** \"Rakga\" often signifies impossibility or a negative statement.\n7.  **\"Vur\" - Pronoun / Subject marker** \u201cVur\u201d often precedes the verb, functioning as a pronoun (I/me).\n8. **Repetition of words for Emphasis:** Words are often repeated to strengthen the meaning or draw attention to them.\n9. **Absence of Articles:** Seems like there are no definite or indefinite articles (\"the\", \"a\", \"an\").\n10. **\"Oalon\" - indicates \"old\"** Often used to describe items or objects.\n\n**Caveats**\n\n*   This is a limited analysis based on a relatively short sample of text.\n*   The context heavily influences the meaning of suffixes.  A single suffix could have multiple meanings.\n*   Word order can be flexible, possibly reflecting emphasis.\n\n\n\nLet me know if you'd like me to elaborate on any of these rules or attempt further analysis!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4497,
+      "completion_tokens": 1954,
+      "total_tokens": 6451,
+      "cost": 0.00051795,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00051795,
+        "upstream_inference_prompt_cost": 0.00022485,
+        "upstream_inference_completions_cost": 0.0002931
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

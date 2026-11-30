@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "openai/gpt-5.4",
+  "temperature": "default",
+  "seed": 0,
+  "thinking": "off",
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "openai/gpt-5.4",
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 1.5,
+        "completion": 9
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2171,
+    "completion_tokens": 646,
+    "total_tokens": 2817,
+    "cost": 0.00755875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00755875,
+      "upstream_inference_prompt_cost": 0.00271375,
+      "upstream_inference_completions_cost": 0.004845
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00755875,
+  "seconds": 10.0,
+  "date": "2026-11-29 20:02:41",
+  "reply": "1. In the summer, her father gave an old woman tea.\n\n2. He wrote him a letter.\n\n3. The old woman opened the box.\n\n4. Was the child seen by the tiger?\n\n5. Is the river cold?\n\n6. The wizard can follow the sun.\n\n7. The man raised his hand.\n\n8. She was burned.\n\n9. Her father on the island knew a small friend near the farms.\n\n10. In the valley many people gave fish to the fields.\n\n11. This was my house.\n\n12. That place is not good.\n\n13. Some saw the mountain but could not trust it.\n\n14. One can trust the church at the end of the story.\n\n15. She went back along the river at the end of the second day.\n\n16. On the sixth day, they came to the inn.\n\n17. In the summer a tall man arrived.\n\n18. He was in the wizard's chair.\n\n19. In the end, his wings were grey.\n\n20. On the fourth morning, she gave them tea.\n\n21. A unicorn lived on the island.\n\n22. A tiger and a unicorn were near the forest.\n\n23. Now it is healthy, I hope.\n\n24. The child has the key to the small box.\n\n25. Her voice was shy, but she spoke to the people.\n\n26. After the fire, the falcon became old and weak.\n\n27. Many people after the fire left the farms and went home.\n\n28. The key's box opens in the summer house.\n\n29. Every morning before dawn, the hills could fly.\n\n30. Olga saw her father\u2019s mirror.\n\nRules worked out:\n- **Word order** is often subject-object-verb or subject-complement order, with time/place expressions commonly first.\n- **it** = he/she; **xeait** = they.\n- **ril** = said, **har** = speak, **alol** = look/see, **rar** = go.\n- **mol** = come, **vir** = to/toward/back to, depending on context.\n- **bhumos** = gave.\n- **ses** = house; **sesmi** = box; **lulmi** = key; **lalna** = letter.\n- **melismi** = wizard; **lelri** = falconer; **kopak** = island; **lirot** = forest/inn-area root appears in compounds.\n- **rukmi** marks time expressions like \u201con/in\u201d; **kar** = each/every; named day/month compounds are built with **iataka-** forms.\n- **yal kas** negates a verb: \u201cdid not\u201d.\n- **-qo** often marks possession or relation (\u201chis/her,\u201d \u201cof, to\u201d).\n- **nis** = near; **kut** = along/in.\n- **kum** = could / was able to.\n- **tesim** = raise, **zana** = follow, **fus** = open.\n- **oalulos** = good, **roske kas** = could not trust / not trust, from **roske** trust.",
+  "response": {
+    "id": "gen-1796007751-qKdYzXu9hnEbRKLIDct5",
+    "object": "chat.completion",
+    "created": 1796007751,
+    "model": "openai/gpt-5.4",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. In the summer, her father gave an old woman tea.\n\n2. He wrote him a letter.\n\n3. The old woman opened the box.\n\n4. Was the child seen by the tiger?\n\n5. Is the river cold?\n\n6. The wizard can follow the sun.\n\n7. The man raised his hand.\n\n8. She was burned.\n\n9. Her father on the island knew a small friend near the farms.\n\n10. In the valley many people gave fish to the fields.\n\n11. This was my house.\n\n12. That place is not good.\n\n13. Some saw the mountain but could not trust it.\n\n14. One can trust the church at the end of the story.\n\n15. She went back along the river at the end of the second day.\n\n16. On the sixth day, they came to the inn.\n\n17. In the summer a tall man arrived.\n\n18. He was in the wizard's chair.\n\n19. In the end, his wings were grey.\n\n20. On the fourth morning, she gave them tea.\n\n21. A unicorn lived on the island.\n\n22. A tiger and a unicorn were near the forest.\n\n23. Now it is healthy, I hope.\n\n24. The child has the key to the small box.\n\n25. Her voice was shy, but she spoke to the people.\n\n26. After the fire, the falcon became old and weak.\n\n27. Many people after the fire left the farms and went home.\n\n28. The key's box opens in the summer house.\n\n29. Every morning before dawn, the hills could fly.\n\n30. Olga saw her father\u2019s mirror.\n\nRules worked out:\n- **Word order** is often subject-object-verb or subject-complement order, with time/place expressions commonly first.\n- **it** = he/she; **xeait** = they.\n- **ril** = said, **har** = speak, **alol** = look/see, **rar** = go.\n- **mol** = come, **vir** = to/toward/back to, depending on context.\n- **bhumos** = gave.\n- **ses** = house; **sesmi** = box; **lulmi** = key; **lalna** = letter.\n- **melismi** = wizard; **lelri** = falconer; **kopak** = island; **lirot** = forest/inn-area root appears in compounds.\n- **rukmi** marks time expressions like \u201con/in\u201d; **kar** = each/every; named day/month compounds are built with **iataka-** forms.\n- **yal kas** negates a verb: \u201cdid not\u201d.\n- **-qo** often marks possession or relation (\u201chis/her,\u201d \u201cof, to\u201d).\n- **nis** = near; **kut** = along/in.\n- **kum** = could / was able to.\n- **tesim** = raise, **zana** = follow, **fus** = open.\n- **oalulos** = good, **roske kas** = could not trust / not trust, from **roske** trust.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2171,
+      "completion_tokens": 646,
+      "total_tokens": 2817,
+      "cost": 0.00755875,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00755875,
+        "upstream_inference_prompt_cost": 0.00271375,
+        "upstream_inference_completions_cost": 0.004845
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

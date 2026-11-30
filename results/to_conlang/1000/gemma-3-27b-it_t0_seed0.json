@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 0,
+  "seed": 0,
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4311,
+    "completion_tokens": 1345,
+    "total_tokens": 5656,
+    "cost": 0.00056008,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00056008,
+      "upstream_inference_prompt_cost": 0.00034488,
+      "upstream_inference_completions_cost": 0.0002152
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00056008,
+  "seconds": 51.8,
+  "date": "2026-11-27 14:05:18",
+  "reply": "## Translations\n\nHere are the translations of the sentences into the invented language, based on the patterns observed in the provided text.\n\n1.  Tismo oamis dok.\n2.  Maria lukmoco xearakgamoph tasmiqo bhupalan.\n3.  Soos tismo oapilfor ritsa?\n4.  Nowarla peditico atulmo deniklum zana.\n5.  Louise bekmogo tasmiqo iaseki.\n6.  Semmi lukmoco xeawormi tasmiqo kosi.\n7.  Xearommo peditico oabisa.\n8.  Hitya lukmoph nis oanalno tik.\n9.  Nuna vur ver semmico nuna tik.\n10. Louise yos hitya tik.\n11. Bek telmico ronlagarmizh tik.\n12. It tirmo hitya tik.\n13. Wakco birmizh iafel tik.\n14. Birmizh birmizh ialanhil tik.\n15. Birmizh birmizh iamis tik.\n16. It oalupo veritmo tik.\n17. Vus semmi tasmi tik.\n18. Ris deniklum lotse rapo kas.\n19. Ris nuna lotse yal kas.\n20. It atulph suta mos.\n21. It bir innmoph vir.\n22. It lukmoqo nis tismo tik.\n23. Taklu mutmi dinva tekto.\n24. Xearommo tismoqo retmelmoqo dil.\n25. Mubirsomi iafes xeakelmiph tik.\n26. Atumo akam oagaka tik.\n27. Deniklum axeatak oalon tik.\n28. Bekmo peditico yuwizh oalon tik.\n29. Taklumo axeayisso oadugara tik.\n30. Lukmoco xeawormi kislumi yal.\n31. Veritmo datmizh kum.\n32. Hitya fissaph mol nuri vir.\n33. Konikbol xeakelmiqo iaweto tik.\n34. Deniklum hitya mos.\n35. Soos taklu retmelmo yal ritsa?\n36. Soos nowarla laltenmiph rar rapo kas?\n37. Rakga avotenmirqo oabisa.\n38. Hitya tasmiqo palan oalon tik.\n39. Tasmi hitya palan yos tik.\n40. Nuna tismo kut iaseki birmizh.\n41. Xearommo itqo lotse.\n42. Xearommo xeanasmi iazombos tik.\n43. Gemla oapilfor tik, sor gorosmi itko iamis tik.\n44. Taklumo abonlaqo iaweto tik.\n45. Bekmo har yal kas.\n46. It avotenmirqo nuri.\n47. It nuri vir pekfamizh iaseki.\n48. Hitya atakqo tesim.\n49. Lukmoco xeawormi xeait tik.\n50. Oalon nuna wakmo rohon.\n51. Tismoco oafes kammo tik.\n52. Lukmoco xeawormi balhe ren, kal bekmo yal kas.\n53. Dolamfik peditico fissamo zasosolmizh tik.\n54. Alol nowarla tik.\n55. It xeawormi nuna tik.\n56. Suta fas oabisa tik.\n57. Toksiges nuna taklumoqo dil.\n58. Semmi kislumi lukmocoqo tusbon.\n59. Soos datmi lukmoph ritsa?\n60. Mubirsomi mutmi yeski.\n\n## Rules of the Language (as deduced)\n\nHere's a breakdown of the rules I've inferred from the parallel text:\n\n*   **Word Order:**  Generally Subject-Object-Verb (SOV), but it's flexible and often modified. Adjectives usually precede the nouns they modify. Prepositions seem to be postpositions (following the noun).\n*   **Nouns:**  No apparent declension for number or case (at least, not obvious from this text).\n*   **Verbs:**  Verb conjugation is complex and not fully understood.  Tense is indicated by particles or context.  \"Ritsa\" seems to indicate a question.\n*   **Pronouns:**  Pronouns are used, but their forms are not always consistent. \"It\" seems to be a general pronoun.\n*   **Adjectives:**  Adjectives precede the nouns they modify (e.g., \"oalupo veritmo\" - golden butterfly).\n*   **Possession:** Possession is indicated by a genitive-like construction using \"qo\" (e.g., \"Louiseqo suta\" - Louise's cup).\n*   **Negation:** \"Kas\" seems to be a negative marker, often appearing at the end of a sentence.\n*   **Particles:**  Several particles are used for various functions (e.g., \"ril\" for speech, \"vur\" for \"I\", \"soos\" for \"will\").\n*   **Compound Words:** Words are often combined to create new meanings (e.g., \"telmico\" - mountain, \"telmizh\" - on the mountain).\n*   **Emphasis/Focus:** Word order can be altered for emphasis.\n*   **\"Tik\"**: This word appears frequently and seems to function as a general marker, possibly indicating a statement or a completed action.\n*   **\"Vir\"**: This word appears frequently and seems to function as a general marker, possibly indicating a statement or a completed action.\n\n**Important Note:** This is a preliminary analysis based on a limited dataset.  A more comprehensive understanding would require a much larger corpus of text.  There are likely nuances and complexities that I have missed.",
+  "response": {
+    "id": "gen-1795813466-t50WE9C5uPEqh5MzXjsZ",
+    "object": "chat.completion",
+    "created": 1795813466,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## Translations\n\nHere are the translations of the sentences into the invented language, based on the patterns observed in the provided text.\n\n1.  Tismo oamis dok.\n2.  Maria lukmoco xearakgamoph tasmiqo bhupalan.\n3.  Soos tismo oapilfor ritsa?\n4.  Nowarla peditico atulmo deniklum zana.\n5.  Louise bekmogo tasmiqo iaseki.\n6.  Semmi lukmoco xeawormi tasmiqo kosi.\n7.  Xearommo peditico oabisa.\n8.  Hitya lukmoph nis oanalno tik.\n9.  Nuna vur ver semmico nuna tik.\n10. Louise yos hitya tik.\n11. Bek telmico ronlagarmizh tik.\n12. It tirmo hitya tik.\n13. Wakco birmizh iafel tik.\n14. Birmizh birmizh ialanhil tik.\n15. Birmizh birmizh iamis tik.\n16. It oalupo veritmo tik.\n17. Vus semmi tasmi tik.\n18. Ris deniklum lotse rapo kas.\n19. Ris nuna lotse yal kas.\n20. It atulph suta mos.\n21. It bir innmoph vir.\n22. It lukmoqo nis tismo tik.\n23. Taklu mutmi dinva tekto.\n24. Xearommo tismoqo retmelmoqo dil.\n25. Mubirsomi iafes xeakelmiph tik.\n26. Atumo akam oagaka tik.\n27. Deniklum axeatak oalon tik.\n28. Bekmo peditico yuwizh oalon tik.\n29. Taklumo axeayisso oadugara tik.\n30. Lukmoco xeawormi kislumi yal.\n31. Veritmo datmizh kum.\n32. Hitya fissaph mol nuri vir.\n33. Konikbol xeakelmiqo iaweto tik.\n34. Deniklum hitya mos.\n35. Soos taklu retmelmo yal ritsa?\n36. Soos nowarla laltenmiph rar rapo kas?\n37. Rakga avotenmirqo oabisa.\n38. Hitya tasmiqo palan oalon tik.\n39. Tasmi hitya palan yos tik.\n40. Nuna tismo kut iaseki birmizh.\n41. Xearommo itqo lotse.\n42. Xearommo xeanasmi iazombos tik.\n43. Gemla oapilfor tik, sor gorosmi itko iamis tik.\n44. Taklumo abonlaqo iaweto tik.\n45. Bekmo har yal kas.\n46. It avotenmirqo nuri.\n47. It nuri vir pekfamizh iaseki.\n48. Hitya atakqo tesim.\n49. Lukmoco xeawormi xeait tik.\n50. Oalon nuna wakmo rohon.\n51. Tismoco oafes kammo tik.\n52. Lukmoco xeawormi balhe ren, kal bekmo yal kas.\n53. Dolamfik peditico fissamo zasosolmizh tik.\n54. Alol nowarla tik.\n55. It xeawormi nuna tik.\n56. Suta fas oabisa tik.\n57. Toksiges nuna taklumoqo dil.\n58. Semmi kislumi lukmocoqo tusbon.\n59. Soos datmi lukmoph ritsa?\n60. Mubirsomi mutmi yeski.\n\n## Rules of the Language (as deduced)\n\nHere's a breakdown of the rules I've inferred from the parallel text:\n\n*   **Word Order:**  Generally Subject-Object-Verb (SOV), but it's flexible and often modified. Adjectives usually precede the nouns they modify. Prepositions seem to be postpositions (following the noun).\n*   **Nouns:**  No apparent declension for number or case (at least, not obvious from this text).\n*   **Verbs:**  Verb conjugation is complex and not fully understood.  Tense is indicated by particles or context.  \"Ritsa\" seems to indicate a question.\n*   **Pronouns:**  Pronouns are used, but their forms are not always consistent. \"It\" seems to be a general pronoun.\n*   **Adjectives:**  Adjectives precede the nouns they modify (e.g., \"oalupo veritmo\" - golden butterfly).\n*   **Possession:** Possession is indicated by a genitive-like construction using \"qo\" (e.g., \"Louiseqo suta\" - Louise's cup).\n*   **Negation:** \"Kas\" seems to be a negative marker, often appearing at the end of a sentence.\n*   **Particles:**  Several particles are used for various functions (e.g., \"ril\" for speech, \"vur\" for \"I\", \"soos\" for \"will\").\n*   **Compound Words:** Words are often combined to create new meanings (e.g., \"telmico\" - mountain, \"telmizh\" - on the mountain).\n*   **Emphasis/Focus:** Word order can be altered for emphasis.\n*   **\"Tik\"**: This word appears frequently and seems to function as a general marker, possibly indicating a statement or a completed action.\n*   **\"Vir\"**: This word appears frequently and seems to function as a general marker, possibly indicating a statement or a completed action.\n\n**Important Note:** This is a preliminary analysis based on a limited dataset.  A more comprehensive understanding would require a much larger corpus of text.  There are likely nuances and complexities that I have missed.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4311,
+      "completion_tokens": 1345,
+      "total_tokens": 5656,
+      "cost": 0.00056008,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00056008,
+        "upstream_inference_prompt_cost": 0.00034488,
+        "upstream_inference_completions_cost": 0.0002152
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

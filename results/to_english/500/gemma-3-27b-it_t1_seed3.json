@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 3,
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2326,
+    "completion_tokens": 808,
+    "total_tokens": 3134,
+    "cost": 0.00031536,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00031536,
+      "upstream_inference_prompt_cost": 0.00018608,
+      "upstream_inference_completions_cost": 0.00012928
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00031536,
+  "seconds": 27.5,
+  "date": "2026-11-27 13:56:12",
+  "reply": "## Translations of Sentences\n\nHere are the translations of the provided sentences, based on the patterns observed in the parallel text:\n\n1.  In the inn, a cup of tea was given.\n2.  He wrote a letter.\n3.  An old woman opened the box.\n4.  Is the church near the valley?\n5.  Is the river long?\n6.  The wizard could not see.\n7.  A good man raised his hand.\n8.  His letter was burned.\n9.  The church was near a small island.\n10. Many hills were seen along the road.\n11. This is a house.\n12. That is a good place.\n13. Some hills were high near the valley. \n14. One could not find an inn on the sixth day.\n15. She went back along the road on the third day.\n16. On the third day of June, they came to the inn.\n17. In the morning, a tall man stood.\n18. She was in the house.\n19. The falcon's wings were grey.\n20. On the fourth morning, she gave him a cup of tea.\n21. A small island.\n22. People and unicorns were seen.\n23. Now it is well, I hope.\n24. The key to the box was given.\n25. Her voice was shy, but she did not speak. \n26. When she saw him, the falcon grew old.\n27. After the fire, a small island, the farms were left.\n28. The key to the house was left.\n29. Each morning the falcon flew, and the hills were high.\n30. Look at the mirror.\n\n## Rules of the Language (Observations)\n\nHere's a breakdown of the linguistic rules I've gleaned from the text:\n\n*   **Word Order:** Relatively fluid, but often features the subject *after* the verb or descriptor.  Adjectives frequently follow the noun they describe. It appears to be more flexible than English but has tendencies.\n*   **Case Markings:**  Suffixes seem to indicate grammatical roles (subject, object, possessive etc.).  `-qo` and `-mi` appear frequently at the end of words, possibly indicating possession or relationship.\n*   **Verb Conjugation:** Presence of verb endings to indicate tense/aspect (past, present, future, ongoing).  For example `tik` seems to represent a present or general state.\n*   **Prepositions:** Primarily done through suffixes rather than standalone prepositions. \u201cin\u201d seems to be indicated by \u201c-mo,\u201d \u201cto\u201d by \u201c-qo,\u201d \u201cof\u201d by \u201c-qo.\u201d\n*   **Nouns:** Seem relatively straightforward, but also often have suffixes attached.\n*   **Adjectives:** Often follow the noun, but can precede it for emphasis.\n*   **\"It\" Pronoun:** The pronoun \"it\" seems to be used for both genders, making gender identification difficult.\n*   **Question Formation:** Questions often start with \u201cSoos\u201d or use a rising intonation (implied in the text).\n*   **Negation:** \u201cyal kas\u201d indicates negation (\"did not\").\n*   **Repetition:**  Repetition of words like \"vus\" or \"it\" can provide emphasis.\n*   **Compound Words:** The language seems to form compound words by combining root words, often with suffixes creating more complex meanings.\n\n\n\nIt's important to note that this is based on a limited dataset, and there's likely much more nuance to the language than I've been able to observe. More text would be needed for a more complete and accurate analysis.",
+  "response": {
+    "id": "gen-1795812945-yZOmVEo5h4adiGZOmccl",
+    "object": "chat.completion",
+    "created": 1795812945,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## Translations of Sentences\n\nHere are the translations of the provided sentences, based on the patterns observed in the parallel text:\n\n1.  In the inn, a cup of tea was given.\n2.  He wrote a letter.\n3.  An old woman opened the box.\n4.  Is the church near the valley?\n5.  Is the river long?\n6.  The wizard could not see.\n7.  A good man raised his hand.\n8.  His letter was burned.\n9.  The church was near a small island.\n10. Many hills were seen along the road.\n11. This is a house.\n12. That is a good place.\n13. Some hills were high near the valley. \n14. One could not find an inn on the sixth day.\n15. She went back along the road on the third day.\n16. On the third day of June, they came to the inn.\n17. In the morning, a tall man stood.\n18. She was in the house.\n19. The falcon's wings were grey.\n20. On the fourth morning, she gave him a cup of tea.\n21. A small island.\n22. People and unicorns were seen.\n23. Now it is well, I hope.\n24. The key to the box was given.\n25. Her voice was shy, but she did not speak. \n26. When she saw him, the falcon grew old.\n27. After the fire, a small island, the farms were left.\n28. The key to the house was left.\n29. Each morning the falcon flew, and the hills were high.\n30. Look at the mirror.\n\n## Rules of the Language (Observations)\n\nHere's a breakdown of the linguistic rules I've gleaned from the text:\n\n*   **Word Order:** Relatively fluid, but often features the subject *after* the verb or descriptor.  Adjectives frequently follow the noun they describe. It appears to be more flexible than English but has tendencies.\n*   **Case Markings:**  Suffixes seem to indicate grammatical roles (subject, object, possessive etc.).  `-qo` and `-mi` appear frequently at the end of words, possibly indicating possession or relationship.\n*   **Verb Conjugation:** Presence of verb endings to indicate tense/aspect (past, present, future, ongoing).  For example `tik` seems to represent a present or general state.\n*   **Prepositions:** Primarily done through suffixes rather than standalone prepositions. \u201cin\u201d seems to be indicated by \u201c-mo,\u201d \u201cto\u201d by \u201c-qo,\u201d \u201cof\u201d by \u201c-qo.\u201d\n*   **Nouns:** Seem relatively straightforward, but also often have suffixes attached.\n*   **Adjectives:** Often follow the noun, but can precede it for emphasis.\n*   **\"It\" Pronoun:** The pronoun \"it\" seems to be used for both genders, making gender identification difficult.\n*   **Question Formation:** Questions often start with \u201cSoos\u201d or use a rising intonation (implied in the text).\n*   **Negation:** \u201cyal kas\u201d indicates negation (\"did not\").\n*   **Repetition:**  Repetition of words like \"vus\" or \"it\" can provide emphasis.\n*   **Compound Words:** The language seems to form compound words by combining root words, often with suffixes creating more complex meanings.\n\n\n\nIt's important to note that this is based on a limited dataset, and there's likely much more nuance to the language than I've been able to observe. More text would be needed for a more complete and accurate analysis.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2326,
+      "completion_tokens": 808,
+      "total_tokens": 3134,
+      "cost": 0.00031536,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031536,
+        "upstream_inference_prompt_cost": 0.00018608,
+        "upstream_inference_completions_cost": 0.00012928
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

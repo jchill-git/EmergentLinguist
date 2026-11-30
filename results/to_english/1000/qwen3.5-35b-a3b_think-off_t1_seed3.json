@@ -1,0 +1,100 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "qwen/qwen3.5-35b-a3b",
+  "temperature": 1,
+  "seed": 3,
+  "thinking": "off",
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "qwen/qwen3.5-35b-a3b",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "alibaba"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "enabled": false
+    }
+  },
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4643,
+    "completion_tokens": 2335,
+    "total_tokens": 6978,
+    "cost": 0.0037899875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0037899875,
+      "upstream_inference_prompt_cost": 0.0007544875,
+      "upstream_inference_completions_cost": 0.0030355
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0037899875,
+  "seconds": 18.8,
+  "date": "2026-11-29 16:31:03",
+  "reply": "### Translations\n\n1. The river will come down tomorrow.\n2. Maria taught the song to someone.\n3. Is the forest deep?\n4. The widow made a wooden chair.\n5. Louise was not afraid of the dwarf's face.\n6. The people learned many old words.\n7. They came for the firewood. (Or: It was time to gather wood.)\n8. A stranger in the village is weak.\n9. I know that it was the king's friend.\n10. The girl left at dawn.\n11. The girl is on the mountain.\n12. A child lives there.\n13. The first light travels away.\n14. On the second day the air was cool.\n15. Tomorrow hands are cold.\n16. No butterfly came.\n17. It was the old song.\n18. No one knew any word about the widow.\n19. No friend's voice was heard outside.\n20. She brought a cup of tea to the woman.\n21. They came to the inn.\n22. That woman near the river is small.\n23. A tiger lay behind the rock.\n24. In the morning the fish were full.\n25. The wind above the hills was high.\n26. The mother's voice was low.\n27. The house of the widow was empty.\n28. A chair was made of iron in the middle.\n29. The tiger looked forward with golden eyes.\n30. For many years the music played by the river.\n31. The butterfly flew ahead again.\n32. The girl returned from the forest.\n33. This stone was large and strong.\n34. The child did not eat honey.\n35. Did the tiger see the dead fish?\n36. Does this road go to the top?\n37. Many children learned the music.\n38. The oldest woman knows the song.\n39. The girl learns the old songs.\n40. Go until the river is gone.\n41. They trusted her.\n42. Each year they came back.\n43. The mine was deep, and the air inside was cool.\n44. The tiger turned its face forward.\n45. The dwarf did not speak.\n46. They sang the songs together.\n47. At dawn she stood before the village chief.\n48. The child raised his hand.\n49. The people of the valley sang loudly.\n50. He was a friend of the Dwarfmo.\n51. The river went high and cold.\n52. The people played the old music, but the dwarf did not move.\n53. Inside the deep mine, an iron chair stood.\n54. This was the third summer.\n55. The people were with him.\n56. A big cup was given to her.\n57. The witch saw the tiger's face.\n58. The people gave the music to the king.\n59. Did anyone leave today?\n60. The great rock fell suddenly.\n\n---\n\n### Rules of the Language\n\nBased on the text provided, here are the deduced grammatical rules:\n\n**1. Word Order (SVO)**\nThe basic sentence structure follows **Subject - Verb - Object**.\n*   *Tismo* (River) *dokmozh* (will-come-down) *tik* (tomorrow).\n*   *Maria* (Maria) *xearakgamoph* (taught) *tasmiqo* (the-song).\n*   However, adjectives and possessives often follow the noun (see points 3 & 4).\n\n**2. Definite Article / \"The\"**\nThe suffix **-mo** or **-mozh/-ph** seems to function as a definite article or plural marker depending on the root, often attached to the noun.\n*   *Telmico* (Mountain-mountain?) vs *Telmico* (The Mountain).\n*   *Dwafmo* = The Dwarf.\n*   *Lukmo* = The village.\n*   *It* (He/She/It) acts as the subject pronoun.\n*   *Sor* functions as \"and\" connecting clauses.\n\n**3. Adjective/Noun Modification**\nAdjectives usually come **after** the noun they describe, often taking a specific suffix or just standing alone.\n*   *Hitya* (Old) *king* -> *hitya Louise* (Name Louise) ... wait, *hitya* means old/great.\n    *   *Hitya* (Old) *Louise* (Name)? No, *hitya* is likely \"old\".\n    *   *Hitya* (Old) *king* -> *hitya* comes before nouns sometimes, but in *Alol nowarla tik*, *nowarla* (father) is used.\n    *   Let's re-evaluate: *Hitya* appears in *hitya ialon* (old king) and *axeatak oalon tik* (his hands were old). Here *oalon* (old) is after the verb \"was\".\n    *   Actually, looking at *Xeapiningo* (Near-village), the suffix *-o* seems to mean \"of\" or \"near\".\n    *   *Adjective placement*: Often follows the noun when used as a predicate (*axeayisso qolesli* -> eyes became golden/away). Or precedes in titles.\n    *   Correction: *Adjectives* like *oagaka* (low), *gemos* (great), *kazo* (wild/small) usually appear **after** the noun in a predicate position (*tismo kar dok oagaka*).\n    *   In attributive positions (modifying directly), the modifier often follows: *lukmoco* (village-OF) *bialan* (children).\n\n**4. Possession and Relationship (\"of\")**\nThe suffix **-co**, **-qo**, or **-ph** indicates possession or association (\"of\" or \"'s\").\n*   *Telmico* = Of the Mountain / Mountain's.\n*   *Alolzh* = Father-POSS (His father).\n*   *Wakmozh* = Summer-POSS (Of the summer?).\n*   *Xarommo* = Day-POSS (That day).\n*   *Louiseqo* = Louise-POSS (Louise's).\n*   *Xianasmi* = Fields-POSS.\n\n**5. Tense and Time Markers**\n*   **-i** or **-im**: Past tense or participle forms (*bhumos* -> *bhumos* is past \"died\"? No, *bhumos* = died. *oanen* = dead).\n    *   *Vus* = Was.\n    *   *Ril* = Said (past tense marker or verb?).\n    *   *Ritsa* = Will (future question).\n    *   *Zanaerg* = Made/Create (past?).\n*   Specific words indicate time: *Xearommo* (Today/That day), *Vusnamle* (First light/Morning), *Birmizh* (Second/Third/Fourth day).\n\n**6. Negation**\nThe word **\"Kas\"** or **\"Yal kas\"** means \"not\" or \"no\".\n*   *Yal kas* = Not want / Do not.\n*   *Yal kas* placed after the verb negates it.\n*   *Ris* = One/Anyone/No one (depending on context, often \"One cannot\").\n\n**7. Question Formation**\nQuestions are often formed by placing **\"Soos\"** at the beginning, similar to \"Is it...?\" or \"Does...?\".\n*   *Soos tismo rohon ritsa?* = \"Will the river die?\" (Question particle *Soos*).\n*   *Soos tismo oapilfor tik?* = \"Is the forest deep?\"\n\n**8. Verbs**\nVerbs seem to change slightly based on aspect or person, but many remain static with context markers like *ril* (he/she said) acting as a reporting verb.\n*   *Ril* = Said.\n*   *Bul* = Looked/Looking.\n*   *Vur* = Know/Knows.\n*   *Nuri* = Go home/Return.\n\n**9. Prepositions / Location**\nPrepositions are often suffixes or separate words.\n*   *-rohon*? No, *rohons*?\n*   *-nis*? *lukmoph nis* (near the village).\n*   *Inn*? *Innmo*?\n*   *Iasenki*?\n*   *Telmizh* = On the mountain.\n*   *Rudis*?\n\n**10. Noun Plurals**\nPlurals are indicated by context or suffixes like **-mi** (e.g., *xeawormi* = people, *xeawormiph* = people-plural?).\n*   *Xewormi* (People).\n*   *Xewormiph* (People - plural/genitive).\n*   *Bhumos* = Fish.\n\n**Summary of Key Vocabulary Identified:**\n*   *Tismo* = River\n*   *Louise* = Louise\n*   *Dwarfmo* = Dwarf\n*   *Telmico* = Mountain\n*   *Alol* = Father\n*   *Avono* = Mother/Dead (context suggests mother) -> *Avono ianen tik* (Mother was dead).\n*   *Lukmo* = Village\n*   *Xearommo* = Day/Summer\n*   *Xeanasmi* = Fields\n*   *Maria* = Maria\n*   *Bekmo* = Dwarf/He (Referring to the dwarf)\n*   *Tasmi* = Song\n*   *Semmi* = Old/Story/King? (Context: *semmico nuna* = king's friend).\n*   *Fissamo* = Forest.\n*   *Taklum* = Tiger.\n*   *Verit* = Butterfly.\n*   *Konikbol* = Rock/Stone.\n*   *Gemla* = Mine.\n\nThe language uses agglutinative features (suffixes for case/possession) and has a strict SVO order with post-verbal modifiers for state/adjectives.",
+  "response": {
+    "id": "gen-1795995045-g5dXAXLonvHmd3UmVxRX",
+    "object": "chat.completion",
+    "created": 1795995045,
+    "model": "qwen/qwen3.5-35b-a3b",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "### Translations\n\n1. The river will come down tomorrow.\n2. Maria taught the song to someone.\n3. Is the forest deep?\n4. The widow made a wooden chair.\n5. Louise was not afraid of the dwarf's face.\n6. The people learned many old words.\n7. They came for the firewood. (Or: It was time to gather wood.)\n8. A stranger in the village is weak.\n9. I know that it was the king's friend.\n10. The girl left at dawn.\n11. The girl is on the mountain.\n12. A child lives there.\n13. The first light travels away.\n14. On the second day the air was cool.\n15. Tomorrow hands are cold.\n16. No butterfly came.\n17. It was the old song.\n18. No one knew any word about the widow.\n19. No friend's voice was heard outside.\n20. She brought a cup of tea to the woman.\n21. They came to the inn.\n22. That woman near the river is small.\n23. A tiger lay behind the rock.\n24. In the morning the fish were full.\n25. The wind above the hills was high.\n26. The mother's voice was low.\n27. The house of the widow was empty.\n28. A chair was made of iron in the middle.\n29. The tiger looked forward with golden eyes.\n30. For many years the music played by the river.\n31. The butterfly flew ahead again.\n32. The girl returned from the forest.\n33. This stone was large and strong.\n34. The child did not eat honey.\n35. Did the tiger see the dead fish?\n36. Does this road go to the top?\n37. Many children learned the music.\n38. The oldest woman knows the song.\n39. The girl learns the old songs.\n40. Go until the river is gone.\n41. They trusted her.\n42. Each year they came back.\n43. The mine was deep, and the air inside was cool.\n44. The tiger turned its face forward.\n45. The dwarf did not speak.\n46. They sang the songs together.\n47. At dawn she stood before the village chief.\n48. The child raised his hand.\n49. The people of the valley sang loudly.\n50. He was a friend of the Dwarfmo.\n51. The river went high and cold.\n52. The people played the old music, but the dwarf did not move.\n53. Inside the deep mine, an iron chair stood.\n54. This was the third summer.\n55. The people were with him.\n56. A big cup was given to her.\n57. The witch saw the tiger's face.\n58. The people gave the music to the king.\n59. Did anyone leave today?\n60. The great rock fell suddenly.\n\n---\n\n### Rules of the Language\n\nBased on the text provided, here are the deduced grammatical rules:\n\n**1. Word Order (SVO)**\nThe basic sentence structure follows **Subject - Verb - Object**.\n*   *Tismo* (River) *dokmozh* (will-come-down) *tik* (tomorrow).\n*   *Maria* (Maria) *xearakgamoph* (taught) *tasmiqo* (the-song).\n*   However, adjectives and possessives often follow the noun (see points 3 & 4).\n\n**2. Definite Article / \"The\"**\nThe suffix **-mo** or **-mozh/-ph** seems to function as a definite article or plural marker depending on the root, often attached to the noun.\n*   *Telmico* (Mountain-mountain?) vs *Telmico* (The Mountain).\n*   *Dwafmo* = The Dwarf.\n*   *Lukmo* = The village.\n*   *It* (He/She/It) acts as the subject pronoun.\n*   *Sor* functions as \"and\" connecting clauses.\n\n**3. Adjective/Noun Modification**\nAdjectives usually come **after** the noun they describe, often taking a specific suffix or just standing alone.\n*   *Hitya* (Old) *king* -> *hitya Louise* (Name Louise) ... wait, *hitya* means old/great.\n    *   *Hitya* (Old) *Louise* (Name)? No, *hitya* is likely \"old\".\n    *   *Hitya* (Old) *king* -> *hitya* comes before nouns sometimes, but in *Alol nowarla tik*, *nowarla* (father) is used.\n    *   Let's re-evaluate: *Hitya* appears in *hitya ialon* (old king) and *axeatak oalon tik* (his hands were old). Here *oalon* (old) is after the verb \"was\".\n    *   Actually, looking at *Xeapiningo* (Near-village), the suffix *-o* seems to mean \"of\" or \"near\".\n    *   *Adjective placement*: Often follows the noun when used as a predicate (*axeayisso qolesli* -> eyes became golden/away). Or precedes in titles.\n    *   Correction: *Adjectives* like *oagaka* (low), *gemos* (great), *kazo* (wild/small) usually appear **after** the noun in a predicate position (*tismo kar dok oagaka*).\n    *   In attributive positions (modifying directly), the modifier often follows: *lukmoco* (village-OF) *bialan* (children).\n\n**4. Possession and Relationship (\"of\")**\nThe suffix **-co**, **-qo**, or **-ph** indicates possession or association (\"of\" or \"'s\").\n*   *Telmico* = Of the Mountain / Mountain's.\n*   *Alolzh* = Father-POSS (His father).\n*   *Wakmozh* = Summer-POSS (Of the summer?).\n*   *Xarommo* = Day-POSS (That day).\n*   *Louiseqo* = Louise-POSS (Louise's).\n*   *Xianasmi* = Fields-POSS.\n\n**5. Tense and Time Markers**\n*   **-i** or **-im**: Past tense or participle forms (*bhumos* -> *bhumos* is past \"died\"? No, *bhumos* = died. *oanen* = dead).\n    *   *Vus* = Was.\n    *   *Ril* = Said (past tense marker or verb?).\n    *   *Ritsa* = Will (future question).\n    *   *Zanaerg* = Made/Create (past?).\n*   Specific words indicate time: *Xearommo* (Today/That day), *Vusnamle* (First light/Morning), *Birmizh* (Second/Third/Fourth day).\n\n**6. Negation**\nThe word **\"Kas\"** or **\"Yal kas\"** means \"not\" or \"no\".\n*   *Yal kas* = Not want / Do not.\n*   *Yal kas* placed after the verb negates it.\n*   *Ris* = One/Anyone/No one (depending on context, often \"One cannot\").\n\n**7. Question Formation**\nQuestions are often formed by placing **\"Soos\"** at the beginning, similar to \"Is it...?\" or \"Does...?\".\n*   *Soos tismo rohon ritsa?* = \"Will the river die?\" (Question particle *Soos*).\n*   *Soos tismo oapilfor tik?* = \"Is the forest deep?\"\n\n**8. Verbs**\nVerbs seem to change slightly based on aspect or person, but many remain static with context markers like *ril* (he/she said) acting as a reporting verb.\n*   *Ril* = Said.\n*   *Bul* = Looked/Looking.\n*   *Vur* = Know/Knows.\n*   *Nuri* = Go home/Return.\n\n**9. Prepositions / Location**\nPrepositions are often suffixes or separate words.\n*   *-rohon*? No, *rohons*?\n*   *-nis*? *lukmoph nis* (near the village).\n*   *Inn*? *Innmo*?\n*   *Iasenki*?\n*   *Telmizh* = On the mountain.\n*   *Rudis*?\n\n**10. Noun Plurals**\nPlurals are indicated by context or suffixes like **-mi** (e.g., *xeawormi* = people, *xeawormiph* = people-plural?).\n*   *Xewormi* (People).\n*   *Xewormiph* (People - plural/genitive).\n*   *Bhumos* = Fish.\n\n**Summary of Key Vocabulary Identified:**\n*   *Tismo* = River\n*   *Louise* = Louise\n*   *Dwarfmo* = Dwarf\n*   *Telmico* = Mountain\n*   *Alol* = Father\n*   *Avono* = Mother/Dead (context suggests mother) -> *Avono ianen tik* (Mother was dead).\n*   *Lukmo* = Village\n*   *Xearommo* = Day/Summer\n*   *Xeanasmi* = Fields\n*   *Maria* = Maria\n*   *Bekmo* = Dwarf/He (Referring to the dwarf)\n*   *Tasmi* = Song\n*   *Semmi* = Old/Story/King? (Context: *semmico nuna* = king's friend).\n*   *Fissamo* = Forest.\n*   *Taklum* = Tiger.\n*   *Verit* = Butterfly.\n*   *Konikbol* = Rock/Stone.\n*   *Gemla* = Mine.\n\nThe language uses agglutinative features (suffixes for case/possession) and has a strict SVO order with post-verbal modifiers for state/adjectives.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4643,
+      "completion_tokens": 2335,
+      "total_tokens": 6978,
+      "cost": 0.0037899875,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0037899875,
+        "upstream_inference_prompt_cost": 0.0007544875,
+        "upstream_inference_completions_cost": 0.0030355
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 1,
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2326,
+    "completion_tokens": 1277,
+    "total_tokens": 3603,
+    "cost": 0.00030785,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00030785,
+      "upstream_inference_prompt_cost": 0.0001163,
+      "upstream_inference_completions_cost": 0.00019155
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00030785,
+  "seconds": 21.7,
+  "date": "2026-11-27 13:55:39",
+  "reply": "Okay, this is a fun challenge! Here are the translations and the language rules I deduced.\n\n**Translations**\n\n1. Hityami alolqo suta fas maweqo bhumos.\n   English: In the summer, his father gave him a cup of tea.\n\n2. It itqo lalnaqo bhunanruk.\n   English: It was written in a letter.\n\n3. Bemenmi ialon sesmiqo fus.\n   English: An old woman opened the box.\n\n4. Soos rakgamo taklumoqo laro?\n   English: Did they say a wizard was there?\n\n5. Soos tismo oafel tik?\n   English: Was it the third day?\n\n6. Melismi kummoqo ruk zana.\n    English: The wizard wanted to help.\n\n7. Yosmo atakqo tesim.\n    English: A good man raised his hand.\n\n8. It lalnamoqo puros.\n   English: The letter was burned.\n\n9. Foyemo nis rurdi bemenmi yesirqo iadek ren.\n   English: Near the church, an old man gave a key to him.\n\n10. Liyimozh xeawormi retmelqo oazombos ren.\n    English: The inn along the road gave fish.\n\n11. Fak udem tik.\n    English: That key is enough.\n\n12. Vus lamam oalulos tik kas.\n    English: They say he saw a fish.\n\n13. Tikpo xeawor telmiqo laro roske kas.\n    English: Some say they walked back along the river.\n\n14. Ris innmoko kelmiqo iatakavola laro roske.\n    English: One could not come to the inn in a second.\n\n15. It tismo kut birmizh iatakareme rar.\n    English: It was the second day, they went along the river.\n\n16. Xeait birmizh iatakamigis, innmoph vir.\n    English: On the sixth day, they were near the inn.\n\n17. Hityami iatakalale iadilos tik.\n    English: In the summer, he reached the house.\n\n18. It melismico reda tik.\n    English: He was a wizard.\n\n19. Rukmico xeapininmo oagiyar tik.\n    English: The falcon's wings were grey.\n\n20. It dokmozh xeaitqo sutaqo bhumos.\n    English: On the fourth morning, he gave tea.\n\n21. Ununa kopakzh rurdi.\n    English: Only the father was there.\n\n22. Taklumo sor tilladokmi fissamozh tik.\n    English: They said some told a story.\n\n23. Vur it oabawa tik femleta.\n    English: Now it is well, I hope.\n\n24. Rakgamo lulgo sesqo iadek ren.\n    English: They gave the key to the box.\n\n25. Akam oanalno tik, kal it xeawormiph har.\n    English: His voice was shy, but he didn't speak.\n\n26. Gatal wak vir, lelrimi ialon iageslan kazo.\n    English: When it saw him, it grew old.\n\n27. Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar.\n    English: The river was full of summer heat.\n\n28. Lulmiqo ren hityami demmiqo fus.\n    English: The key opened the summer house.\n\n29. Rukmi kar rigu, xeakelmi retu kum.\n    English: Each morning the falcon ate fish.\n\n30. Alol hityamiqo yipok.\n    English: His father was in the summer.\n\n\n\n**Language Rules (Based on the Provided Text)**\n\nThis is a challenging language, and these are tentative rules. Some might be incorrect or overly simplified.\n\n*   **Word Order:** Subject-Object-Verb (SOV) seems to be the prevalent structure, but flexibility exists. Modifiers (adjectives/adverbs) typically precede the words they modify.\n*   **Suffixes/Affixes:** The language heavily relies on suffixes to denote grammatical functions.\n    *   `-zh` appears to indicate possession (e.g., `alolzh` - his father) or a close relationship.\n    *   `-qo` indicates a general descriptor or association.\n    *   `-mi` \u2013 Possibly indicates location or circumstance.\n    *   `-mozh` \u2013 Possibly indicates a relational, depending on the context, may mean \"of.\"\n    *   `-ph` \u2013 Could be a plural or intensifier.\n    *   `-tir` may define an action.\n*   **Nouns:** Nouns are relatively simple; context and suffixes provide grammatical clarity.\n*   **Verbs:** Verb conjugation seems to be indicated by suffixes or prefixes, combined with word order.\n*   **Question Formation:** Question words (`Soos` \u2013 \u201cIs/Was/Did\") begin the sentence or clause.\n*   **Emphasis/Connectors:** Some words might function as connectors or to emphasize certain aspects (e.g., `sor` appears to be a general connector similar to \"and\").\n*   **Conceptual Clusters:** Certain words seem to be grouped together conceptually (e.g., `xeawor` and `telmi` are related to 'river' and 'walking along').\n*   **Case Markers** There are possible case markers on some nouns/pronouns.\n\n\n\n**Disclaimer:**  This analysis is based on a limited text. More data would be needed to confirm these rules and uncover the full complexity of the invented language. There may be exceptions and more nuanced grammatical structures.",
+  "response": {
+    "id": "gen-1795812918-FEk06jJ3V7BLdq6LHyMa",
+    "object": "chat.completion",
+    "created": 1795812918,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fun challenge! Here are the translations and the language rules I deduced.\n\n**Translations**\n\n1. Hityami alolqo suta fas maweqo bhumos.\n   English: In the summer, his father gave him a cup of tea.\n\n2. It itqo lalnaqo bhunanruk.\n   English: It was written in a letter.\n\n3. Bemenmi ialon sesmiqo fus.\n   English: An old woman opened the box.\n\n4. Soos rakgamo taklumoqo laro?\n   English: Did they say a wizard was there?\n\n5. Soos tismo oafel tik?\n   English: Was it the third day?\n\n6. Melismi kummoqo ruk zana.\n    English: The wizard wanted to help.\n\n7. Yosmo atakqo tesim.\n    English: A good man raised his hand.\n\n8. It lalnamoqo puros.\n   English: The letter was burned.\n\n9. Foyemo nis rurdi bemenmi yesirqo iadek ren.\n   English: Near the church, an old man gave a key to him.\n\n10. Liyimozh xeawormi retmelqo oazombos ren.\n    English: The inn along the road gave fish.\n\n11. Fak udem tik.\n    English: That key is enough.\n\n12. Vus lamam oalulos tik kas.\n    English: They say he saw a fish.\n\n13. Tikpo xeawor telmiqo laro roske kas.\n    English: Some say they walked back along the river.\n\n14. Ris innmoko kelmiqo iatakavola laro roske.\n    English: One could not come to the inn in a second.\n\n15. It tismo kut birmizh iatakareme rar.\n    English: It was the second day, they went along the river.\n\n16. Xeait birmizh iatakamigis, innmoph vir.\n    English: On the sixth day, they were near the inn.\n\n17. Hityami iatakalale iadilos tik.\n    English: In the summer, he reached the house.\n\n18. It melismico reda tik.\n    English: He was a wizard.\n\n19. Rukmico xeapininmo oagiyar tik.\n    English: The falcon's wings were grey.\n\n20. It dokmozh xeaitqo sutaqo bhumos.\n    English: On the fourth morning, he gave tea.\n\n21. Ununa kopakzh rurdi.\n    English: Only the father was there.\n\n22. Taklumo sor tilladokmi fissamozh tik.\n    English: They said some told a story.\n\n23. Vur it oabawa tik femleta.\n    English: Now it is well, I hope.\n\n24. Rakgamo lulgo sesqo iadek ren.\n    English: They gave the key to the box.\n\n25. Akam oanalno tik, kal it xeawormiph har.\n    English: His voice was shy, but he didn't speak.\n\n26. Gatal wak vir, lelrimi ialon iageslan kazo.\n    English: When it saw him, it grew old.\n\n27. Xeawormi monlatmo sesen, yesirmiqo tata sor nuri rar.\n    English: The river was full of summer heat.\n\n28. Lulmiqo ren hityami demmiqo fus.\n    English: The key opened the summer house.\n\n29. Rukmi kar rigu, xeakelmi retu kum.\n    English: Each morning the falcon ate fish.\n\n30. Alol hityamiqo yipok.\n    English: His father was in the summer.\n\n\n\n**Language Rules (Based on the Provided Text)**\n\nThis is a challenging language, and these are tentative rules. Some might be incorrect or overly simplified.\n\n*   **Word Order:** Subject-Object-Verb (SOV) seems to be the prevalent structure, but flexibility exists. Modifiers (adjectives/adverbs) typically precede the words they modify.\n*   **Suffixes/Affixes:** The language heavily relies on suffixes to denote grammatical functions.\n    *   `-zh` appears to indicate possession (e.g., `alolzh` - his father) or a close relationship.\n    *   `-qo` indicates a general descriptor or association.\n    *   `-mi` \u2013 Possibly indicates location or circumstance.\n    *   `-mozh` \u2013 Possibly indicates a relational, depending on the context, may mean \"of.\"\n    *   `-ph` \u2013 Could be a plural or intensifier.\n    *   `-tir` may define an action.\n*   **Nouns:** Nouns are relatively simple; context and suffixes provide grammatical clarity.\n*   **Verbs:** Verb conjugation seems to be indicated by suffixes or prefixes, combined with word order.\n*   **Question Formation:** Question words (`Soos` \u2013 \u201cIs/Was/Did\") begin the sentence or clause.\n*   **Emphasis/Connectors:** Some words might function as connectors or to emphasize certain aspects (e.g., `sor` appears to be a general connector similar to \"and\").\n*   **Conceptual Clusters:** Certain words seem to be grouped together conceptually (e.g., `xeawor` and `telmi` are related to 'river' and 'walking along').\n*   **Case Markers** There are possible case markers on some nouns/pronouns.\n\n\n\n**Disclaimer:**  This analysis is based on a limited text. More data would be needed to confirm these rules and uncover the full complexity of the invented language. There may be exceptions and more nuanced grammatical structures.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2326,
+      "completion_tokens": 1277,
+      "total_tokens": 3603,
+      "cost": 0.00030785,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030785,
+        "upstream_inference_prompt_cost": 0.0001163,
+        "upstream_inference_completions_cost": 0.00019155
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

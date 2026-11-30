@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 3,
+  "thinking": "off",
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2171,
+    "completion_tokens": 427,
+    "total_tokens": 2598,
+    "cost": 0.001083675,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 2048,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.001083675,
+      "upstream_inference_prompt_cost": 0.000122925,
+      "upstream_inference_completions_cost": 0.00096075
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.001083675,
+  "seconds": 2.1,
+  "date": "2026-11-29 19:58:17",
+  "reply": "1. In the summer, a woman gave her a cup of tea.\n\n2. Her father was written.\n\n3. An old woman opened the box.\n\n4. Is the child dead?\n\n5. Is the river long?\n\n6. The wizard saw the falcon.\n\n7. A tall man raised his hand.\n\n8. Her face was burned.\n\n9. Near the church, the old woman gave the child a small key.\n\n10. Some people saw fish in the fields.\n\n11. This house is big.\n\n12. That man is good.\n\n13. One could not trust the wizard.\n\n14. A man like that did not come home.\n\n15. She went back along the river.\n\n16. On the sixth day, the falcon flew back.\n\n17. In the summer, the island was high.\n\n18. The wizard was in the house.\n\n19. The falcon\u2019s wings were grey.\n\n20. She gave the falcon a cup of tea.\n\n21. The island was small.\n\n22. The road and the valley were long.\n\n23. He gave him hope.\n\n24. The child is in the box.\n\n25. Her voice was shy, but she spoke to the falcon.\n\n26. When the falcon saw the old woman, the years became old.\n\n27. In the summer the river was small, and she left the house and went home.\n\n28. The key is near the summer.\n\n29. The falcon flew, and the hills rose.\n\n30. Her father looked at the face.\n\nRules I worked out:\n- Word order is generally Subject\u2013Object\u2013Verb, with modifiers before the noun.\n- Possession is marked by a genitive-like suffix on the possessor phrase/word.\n- Time and location phrases often come first.\n- Questions keep the same word order and use sentence-final question mark; \u201cSoos\u201d introduces questions like \u201cis/was\u201d.\n- Negation uses a word like \u201cyal kas\u201d / \u201croske kas\u201d depending on construction.\n- \u201cIt\u201d is a pronoun that can mean he/she/it depending on context.",
+  "response": {
+    "id": "gen-1796007495-qRdZWuhDHLlpZz8iWznm",
+    "object": "chat.completion",
+    "created": 1796007495,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. In the summer, a woman gave her a cup of tea.\n\n2. Her father was written.\n\n3. An old woman opened the box.\n\n4. Is the child dead?\n\n5. Is the river long?\n\n6. The wizard saw the falcon.\n\n7. A tall man raised his hand.\n\n8. Her face was burned.\n\n9. Near the church, the old woman gave the child a small key.\n\n10. Some people saw fish in the fields.\n\n11. This house is big.\n\n12. That man is good.\n\n13. One could not trust the wizard.\n\n14. A man like that did not come home.\n\n15. She went back along the river.\n\n16. On the sixth day, the falcon flew back.\n\n17. In the summer, the island was high.\n\n18. The wizard was in the house.\n\n19. The falcon\u2019s wings were grey.\n\n20. She gave the falcon a cup of tea.\n\n21. The island was small.\n\n22. The road and the valley were long.\n\n23. He gave him hope.\n\n24. The child is in the box.\n\n25. Her voice was shy, but she spoke to the falcon.\n\n26. When the falcon saw the old woman, the years became old.\n\n27. In the summer the river was small, and she left the house and went home.\n\n28. The key is near the summer.\n\n29. The falcon flew, and the hills rose.\n\n30. Her father looked at the face.\n\nRules I worked out:\n- Word order is generally Subject\u2013Object\u2013Verb, with modifiers before the noun.\n- Possession is marked by a genitive-like suffix on the possessor phrase/word.\n- Time and location phrases often come first.\n- Questions keep the same word order and use sentence-final question mark; \u201cSoos\u201d introduces questions like \u201cis/was\u201d.\n- Negation uses a word like \u201cyal kas\u201d / \u201croske kas\u201d depending on construction.\n- \u201cIt\u201d is a pronoun that can mean he/she/it depending on context.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2171,
+      "completion_tokens": 427,
+      "total_tokens": 2598,
+      "cost": 0.001083675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 2048,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001083675,
+        "upstream_inference_prompt_cost": 0.000122925,
+        "upstream_inference_completions_cost": 0.00096075
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

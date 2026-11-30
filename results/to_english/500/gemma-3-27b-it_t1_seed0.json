@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 0,
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2326,
+    "completion_tokens": 787,
+    "total_tokens": 3113,
+    "cost": 0.000312,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000312,
+      "upstream_inference_prompt_cost": 0.00018608,
+      "upstream_inference_completions_cost": 0.00012592
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.000312,
+  "seconds": 27.6,
+  "date": "2026-11-27 13:56:05",
+  "reply": "## Translations of Sentences\n\nHere are the translations of the sentences, based on the parallel text provided:\n\n1.  An old woman gave her a cup of tea.\n2.  He wrote a letter.\n3.  An old woman opened the box.\n4.  Is the church near the wizard?\n5.  Is the river long?\n6.  The wizard could not fly.\n7.  A good hand. (likely meaning a helpful person)\n8.  His letter is burned.\n9.  The church was near a small island.\n10. Many people flew over the fields.\n11. This is a house.\n12. That is a good place.\n13. Some high hills were near.\n14. One could not find an inn on the sixth day.\n15. She left the house on the third day.\n16. On the third day, they came to an inn.\n17. On the fourth morning, a tall man was there.\n18. He was a wizard.\n19. The falcon's wings were grey.\n20. She reached a church on the fourth morning.\n21. A small island.\n22. People said that a wizard and a unicorn were there.\n23. Now it is well, I hope.\n24. The key to the box is here. (or *of the box is here*) \n25. Her voice was shy, but she did not speak.\n26. When they came, the falcon grew old.\n27. In the fire after the summer, she left with her father.\n28. The key to the house is here.\n29. Every morning the falcon flew, over the hills.\n30. Look at the man.\n\n## Rules of the Language (Based on the provided text):\n\nHere\u2019s a summarization of apparent rules based on analysis of the text:\n\n*   **Word Order:** Appears to be Subject-Object-Verb (SOV), though it's not fully rigid. Adjectives often precede the nouns they modify. Prepositions as in English do not obviously exist - relationships are shown by word order.\n*   **Possessives:** Possession is indicated by a genitive construction, often using \u201cqo\u201d (e.g., `Olgaqo` means \u201cOlga\u2019s\u201d).\n*   **Tense/Time:**  Time elements (like \u201cmorning\u201d, \u201cday\u201d, \u201cafter\u201d) often come at the beginning of a sentence. Prefixes or suffixes likely indicate different tenses, but this is hard to confirm with the limited dataset.\n*   **Nouns:** Nouns seem to change form to show when they're modified.\n*   **Yes/No Questions:** Yes/no questions begin with \u201cSoos\u201d and use a question word like \u201ctik\u201d at the end.\n*   **Verbs:**  Verbs are often at the end of a sentence and can be modified with prefixes or suffixes to indicate action or state.\n*   **Articles:** The concept of \u201ca\u201d or \u201cthe\u201d seems to be conveyed differently \u2013 possibly through context or other grammatical markers \u2013 or may be absent entirely.\n*   **Pronouns:** Pronouns like \u201cit\u201d (she/he) are used. Pronoun usage appears straightforward.\n*    **Connectives**: \"Sor\" likely means \"and\".\n\n**Important Notes:** This is a preliminary analysis.  A larger corpus of text would be needed to confirm these rules and discover more subtle aspects of the language\u2019s grammar and vocabulary. The language\u2019s use of cases or other grammatical features hasn't been fully identified.\n\n\n\n",
+  "response": {
+    "id": "gen-1795812937-a3jKT2KxgFjgUw0CFbyP",
+    "object": "chat.completion",
+    "created": 1795812937,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## Translations of Sentences\n\nHere are the translations of the sentences, based on the parallel text provided:\n\n1.  An old woman gave her a cup of tea.\n2.  He wrote a letter.\n3.  An old woman opened the box.\n4.  Is the church near the wizard?\n5.  Is the river long?\n6.  The wizard could not fly.\n7.  A good hand. (likely meaning a helpful person)\n8.  His letter is burned.\n9.  The church was near a small island.\n10. Many people flew over the fields.\n11. This is a house.\n12. That is a good place.\n13. Some high hills were near.\n14. One could not find an inn on the sixth day.\n15. She left the house on the third day.\n16. On the third day, they came to an inn.\n17. On the fourth morning, a tall man was there.\n18. He was a wizard.\n19. The falcon's wings were grey.\n20. She reached a church on the fourth morning.\n21. A small island.\n22. People said that a wizard and a unicorn were there.\n23. Now it is well, I hope.\n24. The key to the box is here. (or *of the box is here*) \n25. Her voice was shy, but she did not speak.\n26. When they came, the falcon grew old.\n27. In the fire after the summer, she left with her father.\n28. The key to the house is here.\n29. Every morning the falcon flew, over the hills.\n30. Look at the man.\n\n## Rules of the Language (Based on the provided text):\n\nHere\u2019s a summarization of apparent rules based on analysis of the text:\n\n*   **Word Order:** Appears to be Subject-Object-Verb (SOV), though it's not fully rigid. Adjectives often precede the nouns they modify. Prepositions as in English do not obviously exist - relationships are shown by word order.\n*   **Possessives:** Possession is indicated by a genitive construction, often using \u201cqo\u201d (e.g., `Olgaqo` means \u201cOlga\u2019s\u201d).\n*   **Tense/Time:**  Time elements (like \u201cmorning\u201d, \u201cday\u201d, \u201cafter\u201d) often come at the beginning of a sentence. Prefixes or suffixes likely indicate different tenses, but this is hard to confirm with the limited dataset.\n*   **Nouns:** Nouns seem to change form to show when they're modified.\n*   **Yes/No Questions:** Yes/no questions begin with \u201cSoos\u201d and use a question word like \u201ctik\u201d at the end.\n*   **Verbs:**  Verbs are often at the end of a sentence and can be modified with prefixes or suffixes to indicate action or state.\n*   **Articles:** The concept of \u201ca\u201d or \u201cthe\u201d seems to be conveyed differently \u2013 possibly through context or other grammatical markers \u2013 or may be absent entirely.\n*   **Pronouns:** Pronouns like \u201cit\u201d (she/he) are used. Pronoun usage appears straightforward.\n*    **Connectives**: \"Sor\" likely means \"and\".\n\n**Important Notes:** This is a preliminary analysis.  A larger corpus of text would be needed to confirm these rules and discover more subtle aspects of the language\u2019s grammar and vocabulary. The language\u2019s use of cases or other grammatical features hasn't been fully identified.\n\n\n\n",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2326,
+      "completion_tokens": 787,
+      "total_tokens": 3113,
+      "cost": 0.000312,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000312,
+        "upstream_inference_prompt_cost": 0.00018608,
+        "upstream_inference_completions_cost": 0.00012592
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

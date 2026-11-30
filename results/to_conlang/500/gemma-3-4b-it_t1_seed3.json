@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 1,
+  "seed": 3,
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2223,
+    "completion_tokens": 1641,
+    "total_tokens": 3864,
+    "cost": 0.00027525,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00027525,
+      "upstream_inference_prompt_cost": 0.00011115,
+      "upstream_inference_completions_cost": 0.0001641
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00027525,
+  "seconds": 38.9,
+  "date": "2026-11-27 14:01:37",
+  "reply": "Okay, let\u2019s break down this invented language and then tackle the translations.\n\n**Language Rules (Based on the Rosetta Stone Example)**\n\nHere\u2019s a breakdown of the rules I\u2019ve observed, based on the parallel text:\n\n*   **Word Order:** Subject-Object-Verb (SOV) is the dominant word order.\n*   **Agglutinative:** Words are formed by adding prefixes and suffixes to a root. These affixes change the meaning or grammatical function.\n*   **Case Marking:** Nouns appear with suffixes to indicate their role in the sentence (subject, object, location, etc.).  I've observed `-zh` for a subject or agent and `-ph` for an object.\n*   **Verb Conjugation:**  Verbs change form based on tense and possibly aspect (ongoing, completed).  I've seen `-tik` denoting a past action, and `-kos` indicating an ongoing action or state.\n*   **Adjectives:** Adjectives typically follow the nouns they modify.\n*   **Pronouns:** \u201cIt\u201d appears to be a generalized pronoun for \u2018he\u2019 or \u2018she\u2019 (depending on context). \u201cSor\u201d seems to be a general marker for \u2018the\u2019.\n*   **Particles/Connectors:** \u201cRal\u201d (as in \u201cril\u201d) seems to be used as a sentence-ending particle or to indicate a statement.\n*   **Sound Changes:** Some sounds shift subtly. For example, \"s\" often becomes \"z\" when before a consonant.\n*   **Unique Vocabulary:**  The language has completely novel words for common concepts (falconer, river, etc.).\n\n**Translations of the Sentences**\n\nHere are the translations of the provided sentences, based on the rules above:\n\n1.  The girl gave her father a cup of tea.\n    *   *Olga alolqo suta fas belonep.* (Girl subject, father object, tea object, give action)\n\n2.  She wrote him a letter.\n    *   *Olga lalnaqo itqo bhunanap.* (She subject, him object, letter object, write action)\n\n3.  The box was opened by the old woman.\n    *   *Sesmi oamap fik dobek*. (Box object, opened action, old woman subject)\n\n4.  Did the child see the tiger?\n    *   *Nis foyemo tigra iatsaz tik?* (Child subject, tiger object, see action, question particle)\n\n5.  Is the river long?\n    *   *Xeayesirmi kopaip tik?* (River object, long adjective, is action, question particle)\n\n6.  The wizard made the falcon fly.\n    *   *Melismi rukmi iagekes.* (Wizard subject, falcon object, fly action)\n\n7.  The man raised his hand.\n    *   *Yos atakqo tesem*. (Man subject, hand object, raise action)\n\n8.  She burned the letter.\n    *   *Olga larpo itqo lalna*. (She subject, letter object, burn action)\n\n9.  The woman who lives near the church has a small farm.\n    *   *Foyemo nalisp, kirko kolarip maza*. (Church near-location, woman subject, farm object, has action)\n\n10. The people in the valley have many fish.\n    *   *Kudara liyo, retmelqo mosir kopa*. (Valley in-location, people subject, fish object, have action)\n\n11. This is my house.\n    *   *Demmiqo fak laro*. (House object, this/my pronoun, is action)\n\n12. That is not a good place.\n     * *Taki oapoe.* (That object, good adjective, not-good action)\n\n13. Some people could not see the mountain.\n    * *Kudara vus rosbi kopaue*. (People some, mountain object, see action, unable particle)\n\n14. One could see the sixth hill from the inn.\n    * *Nis vur iatavola itapo tita*. (One object, hill sixth, see action, from inn preposition)\n\n15. He went along the river on the second day.\n    *   *Alol itmo zi kopa, birmico okap.* (He subject, river object, go action, second day day-particle)\n\n16. On the third day, they came to the inn.\n    * *Rukmi Juneco itmo vi kopa, birmico ekap*. (Third day day-particle, they subject, inn object, come action)\n\n17. The fourth girl was tall.\n    * *Nis leruko iagim*. (Fourth girl object, tall adjective)\n\n18. It is the wizard's mirror.\n     * *Melismi\u2019l demph folap*. (Wizard\u2019s possessive, mirror object)\n\n19. The wings of the falcon were grey.\n    * *Rukmi axeapinin oagiyap*. (Falcon wings object, grey adjective)\n\n20. He gave them tea in the morning.\n    * *It suta fas belonep moil*. (He subject, them object, tea object, give action, morning morning-particle)\n\n21. My friend lives on an island.\n     * *Olga kopaqo tima jalo*. (Friend object, island object, live action)\n\n22. The tiger and the unicorn were in the forest.\n    * *Tigra dunci, nukami nukami futes*. (Tiger and unicorn, forest in-location)\n\n23. I hope he is well.\n    * *Vur it puvil bawa*. (I subject, he subject, well adjective)\n\n24. The child has a small box with a key.\n    * *Nis sesmizh lulmo itqo* (Child object, box object, key object, have action)\n\n25. Her voice was shy, but she spoke to the people.\n    * *Akam oanalno, kal it kolos*. (Her voice object, shy adjective, but-particle, people object, speak action)\n\n26. When summer came, the old falconer grew weak.\n     * *Sesen ixaio, olal lelri iaagios*. (Summer time, old falconer subject, weak adjective)\n\n27. After the fire, the people left the farm and went home.\n    * *Monlatmozh vus alolqo muniatemla, kal olal tarid*. (Fire after-particle, people subject, farm object, leave action, kal olal, home object, go action)\n\n28. The girl who had the key opened the house.\n    * *Olga\u2019l lulmo demph oamap*. (Girl\u2019s possessive, key object, house object, open action)\n\n29. Each year, the falcon flew over the hills.\n    * *Rukmi tagmi aifo loas* (Each year, falcon subject, hills object, fly action)\n\n30. The girl was held by her father.\n     * *Olga kalal alol qo mosapo*. (Girl object, father subject, held action)\n\n---\n\n**Important Note:**  This is an *interpretation* of the language based on a limited sample.  More data would be needed to create a truly robust and consistent grammar.  I've relied on patterns and assumptions based on the provided text.",
+  "response": {
+    "id": "gen-1795813258-kZz8KklqbisPYO59ivDb",
+    "object": "chat.completion",
+    "created": 1795813258,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let\u2019s break down this invented language and then tackle the translations.\n\n**Language Rules (Based on the Rosetta Stone Example)**\n\nHere\u2019s a breakdown of the rules I\u2019ve observed, based on the parallel text:\n\n*   **Word Order:** Subject-Object-Verb (SOV) is the dominant word order.\n*   **Agglutinative:** Words are formed by adding prefixes and suffixes to a root. These affixes change the meaning or grammatical function.\n*   **Case Marking:** Nouns appear with suffixes to indicate their role in the sentence (subject, object, location, etc.).  I've observed `-zh` for a subject or agent and `-ph` for an object.\n*   **Verb Conjugation:**  Verbs change form based on tense and possibly aspect (ongoing, completed).  I've seen `-tik` denoting a past action, and `-kos` indicating an ongoing action or state.\n*   **Adjectives:** Adjectives typically follow the nouns they modify.\n*   **Pronouns:** \u201cIt\u201d appears to be a generalized pronoun for \u2018he\u2019 or \u2018she\u2019 (depending on context). \u201cSor\u201d seems to be a general marker for \u2018the\u2019.\n*   **Particles/Connectors:** \u201cRal\u201d (as in \u201cril\u201d) seems to be used as a sentence-ending particle or to indicate a statement.\n*   **Sound Changes:** Some sounds shift subtly. For example, \"s\" often becomes \"z\" when before a consonant.\n*   **Unique Vocabulary:**  The language has completely novel words for common concepts (falconer, river, etc.).\n\n**Translations of the Sentences**\n\nHere are the translations of the provided sentences, based on the rules above:\n\n1.  The girl gave her father a cup of tea.\n    *   *Olga alolqo suta fas belonep.* (Girl subject, father object, tea object, give action)\n\n2.  She wrote him a letter.\n    *   *Olga lalnaqo itqo bhunanap.* (She subject, him object, letter object, write action)\n\n3.  The box was opened by the old woman.\n    *   *Sesmi oamap fik dobek*. (Box object, opened action, old woman subject)\n\n4.  Did the child see the tiger?\n    *   *Nis foyemo tigra iatsaz tik?* (Child subject, tiger object, see action, question particle)\n\n5.  Is the river long?\n    *   *Xeayesirmi kopaip tik?* (River object, long adjective, is action, question particle)\n\n6.  The wizard made the falcon fly.\n    *   *Melismi rukmi iagekes.* (Wizard subject, falcon object, fly action)\n\n7.  The man raised his hand.\n    *   *Yos atakqo tesem*. (Man subject, hand object, raise action)\n\n8.  She burned the letter.\n    *   *Olga larpo itqo lalna*. (She subject, letter object, burn action)\n\n9.  The woman who lives near the church has a small farm.\n    *   *Foyemo nalisp, kirko kolarip maza*. (Church near-location, woman subject, farm object, has action)\n\n10. The people in the valley have many fish.\n    *   *Kudara liyo, retmelqo mosir kopa*. (Valley in-location, people subject, fish object, have action)\n\n11. This is my house.\n    *   *Demmiqo fak laro*. (House object, this/my pronoun, is action)\n\n12. That is not a good place.\n     * *Taki oapoe.* (That object, good adjective, not-good action)\n\n13. Some people could not see the mountain.\n    * *Kudara vus rosbi kopaue*. (People some, mountain object, see action, unable particle)\n\n14. One could see the sixth hill from the inn.\n    * *Nis vur iatavola itapo tita*. (One object, hill sixth, see action, from inn preposition)\n\n15. He went along the river on the second day.\n    *   *Alol itmo zi kopa, birmico okap.* (He subject, river object, go action, second day day-particle)\n\n16. On the third day, they came to the inn.\n    * *Rukmi Juneco itmo vi kopa, birmico ekap*. (Third day day-particle, they subject, inn object, come action)\n\n17. The fourth girl was tall.\n    * *Nis leruko iagim*. (Fourth girl object, tall adjective)\n\n18. It is the wizard's mirror.\n     * *Melismi\u2019l demph folap*. (Wizard\u2019s possessive, mirror object)\n\n19. The wings of the falcon were grey.\n    * *Rukmi axeapinin oagiyap*. (Falcon wings object, grey adjective)\n\n20. He gave them tea in the morning.\n    * *It suta fas belonep moil*. (He subject, them object, tea object, give action, morning morning-particle)\n\n21. My friend lives on an island.\n     * *Olga kopaqo tima jalo*. (Friend object, island object, live action)\n\n22. The tiger and the unicorn were in the forest.\n    * *Tigra dunci, nukami nukami futes*. (Tiger and unicorn, forest in-location)\n\n23. I hope he is well.\n    * *Vur it puvil bawa*. (I subject, he subject, well adjective)\n\n24. The child has a small box with a key.\n    * *Nis sesmizh lulmo itqo* (Child object, box object, key object, have action)\n\n25. Her voice was shy, but she spoke to the people.\n    * *Akam oanalno, kal it kolos*. (Her voice object, shy adjective, but-particle, people object, speak action)\n\n26. When summer came, the old falconer grew weak.\n     * *Sesen ixaio, olal lelri iaagios*. (Summer time, old falconer subject, weak adjective)\n\n27. After the fire, the people left the farm and went home.\n    * *Monlatmozh vus alolqo muniatemla, kal olal tarid*. (Fire after-particle, people subject, farm object, leave action, kal olal, home object, go action)\n\n28. The girl who had the key opened the house.\n    * *Olga\u2019l lulmo demph oamap*. (Girl\u2019s possessive, key object, house object, open action)\n\n29. Each year, the falcon flew over the hills.\n    * *Rukmi tagmi aifo loas* (Each year, falcon subject, hills object, fly action)\n\n30. The girl was held by her father.\n     * *Olga kalal alol qo mosapo*. (Girl object, father subject, held action)\n\n---\n\n**Important Note:**  This is an *interpretation* of the language based on a limited sample.  More data would be needed to create a truly robust and consistent grammar.  I've relied on patterns and assumptions based on the provided text.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2223,
+      "completion_tokens": 1641,
+      "total_tokens": 3864,
+      "cost": 0.00027525,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027525,
+        "upstream_inference_prompt_cost": 0.00011115,
+        "upstream_inference_completions_cost": 0.0001641
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

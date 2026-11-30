@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 0,
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4311,
+    "completion_tokens": 1398,
+    "total_tokens": 5709,
+    "cost": 0.00056856,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00056856,
+      "upstream_inference_prompt_cost": 0.00034488,
+      "upstream_inference_completions_cost": 0.00022368
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00056856,
+  "seconds": 60.4,
+  "date": "2026-11-27 14:05:30",
+  "reply": "Okay, here are the translations of the sentences, based on the rules I\u2019ve inferred from the parallel text. Following the translations, I'll detail the rules I've deduced.  It's important to note that, with limited text, some aspects are still uncertain and may be refined with more data.\n\n**Translations:**\n\n1.  Tismo iamis pekfamizh.\n2.  Maria xearakgamoph tasmiqo gilwisqo palan.\n3.  Soos tismo oapilfor tik?\n4.  Nowarla peditico atul deniklum zana.\n5.  Louise bekmogo tasmiqo tusbon.\n6.  Semmico xearigumo pasonmo itqo kosi.\n7.  Xearommo rutwimo fus.\n8.  Hitya lukmizh oanalno tik.\n9.  Ris vur ver kas, semmico nuna tik.\n10. Louise yos hitya tik.\n11. Bek telmico ronlagarmizh.\n12. It birmizh turmo hitya tik.\n13. Wak xearom pharmo tik.\n14. Birmizh birmo ialanhil tik.\n15. Birmizh turmo iamis tik.\n16. It oalupo veritmo tik.\n17. Vus semmiqe tasmi tik.\n18. Ris deniklumqo lotse rapo kas.\n19. Ris nuna yos fase kas.\n20. It itqo mos mos.\n21. It bir vir.\n22. Lukmizh oadek tismo nis.\n23. Taklu mutmi dinva tik.\n24. Retmelmo xearommo tismoqo kar.\n25. Mubirsomi xeakelmiqo iafes tik.\n26. Sor avono akam oagaka tik.\n27. Deniklum atul oalon tik.\n28. Bek peditico yuwizh oalon tik.\n29. Taklumo axeayisso oalupo tik.\n30. Xeawormi kislumi iazombos vir.\n31. Veritmo dummi kum.\n32. Hitya fissamo mol nuri vir.\n33. Xeakelmi kilta tik.\n34. Deniklum hityaqo mos mos.\n35. Soos taklumo retmelmo vir?\n36. Soos nowarla laltenmiph vir?\n37. Rakga rutwimo mos.\n38. Hitya tasmiqo palan oalon tik.\n39. Hitya tasmi vur Louise qover tik.\n40. Ris amfimle tismoqokolmo vir iaseki.\n41. Xearommo itqo lotse.\n42. Xearommo xeanasmi iatakamigis.\n43. Gemla oapilfor tik, sor gorosmi it oamis tik.\n44. Taklu abonlaqo oadugara tik.\n45. Bekmo har yal kas.\n46. It nuri gilwis vit.\n47. It gilwis vosnamle pekfamizh.\n48. Rakga atakqo tesim.\n49. Xeawormi liayimo mirlo.\n50. Oalon nuna wakro rohon.\n51. Tismoco oafes tik.\n52. Xeawormi kislumi balhe ren, kal bekmo yal kas.\n53. Dolamfik yuwiz fissamoco zasosolmizh tak.\n54. Louise alol nowarla tik.\n55. It xeawergo nuna tik.\n56. Suta fas mos oabisa tik.\n57. Osita nuna taklumo nuna.\n58. Semmi tasmi xeawormi tusbon.\n59. Soos dummi lukmizh vol?\n60. Mubirsomi mutmi yeski.\n\n**Language Rules (Deduced):**\n\n*   **Basic Word Order:**  The language appears to be SOV (Subject-Object-Verb) but quite flexible. Adjectives and possessives generally precede the nouns they modify.\n*   **Plurals:** Plurals may be indicated by word order, else it's unclear.\n*   **Articles:**  There does not appear to be a definite or indefinite article (like \"the\" or \"a\").\n*   **Prepositions:**  Prepositions (*to*, *from*, *in*) are often suffixed to nouns (e.g., *tismoph* - \"to the river\").\n*   **Questions:** Questions are indicated by starting with \u201cSoos\u201d or ending with \u201ctik?\u201d.\n*   **Verb Conjugation:**  Verbs don't show much explicit conjugation for tense, but context is important. \u2018Rir\u2019/\u201dRil\u201d is often suffixed to dialogue.\n*   **Negation:** \u201cKas\u201d is used to negate statements.\n*   **Pronouns:**  \"It\" is used for \u201cHe/She/It\u201d.  More pronouns (we, you, they) are not yet apparent.\n*   **Possessive:** 'qo' seems to indicate possession (e.g., \"Louiseqo suta\" \u2014 Louise's cup\u201d).\n*   **Compound Nouns:** Multiple nouns are combined to convey a more specific meaning (e.g., \"telmico Dwarfmo\" - Mountain Dwarf).\n*   **Adjectives:** Appear to come before nouns.\n*   **Emphasis:** Word order might be shifted for emphasis, but more data is needed to confirm.\n* **Time:** 'Birmizh' appears related to day.\n\n\n\n**Limitations & Considerations:**\n\n*   **Limited Data:**  The rules are all based on a relatively small sample text. There are undoubtedly nuances and complexities not captured here.\n*   **Ambiguity:** Some phrases have multiple possible interpretations, and it\u2019s difficult to determine the most accurate meaning without more context.\n*   **Idioms:** I have attempted to translate as literally as possible, but there may be idiomatic expressions in the invented language that I have missed.\n\n\n\nI\u2019ve done my best to apply the demonstrable rules. Further text would be necessary to refine these rules and improve the accuracy of the translations.",
+  "response": {
+    "id": "gen-1795813470-Pa9OXGBgE6ZyYS8TCWz3",
+    "object": "chat.completion",
+    "created": 1795813470,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, here are the translations of the sentences, based on the rules I\u2019ve inferred from the parallel text. Following the translations, I'll detail the rules I've deduced.  It's important to note that, with limited text, some aspects are still uncertain and may be refined with more data.\n\n**Translations:**\n\n1.  Tismo iamis pekfamizh.\n2.  Maria xearakgamoph tasmiqo gilwisqo palan.\n3.  Soos tismo oapilfor tik?\n4.  Nowarla peditico atul deniklum zana.\n5.  Louise bekmogo tasmiqo tusbon.\n6.  Semmico xearigumo pasonmo itqo kosi.\n7.  Xearommo rutwimo fus.\n8.  Hitya lukmizh oanalno tik.\n9.  Ris vur ver kas, semmico nuna tik.\n10. Louise yos hitya tik.\n11. Bek telmico ronlagarmizh.\n12. It birmizh turmo hitya tik.\n13. Wak xearom pharmo tik.\n14. Birmizh birmo ialanhil tik.\n15. Birmizh turmo iamis tik.\n16. It oalupo veritmo tik.\n17. Vus semmiqe tasmi tik.\n18. Ris deniklumqo lotse rapo kas.\n19. Ris nuna yos fase kas.\n20. It itqo mos mos.\n21. It bir vir.\n22. Lukmizh oadek tismo nis.\n23. Taklu mutmi dinva tik.\n24. Retmelmo xearommo tismoqo kar.\n25. Mubirsomi xeakelmiqo iafes tik.\n26. Sor avono akam oagaka tik.\n27. Deniklum atul oalon tik.\n28. Bek peditico yuwizh oalon tik.\n29. Taklumo axeayisso oalupo tik.\n30. Xeawormi kislumi iazombos vir.\n31. Veritmo dummi kum.\n32. Hitya fissamo mol nuri vir.\n33. Xeakelmi kilta tik.\n34. Deniklum hityaqo mos mos.\n35. Soos taklumo retmelmo vir?\n36. Soos nowarla laltenmiph vir?\n37. Rakga rutwimo mos.\n38. Hitya tasmiqo palan oalon tik.\n39. Hitya tasmi vur Louise qover tik.\n40. Ris amfimle tismoqokolmo vir iaseki.\n41. Xearommo itqo lotse.\n42. Xearommo xeanasmi iatakamigis.\n43. Gemla oapilfor tik, sor gorosmi it oamis tik.\n44. Taklu abonlaqo oadugara tik.\n45. Bekmo har yal kas.\n46. It nuri gilwis vit.\n47. It gilwis vosnamle pekfamizh.\n48. Rakga atakqo tesim.\n49. Xeawormi liayimo mirlo.\n50. Oalon nuna wakro rohon.\n51. Tismoco oafes tik.\n52. Xeawormi kislumi balhe ren, kal bekmo yal kas.\n53. Dolamfik yuwiz fissamoco zasosolmizh tak.\n54. Louise alol nowarla tik.\n55. It xeawergo nuna tik.\n56. Suta fas mos oabisa tik.\n57. Osita nuna taklumo nuna.\n58. Semmi tasmi xeawormi tusbon.\n59. Soos dummi lukmizh vol?\n60. Mubirsomi mutmi yeski.\n\n**Language Rules (Deduced):**\n\n*   **Basic Word Order:**  The language appears to be SOV (Subject-Object-Verb) but quite flexible. Adjectives and possessives generally precede the nouns they modify.\n*   **Plurals:** Plurals may be indicated by word order, else it's unclear.\n*   **Articles:**  There does not appear to be a definite or indefinite article (like \"the\" or \"a\").\n*   **Prepositions:**  Prepositions (*to*, *from*, *in*) are often suffixed to nouns (e.g., *tismoph* - \"to the river\").\n*   **Questions:** Questions are indicated by starting with \u201cSoos\u201d or ending with \u201ctik?\u201d.\n*   **Verb Conjugation:**  Verbs don't show much explicit conjugation for tense, but context is important. \u2018Rir\u2019/\u201dRil\u201d is often suffixed to dialogue.\n*   **Negation:** \u201cKas\u201d is used to negate statements.\n*   **Pronouns:**  \"It\" is used for \u201cHe/She/It\u201d.  More pronouns (we, you, they) are not yet apparent.\n*   **Possessive:** 'qo' seems to indicate possession (e.g., \"Louiseqo suta\" \u2014 Louise's cup\u201d).\n*   **Compound Nouns:** Multiple nouns are combined to convey a more specific meaning (e.g., \"telmico Dwarfmo\" - Mountain Dwarf).\n*   **Adjectives:** Appear to come before nouns.\n*   **Emphasis:** Word order might be shifted for emphasis, but more data is needed to confirm.\n* **Time:** 'Birmizh' appears related to day.\n\n\n\n**Limitations & Considerations:**\n\n*   **Limited Data:**  The rules are all based on a relatively small sample text. There are undoubtedly nuances and complexities not captured here.\n*   **Ambiguity:** Some phrases have multiple possible interpretations, and it\u2019s difficult to determine the most accurate meaning without more context.\n*   **Idioms:** I have attempted to translate as literally as possible, but there may be idiomatic expressions in the invented language that I have missed.\n\n\n\nI\u2019ve done my best to apply the demonstrable rules. Further text would be necessary to refine these rules and improve the accuracy of the translations.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4311,
+      "completion_tokens": 1398,
+      "total_tokens": 5709,
+      "cost": 0.00056856,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00056856,
+        "upstream_inference_prompt_cost": 0.00034488,
+        "upstream_inference_completions_cost": 0.00022368
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

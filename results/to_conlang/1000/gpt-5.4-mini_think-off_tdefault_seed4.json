@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 4,
+  "thinking": "off",
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3986,
+    "completion_tokens": 1025,
+    "total_tokens": 5011,
+    "cost": 0.002505,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 3840,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.002505,
+      "upstream_inference_prompt_cost": 0.00019875,
+      "upstream_inference_completions_cost": 0.00230625
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.002505,
+  "seconds": 4.0,
+  "date": "2026-11-29 20:06:05",
+  "reply": "1. Tismo iamis iaseki tik.\n\n2. Tasmiqo Maria xearakgamoph bhumos.\n\n3. Soos tismo oapilfor tik?\n\n4. Nowarla alolqo peditico zana.\n\n5. Louise bekmoqo tasmiqo tusbon.\n\n6. Semmi xeawormoqo tasmiqo kosi.\n\n7. Xeawormo peditico puros.\n\n8. Hitya lukmoko nis oanalno tik.\n\n9. It hitya vur ver, semmico nuna tik.\n\n10. Louise yos hitya tik.\n\n11. Bekmo telmizh luk.\n\n12. It birmi xearakgamik tik.\n\n13. Wakmo iatakalale datmi tik.\n\n14. Datmi birmizh ialanhil tik.\n\n15. Datmi iatakalale iamis tik.\n\n16. Konikbol verit tik.\n\n17. Vus semmi tasmi tik.\n\n18. Ris deniklum ialon lotse rapo kas.\n\n19. Ris yos semmico nuna balhe ren kas.\n\n20. It Louiseqo suta fas avotenmirqo bhumos.\n\n21. Xeawormi innmoph rar.\n\n22. It lukmozh oadek, sor tismo nis lukmozh tik.\n\n23. Taklu mutmi mirde tutzor.\n\n24. Retmelmo tismoqo xearommo ren dil.\n\n25. Mubirsomi xeakelmiph iafes tik.\n\n26. Alol avono akam oagaka tik.\n\n27. Deniklum axeatak oalon tik.\n\n28. Bekmo peditico xeatakbol tik.\n\n29. Taklumo axeayisso oalupo tik.\n\n30. Xeawormi liyimoco kislumi vazik.\n\n31. Veritmo datmi kut kum.\n\n32. Hitya fissaph vir.\n\n33. Xeakelmi konikbol tik.\n\n34. Deniklum Louiseqo mebeyoqo bhumos.\n\n35. Soos taklumo retmelmo vazik?\n\n36. Soos nowarla laltenmiph rar rapo tik?\n\n37. Avotenmirqo hitya puros.\n\n38. Hitya lukmozh xearakgamoph tasmiqo ialon oalon tik.\n\n39. Tasmi hitya xearakgamizh kosi yos tik.\n\n40. It datmiph tismo kut iaseki tabo.\n\n41. Xeawormo itqo lotse.\n\n42. Xeait xearommo xeanasmiqo dil tik.\n\n43. Gemla oapilfor tik, sor gorosmi itmizh iamis tik.\n\n44. Taklumo atul oadugara tik.\n\n45. Bekmo mol har yal kas.\n\n46. Xeait avotenmirqo nuri dil.\n\n47. It pekfamizh iaseki tata lukmoph rar.\n\n48. Hitya atakqo tesim.\n\n49. Xeawormi liyimoco luk.\n\n50. Ialon hitya semmi rohon wakmizh.\n\n51. Tismoco kammo oafes tik.\n\n52. Xeawormi kislumi ialon balhe ren, kal bekmo yal kas.\n\n53. Rosbi peditico telmifissazh tik.\n\n54. Louiseqo alol nowarla tik.\n\n55. It xeawormi hitya tik.\n\n56. Suta fas maweqo oabisa tik.\n\n57. Tikpo muko hitya takluph tirsekemle.\n\n58. Semmi kislumi xeawormoph tusbon.\n\n59. Soos konikbol lukmoph datmi tik?\n\n60. Mubirsomiko mut yeski.\n\nRules worked out:\n- Basic word order is fairly flexible, but the language often places the subject before the verb, and objects can precede or follow depending on construction.\n- Possession is marked with **-qo** on the possessed noun: \u201cMaria\u2019s song\u201d = **tasmiqo Maria**, \u201cthe king\u2019s friend\u201d = **semmico nuna**.\n- Adjectives generally follow the noun: **tismo oadek** = small river.\n- Relative clauses use a word like **hitya** for \u201cwho/that\u201d: **hitya lukmoko nis** = who lives in the village.\n- \u201cOf\u201d phrases are often expressed by noun + possessor/genitive-like marking rather than a separate \u201cof\u201d.\n- Past events are not marked by a separate tense ending in the English sense; context and time expressions carry the meaning.\n- Negation uses **kas** after the verb or clause.\n- Questions often begin with **soos**.\n- The language uses fixed forms for numbers/ordinals like **birmizh** (second), **iatakalale** (fourth), **semmi** (king/old? from context as \u201cking\u201d), and **ialon** (old).",
+  "response": {
+    "id": "gen-1796007961-3xcphQg1nJj1jqDj9dc2",
+    "object": "chat.completion",
+    "created": 1796007961,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Tismo iamis iaseki tik.\n\n2. Tasmiqo Maria xearakgamoph bhumos.\n\n3. Soos tismo oapilfor tik?\n\n4. Nowarla alolqo peditico zana.\n\n5. Louise bekmoqo tasmiqo tusbon.\n\n6. Semmi xeawormoqo tasmiqo kosi.\n\n7. Xeawormo peditico puros.\n\n8. Hitya lukmoko nis oanalno tik.\n\n9. It hitya vur ver, semmico nuna tik.\n\n10. Louise yos hitya tik.\n\n11. Bekmo telmizh luk.\n\n12. It birmi xearakgamik tik.\n\n13. Wakmo iatakalale datmi tik.\n\n14. Datmi birmizh ialanhil tik.\n\n15. Datmi iatakalale iamis tik.\n\n16. Konikbol verit tik.\n\n17. Vus semmi tasmi tik.\n\n18. Ris deniklum ialon lotse rapo kas.\n\n19. Ris yos semmico nuna balhe ren kas.\n\n20. It Louiseqo suta fas avotenmirqo bhumos.\n\n21. Xeawormi innmoph rar.\n\n22. It lukmozh oadek, sor tismo nis lukmozh tik.\n\n23. Taklu mutmi mirde tutzor.\n\n24. Retmelmo tismoqo xearommo ren dil.\n\n25. Mubirsomi xeakelmiph iafes tik.\n\n26. Alol avono akam oagaka tik.\n\n27. Deniklum axeatak oalon tik.\n\n28. Bekmo peditico xeatakbol tik.\n\n29. Taklumo axeayisso oalupo tik.\n\n30. Xeawormi liyimoco kislumi vazik.\n\n31. Veritmo datmi kut kum.\n\n32. Hitya fissaph vir.\n\n33. Xeakelmi konikbol tik.\n\n34. Deniklum Louiseqo mebeyoqo bhumos.\n\n35. Soos taklumo retmelmo vazik?\n\n36. Soos nowarla laltenmiph rar rapo tik?\n\n37. Avotenmirqo hitya puros.\n\n38. Hitya lukmozh xearakgamoph tasmiqo ialon oalon tik.\n\n39. Tasmi hitya xearakgamizh kosi yos tik.\n\n40. It datmiph tismo kut iaseki tabo.\n\n41. Xeawormo itqo lotse.\n\n42. Xeait xearommo xeanasmiqo dil tik.\n\n43. Gemla oapilfor tik, sor gorosmi itmizh iamis tik.\n\n44. Taklumo atul oadugara tik.\n\n45. Bekmo mol har yal kas.\n\n46. Xeait avotenmirqo nuri dil.\n\n47. It pekfamizh iaseki tata lukmoph rar.\n\n48. Hitya atakqo tesim.\n\n49. Xeawormi liyimoco luk.\n\n50. Ialon hitya semmi rohon wakmizh.\n\n51. Tismoco kammo oafes tik.\n\n52. Xeawormi kislumi ialon balhe ren, kal bekmo yal kas.\n\n53. Rosbi peditico telmifissazh tik.\n\n54. Louiseqo alol nowarla tik.\n\n55. It xeawormi hitya tik.\n\n56. Suta fas maweqo oabisa tik.\n\n57. Tikpo muko hitya takluph tirsekemle.\n\n58. Semmi kislumi xeawormoph tusbon.\n\n59. Soos konikbol lukmoph datmi tik?\n\n60. Mubirsomiko mut yeski.\n\nRules worked out:\n- Basic word order is fairly flexible, but the language often places the subject before the verb, and objects can precede or follow depending on construction.\n- Possession is marked with **-qo** on the possessed noun: \u201cMaria\u2019s song\u201d = **tasmiqo Maria**, \u201cthe king\u2019s friend\u201d = **semmico nuna**.\n- Adjectives generally follow the noun: **tismo oadek** = small river.\n- Relative clauses use a word like **hitya** for \u201cwho/that\u201d: **hitya lukmoko nis** = who lives in the village.\n- \u201cOf\u201d phrases are often expressed by noun + possessor/genitive-like marking rather than a separate \u201cof\u201d.\n- Past events are not marked by a separate tense ending in the English sense; context and time expressions carry the meaning.\n- Negation uses **kas** after the verb or clause.\n- Questions often begin with **soos**.\n- The language uses fixed forms for numbers/ordinals like **birmizh** (second), **iatakalale** (fourth), **semmi** (king/old? from context as \u201cking\u201d), and **ialon** (old).",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3986,
+      "completion_tokens": 1025,
+      "total_tokens": 5011,
+      "cost": 0.002505,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 3840,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002505,
+        "upstream_inference_prompt_cost": 0.00019875,
+        "upstream_inference_completions_cost": 0.00230625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

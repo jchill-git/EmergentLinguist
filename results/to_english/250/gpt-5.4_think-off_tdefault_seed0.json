@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "openai/gpt-5.4",
+  "temperature": "default",
+  "seed": 0,
+  "thinking": "off",
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "openai/gpt-5.4",
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 1.5,
+        "completion": 9
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1153,
+    "completion_tokens": 413,
+    "total_tokens": 1566,
+    "cost": 0.00453875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00453875,
+      "upstream_inference_prompt_cost": 0.00144125,
+      "upstream_inference_completions_cost": 0.0030975
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00453875,
+  "seconds": 5.8,
+  "date": "2026-11-29 19:57:42",
+  "reply": "1. The father found the letter near the church.\n\n2. Can the old man see the world on the way?\n\n3. She asked him for a letter.\n\n4. The child learned and went to the town.\n\n5. The man found the house.\n\n6. The father lived in a small village by the river.\n\n7. The king's house was cold.\n\n8. A young brother found a very good friend.\n\n9. The hills were long, and the winter was first.\n\n10. Her brother held the letter, but he did not hold the morning.\n\n11. In the fourth year, they came to the town at the second light.\n\n12. That was what he said, that he was very cold.\n\n13. This word was good, but that name was not.\n\n14. One of them wanted to see the world on the way.\n\n15. The morning was old, and they left for the town.\n\nRules worked out:\n- **Word order** is generally Subject\u2013Verb\u2013Object.\n- **sor** = \u201cand\u201d, **kal** = \u201cbut\u201d, **ril** = \u201csaid\u201d.\n- **soos ... rapo?** marks a yes/no question, often \u201ccan ... ?\u201d\n- **kas** means negation: \u201cnot.\u201d\n- **-qo** often marks past tense or a completed verb.\n- **o-** often marks possession or adjectival relation, like \u201cher,\u201d \u201cold,\u201d or \u201cgood,\u201d depending on the stem.\n- **xea-** appears in words for natural/plural categories like rivers, hills, or ordinal/time expressions.\n- **ris** = \u201cone,\u201d **fak** = \u201cthis,\u201d **it** = \u201che/she/it/that\u201d depending on context.\n- **-mi / -mizh / -mico** often relate to location/time phrases such as \u201cin,\u201d \u201cat,\u201d or \u201con the nth day.\u201d\n- Nouns can be modified after or before the noun depending on fixed expressions in the language.",
+  "response": {
+    "id": "gen-1796007456-dKMybNyA6fcLr4p8YVp2",
+    "object": "chat.completion",
+    "created": 1796007456,
+    "model": "openai/gpt-5.4",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. The father found the letter near the church.\n\n2. Can the old man see the world on the way?\n\n3. She asked him for a letter.\n\n4. The child learned and went to the town.\n\n5. The man found the house.\n\n6. The father lived in a small village by the river.\n\n7. The king's house was cold.\n\n8. A young brother found a very good friend.\n\n9. The hills were long, and the winter was first.\n\n10. Her brother held the letter, but he did not hold the morning.\n\n11. In the fourth year, they came to the town at the second light.\n\n12. That was what he said, that he was very cold.\n\n13. This word was good, but that name was not.\n\n14. One of them wanted to see the world on the way.\n\n15. The morning was old, and they left for the town.\n\nRules worked out:\n- **Word order** is generally Subject\u2013Verb\u2013Object.\n- **sor** = \u201cand\u201d, **kal** = \u201cbut\u201d, **ril** = \u201csaid\u201d.\n- **soos ... rapo?** marks a yes/no question, often \u201ccan ... ?\u201d\n- **kas** means negation: \u201cnot.\u201d\n- **-qo** often marks past tense or a completed verb.\n- **o-** often marks possession or adjectival relation, like \u201cher,\u201d \u201cold,\u201d or \u201cgood,\u201d depending on the stem.\n- **xea-** appears in words for natural/plural categories like rivers, hills, or ordinal/time expressions.\n- **ris** = \u201cone,\u201d **fak** = \u201cthis,\u201d **it** = \u201che/she/it/that\u201d depending on context.\n- **-mi / -mizh / -mico** often relate to location/time phrases such as \u201cin,\u201d \u201cat,\u201d or \u201con the nth day.\u201d\n- Nouns can be modified after or before the noun depending on fixed expressions in the language.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1153,
+      "completion_tokens": 413,
+      "total_tokens": 1566,
+      "cost": 0.00453875,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00453875,
+        "upstream_inference_prompt_cost": 0.00144125,
+        "upstream_inference_completions_cost": 0.0030975
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

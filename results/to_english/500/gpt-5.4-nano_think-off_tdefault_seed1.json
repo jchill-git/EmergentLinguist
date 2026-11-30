@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "openai/gpt-5.4-nano",
+  "temperature": "default",
+  "seed": 1,
+  "thinking": "off",
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "openai/gpt-5.4-nano",
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.12,
+        "completion": 0.75
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2171,
+    "completion_tokens": 820,
+    "total_tokens": 2991,
+    "cost": 0.00056832,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00056832,
+      "upstream_inference_prompt_cost": 5.582e-05,
+      "upstream_inference_completions_cost": 0.0005125
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00056832,
+  "seconds": 16.8,
+  "date": "2026-11-29 20:05:13",
+  "reply": "1. **The roads in the summer led along the mountainsides.**\n\n2. **It gave her a small key.**\n\n3. **The old woman followed the river.**\n\n4. **Who had come to the church with the child?**\n\n5. **Who was the wizard?**\n\n6. **The wizard opened the box and showed her.**\n\n7. **A good man raised his hand.**\n\n8. **It did not speak a word.**\n\n9. **Near the forest, she walked past the old man\u2019s house.**\n\n10. **The people along the fields saw her coming.**\n\n11. **This falcon arrived every morning.**\n\n12. **That wizard was still in the box.**\n\n13. **Some people in the valley were crying.**\n\n14. **No one on the island understood the message.**\n\n15. **At the end of the second day, they went back.**\n\n16. **On the sixth day, the old woman reached her home.**\n\n17. **In the summer, she came to the mountain-house.**\n\n18. **It was very bright.**\n\n19. **In the box, there were soot-covered wings.**\n\n20. **At the fourth morning, she started along the road.**\n\n21. **Another one was her father.**\n\n22. **The valley was full of many people.**\n\n23. **I hope it is well now.**\n\n24. **They looked at each other, and then he smiled.**\n\n25. **Her voice was shy, but it did not stop.**\n\n26. **When the fire began, the falcon grew frightened.**\n\n27. **The wizard lived in the fire summer, and people brought fish.**\n\n28. **She turned the key in the box.**\n\n29. **Each morning the falcon flew over the farms.**\n\n30. **The tall man held her mirror to his face.**\n\n---\n\n## Brief rules inferred for the invented language\n\n- **Word order is flexible**, but there are consistent patterns:\n  - Typical clauses look like **Subject \u2013 time/place \u2013 verb \u2013 objects/complements**.\n  - Many sentences place **time phrases** (e.g., *rukmi* \u201cmorning\u201d, *birmizh* \u201cday\u201d, *hityami* \u201csummer\u201d) near the front.\n- **Plural/collective meanings** are expressed with a word like **fis(s)amozh / roske** (appearing with \u201cmany people/people in the fields\u201d).\n- **Relatives/embedded information** (\u201cthat\u2026\u201d, \u201cwhat/where\u2026\u201d, \u201cI know\u2026\u201d) appear with constructions using words like **laro** and **ren** (often showing \u201csay/know/come back\u201d complement-like structures).\n- **Pronouns/argument marking**:\n  - **-mi / -qo / -ph** endings seem to mark **who/whom/possession/goal** in a consistent way (e.g., *Olgaqo* in \u201cwrite Olga a letter\u201d, *itqo* with \u201cgave her a look / could not take it home\u201d).\n- **Core verbs** from the story:\n  - verbs like **alol** = \u201clook/speak\u201d, **lesli** = \u201cturn\u201d, **fus/fus** = \u201copen\u201d, **atak** = \u201chand\u201d, **liral/vid-** patterns indicate \u201cgo/fly/come back\u201d, etc.  \n  - Some generated sentences reuse story-verb roots, so translations depend on those mappings.\n- **Negation**: appears with a particle/word like **yal kas** = \u201cdid not / was not\u201d.\n- **Questions** use **Soos \u2026?** (shown in the story snippet patterns).\n\nIf you want, I can also show (for each numbered translation) exactly which invented words I treated as \u201ctime/place/verb/object\u201d based on the story parallels\u2014some of the later sentences are ambiguous without more data.",
+  "response": {
+    "id": "gen-1796007897-s1GCQagD833ou9eJB5AW",
+    "object": "chat.completion",
+    "created": 1796007897,
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. **The roads in the summer led along the mountainsides.**\n\n2. **It gave her a small key.**\n\n3. **The old woman followed the river.**\n\n4. **Who had come to the church with the child?**\n\n5. **Who was the wizard?**\n\n6. **The wizard opened the box and showed her.**\n\n7. **A good man raised his hand.**\n\n8. **It did not speak a word.**\n\n9. **Near the forest, she walked past the old man\u2019s house.**\n\n10. **The people along the fields saw her coming.**\n\n11. **This falcon arrived every morning.**\n\n12. **That wizard was still in the box.**\n\n13. **Some people in the valley were crying.**\n\n14. **No one on the island understood the message.**\n\n15. **At the end of the second day, they went back.**\n\n16. **On the sixth day, the old woman reached her home.**\n\n17. **In the summer, she came to the mountain-house.**\n\n18. **It was very bright.**\n\n19. **In the box, there were soot-covered wings.**\n\n20. **At the fourth morning, she started along the road.**\n\n21. **Another one was her father.**\n\n22. **The valley was full of many people.**\n\n23. **I hope it is well now.**\n\n24. **They looked at each other, and then he smiled.**\n\n25. **Her voice was shy, but it did not stop.**\n\n26. **When the fire began, the falcon grew frightened.**\n\n27. **The wizard lived in the fire summer, and people brought fish.**\n\n28. **She turned the key in the box.**\n\n29. **Each morning the falcon flew over the farms.**\n\n30. **The tall man held her mirror to his face.**\n\n---\n\n## Brief rules inferred for the invented language\n\n- **Word order is flexible**, but there are consistent patterns:\n  - Typical clauses look like **Subject \u2013 time/place \u2013 verb \u2013 objects/complements**.\n  - Many sentences place **time phrases** (e.g., *rukmi* \u201cmorning\u201d, *birmizh* \u201cday\u201d, *hityami* \u201csummer\u201d) near the front.\n- **Plural/collective meanings** are expressed with a word like **fis(s)amozh / roske** (appearing with \u201cmany people/people in the fields\u201d).\n- **Relatives/embedded information** (\u201cthat\u2026\u201d, \u201cwhat/where\u2026\u201d, \u201cI know\u2026\u201d) appear with constructions using words like **laro** and **ren** (often showing \u201csay/know/come back\u201d complement-like structures).\n- **Pronouns/argument marking**:\n  - **-mi / -qo / -ph** endings seem to mark **who/whom/possession/goal** in a consistent way (e.g., *Olgaqo* in \u201cwrite Olga a letter\u201d, *itqo* with \u201cgave her a look / could not take it home\u201d).\n- **Core verbs** from the story:\n  - verbs like **alol** = \u201clook/speak\u201d, **lesli** = \u201cturn\u201d, **fus/fus** = \u201copen\u201d, **atak** = \u201chand\u201d, **liral/vid-** patterns indicate \u201cgo/fly/come back\u201d, etc.  \n  - Some generated sentences reuse story-verb roots, so translations depend on those mappings.\n- **Negation**: appears with a particle/word like **yal kas** = \u201cdid not / was not\u201d.\n- **Questions** use **Soos \u2026?** (shown in the story snippet patterns).\n\nIf you want, I can also show (for each numbered translation) exactly which invented words I treated as \u201ctime/place/verb/object\u201d based on the story parallels\u2014some of the later sentences are ambiguous without more data.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2171,
+      "completion_tokens": 820,
+      "total_tokens": 2991,
+      "cost": 0.00056832,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1792,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00056832,
+        "upstream_inference_prompt_cost": 5.582e-05,
+        "upstream_inference_completions_cost": 0.0005125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

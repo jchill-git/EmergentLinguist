@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 2,
+  "thinking": "off",
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3986,
+    "completion_tokens": 971,
+    "total_tokens": 4957,
+    "cost": 0.0023835,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 3840,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0023835,
+      "upstream_inference_prompt_cost": 0.00019875,
+      "upstream_inference_completions_cost": 0.00218475
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0023835,
+  "seconds": 3.7,
+  "date": "2026-11-29 20:05:57",
+  "reply": "1. Tismo iamis vir iaseki.  \n2. Tasmiqo Mariazh xearakgamoph bhumos.  \n3. Soos tismo oapilfor tik?  \n4. Nowarla alolqo peditico zana.  \n5. Louise bekmoqo tasmi tusbon.  \n6. Semmi xeawormiqo lirguqeo kosi.  \n7. Xearommo peditico puros.  \n8. Hitya lukmoko nis rurdi vak.  \n9. It hitya vur ver semmico nuna tik.  \n10. Louise hitya yos vak.  \n11. Bekmo telmizh rurdi.  \n12. It birmizh rakga.  \n13. Wakmo iatel tik.  \n14. Datmi birmizh ihalnhil tik.  \n15. Iaseki birmizh iamis tik.  \n16. Kon hafilit oalupo tik.  \n17. Vus semmi rosbiqo tasmi tik.  \n18. Ris deniklum oalon lotse rapo kas.  \n19. Ris yos nuna lotse balhe ren kas.  \n20. It bhumos avotenmirqo suta.  \n21. Xeawormi innmoph vir.  \n22. Tel tismo nis lukmo oadek tik.  \n23. Taklu mutmi mirde tutzor.  \n24. Retmelmo tismoqo xearommo dil ren.  \n25. Mubirsomi xeakelmiph iafes tik.  \n26. Avono akam oagaka tik.  \n27. Deniklum axeatak oalon tik.  \n28. Bekmo peditico xeatakqo zana tik.  \n29. Taklumo axeayisso oalupo tik.  \n30. Xeawormi semmiqo kislumi vazik.  \n31. Veritmo datmiph kut kum.  \n32. Hitya fissamizh nuri vir.  \n33. Konik xeakelmi oabisa tik.  \n34. Deniklum hityaqo mebeyoqo bhumos.  \n35. Soos taklu retmelmo vazik?  \n36. Soos nowarla laltenmiph rar?  \n37. Avotenmir hityaqo puros tik.  \n38. Hitya tasmiqo xearakgamizh vak.  \n39. Hitya tasmiqo hitya zanaerg vak.  \n40. Hitya datmi kut tismo kalte iaseki.  \n41. Xearommo itqo lotse.  \n42. Xearommo kar xeanasmi dil.  \n43. Gemla oapilfor tik, sor gorosmi itmiph iamis tik.  \n44. Taklumo atul oabisa tik.  \n45. Bekmo tabo har yal kas.  \n46. Xeawormi avotenmirqo nuri dil.  \n47. It vusnamle lukmoko pekfamizh iaseki.  \n48. Hitya axeatakqo tesim.  \n49. Xeawormi xeabisa liyimoco.  \n50. Oalon semmi wakmizh rohon.  \n51. Tismoco akam iafes tik.  \n52. Xeawormi kislumi ialon balhe ren, kal bekmo yal kas.  \n53. Rosbi peditico fissamoco nis tik.  \n54. Louise alol nowarla tik.  \n55. It xeawormiqo semmi tik.  \n56. Fas teqo oabisa tik.  \n57. Telmizh avono takluph lirle.  \n58. Xeawormi semmiqo tasmi tusbon.  \n59. Soos kon tismo lukmoph rar?  \n60. Mubirsomi mutmi yeski.\n\nRules I worked out:\n- Word order is generally Subject-Object-Verb.\n- Adjectives often follow the noun.\n- Possession uses noun + `qo`/`miph`/`moco`/similar links; \u201cof\u201d is often marked this way.\n- Relative clauses use `hitya` for \u201cwho/that\u201d and usually come after the noun.\n- Past tense is often unmarked; some time phrases indicate sequence.\n- Questions use `soos` at the start.\n- Negation uses `yal kas`.\n- Pronouns and demonstratives often use `it` (she/he/it), `kon` (this), `vus` (that).\n- \u201cBy/from/with/in\u201d relations are handled by postpositional-like endings or separate markers, not English-style prepositions.",
+  "response": {
+    "id": "gen-1796007954-cPojEhMbl31er1x6fld2",
+    "object": "chat.completion",
+    "created": 1796007954,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Tismo iamis vir iaseki.  \n2. Tasmiqo Mariazh xearakgamoph bhumos.  \n3. Soos tismo oapilfor tik?  \n4. Nowarla alolqo peditico zana.  \n5. Louise bekmoqo tasmi tusbon.  \n6. Semmi xeawormiqo lirguqeo kosi.  \n7. Xearommo peditico puros.  \n8. Hitya lukmoko nis rurdi vak.  \n9. It hitya vur ver semmico nuna tik.  \n10. Louise hitya yos vak.  \n11. Bekmo telmizh rurdi.  \n12. It birmizh rakga.  \n13. Wakmo iatel tik.  \n14. Datmi birmizh ihalnhil tik.  \n15. Iaseki birmizh iamis tik.  \n16. Kon hafilit oalupo tik.  \n17. Vus semmi rosbiqo tasmi tik.  \n18. Ris deniklum oalon lotse rapo kas.  \n19. Ris yos nuna lotse balhe ren kas.  \n20. It bhumos avotenmirqo suta.  \n21. Xeawormi innmoph vir.  \n22. Tel tismo nis lukmo oadek tik.  \n23. Taklu mutmi mirde tutzor.  \n24. Retmelmo tismoqo xearommo dil ren.  \n25. Mubirsomi xeakelmiph iafes tik.  \n26. Avono akam oagaka tik.  \n27. Deniklum axeatak oalon tik.  \n28. Bekmo peditico xeatakqo zana tik.  \n29. Taklumo axeayisso oalupo tik.  \n30. Xeawormi semmiqo kislumi vazik.  \n31. Veritmo datmiph kut kum.  \n32. Hitya fissamizh nuri vir.  \n33. Konik xeakelmi oabisa tik.  \n34. Deniklum hityaqo mebeyoqo bhumos.  \n35. Soos taklu retmelmo vazik?  \n36. Soos nowarla laltenmiph rar?  \n37. Avotenmir hityaqo puros tik.  \n38. Hitya tasmiqo xearakgamizh vak.  \n39. Hitya tasmiqo hitya zanaerg vak.  \n40. Hitya datmi kut tismo kalte iaseki.  \n41. Xearommo itqo lotse.  \n42. Xearommo kar xeanasmi dil.  \n43. Gemla oapilfor tik, sor gorosmi itmiph iamis tik.  \n44. Taklumo atul oabisa tik.  \n45. Bekmo tabo har yal kas.  \n46. Xeawormi avotenmirqo nuri dil.  \n47. It vusnamle lukmoko pekfamizh iaseki.  \n48. Hitya axeatakqo tesim.  \n49. Xeawormi xeabisa liyimoco.  \n50. Oalon semmi wakmizh rohon.  \n51. Tismoco akam iafes tik.  \n52. Xeawormi kislumi ialon balhe ren, kal bekmo yal kas.  \n53. Rosbi peditico fissamoco nis tik.  \n54. Louise alol nowarla tik.  \n55. It xeawormiqo semmi tik.  \n56. Fas teqo oabisa tik.  \n57. Telmizh avono takluph lirle.  \n58. Xeawormi semmiqo tasmi tusbon.  \n59. Soos kon tismo lukmoph rar?  \n60. Mubirsomi mutmi yeski.\n\nRules I worked out:\n- Word order is generally Subject-Object-Verb.\n- Adjectives often follow the noun.\n- Possession uses noun + `qo`/`miph`/`moco`/similar links; \u201cof\u201d is often marked this way.\n- Relative clauses use `hitya` for \u201cwho/that\u201d and usually come after the noun.\n- Past tense is often unmarked; some time phrases indicate sequence.\n- Questions use `soos` at the start.\n- Negation uses `yal kas`.\n- Pronouns and demonstratives often use `it` (she/he/it), `kon` (this), `vus` (that).\n- \u201cBy/from/with/in\u201d relations are handled by postpositional-like endings or separate markers, not English-style prepositions.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3986,
+      "completion_tokens": 971,
+      "total_tokens": 4957,
+      "cost": 0.0023835,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 3840,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0023835,
+        "upstream_inference_prompt_cost": 0.00019875,
+        "upstream_inference_completions_cost": 0.00218475
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

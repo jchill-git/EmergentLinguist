@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "openai/gpt-5.4",
+  "temperature": "default",
+  "seed": 3,
+  "thinking": "off",
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "openai/gpt-5.4",
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 1.5,
+        "completion": 9
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1113,
+    "completion_tokens": 429,
+    "total_tokens": 1542,
+    "cost": 0.00460875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00460875,
+      "upstream_inference_prompt_cost": 0.00139125,
+      "upstream_inference_completions_cost": 0.0032175
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00460875,
+  "seconds": 8.7,
+  "date": "2026-11-29 20:15:17",
+  "reply": "1. Fus rom nis tik.\n\n2. Soos yos ialonqo zatafa rapo?\n\n3. It lalnaqo avonoph nanruk.\n\n4. Alol it kek wiknamoqo kosi.\n\n5. Yosmo kesar demqo.\n\n6. Rom rurdi lukzh oadek rigumizh nis.\n\n7. Fus semmico xeakelmizh tik.\n\n8. Bemen nis kesar tik, nuna oalulos tik.\n\n9. Xeakelmi oamis tik iaseki, sor datmi iafel tik.\n\n10. Adosik alul ren, kal it lalna ren.\n\n11. Xeait iabuginrer dilmizh, wiknamozh pekfam vir.\n\n12. It vus oamis rikim tik ril.\n\n13. It fak yal oalulos tik, kal it vus buka kas.\n\n14. Ris ialonmozh zatafa laro.\n\n15. Iatakalale dok oamis tik, sor xeait wiknamo rar.\n\nRules worked out:\n- Basic word order is usually subject\u2013object\u2013verb or subject\u2013complement\u2013tik for \u201cto be.\u201d\n- tik marks a present/past stative/copula sense: \u201cis/was.\u201d\n- kas negates.\n- sor = and, kal = but.\n- soos marks yes/no questions.\n- Possession is often shown by a possessive suffix on the possessor: semmi-co \u201cking\u2019s,\u201d adosik-co \u201cbrother\u2019s.\u201d\n- it = he/she/it; itph = to her; bhumos marks \u201cto/for her\u201d in giving contexts.\n- nis indicates \u201cfound/existing near/by\u201d depending on context; kesar = church; fus = house; wiknamo = town; rigumi = village.\n- demqo = opened, nanruk = wrote, kosi = made/caused, vir = came, rar = went/left away.\n- iaseki = in winter; forms with ia-/xea- often relate to ordinal/plural or noun-class patterns from the story.\n",
+  "response": {
+    "id": "gen-1796008509-hQ7o8ARCEG06HfxXuETY",
+    "object": "chat.completion",
+    "created": 1796008509,
+    "model": "openai/gpt-5.4",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Fus rom nis tik.\n\n2. Soos yos ialonqo zatafa rapo?\n\n3. It lalnaqo avonoph nanruk.\n\n4. Alol it kek wiknamoqo kosi.\n\n5. Yosmo kesar demqo.\n\n6. Rom rurdi lukzh oadek rigumizh nis.\n\n7. Fus semmico xeakelmizh tik.\n\n8. Bemen nis kesar tik, nuna oalulos tik.\n\n9. Xeakelmi oamis tik iaseki, sor datmi iafel tik.\n\n10. Adosik alul ren, kal it lalna ren.\n\n11. Xeait iabuginrer dilmizh, wiknamozh pekfam vir.\n\n12. It vus oamis rikim tik ril.\n\n13. It fak yal oalulos tik, kal it vus buka kas.\n\n14. Ris ialonmozh zatafa laro.\n\n15. Iatakalale dok oamis tik, sor xeait wiknamo rar.\n\nRules worked out:\n- Basic word order is usually subject\u2013object\u2013verb or subject\u2013complement\u2013tik for \u201cto be.\u201d\n- tik marks a present/past stative/copula sense: \u201cis/was.\u201d\n- kas negates.\n- sor = and, kal = but.\n- soos marks yes/no questions.\n- Possession is often shown by a possessive suffix on the possessor: semmi-co \u201cking\u2019s,\u201d adosik-co \u201cbrother\u2019s.\u201d\n- it = he/she/it; itph = to her; bhumos marks \u201cto/for her\u201d in giving contexts.\n- nis indicates \u201cfound/existing near/by\u201d depending on context; kesar = church; fus = house; wiknamo = town; rigumi = village.\n- demqo = opened, nanruk = wrote, kosi = made/caused, vir = came, rar = went/left away.\n- iaseki = in winter; forms with ia-/xea- often relate to ordinal/plural or noun-class patterns from the story.\n",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1113,
+      "completion_tokens": 429,
+      "total_tokens": 1542,
+      "cost": 0.00460875,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00460875,
+        "upstream_inference_prompt_cost": 0.00139125,
+        "upstream_inference_completions_cost": 0.0032175
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 3,
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1207,
+    "completion_tokens": 1625,
+    "total_tokens": 2832,
+    "cost": 0.0003041,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0003041,
+      "upstream_inference_prompt_cost": 6.035e-05,
+      "upstream_inference_completions_cost": 0.00024375
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0003041,
+  "seconds": 26.8,
+  "date": "2026-11-27 14:00:09",
+  "reply": "Okay, this is a fun challenge! Here's my attempt at translating the provided sentences into the invented language, followed by my deduced rules.\n\n**Translations**\n\n1.  The house was found by the farmer.  \n    `Alolmo lulqo fafomico kesar.`\n2.  Can the old man see the mountain?  \n    `Tel kas ris dok ver yos oadilos kesar rapo?`\n3.  She wrote her mother a letter.  \n    `Avonozh lalna ril nanos.`\n4.  The father made her go to the town.  \n    `Alol itph wiknamoph tata kosi.`\n5.  The man opened the church.  \n    `Yosmo kesar fuso.`\n6.  The farmer lives in a small village near the river.  \n    `Alol luka igri oadek tismo rurdi kesar.`\n7.  The king\u2019s house is on the hill.  \n    `Semmico demqo xeakelmi sifo.`\n8.  The woman who lives near the church is a good friend.  \n    `Foyemo nis bul bulqo rikimmi anuna.`\n9.  The hills are cold in the winter, and the roads are long.  \n    `Xeakelmi xeakelmi oageslan tik ril, kal datmi iafel tik sor ril.`\n10. Her brother has a key, but she has the letter.  \n    `Adosik alul qo, kal ren lalna qo.`\n11. On the first day, they came to the second town.  \n    `Fak lalna iatakavola wiknamoph tata.`\n12. He said that it was very cold.  \n    `Ril it oageslan tikqos.`\n13. This is a good word, but that is not the name.  \n    `It rikim kosi, kal it xozo fako.`\n14. One can see the world from the mountain.  \n    `Ris ver yos oadilos zatafa vazik kesar.`\n15. The fourth morning was cold, and they left the town.  \n    `Faklalna birmizh iafel, sor tata vir.`\n\n**Language Rules (Deductions)**\n\nThis is based solely on the provided text, so it is likely incomplete, and some interpretations are subjective.  I'm focusing on what seems consistent.\n\n*   **Word Order:** Seems to be Subject-Object-Verb (SOV) but can be flexible, sometimes influenced by emphasis.  Adjectives and possessives typically precede the noun.\n*   **Noun Cases/Markings:** There appear to be suffixes that indicate grammatical roles. Here's what I think I've identified:\n    *   `-qo`:  Possessive marker (\"her,\" \"his\").\n    *   `-mi`: indicates \"of\" or belonging to\n    *   `-mo` Indicates Agent/Doer. (the one performing the action)\n    *   `-tiq` could indicate a completed action/ past tense\n*   **Verbs:**  Appear to be at the end of the sentence (SOV).  Verb conjugation isn\u2019t overtly apparent.\n*   **Articles:**  The language may not have explicit articles (a, an, the).  Definiteness likely comes from context or word order.\n*   **Prepositions:** Prepositions seem to be integrated as suffixes or combined with existing words (e.g., \"near\" is implied by \"nis\").\n*   **Adjectives:** Typically precede the nouns they modify.\n*   **Negation:** \"Kas\" appears to indicate negation (not).\n*   **Relative Clauses:** Relative clauses are formed by a combination of word order and linking words (like \"it\" or \"rel\").\n*   **Questions:**  The suffix \"rapo?\" indicates a question.\n*   **Common Words (Tentative):**\n    *   `Bemen`: In/Within\n    *   `Ia`: Year\n    *   `Buka`: Woman\n    *   `Fafomico`: Live\n    *   `Ia fel`: River\n    *   `Lukzh`: Small\n    *   `Oadek`: By/Near\n    *   `Tismo`: Village\n    *   `Winhak`: Long\n    *   `Rurdi`: Winter\n    *   `Alol`: Father\n    *   `Tik`: Very\n    *   `Sor`: And\n    *   `Adosik`: Brother\n    *   `Wiknamozh`: Town\n    *   `Nidurimoqo`: Want\n    *   `Laro`: See\n    *   `Zatafa`: World\n    *   `Vazik`: Big\n    *   `Kal`: But\n    *   `Datmi`: Road\n    *   `Xeakelmi`: Hill\n    *   `Ris`: One\n    *   `Dok`: Morning\n    *   `Foyemo`: Church\n    *   `Nanruk`: Written\n    *   `Ianen`: Dead\n    *   `Xeadiren`: Weak\n    *   `Avonozh`: Look\n    *   `Bul`: Mother\n    *   `Soos`: Can\n    *   `Fafozh`: Find\n    *   `Avono`: Ask\n    *   `Pake`: (implied action of asking)\n    *   `Har`: Speak\n    *   `Yal`: Word\n    *   `Kek`: Then/Make\n    *   `Zanaerg`: Learn\n    *   `Xeatismoco`: Name\n    *   `Fak`: Three\n    *   `Xeabirqo`: Days\n    *   `Dil`: Took\n    *   `Birmizh`: Friend\n    *   `Iatakalale`: Tall\n    *   `Tel`: Man\n    *   `Yos`: Know\n    *   `Oadilos`: Mountain\n    *   `Xeait`: Light\n    *   `Pekfamizh`: Leave\n    *   `Yipok`: Give\n    *   `Itqo`: House\n    *   `Demqo`: Possession\n    *   `Fus`: Said\n    *   `Teve`: Snake\n    *   `Tutzor`: Burn\n    *   `Ialon`: Wood\n    *   `Puros`: Near\n    *   `Rire`: Go away\n    *   `Nebamozh`: End\n    *   `Wiknamoph`: People\n    *   `Xeawormi`: Look\n    *   `Fas`: This/It\n    *   `Behmenmi`: Woman\n    *   `Oalulos`: Good\n    *   `Lamamqo`: Place\n    *   `Ren`: Possession\n\n\n\n**Important Notes**\n\n*   **Ambiguity:** Without more data, many of these are educated guesses. The language likely has subtleties I'm missing.\n*   **Simplification:**  I\u2019ve tried to stick to what I observed, but there may be a more elegant or grammatically correct way to express these sentences.\n*   **Missing Grammar:** This system likely has more complex rules about verb tense, aspect, and mood that aren't apparent from this small sample.\n\n\n\nLet me know if you'd like me to refine any of the translations or rules, or if you have more text to analyze!",
+  "response": {
+    "id": "gen-1795813183-MHo0ja0OtRgdrMkCaFSO",
+    "object": "chat.completion",
+    "created": 1795813183,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fun challenge! Here's my attempt at translating the provided sentences into the invented language, followed by my deduced rules.\n\n**Translations**\n\n1.  The house was found by the farmer.  \n    `Alolmo lulqo fafomico kesar.`\n2.  Can the old man see the mountain?  \n    `Tel kas ris dok ver yos oadilos kesar rapo?`\n3.  She wrote her mother a letter.  \n    `Avonozh lalna ril nanos.`\n4.  The father made her go to the town.  \n    `Alol itph wiknamoph tata kosi.`\n5.  The man opened the church.  \n    `Yosmo kesar fuso.`\n6.  The farmer lives in a small village near the river.  \n    `Alol luka igri oadek tismo rurdi kesar.`\n7.  The king\u2019s house is on the hill.  \n    `Semmico demqo xeakelmi sifo.`\n8.  The woman who lives near the church is a good friend.  \n    `Foyemo nis bul bulqo rikimmi anuna.`\n9.  The hills are cold in the winter, and the roads are long.  \n    `Xeakelmi xeakelmi oageslan tik ril, kal datmi iafel tik sor ril.`\n10. Her brother has a key, but she has the letter.  \n    `Adosik alul qo, kal ren lalna qo.`\n11. On the first day, they came to the second town.  \n    `Fak lalna iatakavola wiknamoph tata.`\n12. He said that it was very cold.  \n    `Ril it oageslan tikqos.`\n13. This is a good word, but that is not the name.  \n    `It rikim kosi, kal it xozo fako.`\n14. One can see the world from the mountain.  \n    `Ris ver yos oadilos zatafa vazik kesar.`\n15. The fourth morning was cold, and they left the town.  \n    `Faklalna birmizh iafel, sor tata vir.`\n\n**Language Rules (Deductions)**\n\nThis is based solely on the provided text, so it is likely incomplete, and some interpretations are subjective.  I'm focusing on what seems consistent.\n\n*   **Word Order:** Seems to be Subject-Object-Verb (SOV) but can be flexible, sometimes influenced by emphasis.  Adjectives and possessives typically precede the noun.\n*   **Noun Cases/Markings:** There appear to be suffixes that indicate grammatical roles. Here's what I think I've identified:\n    *   `-qo`:  Possessive marker (\"her,\" \"his\").\n    *   `-mi`: indicates \"of\" or belonging to\n    *   `-mo` Indicates Agent/Doer. (the one performing the action)\n    *   `-tiq` could indicate a completed action/ past tense\n*   **Verbs:**  Appear to be at the end of the sentence (SOV).  Verb conjugation isn\u2019t overtly apparent.\n*   **Articles:**  The language may not have explicit articles (a, an, the).  Definiteness likely comes from context or word order.\n*   **Prepositions:** Prepositions seem to be integrated as suffixes or combined with existing words (e.g., \"near\" is implied by \"nis\").\n*   **Adjectives:** Typically precede the nouns they modify.\n*   **Negation:** \"Kas\" appears to indicate negation (not).\n*   **Relative Clauses:** Relative clauses are formed by a combination of word order and linking words (like \"it\" or \"rel\").\n*   **Questions:**  The suffix \"rapo?\" indicates a question.\n*   **Common Words (Tentative):**\n    *   `Bemen`: In/Within\n    *   `Ia`: Year\n    *   `Buka`: Woman\n    *   `Fafomico`: Live\n    *   `Ia fel`: River\n    *   `Lukzh`: Small\n    *   `Oadek`: By/Near\n    *   `Tismo`: Village\n    *   `Winhak`: Long\n    *   `Rurdi`: Winter\n    *   `Alol`: Father\n    *   `Tik`: Very\n    *   `Sor`: And\n    *   `Adosik`: Brother\n    *   `Wiknamozh`: Town\n    *   `Nidurimoqo`: Want\n    *   `Laro`: See\n    *   `Zatafa`: World\n    *   `Vazik`: Big\n    *   `Kal`: But\n    *   `Datmi`: Road\n    *   `Xeakelmi`: Hill\n    *   `Ris`: One\n    *   `Dok`: Morning\n    *   `Foyemo`: Church\n    *   `Nanruk`: Written\n    *   `Ianen`: Dead\n    *   `Xeadiren`: Weak\n    *   `Avonozh`: Look\n    *   `Bul`: Mother\n    *   `Soos`: Can\n    *   `Fafozh`: Find\n    *   `Avono`: Ask\n    *   `Pake`: (implied action of asking)\n    *   `Har`: Speak\n    *   `Yal`: Word\n    *   `Kek`: Then/Make\n    *   `Zanaerg`: Learn\n    *   `Xeatismoco`: Name\n    *   `Fak`: Three\n    *   `Xeabirqo`: Days\n    *   `Dil`: Took\n    *   `Birmizh`: Friend\n    *   `Iatakalale`: Tall\n    *   `Tel`: Man\n    *   `Yos`: Know\n    *   `Oadilos`: Mountain\n    *   `Xeait`: Light\n    *   `Pekfamizh`: Leave\n    *   `Yipok`: Give\n    *   `Itqo`: House\n    *   `Demqo`: Possession\n    *   `Fus`: Said\n    *   `Teve`: Snake\n    *   `Tutzor`: Burn\n    *   `Ialon`: Wood\n    *   `Puros`: Near\n    *   `Rire`: Go away\n    *   `Nebamozh`: End\n    *   `Wiknamoph`: People\n    *   `Xeawormi`: Look\n    *   `Fas`: This/It\n    *   `Behmenmi`: Woman\n    *   `Oalulos`: Good\n    *   `Lamamqo`: Place\n    *   `Ren`: Possession\n\n\n\n**Important Notes**\n\n*   **Ambiguity:** Without more data, many of these are educated guesses. The language likely has subtleties I'm missing.\n*   **Simplification:**  I\u2019ve tried to stick to what I observed, but there may be a more elegant or grammatically correct way to express these sentences.\n*   **Missing Grammar:** This system likely has more complex rules about verb tense, aspect, and mood that aren't apparent from this small sample.\n\n\n\nLet me know if you'd like me to refine any of the translations or rules, or if you have more text to analyze!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1207,
+      "completion_tokens": 1625,
+      "total_tokens": 2832,
+      "cost": 0.0003041,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003041,
+        "upstream_inference_prompt_cost": 6.035e-05,
+        "upstream_inference_completions_cost": 0.00024375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

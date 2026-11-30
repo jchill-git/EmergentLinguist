@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 0,
+  "seed": 0,
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1207,
+    "completion_tokens": 1692,
+    "total_tokens": 2899,
+    "cost": 0.00031415,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00031415,
+      "upstream_inference_prompt_cost": 6.035e-05,
+      "upstream_inference_completions_cost": 0.0002538
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00031415,
+  "seconds": 29.8,
+  "date": "2026-11-27 13:59:48",
+  "reply": "Okay, this is a fun challenge! Here's my attempt at translating the sentences, followed by the rules I derived.\n\n**Translations into the Invented Language**\n\n1.  The house was found by the farmer. - Alol itqo dok kesar.\n2.  Can the old man see the mountain? - Tel yosmo rire kesar datmiqo?\n3.  She wrote her mother a letter. - Avono lalna ren.\n4.  The father made her go to the town. - Alol itph wiknamoph kesar.\n5.  The man opened the church. - Yosmo foyemo bhumos.\n6.  The farmer lives in a small village near the river. - Alol buka fafomico iafel rurdi.\n7.  The king's house is on the hill. - Semmico demqo xeakelmi.\n8.  The woman who lives near the church is a good friend. - Bemen foyemo rire anunaqo oalulos.\n9.  The hills are cold in the winter, and the roads are long. - Xeakelmi xeakelmi iafel datmi, sor datmi iafel.\n10. Her brother has a key, but she has the letter. - Adosik lulqo yipok, kal lalna ren.\n11. On the first day, they came to the second town. - Fak iatakareme wiknamoph tata.\n12. He said that it was very cold. - Ril it oamis rikim oageslan tik.\n13. This is a good word, but that is not the name. - It oalulos kas, kal it ren kas.\n14. One can see the world from the mountain. - Ris datmi vazik xeakelmiqo.\n15. The fourth morning was cold, and they left the town. - Fakmico dok oamis, sor wiknamoph tata.\n\n**Rules of the Invented Language (as I've interpreted them)**\n\nThis is based on the provided parallel text, and it's likely incomplete.  I've tried to be as consistent as possible, but there might be nuances I've missed.\n\n1.  **Word Order:**  The language appears to be Subject-Object-Verb (SOV) or at least flexible, but with a tendency towards placing the verb at the end.  Adjectives generally precede the nouns they modify.\n2.  **Case/Agreement:** There's evidence of case marking, but it's not entirely clear.  The suffix \"-qo\" seems to indicate possession or a relationship.  \"-mi\" might indicate a location or \"near.\"\n3.  **Vocabulary:**\n    *   `Bemen`: Woman\n    *   `Iabuginrer`: In the first year\n    *   `Anna`: Anna (proper noun)\n    *   `Buka`: Small\n    *   `Fafomico`: Village\n    *   `Iafel`: River\n    *   `Rigumizh`: By\n    *   `Iaseki`: Lived\n    *   `Lukzh`: Long\n    *   `Oadek`: Winter\n    *   `Tismo`: A\n    *   `Winhak`: Young\n    *   `Rurdi`: (likely a preposition, similar to \"by\")\n    *   `Alol`: Farmer/Father\n    *   `Rom`: Was\n    *   `Tik`: To be (linking verb, like \"is\" or \"was\")\n    *   `Sor`: And\n    *   `Adosik`: Brother\n    *   `Wiknamozh`: Town\n    *   `Semmiqo`: King's\n    *   `Galotbi`: Served\n    *   `Nidurimoqo`: Wanted\n    *   `Laro`: To see\n    *   `Zatafa`: World\n    *   `Vazik`: World\n    *   `Kal`: But\n    *   `Datmi`: Road\n    *   `Xeakelmi`: Hills\n    *   `Iamis`: Cold\n    *   `Lalna`: Letter\n    *   `Ris`: One\n    *   `Dok`: Found\n    *   `Foyemo`: Church\n    *   `Nanruk`: Written\n    *   `Vus`: Dead\n    *   `Ianen`: Is\n    *   `Xeadiren`: Weak\n    *   `Avonozh`: Looked\n    *   `Bul`: At\n    *   `Soos`: Can\n    *   `Fafozh`: Find\n    *   `Kesar`: To go/to be\n    *   `Rapo`: Question marker (like \"?\")\n    *   `Avono`: Mother\n    *   `Pake`: Asked\n    *   `Kirqo`: Did not\n    *   `Har`: Speak\n    *   `Yal`: Word\n    *   `Kas`: Not\n    *   `It`: It\n    *   `Zanaerg`: Learn\n    *   `Itph`: To\n    *   `Xeatismoco`: Rivers\n    *   `Xeabukamiqo`: Hills\n    *   `Kosi`: Names\n    *   `Fak`: Three\n    *   `Migis`: Days\n    *   `Xeabirqo`: Took\n    *   `Dil`: This\n    *   `Birmizh`: Friend\n    *   `Iatakalale`: Tall\n    *   `Nuna`: Man\n    *   `Ver`: Who\n    *   `Yos`: Knows\n    *   `Oadilos`: Mountain\n    *   `Xeait`: At\n    *   `Pekfamizh`: Second\n    *   `Iatakareme`: Left\n    *   `Tata`: Morning\n    *   `Yipok`: Holds\n    *   `Bhumos`: Gave\n    *   `Demqo`: House\n    *   `Fus`: Said\n    *   `Teve`: Snake\n    *   `Rililomizh`: Way\n    *   `Tutzor`: Burned\n    *   `Yirilatmiqo`: Old\n    *   `Ialon`: Wood\n    *   `Puros`: Near\n    *   `Rire`: Went\n    *   `Rar`: Away\n    *   `Ne bamozh`: End\n    *   `Wiknamoph`: Town\n    *   `Vir`: Came\n    *   `Xeawormi`: People\n    *   `Fas`: One\n    *   `Be menmi`: Woman\n    *   `Anunaqo`: Friend\n    *   `Oalulos`: Good\n    *   `Rikim`: Very\n    *   `Oanalno`: Shy\n    *   `Ren`: Has\n    *   `Oamis`: Cold\n    *   `Oalulos`: Good\n    *   `Lamamqo`: Place\n    *   `Xeait`: At\n\n4.  **Verb Conjugation:**  The verb endings seem to indicate tense and possibly person/number, but this is difficult to determine with so little data.\n5.  **Particles:** Words like \"ril\" seem to function as discourse markers, perhaps indicating a quote or emphasis.\n\n**Important Notes:**\n\n*   This is a *very* preliminary analysis. More data would be needed to confirm these rules and uncover more complex grammatical features.\n*   The invented language might have irregularities that don't fit neatly into these rules.\n*   I've made some educated guesses based on the context of the sentences.\n\n\n\nLet me know if you'd like me to refine these rules or try translating more sentences!",
+  "response": {
+    "id": "gen-1795813159-T46gULlfMk17bQlzTihB",
+    "object": "chat.completion",
+    "created": 1795813159,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fun challenge! Here's my attempt at translating the sentences, followed by the rules I derived.\n\n**Translations into the Invented Language**\n\n1.  The house was found by the farmer. - Alol itqo dok kesar.\n2.  Can the old man see the mountain? - Tel yosmo rire kesar datmiqo?\n3.  She wrote her mother a letter. - Avono lalna ren.\n4.  The father made her go to the town. - Alol itph wiknamoph kesar.\n5.  The man opened the church. - Yosmo foyemo bhumos.\n6.  The farmer lives in a small village near the river. - Alol buka fafomico iafel rurdi.\n7.  The king's house is on the hill. - Semmico demqo xeakelmi.\n8.  The woman who lives near the church is a good friend. - Bemen foyemo rire anunaqo oalulos.\n9.  The hills are cold in the winter, and the roads are long. - Xeakelmi xeakelmi iafel datmi, sor datmi iafel.\n10. Her brother has a key, but she has the letter. - Adosik lulqo yipok, kal lalna ren.\n11. On the first day, they came to the second town. - Fak iatakareme wiknamoph tata.\n12. He said that it was very cold. - Ril it oamis rikim oageslan tik.\n13. This is a good word, but that is not the name. - It oalulos kas, kal it ren kas.\n14. One can see the world from the mountain. - Ris datmi vazik xeakelmiqo.\n15. The fourth morning was cold, and they left the town. - Fakmico dok oamis, sor wiknamoph tata.\n\n**Rules of the Invented Language (as I've interpreted them)**\n\nThis is based on the provided parallel text, and it's likely incomplete.  I've tried to be as consistent as possible, but there might be nuances I've missed.\n\n1.  **Word Order:**  The language appears to be Subject-Object-Verb (SOV) or at least flexible, but with a tendency towards placing the verb at the end.  Adjectives generally precede the nouns they modify.\n2.  **Case/Agreement:** There's evidence of case marking, but it's not entirely clear.  The suffix \"-qo\" seems to indicate possession or a relationship.  \"-mi\" might indicate a location or \"near.\"\n3.  **Vocabulary:**\n    *   `Bemen`: Woman\n    *   `Iabuginrer`: In the first year\n    *   `Anna`: Anna (proper noun)\n    *   `Buka`: Small\n    *   `Fafomico`: Village\n    *   `Iafel`: River\n    *   `Rigumizh`: By\n    *   `Iaseki`: Lived\n    *   `Lukzh`: Long\n    *   `Oadek`: Winter\n    *   `Tismo`: A\n    *   `Winhak`: Young\n    *   `Rurdi`: (likely a preposition, similar to \"by\")\n    *   `Alol`: Farmer/Father\n    *   `Rom`: Was\n    *   `Tik`: To be (linking verb, like \"is\" or \"was\")\n    *   `Sor`: And\n    *   `Adosik`: Brother\n    *   `Wiknamozh`: Town\n    *   `Semmiqo`: King's\n    *   `Galotbi`: Served\n    *   `Nidurimoqo`: Wanted\n    *   `Laro`: To see\n    *   `Zatafa`: World\n    *   `Vazik`: World\n    *   `Kal`: But\n    *   `Datmi`: Road\n    *   `Xeakelmi`: Hills\n    *   `Iamis`: Cold\n    *   `Lalna`: Letter\n    *   `Ris`: One\n    *   `Dok`: Found\n    *   `Foyemo`: Church\n    *   `Nanruk`: Written\n    *   `Vus`: Dead\n    *   `Ianen`: Is\n    *   `Xeadiren`: Weak\n    *   `Avonozh`: Looked\n    *   `Bul`: At\n    *   `Soos`: Can\n    *   `Fafozh`: Find\n    *   `Kesar`: To go/to be\n    *   `Rapo`: Question marker (like \"?\")\n    *   `Avono`: Mother\n    *   `Pake`: Asked\n    *   `Kirqo`: Did not\n    *   `Har`: Speak\n    *   `Yal`: Word\n    *   `Kas`: Not\n    *   `It`: It\n    *   `Zanaerg`: Learn\n    *   `Itph`: To\n    *   `Xeatismoco`: Rivers\n    *   `Xeabukamiqo`: Hills\n    *   `Kosi`: Names\n    *   `Fak`: Three\n    *   `Migis`: Days\n    *   `Xeabirqo`: Took\n    *   `Dil`: This\n    *   `Birmizh`: Friend\n    *   `Iatakalale`: Tall\n    *   `Nuna`: Man\n    *   `Ver`: Who\n    *   `Yos`: Knows\n    *   `Oadilos`: Mountain\n    *   `Xeait`: At\n    *   `Pekfamizh`: Second\n    *   `Iatakareme`: Left\n    *   `Tata`: Morning\n    *   `Yipok`: Holds\n    *   `Bhumos`: Gave\n    *   `Demqo`: House\n    *   `Fus`: Said\n    *   `Teve`: Snake\n    *   `Rililomizh`: Way\n    *   `Tutzor`: Burned\n    *   `Yirilatmiqo`: Old\n    *   `Ialon`: Wood\n    *   `Puros`: Near\n    *   `Rire`: Went\n    *   `Rar`: Away\n    *   `Ne bamozh`: End\n    *   `Wiknamoph`: Town\n    *   `Vir`: Came\n    *   `Xeawormi`: People\n    *   `Fas`: One\n    *   `Be menmi`: Woman\n    *   `Anunaqo`: Friend\n    *   `Oalulos`: Good\n    *   `Rikim`: Very\n    *   `Oanalno`: Shy\n    *   `Ren`: Has\n    *   `Oamis`: Cold\n    *   `Oalulos`: Good\n    *   `Lamamqo`: Place\n    *   `Xeait`: At\n\n4.  **Verb Conjugation:**  The verb endings seem to indicate tense and possibly person/number, but this is difficult to determine with so little data.\n5.  **Particles:** Words like \"ril\" seem to function as discourse markers, perhaps indicating a quote or emphasis.\n\n**Important Notes:**\n\n*   This is a *very* preliminary analysis. More data would be needed to confirm these rules and uncover more complex grammatical features.\n*   The invented language might have irregularities that don't fit neatly into these rules.\n*   I've made some educated guesses based on the context of the sentences.\n\n\n\nLet me know if you'd like me to refine these rules or try translating more sentences!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1207,
+      "completion_tokens": 1692,
+      "total_tokens": 2899,
+      "cost": 0.00031415,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031415,
+        "upstream_inference_prompt_cost": 6.035e-05,
+        "upstream_inference_completions_cost": 0.0002538
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

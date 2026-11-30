@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "250",
+  "model": "google/gemma-3-12b-it",
+  "temperature": 1,
+  "seed": 0,
+  "prompt_sha256": "d44c28a90a50d6132d4115a3cc6268e39781988465f906193d4e65b4b9aaf26d",
+  "settings": {
+    "model": "google/gemma-3-12b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1207,
+    "completion_tokens": 1185,
+    "total_tokens": 2392,
+    "cost": 0.0002381,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002381,
+      "upstream_inference_prompt_cost": 6.035e-05,
+      "upstream_inference_completions_cost": 0.00017775
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0002381,
+  "seconds": 20.9,
+  "date": "2026-11-27 13:59:42",
+  "reply": "Okay, this is a fun challenge! Here's my attempt at translating the sentences, followed by my deduced language rules.\n\n**Translations**\n\n1.  The house was found by the farmer. -  Alol tismo demqo nanruk.\n2.  Can the old man see the mountain? -  Tel yas it oadilos kesar rapo?\n3.  She wrote her mother a letter. -  Fas avonozh lalna ren.\n4.  The father made her go to the town. - Alol itph lukzh wiknamoph yos.\n5.  The man opened the church. - Yosmo kesar fus.\n6.  The farmer lives in a small village near the river. - Alol buka oadek tismo winhak rurdi iaseki.\n7.  The king's house is on the hill. -  Semmico demqo xeakelmi birmizh.\n8.  The woman who lives near the church is a good friend. - Fas kesar rurdimi anunaqo rikim bemen.\n9.  The hills are cold in the winter, and the roads are long. - Xeakelmi xeakelmi iafel xeamis tik, sor datmi datmi.\n10. Her brother has a key, but she has the letter. - Adosik lulqo yipok, kal fas lalna ren.\n11. On the first day, they came to the second town. - Fak iatakareme wiknamoph tata.\n12. He said that it was very cold. - Ril it xeakelmi rikim oageslan tik.\n13. This is a good word, but that is not the name. - It rikim yal tik, kal it anunaqo kas.\n14. One can see the world from the mountain. - Ris oadilos kesar niz zatafa vazik yas.\n15. The fourth morning was cold, and they left the town. - It birmizh xeait dok, sor wiknamoph tata.\n\n**Language Rules (as I understand them)**\n\nThis is based solely on the given text, so it's likely incomplete, and interpretations can change with new information.  Here's what I've gathered:\n\n1.  **Word Order:** The basic word order seems to be Subject-Object-Verb (SOV), though it\u2019s flexible depending on what's being emphasized. Adjectives generally follow the nouns they modify.\n2.  **Case/Grammatical Markers:** There are suffixes indicating relationships:\n    *   `-qo`:  Likely indicates possession or 'of'.  (e.g., `semmico demqo` - \"the king's house\")\n    *   `-mi`: likely refers to \u201cin/near\u201d.\n    *   `-ti`: Possibly marking a direct object (not very consistent).\n    *   `-sh` : Possibly marking the subject\n    *   `-zo` suffix can signify something like \"to/towards/in\".\n3.  **Verb Conjugation/Tense:** I can't discern a consistent conjugation system. It's possible tense is indicated by adverbs/context. \"Tik\" might indicate present tense/ongoing action.\n4.  **Vocabulary:** Here's what I've tentatively identified (this is incomplete and based on repeated words):\n    *   `Bemen`: Woman / female\n    *   `Ia`: People / person\n    *   `Alol`: Father\n    *   `Rom`: Farmer\n    *   `Tik`: Is / To Be (Present Tense)\n    *   `Sor`: And\n    *   `Lalna`: Letter\n    *   `Kes`: Place/House/Church (context-dependent)\n    *   `Dok`: Morning\n    *   `Fak`: This\n    *   `Tel`: Old (person)\n    *   `It`: It / That\n    *   `Yos`: Man\n    *   `Oadeslan`: Weak\n    *   `Ril`: Said\n    *   `Anuna`: Name\n    *   `Lus`: Good\n    *   `Xeakelmi`: Hill\n    *   `Iaek`: River\n    *   `Zatafa`: World\n    *   `Yal`: Word\n    *   `Tata`: Town\n    *   `Yos`: Man\n    *   `Ix`: Road\n5.  **Emphasis and Word Order Flexibility:**  The order appears to be flexible, allowing for emphasis.  Bringing a word forward in the sentence likely changes its emphasis.\n6.  **Reduplication:**  The word \"xeakelmi\" (hill) being repeated might be used to intensify the meaning \u2013 \u201cvery hilly\u201d or \u201ccold hills\u201d in this case.\n7.  **Particles/Connectors:** \"Kal\" seems to be \"but\". \"Teve\" is a way of specifying where something is.\n8. **Question Marker:** \"Rapo?\" is likely a question marker and appears at the end of a question.\n\n\n\n**Important Notes:**\n\n*   This is a VERY tentative analysis. It\u2019s possible I\u2019ve completely misinterpreted some aspects.\n*   Without more text, it\u2019s difficult to definitively determine the language\u2019s grammar.\n*   The invented language might have idiomatic expressions I haven\u2019t yet recognized.\n\n\n\nLet me know if you'd like me to refine my analysis or attempt further translations!",
+  "response": {
+    "id": "gen-1795813161-OXrmJEaet6qVa0rybtCH",
+    "object": "chat.completion",
+    "created": 1795813161,
+    "model": "google/gemma-3-12b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, this is a fun challenge! Here's my attempt at translating the sentences, followed by my deduced language rules.\n\n**Translations**\n\n1.  The house was found by the farmer. -  Alol tismo demqo nanruk.\n2.  Can the old man see the mountain? -  Tel yas it oadilos kesar rapo?\n3.  She wrote her mother a letter. -  Fas avonozh lalna ren.\n4.  The father made her go to the town. - Alol itph lukzh wiknamoph yos.\n5.  The man opened the church. - Yosmo kesar fus.\n6.  The farmer lives in a small village near the river. - Alol buka oadek tismo winhak rurdi iaseki.\n7.  The king's house is on the hill. -  Semmico demqo xeakelmi birmizh.\n8.  The woman who lives near the church is a good friend. - Fas kesar rurdimi anunaqo rikim bemen.\n9.  The hills are cold in the winter, and the roads are long. - Xeakelmi xeakelmi iafel xeamis tik, sor datmi datmi.\n10. Her brother has a key, but she has the letter. - Adosik lulqo yipok, kal fas lalna ren.\n11. On the first day, they came to the second town. - Fak iatakareme wiknamoph tata.\n12. He said that it was very cold. - Ril it xeakelmi rikim oageslan tik.\n13. This is a good word, but that is not the name. - It rikim yal tik, kal it anunaqo kas.\n14. One can see the world from the mountain. - Ris oadilos kesar niz zatafa vazik yas.\n15. The fourth morning was cold, and they left the town. - It birmizh xeait dok, sor wiknamoph tata.\n\n**Language Rules (as I understand them)**\n\nThis is based solely on the given text, so it's likely incomplete, and interpretations can change with new information.  Here's what I've gathered:\n\n1.  **Word Order:** The basic word order seems to be Subject-Object-Verb (SOV), though it\u2019s flexible depending on what's being emphasized. Adjectives generally follow the nouns they modify.\n2.  **Case/Grammatical Markers:** There are suffixes indicating relationships:\n    *   `-qo`:  Likely indicates possession or 'of'.  (e.g., `semmico demqo` - \"the king's house\")\n    *   `-mi`: likely refers to \u201cin/near\u201d.\n    *   `-ti`: Possibly marking a direct object (not very consistent).\n    *   `-sh` : Possibly marking the subject\n    *   `-zo` suffix can signify something like \"to/towards/in\".\n3.  **Verb Conjugation/Tense:** I can't discern a consistent conjugation system. It's possible tense is indicated by adverbs/context. \"Tik\" might indicate present tense/ongoing action.\n4.  **Vocabulary:** Here's what I've tentatively identified (this is incomplete and based on repeated words):\n    *   `Bemen`: Woman / female\n    *   `Ia`: People / person\n    *   `Alol`: Father\n    *   `Rom`: Farmer\n    *   `Tik`: Is / To Be (Present Tense)\n    *   `Sor`: And\n    *   `Lalna`: Letter\n    *   `Kes`: Place/House/Church (context-dependent)\n    *   `Dok`: Morning\n    *   `Fak`: This\n    *   `Tel`: Old (person)\n    *   `It`: It / That\n    *   `Yos`: Man\n    *   `Oadeslan`: Weak\n    *   `Ril`: Said\n    *   `Anuna`: Name\n    *   `Lus`: Good\n    *   `Xeakelmi`: Hill\n    *   `Iaek`: River\n    *   `Zatafa`: World\n    *   `Yal`: Word\n    *   `Tata`: Town\n    *   `Yos`: Man\n    *   `Ix`: Road\n5.  **Emphasis and Word Order Flexibility:**  The order appears to be flexible, allowing for emphasis.  Bringing a word forward in the sentence likely changes its emphasis.\n6.  **Reduplication:**  The word \"xeakelmi\" (hill) being repeated might be used to intensify the meaning \u2013 \u201cvery hilly\u201d or \u201ccold hills\u201d in this case.\n7.  **Particles/Connectors:** \"Kal\" seems to be \"but\". \"Teve\" is a way of specifying where something is.\n8. **Question Marker:** \"Rapo?\" is likely a question marker and appears at the end of a question.\n\n\n\n**Important Notes:**\n\n*   This is a VERY tentative analysis. It\u2019s possible I\u2019ve completely misinterpreted some aspects.\n*   Without more text, it\u2019s difficult to definitively determine the language\u2019s grammar.\n*   The invented language might have idiomatic expressions I haven\u2019t yet recognized.\n\n\n\nLet me know if you'd like me to refine my analysis or attempt further translations!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1207,
+      "completion_tokens": 1185,
+      "total_tokens": 2392,
+      "cost": 0.0002381,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002381,
+        "upstream_inference_prompt_cost": 6.035e-05,
+        "upstream_inference_completions_cost": 0.00017775
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

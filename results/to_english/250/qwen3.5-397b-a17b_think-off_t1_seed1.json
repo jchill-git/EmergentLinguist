@@ -1,0 +1,100 @@
+{
+  "direction": "to_english",
+  "size": "250",
+  "model": "qwen/qwen3.5-397b-a17b",
+  "temperature": 1,
+  "seed": 1,
+  "thinking": "off",
+  "prompt_sha256": "54c5252d26ef2c2b1b185a6e7da1dd1accd30434710206d8774e187ae8f75dc1",
+  "settings": {
+    "model": "qwen/qwen3.5-397b-a17b",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "alibaba"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "enabled": false
+    }
+  },
+  "provider": "Alibaba",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1293,
+    "completion_tokens": 2524,
+    "total_tokens": 3817,
+    "cost": 0.00641043,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00641043,
+      "upstream_inference_prompt_cost": 0.00050427,
+      "upstream_inference_completions_cost": 0.00590616
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00641043,
+  "seconds": 43.2,
+  "date": "2026-11-29 16:35:42",
+  "reply": "Based on the parallel text provided, here is the translation of the sentences followed by the deduced grammatical rules.\n\n### Translations\n\n1. **Rommo demmiqo kesar.**\n   Her father gave the king (something). / Her father gave to the king.\n\n2. **Soos yosmo oalon telmiqo laro rapo?**\n   Can the man find the road in summer?\n\n3. **It avonoqo lalnaqo bhunanruk.**\n   She looked at her brother's letter.\n\n4. **Lolmo zanaerg itqo wiknamoph rar.**\n   Their names went to the town.\n\n5. **Yosmo foyemoqo fus.**\n   The man found the house.\n\n6. **Rommo tismo nis lukzh oadek rurdi.**\n   Her father lived near the long river.\n\n7. **Semmico dem kelmizh tik.**\n   Someone gave a cold place.\n\n8. **Foyemo nis rurdi bemenmi nuna ialulos tik.**\n   A house near the river became the first woman's good place.\n\n9. **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.**\n   The small hills were cold, and the long roads were cold.\n\n10. **Adosik lulqo ren, kal it lalnamoqo ren.**\n    Her brother had the key, but she wanted the key.\n\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.**\n    They arrived at the village, having come from the second town.\n\n12. **It vus it rikim oamis tik ril.**\n    She said that he was very sick/cold.\n\n13. **Fak kir ialulos tik, kal vus bukami tik kas.**\n    This word was good, but that word was not big.\n\n14. **Ris telmiko nidurimoqo laro rapo.**\n    One person tried to see the summer road.\n\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.**\n    At morning, the friend was good, and they went to the town together.\n\n***\n\n### Language Rules Deduced\n\n**1. Word Order**\n*   **Basic Structure:** The language generally follows a **Subject-Verb-Object (SVO)** order (e.g., *Anna avonozh bul* = Anna looked at mother).\n*   **Prepositional Phrases:** These usually follow the verb or object, often introduced by particles like *nis* (near/by) or *tel* (in/during).\n*   **Conjunctions:** Coordinating conjunctions like *sor* (and) and *kal* (but) connect clauses similarly to English.\n\n**2. Nouns and Articles**\n*   **No Explicit Articles:** There are no distinct words for \"a\" or \"the.\" Definiteness is determined by context or suffixes.\n*   **Pluralization/Specificity:** Suffixes like *-mo* (e.g., *Rommo*, *Yosmo*) seem to indicate specific subjects or perhaps a definite article function (\"The father\", \"The man\"), whereas the root form might be indefinite or generic. However, looking closer:\n    *   *Rom* (father) vs *Rommo* (Her father? Or The father?). In sentence 2: *Alol rom tik* = \"Her father\". In sentence 6: *Rommo...* = \"Her father...\". It seems *-mo* might mark the possessive \"Her/His/Their\" when attached to kinship terms, OR it marks the subject case.\n    *   Let's re-evaluate based on Sentence 1 (*Rommo*) vs Sentence 2 (*Alol rom*).\n    *   Sentence 2: *Alol rom* = \"Her father\". Here *Alol* is clearly \"Her\".\n    *   Sentence 6: *Rommo* = \"Her father\". Here the possessive is fused into the noun as *-mo*.\n    *   Sentence 4: *Lolmo* = \"Their\".\n    *   **Rule:** Possession can be expressed either by a separate possessive pronoun (*Alol* = Her, *Alul* = Her [object?], *Lol* = Their) OR by a suffix on the noun (*-mo* for Her/His, *-mi* for ?).\n    *   Actually, looking at *Annazh* (named Anna / of Anna), *-zh* seems to be a genitive/name marker.\n    *   Let's look at *-mo* again. *Yosmo* (The man / That man). *Semmico* (Some/Something).\n    *   Refined Hypothesis: **-mo** indicates a specific/definite subject or \"The/That\". **-mi** often appears in adjectives or locations (*bemenmi* = first, *wiknamomi*?). Wait, *bemenmi* is \"first\". *fafomico* is \"young\".\n    *   Let's look at the suffixes on verbs instead.\n\n**3. Verbs and Tense/Aspect**\n*   **Root + Suffix:** Verbs change based on tense and subject.\n*   **Past Tense:** Seems to use **-qo** or **-zo**?\n    *   *avonozh* (looked - past), *nidurimoqo* (wanted - past), *birmizh* (found/arrived - past?).\n    *   Actually, *-zh* and *-qo* both appear in past contexts.\n    *   *avonozh* (looked), *birmizh* (found/arrived), *demmiqo* (gave), *lalnaqo* (wanted).\n    *   It seems **-zh** and **-qo** are variant past tense markers, possibly depending on the verb class or vowel harmony.\n*   **Present/State:** *tik* is used frequently as \"was/is\". It acts as the copula \"to be\".\n    *   *sor xeakelmi iamis tik* = \"and the hills were cold\".\n*   **Infinitive/Capability:** *rapo* appears in questions about ability (\"Can she...?\"). *nidurimoqo laro* = \"wanted to see\". *laro* is likely \"to see\" (infinitive).\n*   **Participles:** *-ko* or *-ph*? *wiknamoph* = \"from the town\" or \"town-related\"? In sentence 11: *wiknamoph oatakareme* = \"from the second town\". So *-ph* indicates \"from\" (ablative).\n\n**4. Adjectives**\n*   Adjectives generally precede the noun but take suffixes agreeing with the noun or status.\n*   *fafomico* (young), *fafomizh* (small? No, *fafomico* was young woman, *fafomizh* in sentence 9 is \"small hills\"? Context: *fafomico* = young, *fafomizh* = small. The suffix changes meaning or agrees with the noun).\n*   *iamis* (cold), *kelmizh* (cold place?).\n*   *rikim* (very), *oageslan* (weak), *tutzor* (old).\n*   Adjectives often end in *-o*, *-is*, *-im*, *-os*.\n\n**5. Possession and Pronouns**\n*   **Possessive Pronouns:** *Alol* (Her - subject possessor), *Alul* (Her - object possessor?), *Lol* (Their).\n*   **Suffixes:** *-zh* often denotes \"named\" or genitive \"of\". *Annazh* = named Anna. *bhunanruk* = brother's letter (*bhuna* = brother, *nruk* = letter? Or *bhuna* + *nruk*).\n    *   Sentence 5: *adosik itqo nanruk* = \"It was written by her brother.\" *nanruk* = his/her letter?\n    *   Sentence 3 target: *bhunanruk*. *Bhuna* (brother) + *nruk* (letter).\n*   **Pronouns:** *It* (He/She/It - context dependent), *Vus* (That/This - demonstrative), *Fak* (This).\n\n**6. Key Vocabulary Identified**\n*   *Rom* = Father\n*   *Adosik* = Brother\n*   *Yosmo/Yos* = Man\n*   *Kesar* = King\n*   *Wiknamo/Wiknamoph* = Town (ph = from)\n*   *Rurdi/Oadek* = River\n*   *Datmi/Laro* = Road/Way\n*   *Fus* = House\n*   *Lul* = Key\n*   *Tik* = Is/Was (Copula)\n*   *Sor* = And\n*   *Kal* = But\n*   *Ril* = Said / That (complementizer)\n*   *Nis* = Near\n*   *Tel* = In/During\n*   *Bemen* = First\n*   *Tata* = Second / Together? (Sentence 14: *oatakareme tata* = second town? Sentence 15: *wiknamoqo tata* = to the town together? Context suggests *tata* might mean \"second\" in *oatakareme tata* but \"together\" in others? Or *oatakareme* is \"second\" and *tata* is \"town\"? No, *wiknamo* is town. *oatakareme* likely means \"second\". *tata* in sentence 15 might mean \"together\" or is part of the phrase \"went to town\").\n    *   Correction: Sentence 14 says *oatakareme tata*. Sentence 11 says *oatakareme vir*. *Vir* and *Tata* might be variants or specific locations?\n    *   Let's re-read Sentence 14 (Invented): *It birmizh iatakalale it nuna, tel datmiqo ver yos oadilos kesar.* -> \"On the fourth day...\" *iatakalale* = fourth? *tel* = on/in.\n    *   Sentence 15 (Story): *Xeait dokmoco pekfamizh iatakareme tata.* -> \"They left at the second light...\" *iatakareme* = second. *tata* = light/morning?\n    *   Sentence 15 (Target): *wiknamoqo tata*. If *tata* is \"morning/light\", this doesn't fit \"went to the town\".\n    *   Alternative: *tata* means \"together\" or \"all\". \"They went to the town together.\"\n\n**7. Negation**\n*   *kas* = not / no. (e.g., *semmino tik kas* = king was not dead).\n\n**8. Question Formation**\n*   Questions often end with *rapo* (can/able?) or simply rely on intonation/context, but *rapo* specifically marks capability questions (\"Can she...?\").",
+  "response": {
+    "id": "gen-1795995299-8iiY82Gv4NC0iNrDLjni",
+    "object": "chat.completion",
+    "created": 1795995299,
+    "model": "qwen/qwen3.5-397b-a17b",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Based on the parallel text provided, here is the translation of the sentences followed by the deduced grammatical rules.\n\n### Translations\n\n1. **Rommo demmiqo kesar.**\n   Her father gave the king (something). / Her father gave to the king.\n\n2. **Soos yosmo oalon telmiqo laro rapo?**\n   Can the man find the road in summer?\n\n3. **It avonoqo lalnaqo bhunanruk.**\n   She looked at her brother's letter.\n\n4. **Lolmo zanaerg itqo wiknamoph rar.**\n   Their names went to the town.\n\n5. **Yosmo foyemoqo fus.**\n   The man found the house.\n\n6. **Rommo tismo nis lukzh oadek rurdi.**\n   Her father lived near the long river.\n\n7. **Semmico dem kelmizh tik.**\n   Someone gave a cold place.\n\n8. **Foyemo nis rurdi bemenmi nuna ialulos tik.**\n   A house near the river became the first woman's good place.\n\n9. **Xeakelmi iamis fafomizh tik, sor xeadatmi iafel tik.**\n   The small hills were cold, and the long roads were cold.\n\n10. **Adosik lulqo ren, kal it lalnamoqo ren.**\n    Her brother had the key, but she wanted the key.\n\n11. **Xeait birmizh iaseki, wiknamoph oatakareme vir.**\n    They arrived at the village, having come from the second town.\n\n12. **It vus it rikim oamis tik ril.**\n    She said that he was very sick/cold.\n\n13. **Fak kir ialulos tik, kal vus bukami tik kas.**\n    This word was good, but that word was not big.\n\n14. **Ris telmiko nidurimoqo laro rapo.**\n    One person tried to see the summer road.\n\n15. **Dokmo oatakalale oamis tik, sor xeait wiknamoqo tata.**\n    At morning, the friend was good, and they went to the town together.\n\n***\n\n### Language Rules Deduced\n\n**1. Word Order**\n*   **Basic Structure:** The language generally follows a **Subject-Verb-Object (SVO)** order (e.g., *Anna avonozh bul* = Anna looked at mother).\n*   **Prepositional Phrases:** These usually follow the verb or object, often introduced by particles like *nis* (near/by) or *tel* (in/during).\n*   **Conjunctions:** Coordinating conjunctions like *sor* (and) and *kal* (but) connect clauses similarly to English.\n\n**2. Nouns and Articles**\n*   **No Explicit Articles:** There are no distinct words for \"a\" or \"the.\" Definiteness is determined by context or suffixes.\n*   **Pluralization/Specificity:** Suffixes like *-mo* (e.g., *Rommo*, *Yosmo*) seem to indicate specific subjects or perhaps a definite article function (\"The father\", \"The man\"), whereas the root form might be indefinite or generic. However, looking closer:\n    *   *Rom* (father) vs *Rommo* (Her father? Or The father?). In sentence 2: *Alol rom tik* = \"Her father\". In sentence 6: *Rommo...* = \"Her father...\". It seems *-mo* might mark the possessive \"Her/His/Their\" when attached to kinship terms, OR it marks the subject case.\n    *   Let's re-evaluate based on Sentence 1 (*Rommo*) vs Sentence 2 (*Alol rom*).\n    *   Sentence 2: *Alol rom* = \"Her father\". Here *Alol* is clearly \"Her\".\n    *   Sentence 6: *Rommo* = \"Her father\". Here the possessive is fused into the noun as *-mo*.\n    *   Sentence 4: *Lolmo* = \"Their\".\n    *   **Rule:** Possession can be expressed either by a separate possessive pronoun (*Alol* = Her, *Alul* = Her [object?], *Lol* = Their) OR by a suffix on the noun (*-mo* for Her/His, *-mi* for ?).\n    *   Actually, looking at *Annazh* (named Anna / of Anna), *-zh* seems to be a genitive/name marker.\n    *   Let's look at *-mo* again. *Yosmo* (The man / That man). *Semmico* (Some/Something).\n    *   Refined Hypothesis: **-mo** indicates a specific/definite subject or \"The/That\". **-mi** often appears in adjectives or locations (*bemenmi* = first, *wiknamomi*?). Wait, *bemenmi* is \"first\". *fafomico* is \"young\".\n    *   Let's look at the suffixes on verbs instead.\n\n**3. Verbs and Tense/Aspect**\n*   **Root + Suffix:** Verbs change based on tense and subject.\n*   **Past Tense:** Seems to use **-qo** or **-zo**?\n    *   *avonozh* (looked - past), *nidurimoqo* (wanted - past), *birmizh* (found/arrived - past?).\n    *   Actually, *-zh* and *-qo* both appear in past contexts.\n    *   *avonozh* (looked), *birmizh* (found/arrived), *demmiqo* (gave), *lalnaqo* (wanted).\n    *   It seems **-zh** and **-qo** are variant past tense markers, possibly depending on the verb class or vowel harmony.\n*   **Present/State:** *tik* is used frequently as \"was/is\". It acts as the copula \"to be\".\n    *   *sor xeakelmi iamis tik* = \"and the hills were cold\".\n*   **Infinitive/Capability:** *rapo* appears in questions about ability (\"Can she...?\"). *nidurimoqo laro* = \"wanted to see\". *laro* is likely \"to see\" (infinitive).\n*   **Participles:** *-ko* or *-ph*? *wiknamoph* = \"from the town\" or \"town-related\"? In sentence 11: *wiknamoph oatakareme* = \"from the second town\". So *-ph* indicates \"from\" (ablative).\n\n**4. Adjectives**\n*   Adjectives generally precede the noun but take suffixes agreeing with the noun or status.\n*   *fafomico* (young), *fafomizh* (small? No, *fafomico* was young woman, *fafomizh* in sentence 9 is \"small hills\"? Context: *fafomico* = young, *fafomizh* = small. The suffix changes meaning or agrees with the noun).\n*   *iamis* (cold), *kelmizh* (cold place?).\n*   *rikim* (very), *oageslan* (weak), *tutzor* (old).\n*   Adjectives often end in *-o*, *-is*, *-im*, *-os*.\n\n**5. Possession and Pronouns**\n*   **Possessive Pronouns:** *Alol* (Her - subject possessor), *Alul* (Her - object possessor?), *Lol* (Their).\n*   **Suffixes:** *-zh* often denotes \"named\" or genitive \"of\". *Annazh* = named Anna. *bhunanruk* = brother's letter (*bhuna* = brother, *nruk* = letter? Or *bhuna* + *nruk*).\n    *   Sentence 5: *adosik itqo nanruk* = \"It was written by her brother.\" *nanruk* = his/her letter?\n    *   Sentence 3 target: *bhunanruk*. *Bhuna* (brother) + *nruk* (letter).\n*   **Pronouns:** *It* (He/She/It - context dependent), *Vus* (That/This - demonstrative), *Fak* (This).\n\n**6. Key Vocabulary Identified**\n*   *Rom* = Father\n*   *Adosik* = Brother\n*   *Yosmo/Yos* = Man\n*   *Kesar* = King\n*   *Wiknamo/Wiknamoph* = Town (ph = from)\n*   *Rurdi/Oadek* = River\n*   *Datmi/Laro* = Road/Way\n*   *Fus* = House\n*   *Lul* = Key\n*   *Tik* = Is/Was (Copula)\n*   *Sor* = And\n*   *Kal* = But\n*   *Ril* = Said / That (complementizer)\n*   *Nis* = Near\n*   *Tel* = In/During\n*   *Bemen* = First\n*   *Tata* = Second / Together? (Sentence 14: *oatakareme tata* = second town? Sentence 15: *wiknamoqo tata* = to the town together? Context suggests *tata* might mean \"second\" in *oatakareme tata* but \"together\" in others? Or *oatakareme* is \"second\" and *tata* is \"town\"? No, *wiknamo* is town. *oatakareme* likely means \"second\". *tata* in sentence 15 might mean \"together\" or is part of the phrase \"went to town\").\n    *   Correction: Sentence 14 says *oatakareme tata*. Sentence 11 says *oatakareme vir*. *Vir* and *Tata* might be variants or specific locations?\n    *   Let's re-read Sentence 14 (Invented): *It birmizh iatakalale it nuna, tel datmiqo ver yos oadilos kesar.* -> \"On the fourth day...\" *iatakalale* = fourth? *tel* = on/in.\n    *   Sentence 15 (Story): *Xeait dokmoco pekfamizh iatakareme tata.* -> \"They left at the second light...\" *iatakareme* = second. *tata* = light/morning?\n    *   Sentence 15 (Target): *wiknamoqo tata*. If *tata* is \"morning/light\", this doesn't fit \"went to the town\".\n    *   Alternative: *tata* means \"together\" or \"all\". \"They went to the town together.\"\n\n**7. Negation**\n*   *kas* = not / no. (e.g., *semmino tik kas* = king was not dead).\n\n**8. Question Formation**\n*   Questions often end with *rapo* (can/able?) or simply rely on intonation/context, but *rapo* specifically marks capability questions (\"Can she...?\").",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1293,
+      "completion_tokens": 2524,
+      "total_tokens": 3817,
+      "cost": 0.00641043,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00641043,
+        "upstream_inference_prompt_cost": 0.00050427,
+        "upstream_inference_completions_cost": 0.00590616
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

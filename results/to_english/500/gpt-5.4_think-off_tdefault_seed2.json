@@ -1,0 +1,103 @@
+{
+  "direction": "to_english",
+  "size": "500",
+  "model": "openai/gpt-5.4",
+  "temperature": "default",
+  "seed": 2,
+  "thinking": "off",
+  "prompt_sha256": "3452dc641880a36ccd1aafbfa22d12c3b680661f210f1baabf04f5e6521179d3",
+  "settings": {
+    "model": "openai/gpt-5.4",
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 1.5,
+        "completion": 9
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2171,
+    "completion_tokens": 685,
+    "total_tokens": 2856,
+    "cost": 0.00554725,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 2048,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00554725,
+      "upstream_inference_prompt_cost": 0.00040975,
+      "upstream_inference_completions_cost": 0.0051375
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00554725,
+  "seconds": 10.0,
+  "date": "2026-11-29 20:03:03",
+  "reply": "1. In the summer, her father gave an old woman a cup of tea.\n\n2. He wrote him a letter.\n\n3. The woman knows how to open the box.\n\n4. Did the child see the tiger?\n\n5. Is the river cold?\n\n6. The wizard can follow the sun.\n\n7. The man raised his hand.\n\n8. She wrote with fire.\n\n9. Near the church, the woman found a small fish on the island.\n\n10. In the hills, the old woman gave fish to many fields.\n\n11. This was my house.\n\n12. That place is not good.\n\n13. Some saw that the hills could not follow her.\n\n14. One can see the seventh hill from the inn.\n\n15. She went back along the river at the end of the second day.\n\n16. On the fifth day, they came to the inn.\n\n17. In the summer, there was a tall box.\n\n18. He was in the wizard's chair.\n\n19. At the end, its wings were grey.\n\n20. On the fourth morning, he gave them tea.\n\n21. The unicorn was on the island.\n\n22. The tiger and the unicorn were at the forest.\n\n23. Now it is healthy, I hope.\n\n24. The child opened the small box in the house.\n\n25. Her voice was shy, but she spoke to the hills.\n\n26. When it came, the falconer became old and weak.\n\n27. The fields after the fire left the farm and went home.\n\n28. The house of the key opens in the summer.\n\n29. Every morning before dawn, the hills could fly.\n\n30. Olga looked at summer.\n\nRules worked out:\n- Basic word order is usually subject\u2013object\u2013verb or subject\u2013complement\u2013verb.\n- `it` can mean he/she/it depending on context.\n- `ril` means \u201csaid\u201d; quoted speech often comes before it.\n- `yal kas` negates a verb: \u201cdid not / not.\u201d\n- `rurdi` = island, `monlatmo` = fire, `hitya` = summer, `bemen` = woman, `foyemo` = church, `sesmi` = box, `lulmi` = key, `lirot` = forest, `tismo` = river, `xeakelmi` = hill, `taklugo` = tiger, `tilladokgo` = unicorn, `melismi` = wizard.\n- `nis` means \u201cnear,\u201d `kut` means \u201calong,\u201d `sesen` means \u201cafter,\u201d and `ren` often marks \u201cin/at/on.\u201d\n- `bhumos` means \u201cgave\u201d; with `-qo` it marks the indirect object/recipient.\n- `lalna` = write, `fus` = open, `tesim` = raise, `zana` = follow, `kum` = fly, `rar` = go.\n- `oalulos` = good, `oagiyar` = grey, `iageslan` = weak, `oabawa` = well/healthy.\n- Time expressions often come first: `rukmi kar` = each morning, `dokmozh` = on the fourth morning, `birmizh iatakareme` = at the end of the second day.",
+  "response": {
+    "id": "gen-1796007773-4FEVYQEOeRftItKt8TUE",
+    "object": "chat.completion",
+    "created": 1796007773,
+    "model": "openai/gpt-5.4",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. In the summer, her father gave an old woman a cup of tea.\n\n2. He wrote him a letter.\n\n3. The woman knows how to open the box.\n\n4. Did the child see the tiger?\n\n5. Is the river cold?\n\n6. The wizard can follow the sun.\n\n7. The man raised his hand.\n\n8. She wrote with fire.\n\n9. Near the church, the woman found a small fish on the island.\n\n10. In the hills, the old woman gave fish to many fields.\n\n11. This was my house.\n\n12. That place is not good.\n\n13. Some saw that the hills could not follow her.\n\n14. One can see the seventh hill from the inn.\n\n15. She went back along the river at the end of the second day.\n\n16. On the fifth day, they came to the inn.\n\n17. In the summer, there was a tall box.\n\n18. He was in the wizard's chair.\n\n19. At the end, its wings were grey.\n\n20. On the fourth morning, he gave them tea.\n\n21. The unicorn was on the island.\n\n22. The tiger and the unicorn were at the forest.\n\n23. Now it is healthy, I hope.\n\n24. The child opened the small box in the house.\n\n25. Her voice was shy, but she spoke to the hills.\n\n26. When it came, the falconer became old and weak.\n\n27. The fields after the fire left the farm and went home.\n\n28. The house of the key opens in the summer.\n\n29. Every morning before dawn, the hills could fly.\n\n30. Olga looked at summer.\n\nRules worked out:\n- Basic word order is usually subject\u2013object\u2013verb or subject\u2013complement\u2013verb.\n- `it` can mean he/she/it depending on context.\n- `ril` means \u201csaid\u201d; quoted speech often comes before it.\n- `yal kas` negates a verb: \u201cdid not / not.\u201d\n- `rurdi` = island, `monlatmo` = fire, `hitya` = summer, `bemen` = woman, `foyemo` = church, `sesmi` = box, `lulmi` = key, `lirot` = forest, `tismo` = river, `xeakelmi` = hill, `taklugo` = tiger, `tilladokgo` = unicorn, `melismi` = wizard.\n- `nis` means \u201cnear,\u201d `kut` means \u201calong,\u201d `sesen` means \u201cafter,\u201d and `ren` often marks \u201cin/at/on.\u201d\n- `bhumos` means \u201cgave\u201d; with `-qo` it marks the indirect object/recipient.\n- `lalna` = write, `fus` = open, `tesim` = raise, `zana` = follow, `kum` = fly, `rar` = go.\n- `oalulos` = good, `oagiyar` = grey, `iageslan` = weak, `oabawa` = well/healthy.\n- Time expressions often come first: `rukmi kar` = each morning, `dokmozh` = on the fourth morning, `birmizh iatakareme` = at the end of the second day.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2171,
+      "completion_tokens": 685,
+      "total_tokens": 2856,
+      "cost": 0.00554725,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 2048,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00554725,
+        "upstream_inference_prompt_cost": 0.00040975,
+        "upstream_inference_completions_cost": 0.0051375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

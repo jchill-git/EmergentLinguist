@@ -1,0 +1,99 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 0,
+  "seed": 0,
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 0,
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4497,
+    "completion_tokens": 2054,
+    "total_tokens": 6551,
+    "cost": 0.00043025,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00043025,
+      "upstream_inference_prompt_cost": 0.00022485,
+      "upstream_inference_completions_cost": 0.0002054
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00043025,
+  "seconds": 39.2,
+  "date": "2026-11-27 13:56:52",
+  "reply": "Okay, let\u2019s break down this invented language and translate the sentences.\n\n**Language Rules (Based on the Text)**\n\n*   **Word Order:** Generally Subject-Object-Verb (SOV), but flexible, especially with adverbs and descriptive phrases.\n*   **Case Markers:**  The text doesn\u2019t explicitly show case markers, but the use of suffixes like \"-qo\" and \"-tik\" seems to indicate relationships (possessive, descriptive, etc.).  \"-qo\" often seems to denote a noun or noun-like phrase, while \"-tik\" seems to be a general marker of existence or state.\n*   **Verb Conjugation:**  The text doesn\u2019t show verb conjugation. Tense is likely indicated by context or adverbs.\n*   **Adjectives:** Adjectives generally precede the nouns they modify.\n*   **Pronouns:** \u201cIt\u201d seems to be a general pronoun, often used for \u201che,\u201d \u201cshe,\u201d or \u201cthey.\u201d \u201cLouise\u201d is a proper noun.\n*   **Particles:** \u201cSoos\u201d seems to be a question marker (like \u201c?\u201d). \u201cRis\u201d seems to be a statement of certainty or a concluding remark.\n*   **Compound Words:** The language frequently combines words to create new meanings (e.g., \u201ctismo\u201d + \u201ctelmico\u201d = \u201cmountain river\u201d).\n*   **Emphasis:** Repetition of words (e.g., \u201ckum, kum\u201d) is used for emphasis.\n\n**Translations of the Sentences**\n\n1.  Tismo oamis dokmozh tik.\n    *   English: The river was old.\n\n2.  Maria xearakgamoph tasmiqo palan.\n    *   English: Maria taught the song to the children.\n\n3.  Soos tismo oapilfor tik?\n    *   English: Is the river deep?\n\n4.  Nowarlami zanaerg avonoqo yuwi.\n    *   English: The woodsman made a good shelter. (or \u201cThe woodsman built a shelter.\u201d)\n\n5.  Louise bekmoqo tasqo bhutusbon.\n    *   English: Louise gave the song to the dwarf.\n\n6.  Semmi zanaerg xeawormiph kidoryamoqo kosi.\n    *   English: The people played music by the river.\n\n7.  Rommo yuwimiqo puros.\n    *   English: The summer burned.\n\n8.  Lukmozh rurdi hityami ianalno tik.\n    *   English: Some say that a witch lives on the mountain.\n\n9.  Vur ver yosmo semmico nuna tik.\n    *   English: I know that the king was a friend.\n\n10. Vusnamle hitya ialulos tik.\n    *   English: We were in the village.\n\n11. Bekmo telmizh rurdi.\n    *   English: The mountain river is old.\n\n12. It rakgamo oatakamigis tik.\n    *   English: It was small.\n\n13. Wakmo oaseki oafel tik.\n    *   English: The father gave food.\n\n14. Birmi iatakareme ialanhil tik.\n    *   English: The fish were dead in the deep forest.\n\n15. Dokmo oatakalale oamis tik.\n    *   English: The road was old.\n\n16. Fak verit oalupo tik.\n    *   English: It came out of the fields.\n\n17. Vus semmico tasmi tik.\n    *   English: That is the song.\n\n18. Ris deniklummoqo oalon lotse rapo.\n    *   English: One cannot trust a word from the widow.\n\n19. Ris nunaqo ialulos balhe yal kas.\n    *   English: One will go to the top and speak.\n\n20. Soos taklumo retmelmoqo vazik?\n    *   English: Is the river held by the dwarf?\n\n21. Vur ver yos tik.\n    *   English: I do not know.\n\n22. Vusnamle hitya ialulos tik.\n    *   English: We were in the village.\n\n23. Taklumo mutmi dinva tutzor.\n    *   English: The tiger lay on the road.\n\n24. Xearommo tismoko retmelmoqo dil.\n    *   English: The river gave the mountain a cold voice.\n\n25. Mubirsomi iafes xeakelmi retu tik.\n    *   English: The wind was cold and high in the hills.\n\n26. Avonoco kam oagaka tik.\n    *   English: The food was good.\n\n27. Deniklummoco xeatak oalon tik.\n    *   English: The widow\u2019s face was old.\n\n28. Bekmoco yuwi pediti fas zana tik.\n    *   English: The dwarf was a good man and made music.\n\n29. Taklumoco xeayissomo oalupo tik.\n    *   English: The tiger looked at her.\n\n30. Liyimoco xeawormi kisluqo vazik.\n    *   English: The river was a long line.\n\n31. Veritmo datmi kut kum.\n    *   English: The butterfly flew ahead, then it came back.\n\n32. Hityami nuri fissamoko vir.\n    *   English: It was a guide.\n\n33. Konikbol xeakel iadugara tik.\n    *   English: The forest was deep.\n\n34. Deniklummo rakga mebeyomiqo mos.\n    *   English: A widow cannot trust a word from a stranger.\n\n35. Soos fak lukmoph datmi tik?\n    *   English: Is the road long?\n\n36. Mubirsomi mut yeskimiqo zana.\n    *   English: The dwarf was old and made music.\n\n37. Rakgamo votenmirmoqo puros.\n    *   English: A child cannot go to the vote.\n\n38. Tasmiqo palan bemenmi ialon tik.\n    *   English: She was the oldest woman in the village.\n\n39. Hityami kosi tasmi ialulos tik.\n    *   English: It was the song of the mountain.\n\n40. Yosmo oalon wakmozh rohon.\n    *   English: The river was the life of the village.\n\n41. Xearommo itqo lotse.\n    *   English: They trusted her.\n\n42. Kar rom nasqo ren.\n    *   English: One cannot trust a word.\n\n43. Gemlamo oapilfor tik, sor itzh gorosmi iamis tik.\n    *   English: An old mine was in the side of the mountain, and the air was cool.\n\n44. Taklumoco bonla oadugara tik.\n    *   English: The tiger\u2019s eyes were large.\n\n45. Bekmo warek har yal kas.\n    *   English: Then she looked at the dwarf\u2019s face.\n\n46. Xeait votenmir nurimiqo dil.\n    *   English: The vote was held.\n\n47. It pekfami iaseki mirde lukmoqo tata ritsa.\n    *   English: This rock was made by these hands.\n\n48. Rakgamo atakqo tesim.\n    *   English: A child cannot go.\n\n49. Xeawor iazombos liyimozh rurdi.\n    *   English: The people played music by the river.\n\n50. Yosmo oalon wakmozh rohon.\n    *   English: The river was the life of the village.\n\n51. Tismoco kammo oafes tik.\n    *   English: The voice of the river was high.\n\n52. Xeawormi kislumiqo ialon balhe, kal bekmo yal kas.\n    *   English: The music of the mountain was cold, but the river was old.\n\n53. Dolamfik yuwimi fissamoco zasosolmizh tik.\n    *   English: The road went into the forest.\n\n54. Louiseco lol nowarla tik.\n    *   English: Louise looked at her father.\n\n55. It xeawormico yos tik.\n    *   English: It was the river\u2019s voice.\n\n56. Mawemo oabisa suta fas tik.\n    *   English: Maria gave Louise a cup of tea.\n\n57. Toksigesmo takluph yosmoqo lesli.\n    *   English: Louise\u2019s eyes were weak.\n\n58. Xeawormi semmico tasqo tusbon.\n    *   English: The people played the song by the river.\n\n59. Soos fak lukmoph datmi tik?\n    *   English: Is the road long?\n\n60. Mubirsomi mut yeskimiqo zana.\n    *   English: The dwarf was old and made music.\n\n---\n\nLet me know if you\u2019d like me to elaborate on any of these rules or translations!",
+  "response": {
+    "id": "gen-1795812973-S0K8MNTq26QeYe9DoEK5",
+    "object": "chat.completion",
+    "created": 1795812973,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let\u2019s break down this invented language and translate the sentences.\n\n**Language Rules (Based on the Text)**\n\n*   **Word Order:** Generally Subject-Object-Verb (SOV), but flexible, especially with adverbs and descriptive phrases.\n*   **Case Markers:**  The text doesn\u2019t explicitly show case markers, but the use of suffixes like \"-qo\" and \"-tik\" seems to indicate relationships (possessive, descriptive, etc.).  \"-qo\" often seems to denote a noun or noun-like phrase, while \"-tik\" seems to be a general marker of existence or state.\n*   **Verb Conjugation:**  The text doesn\u2019t show verb conjugation. Tense is likely indicated by context or adverbs.\n*   **Adjectives:** Adjectives generally precede the nouns they modify.\n*   **Pronouns:** \u201cIt\u201d seems to be a general pronoun, often used for \u201che,\u201d \u201cshe,\u201d or \u201cthey.\u201d \u201cLouise\u201d is a proper noun.\n*   **Particles:** \u201cSoos\u201d seems to be a question marker (like \u201c?\u201d). \u201cRis\u201d seems to be a statement of certainty or a concluding remark.\n*   **Compound Words:** The language frequently combines words to create new meanings (e.g., \u201ctismo\u201d + \u201ctelmico\u201d = \u201cmountain river\u201d).\n*   **Emphasis:** Repetition of words (e.g., \u201ckum, kum\u201d) is used for emphasis.\n\n**Translations of the Sentences**\n\n1.  Tismo oamis dokmozh tik.\n    *   English: The river was old.\n\n2.  Maria xearakgamoph tasmiqo palan.\n    *   English: Maria taught the song to the children.\n\n3.  Soos tismo oapilfor tik?\n    *   English: Is the river deep?\n\n4.  Nowarlami zanaerg avonoqo yuwi.\n    *   English: The woodsman made a good shelter. (or \u201cThe woodsman built a shelter.\u201d)\n\n5.  Louise bekmoqo tasqo bhutusbon.\n    *   English: Louise gave the song to the dwarf.\n\n6.  Semmi zanaerg xeawormiph kidoryamoqo kosi.\n    *   English: The people played music by the river.\n\n7.  Rommo yuwimiqo puros.\n    *   English: The summer burned.\n\n8.  Lukmozh rurdi hityami ianalno tik.\n    *   English: Some say that a witch lives on the mountain.\n\n9.  Vur ver yosmo semmico nuna tik.\n    *   English: I know that the king was a friend.\n\n10. Vusnamle hitya ialulos tik.\n    *   English: We were in the village.\n\n11. Bekmo telmizh rurdi.\n    *   English: The mountain river is old.\n\n12. It rakgamo oatakamigis tik.\n    *   English: It was small.\n\n13. Wakmo oaseki oafel tik.\n    *   English: The father gave food.\n\n14. Birmi iatakareme ialanhil tik.\n    *   English: The fish were dead in the deep forest.\n\n15. Dokmo oatakalale oamis tik.\n    *   English: The road was old.\n\n16. Fak verit oalupo tik.\n    *   English: It came out of the fields.\n\n17. Vus semmico tasmi tik.\n    *   English: That is the song.\n\n18. Ris deniklummoqo oalon lotse rapo.\n    *   English: One cannot trust a word from the widow.\n\n19. Ris nunaqo ialulos balhe yal kas.\n    *   English: One will go to the top and speak.\n\n20. Soos taklumo retmelmoqo vazik?\n    *   English: Is the river held by the dwarf?\n\n21. Vur ver yos tik.\n    *   English: I do not know.\n\n22. Vusnamle hitya ialulos tik.\n    *   English: We were in the village.\n\n23. Taklumo mutmi dinva tutzor.\n    *   English: The tiger lay on the road.\n\n24. Xearommo tismoko retmelmoqo dil.\n    *   English: The river gave the mountain a cold voice.\n\n25. Mubirsomi iafes xeakelmi retu tik.\n    *   English: The wind was cold and high in the hills.\n\n26. Avonoco kam oagaka tik.\n    *   English: The food was good.\n\n27. Deniklummoco xeatak oalon tik.\n    *   English: The widow\u2019s face was old.\n\n28. Bekmoco yuwi pediti fas zana tik.\n    *   English: The dwarf was a good man and made music.\n\n29. Taklumoco xeayissomo oalupo tik.\n    *   English: The tiger looked at her.\n\n30. Liyimoco xeawormi kisluqo vazik.\n    *   English: The river was a long line.\n\n31. Veritmo datmi kut kum.\n    *   English: The butterfly flew ahead, then it came back.\n\n32. Hityami nuri fissamoko vir.\n    *   English: It was a guide.\n\n33. Konikbol xeakel iadugara tik.\n    *   English: The forest was deep.\n\n34. Deniklummo rakga mebeyomiqo mos.\n    *   English: A widow cannot trust a word from a stranger.\n\n35. Soos fak lukmoph datmi tik?\n    *   English: Is the road long?\n\n36. Mubirsomi mut yeskimiqo zana.\n    *   English: The dwarf was old and made music.\n\n37. Rakgamo votenmirmoqo puros.\n    *   English: A child cannot go to the vote.\n\n38. Tasmiqo palan bemenmi ialon tik.\n    *   English: She was the oldest woman in the village.\n\n39. Hityami kosi tasmi ialulos tik.\n    *   English: It was the song of the mountain.\n\n40. Yosmo oalon wakmozh rohon.\n    *   English: The river was the life of the village.\n\n41. Xearommo itqo lotse.\n    *   English: They trusted her.\n\n42. Kar rom nasqo ren.\n    *   English: One cannot trust a word.\n\n43. Gemlamo oapilfor tik, sor itzh gorosmi iamis tik.\n    *   English: An old mine was in the side of the mountain, and the air was cool.\n\n44. Taklumoco bonla oadugara tik.\n    *   English: The tiger\u2019s eyes were large.\n\n45. Bekmo warek har yal kas.\n    *   English: Then she looked at the dwarf\u2019s face.\n\n46. Xeait votenmir nurimiqo dil.\n    *   English: The vote was held.\n\n47. It pekfami iaseki mirde lukmoqo tata ritsa.\n    *   English: This rock was made by these hands.\n\n48. Rakgamo atakqo tesim.\n    *   English: A child cannot go.\n\n49. Xeawor iazombos liyimozh rurdi.\n    *   English: The people played music by the river.\n\n50. Yosmo oalon wakmozh rohon.\n    *   English: The river was the life of the village.\n\n51. Tismoco kammo oafes tik.\n    *   English: The voice of the river was high.\n\n52. Xeawormi kislumiqo ialon balhe, kal bekmo yal kas.\n    *   English: The music of the mountain was cold, but the river was old.\n\n53. Dolamfik yuwimi fissamoco zasosolmizh tik.\n    *   English: The road went into the forest.\n\n54. Louiseco lol nowarla tik.\n    *   English: Louise looked at her father.\n\n55. It xeawormico yos tik.\n    *   English: It was the river\u2019s voice.\n\n56. Mawemo oabisa suta fas tik.\n    *   English: Maria gave Louise a cup of tea.\n\n57. Toksigesmo takluph yosmoqo lesli.\n    *   English: Louise\u2019s eyes were weak.\n\n58. Xeawormi semmico tasqo tusbon.\n    *   English: The people played the song by the river.\n\n59. Soos fak lukmoph datmi tik?\n    *   English: Is the road long?\n\n60. Mubirsomi mut yeskimiqo zana.\n    *   English: The dwarf was old and made music.\n\n---\n\nLet me know if you\u2019d like me to elaborate on any of these rules or translations!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4497,
+      "completion_tokens": 2054,
+      "total_tokens": 6551,
+      "cost": 0.00043025,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00043025,
+        "upstream_inference_prompt_cost": 0.00022485,
+        "upstream_inference_completions_cost": 0.0002054
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

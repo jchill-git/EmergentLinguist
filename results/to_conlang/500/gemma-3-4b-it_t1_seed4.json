@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "google/gemma-3-4b-it",
+  "temperature": 1,
+  "seed": 4,
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "google/gemma-3-4b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 4,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2223,
+    "completion_tokens": 1510,
+    "total_tokens": 3733,
+    "cost": 0.00026215,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00026215,
+      "upstream_inference_prompt_cost": 0.00011115,
+      "upstream_inference_completions_cost": 0.000151
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00026215,
+  "seconds": 39.3,
+  "date": "2026-11-27 14:01:57",
+  "reply": "Okay, let\u2019s break down this invented language and then translate those sentences.\n\n**Language Rules (Based on the Rosetta Stone Text)**\n\nHere's a breakdown of the rules I've observed, based on the parallel text:\n\n1.  **Word Order:** Subject-Object-Verb (SOV) is the dominant word order.  This means the subject comes first, then the object, and finally the verb.\n\n2.  **Case Marking (Implied):**  There's no overt case marking (like endings on nouns). Instead, word order and context heavily imply the grammatical role of a noun.  For example, \u201colgo kopakzh\u201d (girl island) suggests \u201colgo\u201d (girl) is the subject and \u201ckopakzh\u201d (island) is the object.\n\n3.  **Articles:** There appear to be no definite or indefinite articles (like \u201cthe\u201d or \u201ca\u201d).\n\n4.  **Verb Conjugation:** Verbs don\u2019t change form to indicate tense or person. Tense is indicated by adverbs (\u201cwakmozh,\u201d \u201cbirmizh,\u201d \u201cdok,\u201d \u201ciayesirmi,\u201d etc.)  \u201cIt\u201d is the generic verb form.\n\n5.  **Adjectives:** Adjectives typically follow the noun they modify. (e.g., \u201calolgo kopakzh\u201d - \u201csmall island\u201d).\n\n6.  **Possession:** Possession is indicated by juxtaposition. \u201cOlga kopakzh\u201d (Olga's island) \u2013 literally \u201cOlga island.\u201d\n\n7. **Simple Vocabulary:** The vocabulary seems to be relatively simple and consistent.  New words are often created by combining existing roots with affixes like \u201c-zh\u201d (appears to indicate a plural or diminutive form) and \"-mozh\" (likely indicates a past tense or completed action).\n\n8. **\"It\" as a Versatile Marker:** The word \u201cit\u201d seems to function as a general pronoun for both subject and object, and can also be used to denote action.\n\n9. **Questions:** Questions are formed by adding \u201ctik?\u201d to the end of a statement.\n\n**Translations**\n\nNow, let\u2019s translate the sentences you provided:\n\n1.  The girl gave her father a cup of tea.\n    *   *Olga alolqo tes maweqo tasfal, fasko.* (Girl father tea cup gave)\n\n2.  She wrote him a letter.\n    *   *Olga lalnaqo itqo bur, somfak.* (Girl letter it wrote)\n\n3.  The box was opened by the old woman.\n    *   *Sesmi biren it iatakamigis.* (Box old woman by opened)\n\n4.  Did the child see the tiger?\n    *   *Nis pokga it kiatakamigis tik?* (Child tiger saw question)\n\n5.  Is the river long?\n    *   *It retmikya longit tik?* (River long is question)\n\n6.  The wizard made the falcon fly.\n    *   *Melismi rukmi itit. * (Wizard falcon make fly)\n\n7.  The man raised his hand.\n    *   *Yos axeatak tesim.* (Man hand raise)\n\n8.  She burned the letter.\n   *  *Olga lulfir fak.* (Olga letter burn)\n\n9.  The woman who lives near the church has a small farm.\n   * *Foyemo cakqi taselitrokqo retmik, lafolzo.* (Church near woman small farm has)\n\n10. The people in the valley have many fish.\n    *   *Aesemi retmik iatakamigis* (Valley people many fish has).\n\n11. This is my house.\n    * *It fik melismico demph.* (This house is mine)\n\n12. That is not a good place.\n    * *It kio lilo temik.* (That place not good)\n\n13. Some people could not see the mountain.\n    * *Kio sak voilo kika.* (Some people not see mountain)\n\n14. One could see the sixth hill from the inn.\n    * *Kio simi fikka iakso.* (One see sixth hill from inn)\n\n15. He went along the river on the second day.\n   * *It kayak retmik iatakamigis.* (He river along went second day)\n\n16. On the third day, they came to the inn.\n    *   *It birmizh yayimmiokko it kamuko.* (Day third they came inn)\n\n17. The fourth girl was tall.\n    *   *Fokki olgo taflir.* (Fourth girl tall)\n\n18. It is the wizard's mirror.\n    * *It fak melismico demph.* (It mirror wizard\u2019s)\n\n19. The wings of the falcon were grey.\n    *   *Rukmi axeipinin gray.* (Falcon wings grey)\n\n20. He gave them tea in the morning.\n    * *It tey mi qolto vokmozh.* (He them tea morning gave)\n\n21. My friend lives on an island.\n    * *Amko kopakmoph tiku.* (My friend island lives)\n\n22. The tiger and the unicorn were in the forest.\n   * *Tay sok pisonf fel.* (Tiger and unicorn forest in were)\n\n23. I hope he is well.\n    *   *Femleta tey quvo.* (Hope he well)\n\n24. The child has a small box with a key.\n    * *Nis sesmi retmik lul.* (Child box small has key)\n\n25. Her voice was shy, but she spoke to the people.\n    *   *Akam oanalno, kal it itqo bulqo.* (Her voice shy, but it people spoke)\n\n26. When summer came, the old falconer grew weak.\n    * *Wem qolto wakmozh, saky olgo lelri temik.* (When summer came, old falconer weak grew)\n\n27. After the fire, the people left the farm and went home.\n    * *Monlatmozh yawesmiot, kal folk saky rel.* (After fire, people farm left and home went)\n\n28. The girl who had the key opened the house.\n    * *Olga iatakamigis lul fak demph.* (Girl key had opened house)\n\n29. Each year, the falcon flew over the hills.\n    * *Rukmi sowa retmik vekmi* (Falcon each year flew over hills)\n\n30. The girl was held by her father.\n    * *Olga saky alolqo.* (Girl her father by held)\n\nLet me know if you\u2019d like me to elaborate on any aspect of this language or translate more sentences!",
+  "response": {
+    "id": "gen-1795813278-Mo6bGBsQfBkp4c91PRCY",
+    "object": "chat.completion",
+    "created": 1795813278,
+    "model": "google/gemma-3-4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, let\u2019s break down this invented language and then translate those sentences.\n\n**Language Rules (Based on the Rosetta Stone Text)**\n\nHere's a breakdown of the rules I've observed, based on the parallel text:\n\n1.  **Word Order:** Subject-Object-Verb (SOV) is the dominant word order.  This means the subject comes first, then the object, and finally the verb.\n\n2.  **Case Marking (Implied):**  There's no overt case marking (like endings on nouns). Instead, word order and context heavily imply the grammatical role of a noun.  For example, \u201colgo kopakzh\u201d (girl island) suggests \u201colgo\u201d (girl) is the subject and \u201ckopakzh\u201d (island) is the object.\n\n3.  **Articles:** There appear to be no definite or indefinite articles (like \u201cthe\u201d or \u201ca\u201d).\n\n4.  **Verb Conjugation:** Verbs don\u2019t change form to indicate tense or person. Tense is indicated by adverbs (\u201cwakmozh,\u201d \u201cbirmizh,\u201d \u201cdok,\u201d \u201ciayesirmi,\u201d etc.)  \u201cIt\u201d is the generic verb form.\n\n5.  **Adjectives:** Adjectives typically follow the noun they modify. (e.g., \u201calolgo kopakzh\u201d - \u201csmall island\u201d).\n\n6.  **Possession:** Possession is indicated by juxtaposition. \u201cOlga kopakzh\u201d (Olga's island) \u2013 literally \u201cOlga island.\u201d\n\n7. **Simple Vocabulary:** The vocabulary seems to be relatively simple and consistent.  New words are often created by combining existing roots with affixes like \u201c-zh\u201d (appears to indicate a plural or diminutive form) and \"-mozh\" (likely indicates a past tense or completed action).\n\n8. **\"It\" as a Versatile Marker:** The word \u201cit\u201d seems to function as a general pronoun for both subject and object, and can also be used to denote action.\n\n9. **Questions:** Questions are formed by adding \u201ctik?\u201d to the end of a statement.\n\n**Translations**\n\nNow, let\u2019s translate the sentences you provided:\n\n1.  The girl gave her father a cup of tea.\n    *   *Olga alolqo tes maweqo tasfal, fasko.* (Girl father tea cup gave)\n\n2.  She wrote him a letter.\n    *   *Olga lalnaqo itqo bur, somfak.* (Girl letter it wrote)\n\n3.  The box was opened by the old woman.\n    *   *Sesmi biren it iatakamigis.* (Box old woman by opened)\n\n4.  Did the child see the tiger?\n    *   *Nis pokga it kiatakamigis tik?* (Child tiger saw question)\n\n5.  Is the river long?\n    *   *It retmikya longit tik?* (River long is question)\n\n6.  The wizard made the falcon fly.\n    *   *Melismi rukmi itit. * (Wizard falcon make fly)\n\n7.  The man raised his hand.\n    *   *Yos axeatak tesim.* (Man hand raise)\n\n8.  She burned the letter.\n   *  *Olga lulfir fak.* (Olga letter burn)\n\n9.  The woman who lives near the church has a small farm.\n   * *Foyemo cakqi taselitrokqo retmik, lafolzo.* (Church near woman small farm has)\n\n10. The people in the valley have many fish.\n    *   *Aesemi retmik iatakamigis* (Valley people many fish has).\n\n11. This is my house.\n    * *It fik melismico demph.* (This house is mine)\n\n12. That is not a good place.\n    * *It kio lilo temik.* (That place not good)\n\n13. Some people could not see the mountain.\n    * *Kio sak voilo kika.* (Some people not see mountain)\n\n14. One could see the sixth hill from the inn.\n    * *Kio simi fikka iakso.* (One see sixth hill from inn)\n\n15. He went along the river on the second day.\n   * *It kayak retmik iatakamigis.* (He river along went second day)\n\n16. On the third day, they came to the inn.\n    *   *It birmizh yayimmiokko it kamuko.* (Day third they came inn)\n\n17. The fourth girl was tall.\n    *   *Fokki olgo taflir.* (Fourth girl tall)\n\n18. It is the wizard's mirror.\n    * *It fak melismico demph.* (It mirror wizard\u2019s)\n\n19. The wings of the falcon were grey.\n    *   *Rukmi axeipinin gray.* (Falcon wings grey)\n\n20. He gave them tea in the morning.\n    * *It tey mi qolto vokmozh.* (He them tea morning gave)\n\n21. My friend lives on an island.\n    * *Amko kopakmoph tiku.* (My friend island lives)\n\n22. The tiger and the unicorn were in the forest.\n   * *Tay sok pisonf fel.* (Tiger and unicorn forest in were)\n\n23. I hope he is well.\n    *   *Femleta tey quvo.* (Hope he well)\n\n24. The child has a small box with a key.\n    * *Nis sesmi retmik lul.* (Child box small has key)\n\n25. Her voice was shy, but she spoke to the people.\n    *   *Akam oanalno, kal it itqo bulqo.* (Her voice shy, but it people spoke)\n\n26. When summer came, the old falconer grew weak.\n    * *Wem qolto wakmozh, saky olgo lelri temik.* (When summer came, old falconer weak grew)\n\n27. After the fire, the people left the farm and went home.\n    * *Monlatmozh yawesmiot, kal folk saky rel.* (After fire, people farm left and home went)\n\n28. The girl who had the key opened the house.\n    * *Olga iatakamigis lul fak demph.* (Girl key had opened house)\n\n29. Each year, the falcon flew over the hills.\n    * *Rukmi sowa retmik vekmi* (Falcon each year flew over hills)\n\n30. The girl was held by her father.\n    * *Olga saky alolqo.* (Girl her father by held)\n\nLet me know if you\u2019d like me to elaborate on any aspect of this language or translate more sentences!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2223,
+      "completion_tokens": 1510,
+      "total_tokens": 3733,
+      "cost": 0.00026215,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00026215,
+        "upstream_inference_prompt_cost": 0.00011115,
+        "upstream_inference_completions_cost": 0.000151
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

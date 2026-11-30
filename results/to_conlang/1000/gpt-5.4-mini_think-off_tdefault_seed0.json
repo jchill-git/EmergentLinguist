@@ -1,0 +1,103 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "openai/gpt-5.4-mini",
+  "temperature": "default",
+  "seed": 0,
+  "thinking": "off",
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "openai/gpt-5.4-mini",
+    "max_tokens": 16000,
+    "seed": 0,
+    "provider": {
+      "order": [
+        "openai/flex"
+      ],
+      "max_price": {
+        "prompt": 0.45,
+        "completion": 2.7
+      },
+      "allow_fallbacks": false,
+      "require_parameters": true
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 3986,
+    "completion_tokens": 1036,
+    "total_tokens": 5022,
+    "cost": 0.00382575,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00382575,
+      "upstream_inference_prompt_cost": 0.00149475,
+      "upstream_inference_completions_cost": 0.002331
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00382575,
+  "seconds": 4.1,
+  "date": "2026-11-29 20:05:50",
+  "reply": "1. Tismo iamis tik vakmoco.  \n2. Tasmiqo bhupalan Mariazh palan.  \n3. Soos tismo iapilfor tik?  \n4. Alol axeatakqo peditico nowarla zana.  \n5. Louise bekmoqo tasmi tusbon.  \n6. Semmi xeawormoph xearakgamoph tasmiqo kosi.  \n7. Xearommo peditico puros.  \n8. Hitya lukmoko nis ragmozh oanalno tik.  \n9. It vurmogo ver semmico nuna tik.  \n10. Louise yos hitya tik.  \n11. Bekmo telmizh nis.  \n12. It birmizh hitya tik.  \n13. Wakmo iasel tik.  \n14. Datmi birmizh iamhil tik.  \n15. Datmi iatakalale iamis tik.  \n16. Konikbol verit tik.  \n17. Vus semmi tasmi tik.  \n18. Ris deniklum ialon lotse rapo kas.  \n19. Ris yos semmico nuna balhe ren kas.  \n20. It avotenmirqo suta bhumos.  \n21. Xeawormi innmoph vir.  \n22. It lukmoko oadek tik, sor tismo nis.  \n23. Taklu mutmi mirde tutzor.  \n24. Retmelmo tismoqo xearommo dil ren.  \n25. Mubirsomi xeakelmiph oafes tik.  \n26. Axeatak avono akam oagaka tik.  \n27. Deniklum axeatak oalon tik.  \n28. Bekmo peditico xeatak fak yuwi.  \n29. Taklumo axeayisso oalupo tik.  \n30. Xeawormi liyimoco kislumi vem.  \n31. Veritmo datmiph kut kum.  \n32. Hitya fissaph vir.  \n33. Xeakelmiph iazobara tik.  \n34. Deniklum hityaqo mebeyoqo bhumos.  \n35. Soos taklu retmelmoqo vazik?  \n36. Soos nowarla laltenmiqo lirot rapo kas?  \n37. Iatakalale xearakgamoph puros.  \n38. Tasmiqo palan deniklum ialon tik.  \n39. Tasmiqo hitya palan yos tik.  \n40. It datmiph tismo kut wakmoco rar.  \n41. Xearommo itqo lotse.  \n42. Xearommo kar xeanasmi tik.  \n43. Gemla oapilfor tik, sor gorosmi itmi iamis tik.  \n44. Taklumo atul oadugara tik.  \n45. Bekmo kek har yal kas.  \n46. Xeawormi avotenmirqo nuri vir.  \n47. It vusnamle lukmoph vir datmico pekfa iaseki.  \n48. Hityaqo atak tesim.  \n49. Xeawormi liyimoco oabisa tik.  \n50. Ialon semmi rohon wakmizh.  \n51. Tismoco akam iafes tik.  \n52. Xeawormi kislumi ialon balhe ren, kal bekmo yal kas.  \n53. Dolamfik peditico fichmoco tik.  \n54. Louise alol nowarla tik.  \n55. It xeawormo semmico nuna tik.  \n56. Fasmo tusbo tik.  \n57. Toksiges semmi itqo taklu rohle.  \n58. Semmi kislumi xeawormoph tusbon.  \n59. Soos konikbol lukmoph datmi tik?  \n60. Mubirsomi mutmi yeski.  \n\nRules:\n- Verb often comes last, especially in simple sentences.\n- Possession is marked with **-qo**: \u201cthe king\u2019s song\u201d = **semmiqo tasmi**.\n- \u201cof\u201d is often expressed by genitive/possessive marking rather than a separate word.\n- Adjectives usually follow the noun.\n- Relative clauses follow the noun they modify, introduced by the same word for \u201cwho/that\u201d patterns seen in context.\n- Past tense is not marked by a special ending in English-like form; context and specific verbs show it.\n- Negation uses **yal kas**.\n- Questions use **soos** at the beginning.\n- Some common word order patterns:\n  - \u201cX gave Y Z\u201d often appears as **X Yqo Z bhumos** or similar.\n  - Motion/location phrases often use postpositions like **nis** (near), **vem** (for/by), **moph** (to/into), **kut** (along), **mirde** (behind), **tel** (on/at).",
+  "response": {
+    "id": "gen-1796007946-jzvdNPSPgkMCCZvDJcuG",
+    "object": "chat.completion",
+    "created": 1796007946,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "1. Tismo iamis tik vakmoco.  \n2. Tasmiqo bhupalan Mariazh palan.  \n3. Soos tismo iapilfor tik?  \n4. Alol axeatakqo peditico nowarla zana.  \n5. Louise bekmoqo tasmi tusbon.  \n6. Semmi xeawormoph xearakgamoph tasmiqo kosi.  \n7. Xearommo peditico puros.  \n8. Hitya lukmoko nis ragmozh oanalno tik.  \n9. It vurmogo ver semmico nuna tik.  \n10. Louise yos hitya tik.  \n11. Bekmo telmizh nis.  \n12. It birmizh hitya tik.  \n13. Wakmo iasel tik.  \n14. Datmi birmizh iamhil tik.  \n15. Datmi iatakalale iamis tik.  \n16. Konikbol verit tik.  \n17. Vus semmi tasmi tik.  \n18. Ris deniklum ialon lotse rapo kas.  \n19. Ris yos semmico nuna balhe ren kas.  \n20. It avotenmirqo suta bhumos.  \n21. Xeawormi innmoph vir.  \n22. It lukmoko oadek tik, sor tismo nis.  \n23. Taklu mutmi mirde tutzor.  \n24. Retmelmo tismoqo xearommo dil ren.  \n25. Mubirsomi xeakelmiph oafes tik.  \n26. Axeatak avono akam oagaka tik.  \n27. Deniklum axeatak oalon tik.  \n28. Bekmo peditico xeatak fak yuwi.  \n29. Taklumo axeayisso oalupo tik.  \n30. Xeawormi liyimoco kislumi vem.  \n31. Veritmo datmiph kut kum.  \n32. Hitya fissaph vir.  \n33. Xeakelmiph iazobara tik.  \n34. Deniklum hityaqo mebeyoqo bhumos.  \n35. Soos taklu retmelmoqo vazik?  \n36. Soos nowarla laltenmiqo lirot rapo kas?  \n37. Iatakalale xearakgamoph puros.  \n38. Tasmiqo palan deniklum ialon tik.  \n39. Tasmiqo hitya palan yos tik.  \n40. It datmiph tismo kut wakmoco rar.  \n41. Xearommo itqo lotse.  \n42. Xearommo kar xeanasmi tik.  \n43. Gemla oapilfor tik, sor gorosmi itmi iamis tik.  \n44. Taklumo atul oadugara tik.  \n45. Bekmo kek har yal kas.  \n46. Xeawormi avotenmirqo nuri vir.  \n47. It vusnamle lukmoph vir datmico pekfa iaseki.  \n48. Hityaqo atak tesim.  \n49. Xeawormi liyimoco oabisa tik.  \n50. Ialon semmi rohon wakmizh.  \n51. Tismoco akam iafes tik.  \n52. Xeawormi kislumi ialon balhe ren, kal bekmo yal kas.  \n53. Dolamfik peditico fichmoco tik.  \n54. Louise alol nowarla tik.  \n55. It xeawormo semmico nuna tik.  \n56. Fasmo tusbo tik.  \n57. Toksiges semmi itqo taklu rohle.  \n58. Semmi kislumi xeawormoph tusbon.  \n59. Soos konikbol lukmoph datmi tik?  \n60. Mubirsomi mutmi yeski.  \n\nRules:\n- Verb often comes last, especially in simple sentences.\n- Possession is marked with **-qo**: \u201cthe king\u2019s song\u201d = **semmiqo tasmi**.\n- \u201cof\u201d is often expressed by genitive/possessive marking rather than a separate word.\n- Adjectives usually follow the noun.\n- Relative clauses follow the noun they modify, introduced by the same word for \u201cwho/that\u201d patterns seen in context.\n- Past tense is not marked by a special ending in English-like form; context and specific verbs show it.\n- Negation uses **yal kas**.\n- Questions use **soos** at the beginning.\n- Some common word order patterns:\n  - \u201cX gave Y Z\u201d often appears as **X Yqo Z bhumos** or similar.\n  - Motion/location phrases often use postpositions like **nis** (near), **vem** (for/by), **moph** (to/into), **kut** (along), **mirde** (behind), **tel** (on/at).",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3986,
+      "completion_tokens": 1036,
+      "total_tokens": 5022,
+      "cost": 0.00382575,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00382575,
+        "upstream_inference_prompt_cost": 0.00149475,
+        "upstream_inference_completions_cost": 0.002331
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

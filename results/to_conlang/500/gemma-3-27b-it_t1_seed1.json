@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "500",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 1,
+  "prompt_sha256": "06ae69ac3525c6b3867ad907f2883d536eeaae83a6318882c48ef88902ce462c",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 1,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2223,
+    "completion_tokens": 1193,
+    "total_tokens": 3416,
+    "cost": 0.00036872,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00036872,
+      "upstream_inference_prompt_cost": 0.00017784,
+      "upstream_inference_completions_cost": 0.00019088
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.00036872,
+  "seconds": 45.7,
+  "date": "2026-11-27 14:03:06",
+  "reply": "## Translations:\n\n1. The girl gave her father a cup of tea.\n   **Olga alolqo suta fas bhumos.**\n\n2. She wrote him a letter.\n   **It Olgaqo lalnaqo bhumos.**\n\n3. The box was opened by the old woman.\n   **Sesmi liyimoqo fus.**\n\n4. Did the child see the tiger?\n   **Soos nis ren laro tik?**\n\n5. Is the river long?\n   **Soos tismo iafel tik?**\n\n6. The wizard made the falcon fly.\n   **Melismi rukmi kum rar.**\n\n7. The man raised his hand.\n   **Yos atakqo tesim.**\n\n8. She burned the letter.\n   **It lalnaqo puros rar.**\n\n9. The woman who lives near the church has a small farm.\n   **Foyemo nis kazo xeaworqo iazombos fas.**\n\n10. The people in the valley have many fish.\n    **Taklugo xeanasmizh retmelqo iazombos fas.**\n\n11. This is my house.\n    **Vus vur demmiqo tik.**\n\n12. That is not a good place.\n    **Vus vur yos oalulos yal tik.**\n\n13. Some people could not see the mountain.\n    **Tikpo xeanasmizh tife yal kas.**\n\n14. One could see the sixth hill from the inn.\n    **Ris xeakelmi iatakareme laro.**\n\n15. He went along the river on the second day.\n    **It tismoqo birmico rar.**\n\n16. On the third day, they came to the inn.\n    **It birmizh iatakareme nebamozh rarke.**\n\n17. The fourth girl was tall.\n    **It dokmo kazo yos.**\n\n18. It is the wizard's mirror.\n    **It melismi redamo tik.**\n\n19. The wings of the falcon were grey.\n    **Axeapinin rukmi oagiyar tik.**\n\n20. He gave them tea in the morning.\n    **It suta fas rukmi bhumos.**\n\n21. My friend lives on an island.\n    **Vur lotse kopakmoph rar.**\n\n22. The tiger and the unicorn were in the forest.\n    **Ren sor tilladokgo rutwiqo sis.**\n\n23. I hope he is well.\n    **Femleta it puvil bawa tik.**\n\n24. The child has a small box with a key.\n    **Nis lulqo iadek lulmi fas.**\n\n25. Her voice was shy, but she spoke to the people.\n    **Akam oanalno tik, kal it xeanasmizh ril.**\n\n26. When summer came, the old falconer grew weak.\n    **Hitya rurdi, liyimoqo lelri iazeslan.**\n\n27. After the fire, the people left the farm and went home.\n    **Wakmozh sesen, xeanasmizh tata demmiqo rar.**\n\n28. The girl who had the key opened the house.\n    **Lulmi fas Olga demmiqo fus.**\n\n29. Each year, the falcon flew over the hills.\n    **Rukmi xeakelmi rukmi iafesmi kum rar.**\n\n30. The girl was held by her father.\n    **Olga alolqo atakqomish fas.**\n\n## Rules of the Language: (Based on analysis)\n\n*   **Word Order:** Generally Subject-Object-Verb, but sometimes deviates, especially with prepositional phrases being after the noun. Adjectives come *after* the nouns they describe. It's flexible and context-dependent.\n*   **Pronouns:** The pronoun \"it\" seems to represent a variety of subjects. Possibly gender neutral/lacking gendered pronouns.\n*   **Prepositions:** Prepositions often follow the noun (e.g., *lalnaqo Olgaqo* - \"to Olga\").\n*   **Questions:** Questions are introduced by \u201cSoos\u201d and often end with \u201ctik?\u201d.\n*   **Negation:** Negation is expressed with \u201cyal kas\u201d.\n*   **Possession:** Possession is indicated with \u2018qo\u2019 (e.g., *Olgaqo*, \u201cOlga\u2019s\u201d).\n*   **Tense:** Tense is communicated by words like \"birmizh\" (third day) and adjectives like \"iakareme\"(second), along with the verb tense.\n*   **Articles:** Appears to lack definite/indefinite articles (\"the,\" \"a\").\n*    **Plurality** Seems to not have a marker that indicates if a noun is single or plural.\n*   **Verb Conjugation:** Limited evidence, but verbs seem to have a base form and can be modified with particles to indicate tense.\n*   **Emphasis/Focus:** The position of words can emphasize an aspect of the sentence. Shifting word order appears to be allowed.\n*  **Compound Nouns:** The language makes use of compounding (e.g., \"xeaworqo iazombos\u201d for \u201cfarm\u201d).\n\n\n\n**Note:** This analysis is based on a relatively small sample of text. Further study would be required to fully understand the nuances and complexities of this invented language. There are potentially many more rules than those I have been able to deduce.",
+  "response": {
+    "id": "gen-1795813341-CjcXbjs5hAxUx0pDt4nb",
+    "object": "chat.completion",
+    "created": 1795813341,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## Translations:\n\n1. The girl gave her father a cup of tea.\n   **Olga alolqo suta fas bhumos.**\n\n2. She wrote him a letter.\n   **It Olgaqo lalnaqo bhumos.**\n\n3. The box was opened by the old woman.\n   **Sesmi liyimoqo fus.**\n\n4. Did the child see the tiger?\n   **Soos nis ren laro tik?**\n\n5. Is the river long?\n   **Soos tismo iafel tik?**\n\n6. The wizard made the falcon fly.\n   **Melismi rukmi kum rar.**\n\n7. The man raised his hand.\n   **Yos atakqo tesim.**\n\n8. She burned the letter.\n   **It lalnaqo puros rar.**\n\n9. The woman who lives near the church has a small farm.\n   **Foyemo nis kazo xeaworqo iazombos fas.**\n\n10. The people in the valley have many fish.\n    **Taklugo xeanasmizh retmelqo iazombos fas.**\n\n11. This is my house.\n    **Vus vur demmiqo tik.**\n\n12. That is not a good place.\n    **Vus vur yos oalulos yal tik.**\n\n13. Some people could not see the mountain.\n    **Tikpo xeanasmizh tife yal kas.**\n\n14. One could see the sixth hill from the inn.\n    **Ris xeakelmi iatakareme laro.**\n\n15. He went along the river on the second day.\n    **It tismoqo birmico rar.**\n\n16. On the third day, they came to the inn.\n    **It birmizh iatakareme nebamozh rarke.**\n\n17. The fourth girl was tall.\n    **It dokmo kazo yos.**\n\n18. It is the wizard's mirror.\n    **It melismi redamo tik.**\n\n19. The wings of the falcon were grey.\n    **Axeapinin rukmi oagiyar tik.**\n\n20. He gave them tea in the morning.\n    **It suta fas rukmi bhumos.**\n\n21. My friend lives on an island.\n    **Vur lotse kopakmoph rar.**\n\n22. The tiger and the unicorn were in the forest.\n    **Ren sor tilladokgo rutwiqo sis.**\n\n23. I hope he is well.\n    **Femleta it puvil bawa tik.**\n\n24. The child has a small box with a key.\n    **Nis lulqo iadek lulmi fas.**\n\n25. Her voice was shy, but she spoke to the people.\n    **Akam oanalno tik, kal it xeanasmizh ril.**\n\n26. When summer came, the old falconer grew weak.\n    **Hitya rurdi, liyimoqo lelri iazeslan.**\n\n27. After the fire, the people left the farm and went home.\n    **Wakmozh sesen, xeanasmizh tata demmiqo rar.**\n\n28. The girl who had the key opened the house.\n    **Lulmi fas Olga demmiqo fus.**\n\n29. Each year, the falcon flew over the hills.\n    **Rukmi xeakelmi rukmi iafesmi kum rar.**\n\n30. The girl was held by her father.\n    **Olga alolqo atakqomish fas.**\n\n## Rules of the Language: (Based on analysis)\n\n*   **Word Order:** Generally Subject-Object-Verb, but sometimes deviates, especially with prepositional phrases being after the noun. Adjectives come *after* the nouns they describe. It's flexible and context-dependent.\n*   **Pronouns:** The pronoun \"it\" seems to represent a variety of subjects. Possibly gender neutral/lacking gendered pronouns.\n*   **Prepositions:** Prepositions often follow the noun (e.g., *lalnaqo Olgaqo* - \"to Olga\").\n*   **Questions:** Questions are introduced by \u201cSoos\u201d and often end with \u201ctik?\u201d.\n*   **Negation:** Negation is expressed with \u201cyal kas\u201d.\n*   **Possession:** Possession is indicated with \u2018qo\u2019 (e.g., *Olgaqo*, \u201cOlga\u2019s\u201d).\n*   **Tense:** Tense is communicated by words like \"birmizh\" (third day) and adjectives like \"iakareme\"(second), along with the verb tense.\n*   **Articles:** Appears to lack definite/indefinite articles (\"the,\" \"a\").\n*    **Plurality** Seems to not have a marker that indicates if a noun is single or plural.\n*   **Verb Conjugation:** Limited evidence, but verbs seem to have a base form and can be modified with particles to indicate tense.\n*   **Emphasis/Focus:** The position of words can emphasize an aspect of the sentence. Shifting word order appears to be allowed.\n*  **Compound Nouns:** The language makes use of compounding (e.g., \"xeaworqo iazombos\u201d for \u201cfarm\u201d).\n\n\n\n**Note:** This analysis is based on a relatively small sample of text. Further study would be required to fully understand the nuances and complexities of this invented language. There are potentially many more rules than those I have been able to deduce.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2223,
+      "completion_tokens": 1193,
+      "total_tokens": 3416,
+      "cost": 0.00036872,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036872,
+        "upstream_inference_prompt_cost": 0.00017784,
+        "upstream_inference_completions_cost": 0.00019088
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

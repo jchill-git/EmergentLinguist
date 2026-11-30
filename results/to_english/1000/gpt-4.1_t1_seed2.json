@@ -1,0 +1,96 @@
+{
+  "direction": "to_english",
+  "size": "1000",
+  "model": "openai/gpt-4.1",
+  "temperature": 1,
+  "seed": 2,
+  "prompt_sha256": "1b2372caa6ff914d0827a40120c7e547ff7a7fc4d78428ee930f236eaafd25cd",
+  "settings": {
+    "model": "openai/gpt-4.1",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 2,
+    "provider": {
+      "order": [
+        "openai"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "OpenAI",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4171,
+    "completion_tokens": 1954,
+    "total_tokens": 6125,
+    "cost": 0.018022,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 3968,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.018022,
+      "upstream_inference_prompt_cost": 0.00239,
+      "upstream_inference_completions_cost": 0.015632
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.018022,
+  "seconds": 9.9,
+  "date": "2026-11-27 13:58:42",
+  "reply": "Let me go through each translation number by number, along with a discussion of likely word meanings and grammar.\n\n---\n\n### Translation\n\n1. **Tismo oamis dokmozh tik.**\n   - The river is cold in the morning.\n\n2. **Maria xearakgamoph tasmiqo palan.**\n   - Maria teaches the song to the children.\n\n3. **Soos tismo oapilfor tik?**\n   - Is the river deep?\n\n4. **Nowarlami zanaerg avonoqo yuwi.**\n   - The woodsman made his daughter play music.\n\n5. **Louise bekmoqo tasqo bhutusbon.**\n   - Louise gave the dwarf a piece of the song.\n\n6. **Semmi zanaerg xeawormiph kidoryamoqo kosi.**\n   - The king made the people learn new words.\n\n7. **Rommo yuwimiqo puros.**\n   - A musician went on the road.\n\n8. **Lukmozh rurdi hityami ianalno tik.**\n   - The girl named Louise is shy.\n\n9. **Vur ver yosmo semmico nuna tik.**\n   - I know that my friend is the king.\n\n10. **Vusnamle hitya ialulos tik.**\n    - The girl named Louise left.\n\n11. **Bekmo telmizh rurdi.**\n    - The dwarf of the mountain.\n\n12. **It rakgamo oatakamigis tik.**\n    - She is a child of the third summer.\n\n13. **Wakmo oaseki oafel tik.**\n    - The summer gives a long journey.\n\n14. **Birmi iatakareme ialanhil tik.**\n    - On the second day, the air was cool.\n\n15. **Dokmo oatakalale oamis tik.**\n    - In the morning of the fourth day, it was cold.\n\n16. **Fak verit oalupo tik.**\n    - That butterfly is golden.\n\n17. **Vus semmico tasmi tik.**\n    - That is the king's song.\n\n18. **Ris deniklummoqo oalon lotse rapo.**\n    - One cannot trust a widow's word.\n\n19. **Ris nunaqo ialulos balhe yal kas.**\n    - One does not have a friend near Louise.\n\n20. **It itqo votenmir fas maweqo bhumos.**\n    - She gave her mother rice and honey.\n\n21. **Xeait innmoph rar.**\n    - They held a vote.\n\n22. **It tismo nis luk oadek tik.**\n    - She lives near the river.\n\n23. **Taklumo mutmi dinva tutzor.**\n    - The tiger lay behind a rock.\n\n24. **Xearommo tismoko retmelmoqo dil.**\n    - Each morning, the river gives fish.\n\n25. **Mubirsomi iafes xeakelmi retu tik.**\n    - The wind at the mountain is high today.\n\n26. **Avonoco kam oagaka tik.**\n    - The mother\u2019s voice is low.\n\n27. **Deniklummoco xeatak oalon tik.**\n    - The widow's hands are old.\n\n28. **Bekmoco yuwi pediti fas zana tik.**\n    - The dwarf\u2019s chair is made of iron.\n\n29. **Taklumoco xeayissomo oalupo tik.**\n    - The tiger\u2019s eyes are golden.\n\n30. **Liyimoco xeawormi kisluqo vazik.**\n    - In the years, the people's music stopped.\n\n31. **Veritmo datmi kut kum.**\n    - The butterfly flew along the road.\n\n32. **Hityami nuri fissamoko vir.**\n    - Louise came home from the forest.\n\n33. **Konikbol xeakel iadugara tik.**\n    - This hill was large.\n\n34. **Deniklummo rakga mebeyomiqo mos.**\n    - The widow's child gave honey.\n\n35. **Soos taklumo retmelmoqo vazik?**\n    - Did the tiger eat the fish?\n\n36. **Soos nowarlami laltenmiqo lirot rapo?**\n    - Did the woodsman reach the top?\n\n37. **Rakgamo votenmirmoqo puros.**\n    - The child's mother went on the road.\n\n38. **Tasmiqo palan bemenmi ialon tik.**\n    - The children\u2019s song is an old one.\n\n39. **Hityami kosi tasmi ialulos tik.**\n    - Louise learned the song of Louise.\n\n40. **Yos dokmo konumsen tismoqo tife.**\n    - The good morning brought words to the river.\n\n41. **Xearommo itqo lotse.**\n    - They trusted her.\n\n42. **Kar rom nasqo ren.**\n    - Each musician has a house.\n\n43. **Gemlamo oapilfor tik, sor itzh gorosmi iamis tik.**\n    - The mine is deep, and the dwarf's air is cold.\n\n44. **Taklumoco bonla oadugara tik.**\n    - The tiger's mouth is large.\n\n45. **Bekmo warek har yal kas.**\n    - The dwarf did not go ahead.\n\n46. **Xeait votenmir nurimiqo dil.**\n    - They gave food to the home.\n\n47. **It pekfami iaseki mirde lukmoqo tata ritsa.**\n    - She left in the first light of morning.\n\n48. **Rakgamo atakqo tesim.**\n    - The child raised a hand.\n\n49. **Xeawor iazombos liyimozh rurdi.**\n    - The people spoke the names of the king.\n\n50. **Yosmo oalon wakmozh rohon.**\n    - The good woman died in summer.\n\n51. **Tismoco kammo oafes tik.**\n    - The river of the mountain is high.\n\n52. **Xeawormi kislumiqo ialon balhe, kal bekmo yal kas.**\n    - The people played the old music, but the dwarf is gone.\n\n53. **Dolamfik yuwimi fissamoco zasosolmizh tik.**\n    - The face of the musician in the middle of the forest is young.\n\n54. **Louiseco lol nowarla tik.**\n    - Louise's father is a woodsman.\n\n55. **It xeawormico yos tik.**\n    - She is a good person.\n\n56. **Mawemo oabisa suta fas tik.**\n    - The tea cup is full of water.\n\n57. **Toksigesmo takluph yosmoqo lesli.**\n    - The witch\u2019s tiger turned its good eyes away.\n\n58. **Xeawormi semmico tasqo tusbon.**\n    - The people played the king\u2019s song.\n\n59. **Soos fak lukmoph datmi tik?**\n    - Does that person reach the village today?\n\n60. **Mubirsomi mut yeskimiqo zana.**\n    - The wind made the rock fall.\n\n---\n\n### Language Rules and Observations\n\n- **Word Order is Subject-Object-Verb (SOV) or Subject-Verb:** e.g., \"Louise tismozh bul\" = \"Louise looked at the river.\"\n- **Adjectives/Genitives follow nouns:** e.g., \"tismo telmiko\" = \"river of the mountain.\"\n- **Possession is done by adding -co or -qo:** e.g., \"Maria Louiseqo\" = \"Maria gave (to) Louise.\"\n- **-mi, -mo, -miph suffixes denote cases or relationships (instrumental, possessive, etc.).**\n- **\"Sor\" is \"and,\" \"kal\" is \"but.\"**\n- **\"Tik\" marks the verb \"to be\"/ state (is/was/are).**\n- **\"Bekmo\" = \"dwarf\", \"semmi\" = \"king\", \"tismo\" = \"river\", \"tasmi\" = \"song\", \"wakmo\" = \"summer\", \"lukmo\" = \"village\", \"oamis\" = \"cold\", \"oalon\" = \"old\", \"rakga\" = \"child\", \"ialon\" = \"named.\"**\n- **\"Vir\" often marks movement, \"rar\" = \"go/went,\" \"bul\" = \"look/ looked.\"**\n- **Pronouns: \"It\" = she/he/it. \"Ril\" = she said, \"yal kas\" = negative for verbs.**\n- **Plural: -ph, \"tasmi\" (song), \"tasqo\" (songs, pieces?), \"har\" = people.**\n- **Question word: \"Soos\" = question marker (does?/is?/who? etc.)**\n- **Temporal markers: \"Datmi\" = day, ordinal number precedes (birmizh = second, oatakalale = fourth).**\n\n---\n\nIf you would like clarifications on specific sentences or rules, let me know! If you would like me to re-adjust any translations or rules, also let me know.",
+  "response": {
+    "id": "gen-1795813112-NhXjUiQ3vR7bpS9OGZmW",
+    "object": "chat.completion",
+    "created": 1795813112,
+    "model": "openai/gpt-4.1",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Let me go through each translation number by number, along with a discussion of likely word meanings and grammar.\n\n---\n\n### Translation\n\n1. **Tismo oamis dokmozh tik.**\n   - The river is cold in the morning.\n\n2. **Maria xearakgamoph tasmiqo palan.**\n   - Maria teaches the song to the children.\n\n3. **Soos tismo oapilfor tik?**\n   - Is the river deep?\n\n4. **Nowarlami zanaerg avonoqo yuwi.**\n   - The woodsman made his daughter play music.\n\n5. **Louise bekmoqo tasqo bhutusbon.**\n   - Louise gave the dwarf a piece of the song.\n\n6. **Semmi zanaerg xeawormiph kidoryamoqo kosi.**\n   - The king made the people learn new words.\n\n7. **Rommo yuwimiqo puros.**\n   - A musician went on the road.\n\n8. **Lukmozh rurdi hityami ianalno tik.**\n   - The girl named Louise is shy.\n\n9. **Vur ver yosmo semmico nuna tik.**\n   - I know that my friend is the king.\n\n10. **Vusnamle hitya ialulos tik.**\n    - The girl named Louise left.\n\n11. **Bekmo telmizh rurdi.**\n    - The dwarf of the mountain.\n\n12. **It rakgamo oatakamigis tik.**\n    - She is a child of the third summer.\n\n13. **Wakmo oaseki oafel tik.**\n    - The summer gives a long journey.\n\n14. **Birmi iatakareme ialanhil tik.**\n    - On the second day, the air was cool.\n\n15. **Dokmo oatakalale oamis tik.**\n    - In the morning of the fourth day, it was cold.\n\n16. **Fak verit oalupo tik.**\n    - That butterfly is golden.\n\n17. **Vus semmico tasmi tik.**\n    - That is the king's song.\n\n18. **Ris deniklummoqo oalon lotse rapo.**\n    - One cannot trust a widow's word.\n\n19. **Ris nunaqo ialulos balhe yal kas.**\n    - One does not have a friend near Louise.\n\n20. **It itqo votenmir fas maweqo bhumos.**\n    - She gave her mother rice and honey.\n\n21. **Xeait innmoph rar.**\n    - They held a vote.\n\n22. **It tismo nis luk oadek tik.**\n    - She lives near the river.\n\n23. **Taklumo mutmi dinva tutzor.**\n    - The tiger lay behind a rock.\n\n24. **Xearommo tismoko retmelmoqo dil.**\n    - Each morning, the river gives fish.\n\n25. **Mubirsomi iafes xeakelmi retu tik.**\n    - The wind at the mountain is high today.\n\n26. **Avonoco kam oagaka tik.**\n    - The mother\u2019s voice is low.\n\n27. **Deniklummoco xeatak oalon tik.**\n    - The widow's hands are old.\n\n28. **Bekmoco yuwi pediti fas zana tik.**\n    - The dwarf\u2019s chair is made of iron.\n\n29. **Taklumoco xeayissomo oalupo tik.**\n    - The tiger\u2019s eyes are golden.\n\n30. **Liyimoco xeawormi kisluqo vazik.**\n    - In the years, the people's music stopped.\n\n31. **Veritmo datmi kut kum.**\n    - The butterfly flew along the road.\n\n32. **Hityami nuri fissamoko vir.**\n    - Louise came home from the forest.\n\n33. **Konikbol xeakel iadugara tik.**\n    - This hill was large.\n\n34. **Deniklummo rakga mebeyomiqo mos.**\n    - The widow's child gave honey.\n\n35. **Soos taklumo retmelmoqo vazik?**\n    - Did the tiger eat the fish?\n\n36. **Soos nowarlami laltenmiqo lirot rapo?**\n    - Did the woodsman reach the top?\n\n37. **Rakgamo votenmirmoqo puros.**\n    - The child's mother went on the road.\n\n38. **Tasmiqo palan bemenmi ialon tik.**\n    - The children\u2019s song is an old one.\n\n39. **Hityami kosi tasmi ialulos tik.**\n    - Louise learned the song of Louise.\n\n40. **Yos dokmo konumsen tismoqo tife.**\n    - The good morning brought words to the river.\n\n41. **Xearommo itqo lotse.**\n    - They trusted her.\n\n42. **Kar rom nasqo ren.**\n    - Each musician has a house.\n\n43. **Gemlamo oapilfor tik, sor itzh gorosmi iamis tik.**\n    - The mine is deep, and the dwarf's air is cold.\n\n44. **Taklumoco bonla oadugara tik.**\n    - The tiger's mouth is large.\n\n45. **Bekmo warek har yal kas.**\n    - The dwarf did not go ahead.\n\n46. **Xeait votenmir nurimiqo dil.**\n    - They gave food to the home.\n\n47. **It pekfami iaseki mirde lukmoqo tata ritsa.**\n    - She left in the first light of morning.\n\n48. **Rakgamo atakqo tesim.**\n    - The child raised a hand.\n\n49. **Xeawor iazombos liyimozh rurdi.**\n    - The people spoke the names of the king.\n\n50. **Yosmo oalon wakmozh rohon.**\n    - The good woman died in summer.\n\n51. **Tismoco kammo oafes tik.**\n    - The river of the mountain is high.\n\n52. **Xeawormi kislumiqo ialon balhe, kal bekmo yal kas.**\n    - The people played the old music, but the dwarf is gone.\n\n53. **Dolamfik yuwimi fissamoco zasosolmizh tik.**\n    - The face of the musician in the middle of the forest is young.\n\n54. **Louiseco lol nowarla tik.**\n    - Louise's father is a woodsman.\n\n55. **It xeawormico yos tik.**\n    - She is a good person.\n\n56. **Mawemo oabisa suta fas tik.**\n    - The tea cup is full of water.\n\n57. **Toksigesmo takluph yosmoqo lesli.**\n    - The witch\u2019s tiger turned its good eyes away.\n\n58. **Xeawormi semmico tasqo tusbon.**\n    - The people played the king\u2019s song.\n\n59. **Soos fak lukmoph datmi tik?**\n    - Does that person reach the village today?\n\n60. **Mubirsomi mut yeskimiqo zana.**\n    - The wind made the rock fall.\n\n---\n\n### Language Rules and Observations\n\n- **Word Order is Subject-Object-Verb (SOV) or Subject-Verb:** e.g., \"Louise tismozh bul\" = \"Louise looked at the river.\"\n- **Adjectives/Genitives follow nouns:** e.g., \"tismo telmiko\" = \"river of the mountain.\"\n- **Possession is done by adding -co or -qo:** e.g., \"Maria Louiseqo\" = \"Maria gave (to) Louise.\"\n- **-mi, -mo, -miph suffixes denote cases or relationships (instrumental, possessive, etc.).**\n- **\"Sor\" is \"and,\" \"kal\" is \"but.\"**\n- **\"Tik\" marks the verb \"to be\"/ state (is/was/are).**\n- **\"Bekmo\" = \"dwarf\", \"semmi\" = \"king\", \"tismo\" = \"river\", \"tasmi\" = \"song\", \"wakmo\" = \"summer\", \"lukmo\" = \"village\", \"oamis\" = \"cold\", \"oalon\" = \"old\", \"rakga\" = \"child\", \"ialon\" = \"named.\"**\n- **\"Vir\" often marks movement, \"rar\" = \"go/went,\" \"bul\" = \"look/ looked.\"**\n- **Pronouns: \"It\" = she/he/it. \"Ril\" = she said, \"yal kas\" = negative for verbs.**\n- **Plural: -ph, \"tasmi\" (song), \"tasqo\" (songs, pieces?), \"har\" = people.**\n- **Question word: \"Soos\" = question marker (does?/is?/who? etc.)**\n- **Temporal markers: \"Datmi\" = day, ordinal number precedes (birmizh = second, oatakalale = fourth).**\n\n---\n\nIf you would like clarifications on specific sentences or rules, let me know! If you would like me to re-adjust any translations or rules, also let me know.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4171,
+      "completion_tokens": 1954,
+      "total_tokens": 6125,
+      "cost": 0.018022,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 3968,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.018022,
+        "upstream_inference_prompt_cost": 0.00239,
+        "upstream_inference_completions_cost": 0.015632
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

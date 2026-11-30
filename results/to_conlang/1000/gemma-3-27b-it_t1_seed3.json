@@ -1,0 +1,99 @@
+{
+  "direction": "to_conlang",
+  "size": "1000",
+  "model": "google/gemma-3-27b-it",
+  "temperature": 1,
+  "seed": 3,
+  "prompt_sha256": "dd7c16510a75845e24509fcb509b7fb91081eb3cade989be31b6612f482db372",
+  "settings": {
+    "model": "google/gemma-3-27b-it",
+    "temperature": 1,
+    "max_tokens": 16000,
+    "seed": 3,
+    "provider": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true
+    }
+  },
+  "provider": "DeepInfra",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4311,
+    "completion_tokens": 1427,
+    "total_tokens": 5738,
+    "cost": 0.0005732,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0005732,
+      "upstream_inference_prompt_cost": 0.00034488,
+      "upstream_inference_completions_cost": 0.00022832
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "cost_usd": 0.0005732,
+  "seconds": 64.9,
+  "date": "2026-11-27 14:06:06",
+  "reply": "Okay, here are my translations of the sentences, followed by a breakdown of the language rules I've inferred.\n\n**Translations:**\n\n1. Tismo iamis wakmo dok.\n2. Maria lukmoco xearakgamoph tasmiqo bhupalan.\n3. Soos tismo iapilfor ritsa?\n4. Nowarla peditico atulqo fut. \n5. Louise bekmo tasmi iaseki.\n6. Semmi lukmoco iageslanqo iamlanqo kosi.\n7. Xearommo wut ati tutzor.\n8. Hitya nis lukmoco ianalno tik.\n9. It fak vur ver, semmico nuna tik.\n10. Louise yos hitya tik.\n11. Bek telmico ronlagarmizh tik.\n12. It tulpo hitya tik.\n13. Wakmo birmizh iaseki iafel tik.\n14. Birmizh birmizh ialanhil tik.\n15. Birmizh birmizh iamis tik.\n16. It oalupo veritmo tik.\n17. It semmiqo tasmiqo tik.\n18. Ris ya deniklum lotse rapo kas.\n19. Ris nuna yos lotse yal kas.\n20. It atulph atakqo lut kas.\n21. Xearommo bir innmoph vir.\n22. It lukmoco nis tik tismoqo.\n23. Taklu mutmiko tutzor.\n24. Xearommo retmelmo tismoqo tut.\n25. Mubirsomi iafes, xeakelmiqo retu.\n26. Avono akam oagaka tik.\n27. Deniklum axeatak oalon tik.\n28. Bek peditico yuwizh oalon fak.\n29. Taklumo axeayisso oalupo tik. \n30. Lukmoco xeawormi kislumi vus.\n31. Veritmo datmizh kut.\n32. Hitya fissaph mol nuri vir.\n33. It xeakelmiqo visma tik.\n34. Deniklum yal hitya mos.\n35. Soos taklu retmelmo vis?\n36. Soos nowarla laltenmiph rar rapo kas?\n37. Rakga wut itqo.\n38. Yafes tasmimo atul oalon tik. (woman who taught = yafes tasmimo)\n39. Tasmi it hitya iageslan yos.\n40. It nowarla tismo tut wakmo.\n41. Xearommo itqo lotse.\n42. Xearommo xeana mias xoako tik. \n43. Gemla iapilfor, gorosmi gemlamo iamis tik.\n44. Taklumo fu iamis tik. \n45. Bekmo vul yal kas.\n46. Xearommo nuri fak.\n47. It vakmo tekfa nal inda.\n48. Hitya atakqo tesim.\n49. Xeawormi visma liyimoqo tik.\n50. Oalon nuna wakmo rohon ritsa.\n51. Tismoco oafes kolpa tik.\n52. Lukmoco oalon kislumi balhe ren, kal bekmo yal.\n53. Dolamfik yuwizh fissamoco zasosolmizh tik.\n54. Louise alol nowarla.\n55. It wok nowarla tik.\n56. Suta oabisa tik.\n57. Yafes nowarla taklumoqa tutzor.\n58. Semmico tasmi lukmoco iaseki.\n59. It datmi lukmoco ritsa?\n60. Mubirsomi mutmi yeski.\n\n**Language Rules (as far as I've been able to deduce):**\n\n*   **Word Order:** Seems to be *relatively* flexible, but generally follows a Subject-Object-Verb (SOV) pattern. Adjectives generally come *after* the nouns they modify. Prepositions seem to function as postpositions. Phrases are not necessarily aligned to English phrasing.\n*   **Nouns:** No clear gender markers. Plurality isn\u2019t immediately clear.\n*   **Verbs:** Appear to be inflected or have auxiliary words indicating tense, mood, and possibly aspect. An auxiliary word \"vur\" (I haven't established its exact function, but it seems to denote present tense/a statement) appears often. \"Ritsa\" frequently occurs in questions and commands. \u201cYal kas\u201d seems to indicate negation.  \n*   **Pronouns:** \"It\" is used very frequently and covers multiple pronouns. \"It\" seems to be a general pronoun and *can* be \"I,\" \"He,\" \"She,\" or \"It,\" depending on context.\n*   **Determiners:**  \"It\" can precede a noun to mean \"the.\u201d\n* **Possessives:** Possession is indicated through use of \u201cqo\u201d directly after the possessor. (Louiseqo = Louise\u2019s)\n*   **Questions:** Often begin with \"Soos\u2026\"\n*   **Adjectives:** Follow the noun they modify.\n* **As-is Translation:** It appears that some words in English are almost transliterated into the invented language, using sounds that are closest.\n*   **Particles/Markers:** Several short words (e.g., \"tik,\" \"qo,\" \"kas,\" \"vir\") seem to function as grammatical markers (particles) indicating relationships between words or clauses, or marking questions, negation, etc. Their function is currently unclear.\n*   **Combining Words:** Compounding words seems common (e.g., \"lukmoco\" = village people, or \"Village people's\"). This is how it seems to make more complex nouns.\n\n**Challenges & Notes:**\n\n*   **Ambiguity:**  Without more text, some translations are guesses based on context.\n*   **Complex Sentences:**  The longer sentences are extremely difficult to parse, due to the flexible word order and unknown function of many particles.\n*   **Incomplete Picture:** I'm still missing key information about verb conjugation, case marking, and pluralization.\n\n\n\nI'd be happy to revise these translations as you provide more information or clarify any rules. This was a fun exercise!",
+  "response": {
+    "id": "gen-1795813501-VbYg9WODOPkz7vPWb4co",
+    "object": "chat.completion",
+    "created": 1795813501,
+    "model": "google/gemma-3-27b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Okay, here are my translations of the sentences, followed by a breakdown of the language rules I've inferred.\n\n**Translations:**\n\n1. Tismo iamis wakmo dok.\n2. Maria lukmoco xearakgamoph tasmiqo bhupalan.\n3. Soos tismo iapilfor ritsa?\n4. Nowarla peditico atulqo fut. \n5. Louise bekmo tasmi iaseki.\n6. Semmi lukmoco iageslanqo iamlanqo kosi.\n7. Xearommo wut ati tutzor.\n8. Hitya nis lukmoco ianalno tik.\n9. It fak vur ver, semmico nuna tik.\n10. Louise yos hitya tik.\n11. Bek telmico ronlagarmizh tik.\n12. It tulpo hitya tik.\n13. Wakmo birmizh iaseki iafel tik.\n14. Birmizh birmizh ialanhil tik.\n15. Birmizh birmizh iamis tik.\n16. It oalupo veritmo tik.\n17. It semmiqo tasmiqo tik.\n18. Ris ya deniklum lotse rapo kas.\n19. Ris nuna yos lotse yal kas.\n20. It atulph atakqo lut kas.\n21. Xearommo bir innmoph vir.\n22. It lukmoco nis tik tismoqo.\n23. Taklu mutmiko tutzor.\n24. Xearommo retmelmo tismoqo tut.\n25. Mubirsomi iafes, xeakelmiqo retu.\n26. Avono akam oagaka tik.\n27. Deniklum axeatak oalon tik.\n28. Bek peditico yuwizh oalon fak.\n29. Taklumo axeayisso oalupo tik. \n30. Lukmoco xeawormi kislumi vus.\n31. Veritmo datmizh kut.\n32. Hitya fissaph mol nuri vir.\n33. It xeakelmiqo visma tik.\n34. Deniklum yal hitya mos.\n35. Soos taklu retmelmo vis?\n36. Soos nowarla laltenmiph rar rapo kas?\n37. Rakga wut itqo.\n38. Yafes tasmimo atul oalon tik. (woman who taught = yafes tasmimo)\n39. Tasmi it hitya iageslan yos.\n40. It nowarla tismo tut wakmo.\n41. Xearommo itqo lotse.\n42. Xearommo xeana mias xoako tik. \n43. Gemla iapilfor, gorosmi gemlamo iamis tik.\n44. Taklumo fu iamis tik. \n45. Bekmo vul yal kas.\n46. Xearommo nuri fak.\n47. It vakmo tekfa nal inda.\n48. Hitya atakqo tesim.\n49. Xeawormi visma liyimoqo tik.\n50. Oalon nuna wakmo rohon ritsa.\n51. Tismoco oafes kolpa tik.\n52. Lukmoco oalon kislumi balhe ren, kal bekmo yal.\n53. Dolamfik yuwizh fissamoco zasosolmizh tik.\n54. Louise alol nowarla.\n55. It wok nowarla tik.\n56. Suta oabisa tik.\n57. Yafes nowarla taklumoqa tutzor.\n58. Semmico tasmi lukmoco iaseki.\n59. It datmi lukmoco ritsa?\n60. Mubirsomi mutmi yeski.\n\n**Language Rules (as far as I've been able to deduce):**\n\n*   **Word Order:** Seems to be *relatively* flexible, but generally follows a Subject-Object-Verb (SOV) pattern. Adjectives generally come *after* the nouns they modify. Prepositions seem to function as postpositions. Phrases are not necessarily aligned to English phrasing.\n*   **Nouns:** No clear gender markers. Plurality isn\u2019t immediately clear.\n*   **Verbs:** Appear to be inflected or have auxiliary words indicating tense, mood, and possibly aspect. An auxiliary word \"vur\" (I haven't established its exact function, but it seems to denote present tense/a statement) appears often. \"Ritsa\" frequently occurs in questions and commands. \u201cYal kas\u201d seems to indicate negation.  \n*   **Pronouns:** \"It\" is used very frequently and covers multiple pronouns. \"It\" seems to be a general pronoun and *can* be \"I,\" \"He,\" \"She,\" or \"It,\" depending on context.\n*   **Determiners:**  \"It\" can precede a noun to mean \"the.\u201d\n* **Possessives:** Possession is indicated through use of \u201cqo\u201d directly after the possessor. (Louiseqo = Louise\u2019s)\n*   **Questions:** Often begin with \"Soos\u2026\"\n*   **Adjectives:** Follow the noun they modify.\n* **As-is Translation:** It appears that some words in English are almost transliterated into the invented language, using sounds that are closest.\n*   **Particles/Markers:** Several short words (e.g., \"tik,\" \"qo,\" \"kas,\" \"vir\") seem to function as grammatical markers (particles) indicating relationships between words or clauses, or marking questions, negation, etc. Their function is currently unclear.\n*   **Combining Words:** Compounding words seems common (e.g., \"lukmoco\" = village people, or \"Village people's\"). This is how it seems to make more complex nouns.\n\n**Challenges & Notes:**\n\n*   **Ambiguity:**  Without more text, some translations are guesses based on context.\n*   **Complex Sentences:**  The longer sentences are extremely difficult to parse, due to the flexible word order and unknown function of many particles.\n*   **Incomplete Picture:** I'm still missing key information about verb conjugation, case marking, and pluralization.\n\n\n\nI'd be happy to revise these translations as you provide more information or clarify any rules. This was a fun exercise!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4311,
+      "completion_tokens": 1427,
+      "total_tokens": 5738,
+      "cost": 0.0005732,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005732,
+        "upstream_inference_prompt_cost": 0.00034488,
+        "upstream_inference_completions_cost": 0.00022832
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}
