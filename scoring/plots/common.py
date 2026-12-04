@@ -49,6 +49,10 @@ INK, MUTED, GRID = "#191919", "#666666", "#e4e4e4"
 SKILLS = {"root_f1": ("Roots (F1)", None), "word_order_tau": ("Word order (Kendall's tau)", "word_order_coverage"),
           "affix_on_right_roots": ("Grammar (affix F1 on right roots)", "affix_coverage")}
 
+# The same, with exact word form (scored in both directions) instead of grammar
+WORD_FORM_SKILLS = {"root_f1": SKILLS["root_f1"], "word_order_tau": SKILLS["word_order_tau"],
+                    "form_on_right_roots": ("Exact word form (on right roots)", "form_coverage")}
+
 plt.rcParams.update({
     "font.family": "sans-serif", "font.sans-serif": ["Arial", "DejaVu Sans"], "font.size": 9,
     "axes.titlesize": 10, "axes.titleweight": "bold", "axes.titlelocation": "left", "axes.edgecolor": "#bbbbbb",
@@ -98,6 +102,10 @@ def _values(columns, metric, w):
             return 2 * total("order_same") / total("order_pairs") - 1
         if metric == "word_order_coverage":
             return total("order_pairs") / total("order_pairs_key")
+        if metric == "form_on_right_roots":
+            return total("form_right") / total("form_words")
+        if metric == "form_coverage":
+            return total("form_words") / total("form_words_key")
         if metric == "affix_on_right_roots":
             return 2 * total("affix_shared") / (total("affix_given") + total("affix_key"))
         if metric == "affix_coverage":
@@ -139,9 +147,9 @@ def summary():
         return list(csv.DictReader(f))
 
 
-def baseline(size, metric):
+def baseline(size, metric, direction="to_conlang"):
     """The skill's baseline, from summary.csv."""
-    return float(next(r for r in summary() if r["direction"] == "to_conlang" and r["size"] == size)[f"{metric}_baseline"])
+    return float(next(r for r in summary() if r["direction"] == direction and r["size"] == size)[f"{metric}_baseline"])
 
 
 def floor(direction, size, metric):
@@ -155,7 +163,8 @@ def check_against_summary():
         key = (r["direction"], r["size"], r["model"], r["thinking"])
         if r["temperature"] not in TEMPERATURES or key not in load():
             continue
-        metrics = ["chrf"] + (list(SKILLS) + ["word_order_coverage", "affix_coverage"] if r["direction"] == "to_conlang" else [])
+        metrics = ["chrf", "root_f1", "word_order_tau", "word_order_coverage", "form_on_right_roots", "form_coverage"]
+        metrics += ["affix_on_right_roots", "affix_coverage"] if r["direction"] == "to_conlang" else []
         for m in metrics:
             mine = score(*key, m)[0]
             assert abs(mine - float(r[m])) < 2e-4, (key, m, mine, r[m])

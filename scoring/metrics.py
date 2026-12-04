@@ -7,13 +7,14 @@ Both directions     jaccard          distinct words shared / distinct words in e
                     chrf             overlap of 1-6 letter sequences; near-misses get part credit
                     exact            1 if the same words in the same order
                     word_error_rate  words to add, drop or swap / words in the key (can be over 1)
-Into the conlang    root_f1          right word roots, whatever their endings
-                    affix_f1         right endings and prefixes in the sentence, whatever word they are on
-                    word_order_tau   are the right roots in the right order? Kendall's tau: 1 same order as the
-                                     key, 0 random, -1 reversed. Only roots found once in both are compared.
+                    root_f1          right word roots, whatever their endings (into English: english.py)
+Into the conlang    affix_f1         right endings and prefixes in the sentence, whatever word they are on
                     affix_on_right_roots  F1 of the affixes on the words whose root is right
-                    The last two are worked out over a whole test at once, not sentence by sentence, and
-                    cover only what the model got right: see their coverage (pool).
+Both, pooled        word_order_tau   are the right roots in the right order? Kendall's tau: 1 same order as the
+                                     key, 0 random, -1 reversed. Only roots found once in both are compared.
+                    form_on_right_roots   share of the words with the right root that are written exactly right
+                    These two and affix_on_right_roots are worked out over a whole test at once, not sentence
+                    by sentence, and cover only what the model got right: see their coverage (pool).
 Into English        meaning          similarity of meaning, from a sentence-embedding model run locally
 
 Capitals and punctuation are ignored (meaning uses the sentences as written).
@@ -24,15 +25,18 @@ from collections import Counter
 from functools import cache
 from itertools import combinations
 
+import english
 import segment
 from test_sets import words
 
 MEANING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 CONLANG_METRICS = ("jaccard", "chrf", "exact", "word_error_rate", "root_f1", "affix_f1")
-POOLED_METRICS = ("word_order_tau", "word_order_coverage", "affix_on_right_roots", "affix_coverage")  # conlang only
-COUNTS = ("order_same", "order_pairs", "order_pairs_key", "affix_shared", "affix_given", "affix_key",
-          "affix_words", "affix_words_key")
-ENGLISH_METRICS = ("jaccard", "chrf", "exact", "word_error_rate", "meaning")
+POOLED_METRICS = ("word_order_tau", "word_order_coverage", "form_on_right_roots", "form_coverage",
+                  "affix_on_right_roots", "affix_coverage")  # the affix ones: conlang only
+SHARED_COUNTS = ("order_same", "order_pairs", "order_pairs_key", "form_right", "form_words", "form_words_key")
+AFFIX_COUNTS = ("affix_shared", "affix_given", "affix_key", "affix_words", "affix_words_key")  # conlang only
+COUNTS = SHARED_COUNTS + AFFIX_COUNTS
+ENGLISH_METRICS = ("jaccard", "chrf", "exact", "word_error_rate", "root_f1", "meaning")
 LOWER_IS_BETTER = {"word_error_rate"}
 MISSING = {"word_error_rate": 1.0}  # score of a missing answer; 0 for the rest
 
@@ -94,9 +98,13 @@ def f1(a, b):
     return 2 * shared / (sum(a.values()) + sum(b.values()))
 
 
-def root_f1(answer, reference):
-    return f1(Counter(s[1] for s in segment.split_sentence(answer)),
-              Counter(s[1] for s in segment.split_sentence(reference)))
+def split_words(ws, target):
+    """[(form, root)]: into the conlang the form is the split word, into English the word as written."""
+    return english.split_sentence(ws) if target == "english" else [(s, s[1]) for s in segment.split_sentence(ws)]
+
+
+def root_f1(answer, reference, target="conlang"):
+    return f1(Counter(r for _, r in split_words(answer, target)), Counter(r for _, r in split_words(reference, target)))
 
 
 def _affixes(splits):
@@ -107,45 +115,61 @@ def affix_f1(answer, reference):
     return f1(_affixes(segment.split_sentence(answer)), _affixes(segment.split_sentence(reference)))
 
 
-def counts(answer, key):
+def counts(answer, key, target="conlang"):
     """What one answer adds to the pooled metrics (see pool):
     order_pairs_key   pairs of roots that are each in the key once
     order_pairs       those pairs whose roots are also each in the answer once
     order_same        those pairs that come in the same order as in the key
-    affix_words_key   words of the key that have affixes
+    form_words_key    words of the key
+    form_words        those words whose root is in the answer
+    form_right        those words written exactly as in the key
+    affix_words_key   words of the key that have affixes (affix_*: into the conlang only)
     affix_words       those words whose root is in the answer
     affix_key, affix_given, affix_shared   affixes on the words whose root is in both: in the key,
                       in the answer, in both. A root used twice is paired in order."""
-    given, right = segment.split_sentence(tuple(words(answer))), segment.split_sentence(tuple(words(key)))
-    n_given, n_right = Counter(s[1] for s in given), Counter(s[1] for s in right)
-    place = {s[1]: i for i, s in enumerate(given)}
-    once = [s[1] for s in right if n_right[s[1]] == 1]
+    return counts_from(split_words(tuple(words(answer)), target), key, target)
+
+
+def counts_from(given, key, target="english"):
+    """counts, for an answer already split into [(form, root)]."""
+    right = split_words(tuple(words(key)), target)
+    n_given, n_right = Counter(r for _, r in given), Counter(r for _, r in right)
+    place = {r: i for i, (_, r) in enumerate(given)}
+    once = [r for _, r in right if n_right[r] == 1]
     pairs = [place[a] < place[b] for a, b in combinations([r for r in once if n_given[r] == 1], 2)]
-    out = dict.fromkeys(COUNTS, 0)
-    out.update(order_same=sum(pairs), order_pairs=len(pairs), order_pairs_key=len(once) * (len(once) - 1) // 2)
+    out = dict.fromkeys(COUNTS if target == "conlang" else SHARED_COUNTS, 0)
+    out.update(order_same=sum(pairs), order_pairs=len(pairs), order_pairs_key=len(once) * (len(once) - 1) // 2,
+               form_words_key=len(right))
     by_root = {}
-    for split in given:
-        by_root.setdefault(split[1], []).append(split)
-    for split in right:
-        theirs = _affixes([split])
-        out["affix_words_key"] += bool(theirs)
-        if by_root.get(split[1]):
-            mine = _affixes([by_root[split[1]].pop(0)])
-            out["affix_words"] += bool(theirs)
-            out["affix_shared"] += sum((mine & theirs).values())
-            out["affix_given"] += sum(mine.values())
-            out["affix_key"] += sum(theirs.values())
+    for form, root in given:
+        by_root.setdefault(root, []).append(form)
+    for form, root in right:
+        theirs = _affixes([form]) if target == "conlang" else None
+        if target == "conlang":
+            out["affix_words_key"] += bool(theirs)
+        if by_root.get(root):
+            answered = by_root[root].pop(0)
+            out["form_words"] += 1
+            out["form_right"] += answered == form
+            if target == "conlang":
+                mine = _affixes([answered])
+                out["affix_words"] += bool(theirs)
+                out["affix_shared"] += sum((mine & theirs).values())
+                out["affix_given"] += sum(mine.values())
+                out["affix_key"] += sum(theirs.values())
     return out
 
 
 def pool(all_counts):
     """The pooled metrics over many answers. A score with nothing to compare is blank (None)."""
-    c = {name: sum(x[name] for x in all_counts) for name in COUNTS}
+    c = {name: sum(x.get(name) or 0 for x in all_counts) for name in COUNTS}
     affixes = c["affix_given"] + c["affix_key"]
     return {"word_order_tau": 2 * c["order_same"] / c["order_pairs"] - 1 if c["order_pairs"] else None,
             "word_order_coverage": c["order_pairs"] / c["order_pairs_key"],
+            "form_on_right_roots": c["form_right"] / c["form_words"] if c["form_words"] else None,
+            "form_coverage": c["form_words"] / c["form_words_key"],
             "affix_on_right_roots": 2 * c["affix_shared"] / affixes if affixes else None,
-            "affix_coverage": c["affix_words"] / c["affix_words_key"]}
+            "affix_coverage": c["affix_words"] / c["affix_words_key"] if c["affix_words_key"] else None}
 
 
 WORD_METRICS = {"jaccard": jaccard, "chrf": chrf, "exact": exact, "word_error_rate": word_error_rate,
@@ -195,4 +219,5 @@ def score_answer(answer, key, target):
     if not answer:
         return {m: MISSING.get(m, 0.0) for m in names}
     given, right = tuple(words(answer)), tuple(words(key))
-    return {m: meaning(answer, key) if m == "meaning" else WORD_METRICS[m](given, right) for m in names}
+    return {m: meaning(answer, key) if m == "meaning" else root_f1(given, right, target) if m == "root_f1"
+            else WORD_METRICS[m](given, right) for m in names}

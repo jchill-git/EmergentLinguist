@@ -15,9 +15,12 @@ Each measures one skill and ignores the other two.
 |---|---|---|---|
 | Roots | `root_f1` | Right word roots, whatever their endings and order. | Another test sentence's key. |
 | Word order | `word_order_tau` | Kendall's tau: of the pairs of right roots, are they in the same order as in the key? 1 = all the same, 0 = random, -1 = all reversed. Only roots found once in both are compared. | The right roots in the order of the English sentence. |
+| Word form | `form_on_right_roots` | Of the key's words whose root is right, the share written exactly as in the key. Also scored into English. | The right roots, each in its most common form in the story. |
 | Grammar | `affix_on_right_roots` | F1 of the prefixes and endings on the words whose root is right. | The right roots, each in its most common form in the story. |
 
-Word order and grammar are pooled: all pairs (or affixes) of a test count together, instead of averaging sentence scores. In `summary.csv` they are pooled over all the runs of a setting, and `_min` and `_max` are single runs. A score with nothing to compare is blank.
+**Into English:** roots, word order and word form are scored too, on the same roots: each English word is reduced to its dictionary form and then to its conlang word (`english.py`). Words the conlang spells as affixes (a, the, 's, of, in ..., and his/her before a noun) are left out, and he, she, it and they share a root. Where the conlang leaves the answer open (tense, he/she/it, active or passive), word form and word order can lose points for it. Word order's baseline is the right roots in the order of the source sentence. Grammar is not scored into English.
+
+Word order, word form and grammar are pooled: all pairs (or affixes) of a test count together, instead of averaging sentence scores. In `summary.csv` they are pooled over all the runs of a setting, and `_min` and `_max` are single runs. A score with nothing to compare is blank.
 
 **Read them with their coverage and baseline.** Both cover only the roots a model got right. `word_order_coverage` is the share of the key's root pairs that could be compared, and `affix_coverage` the share of the key's words with affixes whose root was right. Don't rank models with low coverage: what is left is a small, easy part of the test. The `_baseline` columns show what each skill scores without learning it. The raw counts for every answer are in `answers.csv` (explained in `metrics.py`, `counts`).
 
@@ -63,8 +66,8 @@ Run `score.py` first. Each figure is saved to `output/figures/` as PNG, PDF and 
 
 | Figure | What it shows |
 |---|---|
-| `fig1_model_size_total`, `fig1_model_size_total_linear` | Overall score (chrF) and the three skills by total parameters, into the conlang, with a log-scaled and a linear x-axis. Gemma and Qwen only: GPT sizes aren't published. Sizes are in `plots/model_sizes.csv`. |
-| `fig2_thinking` | The three skills with thinking off and on. Bold changes have a 95% interval that leaves out 0; with 18 comparisons, one can do so by chance. |
+| `fig1_model_size_total`, `fig1_model_size_total_linear` | Scores by total parameters, with a log-scaled and a linear x-axis. The linear version is into the conlang only: chrF and the three skills. Gemma and Qwen only: GPT sizes aren't published. The log-scaled version has a row for each direction, with the same four metrics: chrF, roots, word order and exact word form. Sizes are in `plots/model_sizes.csv`. |
+| `fig2_thinking` | Roots, word order and exact word form with thinking off and on, with a row for each direction. Bold changes have a 95% interval that leaves out 0; with 36 comparisons, one or two can do so by chance. |
 | `fig3_story_size` | Overall score (chrF) by story size, in both directions. Each size is a different story with different test sentences. |
 | `fig4_directions` | chrF into English against chrF into the conlang. Label positions are set by hand for the 1000-word story. |
 

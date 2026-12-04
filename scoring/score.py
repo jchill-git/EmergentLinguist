@@ -29,7 +29,7 @@ HERE = Path(__file__).resolve().parent
 RESULTS = HERE.parent / "results"
 OUTPUT = HERE / "output"
 ALL_METRICS = tuple(dict.fromkeys(metrics.CONLANG_METRICS + metrics.ENGLISH_METRICS))
-BASELINED = ("root_f1", "word_order_tau", "affix_on_right_roots")
+BASELINED = ("root_f1", "word_order_tau", "form_on_right_roots", "affix_on_right_roots")
 SETTING = ("direction", "size", "model", "thinking", "temperature")
 REVIEW_SIZE, REVIEW_SEED = 100, 0
 
@@ -74,8 +74,7 @@ def score_calls(calls):
         rows = []
         for k, answer in answers.items():
             scores = metrics.score_answer(answer, test["key"][k - 1], test["target"])
-            if test["target"] == "conlang":
-                scores |= metrics.counts(answer, test["key"][k - 1])
+            scores |= metrics.counts(answer, test["key"][k - 1], test["target"])
             rows.append({**common, "sentence": k, "source": test["sources"][k - 1], "answer": answer,
                          "key": test["key"][k - 1], **{m: scores.get(m) for m in ALL_METRICS + metrics.COUNTS}})
             review_pool.append({**common, "sentence": k, "lists_in_reply": n_lists, "source": test["sources"][k - 1],
@@ -92,14 +91,12 @@ def score_calls(calls):
 
 
 def pooled(answer_rows):
-    """The pooled metrics over some rows of answers.csv; blank into English."""
-    if answer_rows[0]["direction"] != "to_conlang":
-        return dict.fromkeys(metrics.POOLED_METRICS)
+    """The pooled metrics over some rows of answers.csv; the affix ones are blank into English."""
     return metrics.pool(answer_rows)
 
 
 def summarize(call_rows, answer_rows, baseline):
-    """baseline: {size: {metric: score}}. The pooled metrics are pooled over all the runs of a setting."""
+    """baseline: {(direction, size): {metric: score}}. The pooled metrics are pooled over all the runs of a setting."""
     groups, answers = defaultdict(list), defaultdict(list)
     for row in answer_rows:
         answers[tuple(row[c] for c in SETTING)].append(row)
@@ -116,7 +113,7 @@ def summarize(call_rows, answer_rows, baseline):
             summary[m] = overall[m] if m in overall else mean(values) if values else None
             summary[f"{m}_min"], summary[f"{m}_max"] = (min(values), max(values)) if values else (None, None)
             if m in BASELINED:
-                summary[f"{m}_baseline"] = baseline[summary["size"]][m] if summary["direction"] == "to_conlang" else None
+                summary[f"{m}_baseline"] = baseline[summary["direction"], summary["size"]].get(m)
         summary["cost_usd"] = sum(r["cost_usd"] or 0 for r in rows)
         out.append(summary)
     return sorted(out, key=setting_order)
@@ -161,7 +158,7 @@ def print_summary(summary, floor_rows, baseline):
         for floor in (f for f in floor_rows if f["direction"] == direction):
             size = floor["size"]
             if names is skills:
-                line(size, "(baseline)", baseline[size])
+                line(size, "(baseline)", baseline[direction, size])
             else:
                 line(size, "(floor)", floor)
             for s in summary:
@@ -182,8 +179,8 @@ def main():
 
     call_rows, answer_rows, pool = score_calls(calls)
     floor_rows = floors(tests)
-    baseline = {t["size"]: baselines(t, next(f for f in floor_rows if (f["direction"], f["size"]) == ("to_conlang", t["size"])))
-                for t in tests if t["target"] == "conlang"}
+    baseline = {(t["direction"], t["size"]): baselines(t, next(f for f in floor_rows if (f["direction"], f["size"]) == (t["direction"], t["size"])))
+                for t in tests}
     summary = summarize(call_rows, answer_rows, baseline)
     write("scores.csv", sorted(call_rows, key=lambda r: (*setting_order(r), r["seed"])))
     write("answers.csv", sorted(answer_rows, key=lambda r: (*setting_order(r), r["seed"], r["sentence"])))

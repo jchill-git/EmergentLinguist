@@ -58,6 +58,26 @@ def check_metrics():
         assert metrics.score_answer(answer, key, "english")["exact"] == 0.0
 
 
+def check_english():
+    """English roots are the conlang's, so untranslated words don't match, and forms are the words as written."""
+    def pooled(answer, key):
+        return metrics.pool([metrics.counts(answer, key, "english")])
+    split = lambda t: metrics.split_words(tuple(words(t)), "english")
+    assert split("went") == split("goes")[:0] + [("went", "rar")] and split("goes")[0][1] == "rar"
+    assert [f for f, _ in split("The king's song in the village")] == ["king", "song", "village"]
+    assert [r for _, r in split("He gave her a cup")][0] == [r for _, r in split("They gave her a cup")][0]
+    assert split("rar")[0][1] != "rar"
+    assert metrics.root_f1(tuple(words("The river is cold")), tuple(words("The river was cold")), "english") == 1.0
+    same = pooled("The man saw the dogs.", "The man saw the dogs.")
+    assert same["word_order_tau"] == 1.0 and same["form_on_right_roots"] == 1.0 and same["affix_on_right_roots"] is None
+    assert pooled("The dog saw the man.", "The man saw the dogs.")["word_order_tau"] < 0
+    assert pooled("The man saw the dog.", "The man saw the dogs.")["form_on_right_roots"] == 2 / 3
+    her = pooled("He gave her a cup.", "He gave her a cup.")
+    assert her["form_coverage"] == 1.0
+    # into the conlang
+    assert metrics.pool([metrics.counts("tis mis", "tismo mis")])["form_on_right_roots"] == 0.5
+
+
 def reply(items):
     return "\n".join(f"{i}. {x}" for i, x in enumerate(items, 1))
 
